@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The budget ceiling for location and crew is $18,450. Nothing may be committed above this without sign-off from Ottilie Vance.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"19 June: Shoot day at Old Quarry Pier, Sallow Bay.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt runs the gate and holds the pier shed key. Please copy her on all correspondence.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No drone may fly over the pier at any time. Client legal is firm on this\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If forecast gusts exceed 18 knots, the shoot moves to the boathouse cyc. The large white backdrop is already in the van\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Brackwell Kitchens' van must use the lower lot only. It cannot go on the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All deck cable runs must be secured with gaffer tape, not zip ties, because the boards are wet and zip tie ends catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1473,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0004082307807322524,
+ "latency": 2.954803466796875,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "Handoff to Writer:\n\n\"Hi Writer,\n\nI've created a draft of the catering execution brief for the Brackenridge Mill offsite. Below are the key details to include in the final document:\n\n**Event Details**\n\n* Event Name: Brackenridge Mill Offsite\n* Date: [Insert Date]\n* Time: [Insert Time]\n* Location: Brackenridge Mill (with contingencies for the covered tent on the south lawn in case of rain)\n\n**Catering Details**\n\n* Headcount: 43 (41 confirmed attendees + 2 facilitators)\n* Dietary Requirements:\n\t+ 29 halal dinners\n\t+ 12 vegetarian dinners\n* Special Requests:\n\t+ Label gluten-free trays separately\n\t+ No golf carts for the far car park\n\t+ Biscuit the dog is not a plus one\n* Packaging Rules: Use wooden pallets only, no plastic due to the sprung timber floor in the Orchard Room\n\n**Logistics**\n\n* Delivery: Use the north bay off Tanner Row, gatehouse code 4471. No trucks through Calder Street gate due to council work.\n* Weather Contingency: Use the covered tent on the south lawn if raining on the morning.\n* PO Number: PO-77182 (to be included on every invoice)\n\n**Special Notes**\n\n* The pastry chef's sister is getting married in Lisbon in May (no relevance to the event, but a nice touch to include).\n* Please confirm with the catering operations coordinator at Tollgate Event Partners to ensure they have all the necessary information to execute the catering plan.\n\nPlease review and finalize the document to ensure all details are accurate and complete. If you have any questions or need further clarification, please let me know.\n\nBest,\n[Your Name]\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 462,
+ "completion_tokens": 360,
+ "reasoning_tokens": 0,
+ "cost": 2.3640056792792797e-05,
+ "latency": 6.21311616897583,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

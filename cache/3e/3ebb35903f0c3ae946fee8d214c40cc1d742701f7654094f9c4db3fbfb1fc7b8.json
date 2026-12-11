@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"2,317 requests/second, HARD CAP\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover start | 21:40 UTC, Thursday\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change Ticket:** CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do NOT use the blue-green switch.** It is disabled on Fenwick for this release.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency holds above 900 ms for 2 minutes after cutover, FAIL BACK to the warm standby.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Deploy **v4.11.3 only**. v4.11.2 is dead.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"If the retry queue is not drained before the first write, duplicates will stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pause the nightly reconciliation job **before** cutover begins. It writes to `ledger_entries` and would double-post the batch if it runs mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2729,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0006449865495135136,
+ "latency": 2.059274911880493,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

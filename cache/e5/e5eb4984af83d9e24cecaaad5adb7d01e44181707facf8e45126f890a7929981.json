@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Canary share: 6.4 percent of eu-west ingress traffic.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Canary window: opens October 17 at 21:40 UTC. Do NOT start earlier.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Pipeline points to CHG-30478 and NOT the older change record.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Feature flag ledger_v2: must remain OFF in eu-west for this release\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the canary 5xx rate goes above 0.8 percent at any point, you fail over to the blue pool in batches of 9 hosts. Do not revert in place.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Rollback batch size: 9 hosts per batch.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Vilnius queue is drained. Confirm before the flip. If it is not drained, in-flight invoices will replay twice.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Old certificate bundle: keep it attached to the load balancer until after the flip. Do not remove it early. The edge caches the old chain for about a day\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2331,
+ "completion_tokens": 3129,
+ "reasoning_tokens": 2849,
+ "cost": 0.0024497608852972978,
+ "latency": 15.44185757637024,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

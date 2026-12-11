@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue spend: capped at $18,450 including deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"final numbers due to Reggie by Thursday 16 October, no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"deposit payment must quote reference PO-77812 on the invoice\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Kestrel Annex must NOT be used for any session needing a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"lakeside terrace, with the Orangery as the rain backup. Rain switch must be communicated to waiting staff before the first course.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"coach departure 07:45 on 21 October from Paddington Yard\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"use an insulated trolley, not an open tray, because direct sun from about noon\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1584,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 0.00043560104648648657,
+ "latency": 2.8527185916900635,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

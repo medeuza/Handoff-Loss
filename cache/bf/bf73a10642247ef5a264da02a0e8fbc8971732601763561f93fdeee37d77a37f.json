@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze date locked at March 14 at 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket CHG-40917 and its approvals\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"disabling the write-behind cache on the target\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Replication lag, which should be paused if it climbs past 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the old snapshot kept for 96 hours\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Carrier EDI feed reads, which should be stopped before order writes to avoid rebooking\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 954,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "cost": 0.00026451543547099097,
+ "latency": 1.9755299091339111,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

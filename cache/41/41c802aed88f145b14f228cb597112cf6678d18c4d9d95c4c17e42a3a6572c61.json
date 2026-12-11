@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Spend Cap: $18,450 (including crates and blankets)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 14 (Thursday)\\n* Start Time: 6:30 AM\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brannagh Oduya (building security) will be the point of contact on the ground for the move\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B is out of service and excluded from the contractor's insurance\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Harbour Street bay: Available as a backup, to be used if the loading dock bay is occupied at 9:00 AM\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the pallet jacks and big cabinets are within the 1,650 kg goods lift capacity\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the comms cupboard rack switches are powered down by their own vendor before the movers touch anything\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"kept upright throughout the move to prevent toner drum leakage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1316,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.00041448099574774777,
+ "latency": 2.5126748085021973,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

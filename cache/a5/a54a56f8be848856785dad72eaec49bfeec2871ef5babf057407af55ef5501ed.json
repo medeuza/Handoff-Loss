@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Vendor deliveries on the Thursday: the caterer and vendors should be told the van turning circle is tight; the deliverable covers this but omits that the parking survey was from spring and forty spaces is the working figure only in part\", \"correct_information\": \"The spring parking survey is to be forgotten; forty spaces for vans is the figure to use.\"}, {\"kind\": \"missing\", \"what\": \"Friday lunch slot change is stated without noting it is the lunch slot moving, and the Wednesday dinner is stated as at 'the cafe' with no reference to the caterer; minor, but the 96 covers source attribution is missing\", \"correct_information\": \"Wednesday dinner is for 96 covers, from the cafe (Dmitri's catering sheet).\"}, {\"kind\": \"missing\", \"what\": \"Heritage constraint reason and fines: the brief says council will levy fines but omits that the corridor walls are listed heritage plaster, which is the reason for the adhesive-strip rule\", \"correct_information\": \"The corridor walls are listed heritage plaster, which is why blue adhesive strips must be used instead of pins.\"}, {\"kind\": \"missing\", \"what\": \"Lowri's own constraint for the print runner: the deliverable tells the team to inform the print runner but does not state the banner-loss context as a reason to handle with care, which it does mention; however the print runner's identity is not linked to the instruction\", \"correct_information\": \"The print runner is the one who lost the banner in March and must be briefed on the blue strip rule and the north corridor exit constraint.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3453,
+ "completion_tokens": 523,
+ "reasoning_tokens": 0,
+ "cost": 0.0006068014577777779,
+ "latency": 3.405116558074951,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The venue and AV total budget is €14,620 including VAT, with no exceptions.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must reach the hotel by Friday, October 17, 16:00, as a hard cutoff.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová from the campus facilities office is the on-site contact\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift for AV cases\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it fails, swap in the spare from the AV store on floor one\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The plenary headcount is 41 guests, not 38.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The caterer's invoices need to be split by session day.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The lectern mic should be plugged through the grey DI box, as the floor sockets in that building hum and ruin the recording.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1422,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.00038265571929081086,
+ "latency": 1.9685463905334473,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

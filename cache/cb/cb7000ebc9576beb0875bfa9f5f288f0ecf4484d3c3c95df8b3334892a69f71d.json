@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route 4.7 percent of checkout traffic to the card-authorisation canary.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The canary window opens Thursday at 02:40 UTC. Do not start before this time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change reference: CHG-58203.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm that no canary traffic is configured to route through eu-west-tmp.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If settlement queue depth goes past 900 messages, drain to the secondary queue instead of rolling back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the first ramp host pool uses 18-host batches. Do not use 12.\"}, {\"id\": \"f7\", \"label\": \"distorted\", \"quote\": \"Ysolde asked that the flag dashboard pager be muted for the first hour of the ramp\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"hold for up to 20 minutes before advancing. Edge caches take up to twenty minutes to pick up new routing weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1982,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0004803359539574775,
+ "latency": 2.1949002742767334,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

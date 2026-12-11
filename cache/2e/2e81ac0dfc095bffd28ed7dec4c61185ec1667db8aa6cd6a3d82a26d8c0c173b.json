@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"grant cap of €14,620 including VAT\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to hotel:** Friday 17 October, 16:00. This is a **hard cutoff\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová, Campus Facilities Office. Her mobile number is on the contact sheet. She is the first call\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift for AV cases.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it fails, swap in the spare from the AV store on floor one.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count:** 41 guests in the plenary room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer invoices are to be **split by session day**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Must be plugged through the grey DI box. Do not skip the DI box. Floor sockets in this building hum, and the hum ruins the recording.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2052,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.00048792597219171174,
+ "latency": 1.8611197471618652,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Run the copy in batches of 14,260 rows.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze start | March 14, 22:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not enable the write-behind cache on the target at any point.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If lag goes above 90 seconds, pause the runner and call Tobias. Do not wait.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback snapshot retention | 96 hours after cutover\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the reporting cron on db-replica-7 before starting the runner.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Stop all order writes before the carrier EDI feed reads, so the feed does not read a partial state.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2067,
+ "completion_tokens": 686,
+ "reasoning_tokens": 355,
+ "cost": 0.0002748506603003003,
+ "latency": 3.024536371231079,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

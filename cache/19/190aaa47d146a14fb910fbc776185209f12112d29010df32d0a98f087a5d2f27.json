@@ -1,0 +1,12 @@
+{
+ "text": "**Cutover Execution Brief for Night Shift**\n\n**Change Ticket:** CHG-40917\n\n**Freeze Date:** March 14 at 22:00 (date locked)\n\n**Pre-Cutover Tasks:**\n\n1. Verify all necessary steps are taken to ensure a smooth cutover process.\n2. Review and confirm the rollback plan with the team.\n3. Disable write-behind cache on the target replication side.\n4. Monitor replication lag and pause if it climbs past 90 seconds.\n5. Stop EDI feed reads before order writes to avoid rebooking due to a partial read rejecting the whole file.\n\n**Cutover Process:**\n\n1. Freeze the inventory database at 22:00 on March 14.\n2. Perform row copy to the old snapshot, which will involve copying approximately 2.3 terabytes of data, but note that most of this is the scan image archive, which can wait for phase two.\n3. Roll back the changes to the original state.\n\n**Rollback Section:**\n\n* The old snapshot is kept for 96 hours.\n* Ensure all necessary steps are taken to restore the original state.\n\n**Replication Side:**\n\n* Disable write-behind cache on the target to prevent locks on the copy and the runner sitting there.\n* Monitor replication lag and pause if it climbs past 90 seconds.\n\n**Carrier EDI Feed Reads:**\n\n* Stop EDI feed reads before order writes to avoid rebooking due to a partial read rejecting the whole file.\n\n**Additional Notes:**\n\n* 2019 date columns require special handling.\n* Do not plan to use the bastion host hollin-02, as Dmitri's team still owns it and it will be decommissioned in June.\n* The correct quantity of row copies per batch is 14,260 rows per batch.\n\n**Post-Cutover Tasks:**\n\n1. Verify the inventory database is frozen and replication is paused.\n2. Confirm the old snapshot is kept for the required 96 hours.\n3. Review and document any issues or concerns during the cutover process.\n\n**Verification and Confirmation:**\n\n* Verify all pre-cutover tasks are completed.\n* Confirm the rollback plan with the team.\n* Review and document any issues or concerns during the cutover process.\n\n**Contact Information:**\n\n* In case of any questions or concerns, please contact the team lead, Kestrel Dock Logistics.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 791,
+ "completion_tokens": 492,
+ "reasoning_tokens": 0,
+ "cost": 3.5500085285285286e-05,
+ "latency": 7.02794623374939,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

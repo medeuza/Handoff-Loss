@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The execution brief should include a detailed breakdown of the €14,760 budget for catering and AV\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The execution brief should include the final headcount deadline of 19 June for catering\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"a contingency plan for rainy weather on the closing day, including moving the coffee break into the arcade\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1277,
+ "completion_tokens": 219,
+ "reasoning_tokens": 0,
+ "cost": 0.0003138505539935135,
+ "latency": 2.4576776027679443,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

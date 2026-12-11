@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Import/loader must read the member table in chunks of exactly 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: November 9, starting 22:00 and closing 04:00 the following morning (November 10).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen, Quill Data: vendor contact, on the bridge line.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the vendor ledgerload flag --no-checksum under any circumstances on this migration.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if above 90 seconds, pause sync and set Harrowgate to read-only until recovery\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback snapshot retention: 31 days (corrected from 21).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch customer address column must be NFC-normalised before loading.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"pause the nightly reconciliation cron on the old box (per Pieter) before anything else\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2636,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0005908862195430631,
+ "latency": 2.1259849071502686,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

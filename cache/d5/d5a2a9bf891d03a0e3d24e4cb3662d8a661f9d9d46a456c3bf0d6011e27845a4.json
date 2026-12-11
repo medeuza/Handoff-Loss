@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4 percent of eu-west ingress traffic to the new 4.12 build (ledger 5)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start the canary before 21:40 UTC on October 17 (ledger 7).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dek confirms the deploy pipeline points to CHG-30478 (ledger 4). Confirm the older change record is not selected.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm ledger_v2 is off in eu-west (ledger 9). Do not enable it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary 5xx rate exceeds 0.8 percent at any point, execute the rollback: fail over to the blue pool\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"fail over to the blue pool, in batches of 9 hosts (ledger 10, 13)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Vilnius replay: undrained queue causes in-flight invoices to replay twice (ledger 15).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Reason: the edge caches the old chain for a day, and clients holding it will fail the handshake if it is pulled.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2424,
+ "completion_tokens": 1232,
+ "reasoning_tokens": 886,
+ "cost": 0.000840525219274955,
+ "latency": 6.2131123542785645,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

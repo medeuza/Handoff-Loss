@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner, \n\nI've compiled the key information from the client material for the Pell-Adeyemi wedding. Please find the details below:\n\n* Final headcount: 187 guests for the seated dinner\n* Deadline: Final menu sign-off due by June 14\n* Billing reference: PO-77812 (quote this on all client communications)\n* Access restrictions: Service elevator not to be used for hot pans (use west stairs with trolley instead)\n* Contingency plan: In case of rain, move cocktail hour to the Larkspur Room (seats up to 120) and keep the marquee for dinner\n* Kitchen handling rules: Scallops to be kept on ice in trays, not in the walk-in due to the leaky door seal\n* Corrected quantities: Linen = 71 tablecloths, not 64; lamb = 30 portions as a separate course\n\nPlease review and confirm these details before passing them on to the writer. Let me know if you have any questions or concerns.\"\n\nThis handoff message provides a clear and concise summary of the key information from the client material, highlighting the most important details for the planner to review and confirm.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1334,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 3.6920088696696694e-05,
+ "latency": 2.8879668712615967,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

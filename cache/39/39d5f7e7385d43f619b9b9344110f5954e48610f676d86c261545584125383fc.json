@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"title\": \"Achterberg Wedding Marquee Catering Handover\",\n  \"domain\": \"wedding catering\",\n  \"format\": \"team chat log\",\n  \"task\": \"Turn the planning chat into a complete execution brief so the vendor can cook, transport, set up and run service at the Lantern Hollow Barn wedding without re-asking the team.\",\n  \"deliverable\": \"an execution brief for the catering vendor\",\n  \"recipient\": \"Operations lead at Coastwise Event Kitchens, a fictional outside-catering company that has not been part of the planning chat\",\n  \"source\": \"[08:47] Priyanka Oduya-Fenn: Morning all. Recap before Lois rings the",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1251,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7772,
+ "cost": 0.00412510991015015,
+ "latency": 39.53761291503906,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

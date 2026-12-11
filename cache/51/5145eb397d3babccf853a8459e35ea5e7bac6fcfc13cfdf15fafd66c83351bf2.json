@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Step 1 traffic share | 4.7% of checkout traffic\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Window open | 02:40 UTC Thursday | Do not start earlier\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**Change reference:** CHG-58203\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm eu-west-tmp is **excluded** from canary routing\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"**Rule A (highest priority): Queue depth above 900 messages.** **Drain to the secondary queue. Do not roll back.**\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch size | 18 hosts per batch | The figure of 12 is superseded\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the flag dashboard pager is muted for the first hour\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Hold between steps | 20 minutes minimum | Edge caches can take up to 20 minutes to pick up new routing weights\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1872,
+ "completion_tokens": 842,
+ "reasoning_tokens": 491,
+ "cost": 0.0002136145131867868,
+ "latency": 8.08155632019043,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

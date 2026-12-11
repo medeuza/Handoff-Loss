@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Racking survey: Rated for 2,260 kilograms, and the chilled cases can be placed on the mezzanine level\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live time: Before the first inbound trailer at 07:00, Saturday, August 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Carrier handshake: Runs on ticket PO-553718\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the carrier portal times out twice in a row, switch to the fax-to-email relay for that batch.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one volumes: 480 SKUs, with 80 being seasonal lines\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probes: Need recalibrating before go-live\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Place frozen dough cases on the lower two levels only, not the top ones\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1530,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.00039189574148900915,
+ "latency": 2.6166977882385254,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

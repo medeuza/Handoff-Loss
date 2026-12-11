@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The bastion host hollin-02 is still owned by Dmitri's team and will be decommissioned in June, so it should not be used for the cutover process.\",\n      \"correct_information\": \"Instead, use the current bastion host or plan for a temporary replacement.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The cutover execution timeline is too narrow, it should be at least 2 hours to account for any unexpected issues.\",\n      \"correct_information\": \"Update the timeline to 20:00 - 22:00 (March 14) for pre-cutover, 22:00 - 00:00 (March 15) for cutover execution, and 00:00 - 01:00 (March 15) for post-cutover.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for disabling the reporting cron on db-replica-7 is not documented.\",\n      \"correct_information\": \"Add a note to the brief explaining that the reporting cron needs to be disabled to prevent locks on the copy and the runner.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The replication lag threshold is not clearly defined, it should be specified as a percentage or a fixed value.\",\n      \"correct_information\": \"Update the brief to specify that the replication lag should be less than 90 seconds, and consider adding a percentage threshold for future reference.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The contact information for the primary contact is missing.\",\n      \"correct_information\": \"Add the contact information for the primary contact, such as phone number, email address, and name.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1624,
+ "completion_tokens": 385,
+ "reasoning_tokens": 0,
+ "cost": 4.7880115027027036e-05,
+ "latency": 4.176629066467285,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

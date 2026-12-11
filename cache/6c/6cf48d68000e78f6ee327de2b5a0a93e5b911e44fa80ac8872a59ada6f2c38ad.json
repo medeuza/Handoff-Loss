@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total number of crew members\",\n      \"correct_information\": \"19 including talent\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Catering order details\",\n      \"correct_information\": \"Catering order's for 23 people, Pellew's is doing the flapjacks\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Call time\",\n      \"correct_information\": \"The call time is 7 sharp, but it was discussed that it might not be possible to start at 7 due to the store manager's tardiness\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of the garage where Yusuf's car is getting an MOT\",\n      \"correct_information\": \"Headingley\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Date and time for Yusuf's car MOT\",\n      \"correct_information\": \"Thursday, but Yusuf is skeptical about the garage's reliability\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of the garage's owner\",\n      \"correct_information\": \"Yusuf's friend's cousin is getting married that weekend, and Yusuf's cousin is the one who is getting married\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total budget\",\n      \"correct_information\": \"Forty-eight thousand two hundred\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of the building's operations lead\",\n      \"correct_information\": \"Ottilie Brandvold\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Number of the bay where the grip truck should park\",\n      \"correct_information\": \"41, not 14\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for not using the north loading ramp\",\n      \"correct_information\": \"The insurer has flagged it as a risk due to a drop on the far edge\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of the person who checks the labels at proof\",\n      \"correct_information\": \"Lorna's team\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for the need to reprint labels last time\",\n      \"correct_information\": \"The residue from the gaffer tape showed up under the strobes\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1677,
+ "completion_tokens": 528,
+ "reasoning_tokens": 0,
+ "cost": 5.4660131315315326e-05,
+ "latency": 4.911550283432007,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR OVERNIGHT SRE SHIFT**\n\n**CHANGE ID:** CHG-58203\n\n**SERVICE:** Card-authorisation service\n\n**WINDOW:** Thursday, 02:40 UTC\n\n**SCOPE:** The change only affects the card-authorisation service, not settlements. Settlements is a downstream consumer and will be updated separately. **The hot path is the card-authorisation service, not settlements.**\n\n**ROUTING:** Do not route any traffic through eu-west-tmp. This pool still has the old sandbox certificates, and previous attempts to send traffic there have caused issues.\n\n**BATCH SIZE:** 18 hosts per batch\n\n**RAMP RULE:** **Hold for up to 20 minutes after each step to allow edge caches to pick up new routing weights. If the settlement queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back. This ramp rule is critical to prevent phantom errors on the dashboards and to allow edge caches to pick up new routing weights.**\n\n**IMPORTANT:** **The rollback rule is critical to prevent reconciliation issues. Make sure to implement this rule correctly.**\n\n**ON-CALL CONTACT:** Refer to the runbook for the bridge number and on-call contact information. **Please note that the current on-call list for the Lisbon office has not been updated since 2019, so Frida will need to ask around for the current on-call list.**\n\n**ADDITIONAL NOTES:**\n\n* The new machine for the Lisbon office will arrive the week after next.\n* The flag dashboard refreshes every 40 seconds, which may cause unnecessary pagers.\n* The Lisbon on-call list was updated in 2019, but the wiki has not been updated since then. Frida will need to ask around for the current on-call list.\n\n**ACTION ITEMS:**\n\n* Ysolde: Send this execution brief to Frida tonight, and copy Teodor for review.\n* Frida: Review the execution brief, and ask around for the current on-call list if necessary.\n* Teodor: Review the numbers before Frida starts the rollout.\n* **To prevent unnecessary pagers, mute the pager for the first hour after the rollout starts, as the flag dashboard fires every time a ramp starts and wakes up half the Lisbon rota for nothing.**",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 862,
+ "completion_tokens": 469,
+ "reasoning_tokens": 0,
+ "cost": 3.6000086486486485e-05,
+ "latency": 4.860445499420166,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

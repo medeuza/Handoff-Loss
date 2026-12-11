@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Calder Hall: theatre style for 212 seats\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hall handover: 6:30 on 9 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate code: GATE-4471\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift: out of order, use trolleys or goods corridor\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rain contingency: unload in covered bay at back if it rains on Thursday\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Vendors' van turning circle: tight, approach from Weir Lane\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Posters: secured using blue adhesive strips, not pins\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1310,
+ "completion_tokens": 785,
+ "reasoning_tokens": 543,
+ "cost": 0.0004005009621621622,
+ "latency": 4.749699592590332,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

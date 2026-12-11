@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total budget for the event is €14,620, including VAT.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must be received by the hotel by Friday, 17 October, 16:00.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The spare projector from the AV store on floor one will be used if the main projector fails.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the plenary room is 41 guests.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Catering invoices will be issued by session day.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"A grey DI box will be used for the lectern microphone.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1100,
+ "completion_tokens": 242,
+ "reasoning_tokens": 0,
+ "cost": 0.0002998255202998198,
+ "latency": 1.883788824081421,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

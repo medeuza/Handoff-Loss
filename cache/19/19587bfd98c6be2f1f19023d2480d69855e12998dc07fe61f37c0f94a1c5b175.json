@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 packed lunches, 4 of which are vegetarian\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book the coach with the agreed firm by 12 October 2023\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"using the lay-by at the top of Brackley Lane, not the Brackley Lane car park (PO-44921)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the coach uses the lay-by at the top of Brackley Lane, not the Brackley Lane car park\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Switch to Hollin Quarry visitor centre if rain chance exceeds 60% on 19 October\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Arrange for 6 adults to accompany the pupils, including 4 staff and 2 additional volunteers\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers: To be kept locked in the minibus at all times, not carried by pupils or staff\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Clear polycarbonate goggles for pupils chipping samples\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1169,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.000386265927963964,
+ "latency": 2.3128464221954346,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

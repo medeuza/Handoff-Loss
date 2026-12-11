@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap: Total catering budget is capped at $23,680 for the full three-day block, inclusive of gratuity.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Event date: 9 October (hard date). Load-in begins at 06:30.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"distorted\",\n      \"quote\": \"PO number: PO-77182 must appear on every invoice.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Calder Street gate under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Trigger: if it is raining on Thursday morning, service moves to the covered tent on the south lawn.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Halal dinners: 29. This is the current figure.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Gluten-free trays must be labelled separately from regular trays.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only: Plastic-footed pallets are prohibited. The venue charges per floor scratch; a previous group was charged £312.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2038,
+ "completion_tokens": 612,
+ "reasoning_tokens": 0,
+ "cost": 0.0005098012247447449,
+ "latency": 4.159971475601196,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

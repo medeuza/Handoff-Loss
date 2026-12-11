@@ -1,0 +1,12 @@
+{
+ "text": "**COASTWISE EVENT KITCHENS EXECUTION BRIEF**\n\n**Event Details:**\n\n* Event Name: Lantern Hollow Barn Wedding\n* Date: Saturday, August 10\n* Time: Service starts at 18:30, load-in at 13:15 on August 9\n* Location: Lantern Hollow Barn, 141 guests\n* Catering for: 141 guests, including 3 tiers of cake from Pell's Bakehouse\n\n**Responsibilities:**\n\n* Coastwise Event Kitchens is responsible for:\n\t+ Providing a nut-free station with dedicated colour-coded boards and knives\n\t+ Using a propane fryer in the yard, not inside the barn\n\t+ Bringing own ice for the drinks\n\t+ Serving canapés on the terrace at 18:30\n\t+ Loading in at the barn on August 9 at 13:15\n\t+ Confirming timings and details with Marisol Teague, venue coordinator, on the day\n* Coastwise should ring Marisol Teague on the day, not the barn office\n* Bins should be placed at the back gate, away from the marquee\n\n**Schedule:**\n\n* Load-in: August 9, 13:15\n* Service start: August 10, 18:30\n* Cake delivery: Saturday morning\n* Marquee deposit: Thursday\n* Weather confirmation: Friday\n\n**Contingencies:**\n\n* In case of rain before 17:00, the drinks station will be moved into the lean-to by the stables\n* No dumbwaiter will be used; serving will be done via the back stairs\n\n**Notes:**\n\n* The nut-free station requires dedicated colour-coded boards and knives\n* The propane fryer should be used in the yard, not inside the barn\n* The bins should be placed at the back gate, away from the marquee\n* The cake stand is borrowed from Aunt Ffion; please do not lose it\n* The forecast is poor, but this will be addressed later\n\n**Point of Contact:**\n\n* Marisol Teague, venue coordinator (ring on the day of the event)\n\n**Logistics:**\n\n* Parking: 19 cars\n* Marquee capacity: 150 guests comfortably\n\n**Deliverables:**\n\n* This execution brief\n* Confirmation of timings and details with Marisol Teague on the day of the event\n\n**Confirmation:**\n\nPlease confirm receipt of this execution brief and acknowledge understanding of the responsibilities, schedule, and contingencies outlined above.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 753,
+ "completion_tokens": 517,
+ "reasoning_tokens": 0,
+ "cost": 3.5740085861861864e-05,
+ "latency": 6.293327569961548,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

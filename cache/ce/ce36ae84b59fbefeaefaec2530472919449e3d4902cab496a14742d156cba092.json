@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Block A freight lift load limit: 1,870 kg per load. Do not exceed. Pallet jacks must not be double-stacked.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: 14 August Access window: 06:30 to 14:00 (hard stop) ... The Quillfeather Court service entrance locks at 14:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran, Building Manager. Dagny will meet the crew at the Kestrel Road loading bay and sign them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Block C goods lift must NOT be used under any circumstances. It is out of service for cable inspection until the end of the month.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Kestrel Road bay 2 is still occupied when the van arrives, use bay 4, located round the back on the Lantern Lane side.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The new space is on the 11th FLOOR. Disregard any earlier reference to the 9th floor; it is incorrect and superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before anyone leaves on 14 August: the fire safety panel key must be returned to reception. The key must NOT go on the van.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass partitions must be wrapped in BLUE MOVING BLANKETS only. Do NOT use plastic film. Film leaves residue that cannot be removed without cleaning, and the cleaning cost would be billed to the client.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2002,
+ "completion_tokens": 410,
+ "reasoning_tokens": 0,
+ "cost": 0.0005595361442277478,
+ "latency": 2.4585578441619873,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"headcount confirmation deadline\",\n      \"correct_information\": \"The caterer, Fenwick and Dole, wants the final number a week before the trip, so the logistics coordinator should confirm the headcount by 12 October 2023.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"number of adults\",\n      \"correct_information\": \"The correct number of adults is 6, including 4 staff and 2 additional volunteers, not 4 as stated in the execution brief.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"warden's mobile number\",\n      \"correct_information\": \"The trip coordinator, Dmitri, has the warden's mobile number on his list, so the logistics coordinator should confirm the warden's details and the status of the fence at the top of the scar on the morning of the trip.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Year 8 stock availability\",\n      \"correct_information\": \"The logistics coordinator should confirm the availability of the additional 5 pairs of clear polycarbonate goggles from the Year 8 stock before the trip.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"parents' letter deadline\",\n      \"correct_information\": \"The parents' letter should be sent out on 2 October 2023, not 3 October 2023, to meet the deadline.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1680,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 4.632011127927928e-05,
+ "latency": 6.60876202583313,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

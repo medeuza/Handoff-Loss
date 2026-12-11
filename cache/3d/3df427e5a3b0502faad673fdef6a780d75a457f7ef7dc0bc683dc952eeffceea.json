@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Deadline for the client's rundown to the caterer. Tobias is to send the rundown (budget, PO and delivery route) by Friday.\", \"correct_information\": \"Tobias will send the caterer the rundown by Friday, covering the budget, PO-77812 and the delivery route.\"}, {\"kind\": \"incorrect\", \"what\": \"Stated reason for the gluten-free labelling requirement, described as a serious allergy risk.\", \"correct_information\": \"The gluten-free trays must be labelled separately because the client's pastry lead (Hannah) is coeliac. The source does not describe it as a general serious allergy risk.\"}, {\"kind\": \"incorrect\", \"what\": \"Weather contingency scope. The deliverable applies the covered-tent rule to any service day's morning.\", \"correct_information\": \"The source gives the covered-tent instruction in the context of the Thursday morning forecast and the Thursday afternoon yellow warning. It does not state it as a rule for every service day.\"}, {\"kind\": \"incorrect\", \"what\": \"Ownership of the Ashby store chairs. The deliverable says they belong to the client or the venue.\", \"correct_information\": \"The chairs are from the Ashby store. The source says they are not the client's (\\\"not ours\\\"). It",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3475,
+ "completion_tokens": 2500,
+ "reasoning_tokens": 2078,
+ "cost": 0.0015975038378378379,
+ "latency": 11.13384461402893,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

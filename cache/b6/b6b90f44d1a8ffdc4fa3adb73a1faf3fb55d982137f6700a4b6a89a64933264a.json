@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes for Writing Step**\n\n**Project:** 4.12 Freight Invoicing Rollout\n\n**Execution Plan:**\n\n1. **Pre-execution checks** (October 17, 20:00 UTC):\n\t* Confirm the deploy pipeline is pointed at CHG-30478\n\t* Drain the Vilnius queue before the flip\n\t* Ensure the old certificate bundle is still attached to the load balancer\n2. **Canary deployment** (October 17, 21:40 UTC):\n\t* Deploy to 6.4% of traffic on eu-west ingress\n\t* Hold for 40 minutes before widening\n\t* Monitor 5xx rate; if it exceeds 0.8%, fall back to blue pool\n3. **Rollback** (if necessary):\n\t* Revert to blue pool in batches of 9 hosts per batch\n\t* Confirm the rollback is successful before proceeding\n4. **Post-execution checks**:\n\t* Verify the dashboard is updated correctly\n\t* Confirm the customer note is sent after October 20th\n\n**Responsibilities:**\n\n* Oskar: execute the canary deployment and rollback\n* Dek: confirm the deploy pipeline is pointed at CHG-30478\n* Dagny: execute the pre-execution checks and post-execution checks\n\n**Risks and Mitigation:**\n\n* Risk: 5xx rate exceeds 0.8% on the canary\n\t+ Mitigation: fall back to blue pool and revert in batches of 9 hosts per batch\n* Risk: Vilnius queue not drained before the flip\n\t+ Mitigation: manually drain the queue before the flip\n* Risk: Old certificate bundle not attached to the load balancer\n\t+ Mitigation: manually attach the bundle before the flip\n\n**Schedule:**\n\n* October 17, 20:00 UTC: pre-execution checks\n* October 17, 21:40 UTC: canary deployment\n* October 17, 22:20 UTC (approx.): rollback (if necessary)\n* October 20th: send customer note regarding the dashboard\n\n**Writing Notes:**\n\nI will now write the execution brief for Dagny, the overnight release on-call engineer, using the notes from the intake and planning steps. The brief should include the execution plan, responsibilities, risks, and schedule.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1455,
+ "completion_tokens": 490,
+ "reasoning_tokens": 0,
+ "cost": 4.8700116996996995e-05,
+ "latency": 6.677473783493042,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest numbers: 212 confirmed as of the morning of 4 February. Give 212 to the kitchen as the working figure.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: 14 March 2025, 17:00, to Ilse Vandermeulen. The hotel kitchen requires three working days to plan\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Venue on-site contact (Harrowgate Bay hotel): Ilse Vandermeulen, events floor manager, for the whole week. She handles all matters concerning rooms and the kitchen.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Catering deliveries must use the service entrance on Quay Lane. Do NOT use the north loading dock. The council has closed that gate for roadworks until April.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Weather contingency: if it rains, move welcome drinks to the atrium. Poster boards remain where they are, as they are indoors.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Venue: Kelp Room. The gala is NOT in the Brine Hall. ... The Brine Hall is now the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do NOT include the wifi password in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Signed consent forms for the participant study must NOT be placed on the shared drive. The ethics board has ruled that participant data cannot sit on shared systems. Store signed consent forms in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2111,
+ "completion_tokens": 390,
+ "reasoning_tokens": 0,
+ "cost": 0.0006057164551711712,
+ "latency": 2.9850244522094727,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

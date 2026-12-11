@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date for the setup\",\n      \"correct_information\": \"The setup is on the Friday before the sampling day, which is Saturday, April 19.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The headcount for the tasting window\",\n      \"correct_information\": \"The headcount for the tasting window is 240 guests, not 260 as stated in the final deliverable.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the Brightwater pop-up tent\",\n      \"correct_information\": \"The reason for not using the Brightwater pop-up tent is that it is not flame rated for indoor use, as stated by Teodor.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The parking situation on Pell Street\",\n      \"correct_information\": \"The parking situation on Pell Street is a nightmare, and the field crew should be aware of the potential for tickets, as stated by Ansel.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for updating the banner dates\",\n      \"correct_information\": \"The reason for updating the banner dates is that legal needs to sign off, as stated by Teodor.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The flight number for Ansel\",\n      \"correct_information\": \"Ansel's flight number is 4471, and he should not miss it again, as stated by Ansel.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for checking the thermometer in the sample fridge\",\n      \"correct_information\": \"The reason for checking the thermometer in the sample fridge is to ensure it stays under 4 degrees Celsius, as stated by Teodor.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The headcount for the tasting window in the final deliverable\",\n      \"correct_information\": \"The headcount for the tasting window is 240 guests, not 260 as stated in the final deliverable.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1767,
+ "completion_tokens": 453,
+ "reasoning_tokens": 0,
+ "cost": 5.3460128432432434e-05,
+ "latency": 5.990873575210571,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

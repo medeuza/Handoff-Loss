@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Set up Calder Hall in theatre style for 212 seats\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hand over the hall to the organisers and have the stage build finished by 18:30 on 9 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading yard gate code: GATE-4471 (confidential, logistics team only; do not circulate publicly)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use the freight lift: out of service since August, not yet signed off by engineers\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If raining on the Thursday, unload vans in the covered back bay (roller shutter), not the yard\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Staff the registration desk in the atrium from 08:15 on the first conference morning\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Route caterer and vendor vans to approach via Weir Lane\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Affix posters with blue adhesive strips only; no pins on the listed heritage plaster corridor walls\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2104,
+ "completion_tokens": 883,
+ "reasoning_tokens": 518,
+ "cost": 0.00041911600688288297,
+ "latency": 4.18255877494812,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (no exceptions)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: August 9, 13:15\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Venue Coordinator: Marisol Teague, to be contacted on the day for any issues\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Drinks station to move into the lean-to by the stables if it rains before 17:00\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest Count: 141 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Coastwise to bring their own ice for the drinks, as the barn has no ice machine\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Dedicated colour-coded boards and knives to be used, as the bride's nephew has anaphylaxis\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1333,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 0.00035279064754306313,
+ "latency": 1.9196321964263916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

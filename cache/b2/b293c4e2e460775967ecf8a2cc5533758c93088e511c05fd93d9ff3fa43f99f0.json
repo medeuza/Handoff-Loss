@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Sample crates will be loaded in two trips due to the trailer's payload limit\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"06:40: Coach departs from the college car park\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Students will use hand lenses and clinometers only (no hammering allowed)\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Print and distribute the risk form to all teachers for signature\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1201,
+ "completion_tokens": 204,
+ "reasoning_tokens": 0,
+ "cost": 0.0002914105000836036,
+ "latency": 2.6324992179870605,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4 percent of eu-west ingress traffic to the new 4.12 build\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start the canary before 21:40 UTC on October 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dek confirms the deploy pipeline points to CHG-30478\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm ledger_v2 is off in eu-west (ledger 9). Do not enable it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary 5xx rate exceeds 0.8 percent at any point, execute the rollback: fail over to the blue pool\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"fail over to the blue pool, in batches of 9 hosts\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the Vilnius queue is drained (ledger 15).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"removing the old bundle early breaks clients caching the old chain\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2399,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.0005852564060180182,
+ "latency": 1.971714735031128,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

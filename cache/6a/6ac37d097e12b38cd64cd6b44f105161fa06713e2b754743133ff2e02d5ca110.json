@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"transport 53 students and 3 adults\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The coach should depart on October 9 at 6:40 a.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The coach operator should not enter or park at the Sable Road turnout\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded, the coach operator should use the Pell Road detour\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"return at 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the 53-seater coach with a working wheelchair lift\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the heater is kept on low during waits and not switched off, and that the water-quality loggers in the luggage bay at the back are kept at a stable temperature\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1353,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.0003948459485765766,
+ "latency": 2.174240827560425,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

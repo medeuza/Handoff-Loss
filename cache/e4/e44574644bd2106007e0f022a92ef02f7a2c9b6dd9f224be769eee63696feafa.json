@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Set in theatre style for 212 seats.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Stage build complete and hall handed over to organisers by 18:30 on 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading yard gate code: GATE-4471 ... The code must not be shared or posted in any general document.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift must not be used.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it is raining on the Thursday, vans unload in the covered bay at the back, not the yard.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Opens at 08:15 on the first morning. It must be staffed and ready by then. (08:15 is the confirmed time; an earlier figure of 08:30 has been superseded.)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The caterer must approach from Weir Lane.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Attach posters only with blue adhesive strips. ... The corridor walls are listed heritage plaster, and the council will fine for damage.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2454,
+ "completion_tokens": 811,
+ "reasoning_tokens": 435,
+ "cost": 0.0003254507818618619,
+ "latency": 3.065633535385132,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue and AV combined cap of €14,620 including VAT\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to hotel by Friday 17 October, 16:00, a hard cutoff\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová, campus facilities office, mobile on contact sheet, first call for anything on the day\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift for AV cases.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Room 2.07 projector is unreliable; spare is in the AV store on floor one.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary room seating for 41 guests.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer invoices split by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lectern mic must run through the grey DI box.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1738,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.00041895580649801804,
+ "latency": 1.7783312797546387,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

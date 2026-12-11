@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"departing from the college car park at 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"please report to Ruth Abernethy-Quaye at the gatehouse, not the duty ranger\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use hand lenses and clinometers only when examining the Tarrant Beds, as hammering is not permitted.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of flooding on the lower track, please drop down to the upper gravel road and come in through the Lanterne lay-by instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Total number of participants: 41 (37 students + 4 staff)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure that everyone has signed the risk form and that a printed copy is left with the reserve office.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Ensure that everyone stays behind the orange tape on the scree slope, as this is a condition of the quarry's insurer after the 2019 rockfall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1396,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.00038892573435387397,
+ "latency": 2.375303030014038,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

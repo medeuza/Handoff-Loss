@@ -1,0 +1,12 @@
+{
+ "text": "**Cutover Execution Runbook for Member Ledger Migration**\n\n**Pre-Cutover (November 8)**\n\n1. Confirm rack space at Harrowgate site (cabinet B-7) with Ruairi's team.\n2. Run a dry load of the member table with the configured chunk size (4,217 rows) to ensure no issues.\n3. Pause the nightly reconciliation cron on the old box.\n4. Set up replication lag monitoring to alert on 90-second lag.\n\n**Cutover (November 9, 22:00-04:00)**\n\n1. Start the cutover process, using the vendor's ledgerload tool with the correct configuration.\n2. Monitor replication lag and switch to read-only on the Harrowgate node if the lag exceeds 90 seconds.\n3. Ensure the vendor support engineer is available on the bridge line for any issues.\n\n**Post-Cutover (November 9, 04:00 onwards)**\n\n1. Verify the cutover was successful and the new instance is online.\n2. Update the storage team on the new snapshot retention period (31 days).\n3. Re-enable the nightly reconciliation cron on the new instance.\n\n**Responsibilities**\n\n* Ines: drive the cutover, ensure the vendor support engineer is available, and monitor replication lag.\n* Marek: confirm rack space, run the dry load, and ensure the vendor's ledgerload tool is configured correctly.\n* Felix: confirm the new instance is online and verify the cutover was successful.\n\n**Risks**\n\n* Replication lag exceeding 90 seconds, causing the cutover to fail.\n* Issues with the vendor's ledgerload tool, requiring manual intervention.\n* Storage team not updating the snapshot retention period, causing issues with data retention.\n\n**Change Ticket**\n\n* CHG-50931\n\n**Vendor Contact**\n\n* Anneliese Thorvaldsen, Quill Data\n\n**Bridge Line**\n\n* Available for any issues during the cutover.\n\n**Important Notes**\n\n* Do not use the vendor's ledgerload tool with the flag --no-checksum.\n* The new instance has a 2.4 TB quota, which is well inside the storage team's quota.\n* The Glasgow branch move is scheduled for next quarter with seventeen branches.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1831,
+ "completion_tokens": 467,
+ "reasoning_tokens": 0,
+ "cost": 5.530013285285286e-05,
+ "latency": 6.518217325210571,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

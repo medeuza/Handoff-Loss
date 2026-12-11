@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Date: Thursday, June 9\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the main goods lift is used for unloading, avoiding the north service lift.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Handle any issues with the bay door and store the crates if necessary.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fume hood: Transport with sash fully closed to prevent damage to the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cryo-freezer: Handle upright to prevent damage to the compressor oil lines.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1415,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.0003806559144864865,
+ "latency": 2.907837390899658,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

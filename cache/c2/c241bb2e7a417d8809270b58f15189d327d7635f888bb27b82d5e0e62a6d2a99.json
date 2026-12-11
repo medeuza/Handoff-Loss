@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Frame the beam opening with an LVL beam, 14 feet 9 inches in length (not nominal)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Complete the rough framing by Thursday, April 17, to meet the city inspector's deadline\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Project Name: BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Avoid drilling into the cast iron stack on the north wall (main drain); call Renata at 555-1234 if necessary\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the epoxy primer if the moisture meter on the slab reads above 3.8 percent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure the floor joists are 12 inches on center (not 16)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Park the trailer on the cul-de-sac side, not the driveway\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a half-inch expansion gap at every wall for the oak flooring, covered by the shoe molding\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1367,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.00037688070541693695,
+ "latency": 1.7246880531311035,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

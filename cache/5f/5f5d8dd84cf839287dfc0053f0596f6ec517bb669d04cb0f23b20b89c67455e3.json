@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Passengers: 39 students (Year Nine ecology group) plus 3 adults, 42 total\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Depart lab lot: 6:40 a.m., October 9.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Quote PO-58203 on the invoice. Accounts will reject invoices without this reference. Do not use the university purchase order number.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Prohibited location: Do NOT enter or park at the Sable Road turnout under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the causeway is flooded on arrival, switch to the Pell Road detour.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Return to lab: 2:15 p.m., October 9. ... Odalys corrected her own earlier figure of 3:15 p.m. ... 2:15 p.m. is the confirmed return time.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Wheelchair access: One student uses a wheelchair. The coach must have a working wheelchair lift.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Heating: ... keep the cabin heater on LOW. Water-quality loggers are stored ... may freeze if temperatures drop too far.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1610,
+ "completion_tokens": 835,
+ "reasoning_tokens": 432,
+ "cost": 0.0004455010702702703,
+ "latency": 4.599690198898315,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

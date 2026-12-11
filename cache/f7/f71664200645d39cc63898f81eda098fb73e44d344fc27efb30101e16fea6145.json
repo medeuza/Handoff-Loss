@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Theatre style, seating for **212** attendees.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hall handover and stage build must be finished by **18:30 on 9 October**\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Freight lift: DO NOT USE.** It has been out of service since August and has not been signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on Thursday, unload vans in the **covered back bay (roller shutter)**, not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Registration start time was corrected during the handover call from 08:30 to **08:15**. Use 08:15.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All caterer and vendor vans approach via **Weir Lane**. This avoids a reversed approach, given the tight van turning circle.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The corridor walls are **listed heritage plaster**.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2685,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005969912342097298,
+ "latency": 1.8890657424926758,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

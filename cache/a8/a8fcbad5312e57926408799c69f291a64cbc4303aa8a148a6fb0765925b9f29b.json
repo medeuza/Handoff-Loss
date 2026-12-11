@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total budget for catering and AV: €14,760\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount for the menu: due by 19 June 2024\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk holds the keys to the loading area\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift in the east wing is out of certification until August 2024 and must not be used\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains on the closing day, the coffee break will be moved into the arcade instead of the courtyard\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room 412 (second floor, near the lifts) is allocated for the poster session\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"All halal trays must be delivered in sealed containers to prevent contamination\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The council fines any vehicle over 2.5 tonnes that drives across the front portico\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1481,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0004351060452972973,
+ "latency": 2.413658857345581,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

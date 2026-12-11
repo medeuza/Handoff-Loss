@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19, 9:15 AM - 11:00 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Source the Frostline Rental cooler (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Use the Brightwater pop-up tent outdoors due to fire safety concerns.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, move the tasting to the courtyard tent and inform the crew via radio.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Run sheet updated to reflect 240 guests and smaller tasting window\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the sample fridge by the north loading door is kept at 4°C or below, with temperature checks every hour.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The venue insurer requires visible staff badges for headcount log purposes.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1250,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0003423956225700901,
+ "latency": 1.850846529006958,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

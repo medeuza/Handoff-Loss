@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"maximum 1,180 kg per load, do not overfill\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hard deadline is 14:40, Thursday 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Collect spare key from Dorota Vellacott (not the letting agent).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Loft work is strictly cold cutting. No hot knife, torch, or grinder.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the artex test is positive: stop all work touching that ceiling, do not disturb, contact the surveyor (Hamish).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room fall is 1:60 (not 1:80), verified against sheet 4.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Erection from the north side only (one-way lane).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bag, label, garage. Listed building consent requires reinstatement; inspector will check.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2637,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.000583791202498018,
+ "latency": 2.1950199604034424,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

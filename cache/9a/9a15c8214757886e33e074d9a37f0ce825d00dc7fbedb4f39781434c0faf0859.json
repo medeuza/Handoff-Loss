@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route **6.4%** of traffic to the new build on the **eu-west ingress**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start before **21:40 UTC on October 17**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Check that the deploy pipeline ticket references **CHG-30478**, not the older record.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**ledger_v2 must stay OFF in eu-west for this release**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the **5xx rate on the canary goes above 0.8%**, fall back to the blue pool.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Batch rollback size is 9 hosts per batch.**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Drain the Vilnius queue.** Confirm the queue is empty before proceeding. If it is not drained, in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The edge caches the old chain for about a day, and clients will fail handshake if it is pulled.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2282,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.000581131396108108,
+ "latency": 2.0532805919647217,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

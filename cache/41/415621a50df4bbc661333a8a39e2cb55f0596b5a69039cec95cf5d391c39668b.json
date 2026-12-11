@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"No catering or AV quote may exceed the €14,760 combined ceiling agreed with the funder without first checking with Ilse Wachtendonk\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"19 June: final headcount due to Anselm Ruhe. After this the kitchen pads the order and differences are non-refundable.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Route every delivery through Bence Tolnai at the Zsolnay building front desk, who holds the loading area keys and is the single on-site delivery contact.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the freight lift in the east wing under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it rains on closing day, move the coffee break from the courtyard to the arcade\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Use Room 412 (second floor) as the poster session room. Room 214 is a superseded last-year booking\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep halal trays in sealed containers at all times. Do not decant them onto the buffet.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Use the Szent Bálint utca service entrance for every delivery vehicle. Do not allow any vehicle over 2.5 tonnes across the front portico; Council fines apply.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2539,
+ "completion_tokens": 903,
+ "reasoning_tokens": 541,
+ "cost": 0.000553591329945946,
+ "latency": 5.539761066436768,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

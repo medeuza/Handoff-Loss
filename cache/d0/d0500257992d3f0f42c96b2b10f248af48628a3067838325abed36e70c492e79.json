@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $23,680 (all-inclusive, including gratuity)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: October 9, 6:30 am\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"PO number: PO-77812\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Calder Street gate is closed for delivery vehicles due to council work\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In case of rain on the morning of October 9, switch to the covered tent on the south lawn (not the pergola)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays must be labeled separately from the regular ones\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Wooden pallets only (no plastic pallets due to risk of scratching the sprung timber floor in the Orchard Room)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1334,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.00039699095372972975,
+ "latency": 1.9233734607696533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

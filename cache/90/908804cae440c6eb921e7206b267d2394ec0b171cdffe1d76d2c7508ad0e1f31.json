@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Floor load: 1,180 pounds for the fully loaded rack\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, September 18, cutover window starting at 5:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"obtain temporary badges from Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the freight lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Switch to 4G failover kit if fiber is not live by noon\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room location: Suite 214 on the ground floor of the Brindle Street building\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The team should arrive with ID and be prepared to sign the sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not energize the UPS until the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1066,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 0.0003054355337772973,
+ "latency": 2.5207302570343018,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

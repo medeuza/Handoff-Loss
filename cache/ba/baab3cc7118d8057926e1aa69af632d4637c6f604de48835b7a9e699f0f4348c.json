@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Food cap: $18,450 for the entire menu, including staffing.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Headcount deadline: May 22. Send the final count to venue coordinator Idris Benlow by May 22. He locks the seating chart the following morning. There are no exceptions to this deadline.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"All dock, loading gate, and venue access requests go through Idris Benlow only.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The east service door is closed all weekend ... Do not use it under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if rain begins after 3:00 PM Saturday, cocktail hour moves from the courtyard to the Linden Room.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Headcount is 137. Disregard the earlier figure of 142 mentioned on the call; it was corrected.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dairy-free pie is a severe allergy item. Plate it separately on its own board. No shared spoons, knives, or utensils with any dairy items.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Induction burners only. No open flame and no sterno cans anywhere inside the mill. This is a fire marshal ban.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1726,
+ "completion_tokens": 963,
+ "reasoning_tokens": 554,
+ "cost": 0.00039774595554354356,
+ "latency": 10.078900814056396,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

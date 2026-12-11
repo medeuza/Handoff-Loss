@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person on the ground\",\n      \"correct_information\": \"Brannagh Oduya, the front desk of building security\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the capacity of the goods lift\",\n      \"correct_information\": \"1,650 kg\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the exclusion of Freight Lift B\",\n      \"correct_information\": \"failed the last two inspections and the contractor's insurance excludes it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person to update the fire warden list\",\n      \"correct_information\": \"someone else needs to sign the sweep sheet, as Gerwyn is off on August 9\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the plotters (4 HP plotter cabinets) to be moved separately\",\n      \"correct_information\": \"to prevent toner drum leakage\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for the site supervisor, Brackwater Relocation Ltd\",\n      \"correct_information\": \"[insert contact information]\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for the planner\",\n      \"correct_information\": \"[insert contact information]\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1638,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 4.516010849249249e-05,
+ "latency": 5.241717576980591,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

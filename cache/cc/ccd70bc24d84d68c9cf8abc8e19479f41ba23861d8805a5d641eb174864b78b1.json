@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief: Harrowgate Card-Authorisation Canary Rollout**\n\n**Objective:** Execute the Harrowgate card-authorisation canary rollout without issues, ensuring a smooth transition to the new routing weights.\n\n**Key Steps:**\n\n1. Verify the change ID (CHG-58203) and the hot path (card-authorisation service) are correctly identified.\n2. Implement the ramp rule: hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights.\n3. Monitor the settlement queue depth and drain to the secondary queue if > 900 messages to prevent reconciliation issues.\n4. Ensure 18 hosts per batch are used for the rollout.\n5. Avoid routing through eu-west-tmp to prevent any potential issues.\n6. Be aware of the flag dashboard refresh rate (every 40 seconds) and potential noise it may cause.\n7. Refer to the runbook for the bridge number and on-call contact information.\n\n**Schedule:** The rollout is scheduled for Thursday at 02:40 UTC.\n\n**Responsibilities:** Frida Okonkwo-Lind, night-shift site reliability lead, will be responsible for executing the rollout and ensuring its success.\n\n**Risks:** The main risk is the potential for reconciliation issues if the settlement queue depth exceeds 900 messages. Frida should be prepared to drain to the secondary queue if necessary.\n\n**Deliverables:** A copy of this execution brief will be sent to Frida tonight for review, and a copy will be sent to Frida Okonkwo-Lind for review before she starts the rollout.\n\n**Confirmation:** Please confirm receipt of this execution brief and review it before starting the rollout. If you have any questions or concerns, please reach out to Frida Okonkwo-Lind or the planner.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 589,
+ "completion_tokens": 364,
+ "reasoning_tokens": 0,
+ "cost": 2.6340063279279283e-05,
+ "latency": 4.3010900020599365,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

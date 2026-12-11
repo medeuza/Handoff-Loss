@@ -1,0 +1,24 @@
+48 scenarios x 2 models x 12 conditions
+  5/96 jobs  0s  spent=$0.00
+  10/96 jobs  0s  spent=$0.00
+  15/96 jobs  0s  spent=$0.00
+  20/96 jobs  0s  spent=$0.00
+  25/96 jobs  0s  spent=$0.00
+  30/96 jobs  0s  spent=$0.00
+  35/96 jobs  0s  spent=$0.00
+  40/96 jobs  0s  spent=$0.00
+  45/96 jobs  0s  spent=$0.00
+  50/96 jobs  0s  spent=$0.00
+  55/96 jobs  1s  spent=$0.00
+  60/96 jobs  1s  spent=$0.00
+  65/96 jobs  1s  spent=$0.00
+  70/96 jobs  1s  spent=$0.00
+  75/96 jobs  1s  spent=$0.00
+  80/96 jobs  1s  spent=$0.00
+  85/96 jobs  1s  spent=$0.00
+  90/96 jobs  1s  spent=$0.00
+  95/96 jobs  1s  spent=$0.00
+  FAILED ('haiku', 's40') multi_free_fault_verify: anthropic/claude-haiku-5.5: giving up after retries: empty completion (finish_reason=content_filter)
+  FAILED ('haiku', 's40') multi_ledger_fault_verify: anthropic/claude-haiku-5.5: giving up after retries: no choices in response: {'message': 'Access to Claude (Anthropic) is temporarily restricted for this account because of content policy violations. Current restriction ends at 2026-12-09 15:01 UTC. Other model families are not affected by this rest
+  96/96 jobs  133s  spent=$0.00
+wrote 1150 runs to results/runs.jsonl; failed jobs: [('haiku', 's40', 'multi_free_fault_verify'), ('haiku', 's40', 'multi_ledger_fault_verify')]; spent $0.00

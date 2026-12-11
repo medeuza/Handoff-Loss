@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner headcount (final): 187 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"June 14: Menu final sign-off.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote PO-77812 on all correspondence and all payment-related submissions from the couple's side.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the service elevator for hot pans.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the ceremony is forced indoors, move cocktail hour to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tablecloths (linen, corrected): 71.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Night before the event: Walk-in defrost.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Scallops must be kept on ice in trays, not in the walk-in. The walk-in door seal leaks and meltwater contaminates plating.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1871,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.0004442008671466667,
+ "latency": 2.5765905380249023,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

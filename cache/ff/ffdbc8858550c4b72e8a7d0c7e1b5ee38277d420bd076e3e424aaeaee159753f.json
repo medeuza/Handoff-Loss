@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The total budget for catering and AV is €14,760.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The final headcount for catering must be finalized by 19 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk is the on-site contact for the workshop.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain on the closing day, the coffee break will be relocated to the arcade area.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Pécs workshop will be held in Room 412, with the poster session also taking place in the same room.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"All deliveries must be made through the service entrance on Szent Bálint utca, as per council regulations.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1442,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.00041547099812612616,
+ "latency": 1.9842751026153564,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The delivery and installation must be completed by March 14, as per the agreed deadline.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Purchase Order:** PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"**Backup Installation Location:** Staging Room 0.07, in case Room 3.14 is not ready\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Delivery Location:** Loading Bay 6, Caldera Ridge Biosciences, Building C\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Crate Handling:** To be kept upright at all times during offloading to prevent damage to the crate and the contents\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads to be placed under the centrifuge feet before leveling to prevent the rotor imbalance alarm from tripping every run\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1301,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.0003915459406486487,
+ "latency": 2.6508500576019287,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Verify the connection pool cap is set to 318\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover start time of Thursday, November 13, 22:30 local\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"rolling traffic back to the previous image if necessary\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"freeze window of 35 minutes per hall\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"rotating TLS certificates on edge nodes\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"verifying the tokenizer flag is off for Baltic tenants\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1355,
+ "completion_tokens": 213,
+ "reasoning_tokens": 0,
+ "cost": 0.00032276057539891895,
+ "latency": 1.9108693599700928,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

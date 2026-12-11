@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cryostat is being delivered on Thursday, 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The carrier will use loading dock A (not B, as it's being resurfaced).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The crane will be used on the drop day, so the lift team recommends using the north ramp instead of the lift.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The cryostat is going to Room 3.41 in the north wing.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat must be kept upright during transport, with the lid strapped down, due to the internal oil reservoir.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The carrier needs to be pre-registered with security for the drop, as the annex barrier only lifts for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 938,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00029355550523675687,
+ "latency": 1.9326696395874023,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

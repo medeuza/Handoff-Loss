@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food budget: $18,450 all-in, staffing included.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Headcount lock: to Idris Benlow by **May 22**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All dock, loading gate and venue access requests go through Idris Benlow only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door closed all weekend.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if rain begins after 3:00 p.m. on Saturday, the cocktail hour moves to the Linden Room and the courtyard is closed\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: **137**. Anything showing 142 is outdated.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"dairy-free pie plated separately on its own board, with no shared utensils with dairy\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Kitchen: induction only. No open flame, no sterno.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2394,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.0005765113850090091,
+ "latency": 3.054500102996826,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

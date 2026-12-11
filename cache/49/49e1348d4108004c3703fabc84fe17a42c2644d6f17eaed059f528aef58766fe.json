@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: August 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya (building security) will be the point of contact on the ground.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Power down the rack switches in the comms cupboard by their own vendor.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the plotters are secured and kept upright during the move.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1464,
+ "completion_tokens": 205,
+ "reasoning_tokens": 0,
+ "cost": 0.0003768609053693694,
+ "latency": 1.867753505706787,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery on or before June 9\"},\n    {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not send the freezer up the north service lift\"},\n    {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Leave the crates with the security desk in the atrium if the bay door is jammed\"},\n    {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"5 pallets (freezer, hood, two racks, and spare filter cartridges)\"},\n    {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the fume hood is transported with its sash fully closed\"},\n    {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Ensure the freezer is transported and stored upright to prevent compressor oil migration and subsequent service visit\"}\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1303,
+ "completion_tokens": 600,
+ "reasoning_tokens": 399,
+ "cost": 0.00033327080064864866,
+ "latency": 2.97367787361145,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

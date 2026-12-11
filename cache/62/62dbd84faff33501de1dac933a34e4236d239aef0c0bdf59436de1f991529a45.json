@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay 2 mezzanine: 1,340 kg per bay maximum. Sensor gantry goes here. Nothing heavier may be placed up there.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live / cutover target: 9 October. Cutover must finish before the morning shift starts\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bronwen Achterberg (facilities manager) is the on-site lead and holds all keys. All access questions route through her.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B: do not use. Jamming since August; replacement part on order from Rotterdam.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gate 4 badge reader is intermittently offline. Fallback: sign in at the Loading Office, where Bronwen keeps the paper log.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens 21 September (corrected from 14 September\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock scales: must be recalibrated before the first pallet goes on. ... This is a blocker for weighing and for system accuracy from day one.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"East aisle only for pallet carts. West-side floor sealant is still curing; loading it will mark it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1862,
+ "completion_tokens": 346,
+ "reasoning_tokens": 0,
+ "cost": 0.0004941959872547749,
+ "latency": 2.623931884765625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

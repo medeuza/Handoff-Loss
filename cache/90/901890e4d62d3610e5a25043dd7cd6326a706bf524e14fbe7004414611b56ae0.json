@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Weight: 1,140 kilograms (gross weight)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery Window: November 14, before 9:40 in the morning (the building manager locks the annex gate after this time for the security sweep)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PROJECT REFERENCE: PO-30517\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid freight lift B, as it's out of inspection\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities staff do not answer the phone by 7:30, contact the security desk on extension 4418 and inform them of the Oakhaven delivery\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Clearance: 2.95 meters\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The tamper seal at the gate will be photographed by the driver, and the seal number will be verified by the warranty team upon opening the case\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Maintain the crate upright at all times, avoiding any tilting or laying on its side, as the sensor cartridge inside is tilt-sensitive\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1358,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0003866157288043244,
+ "latency": 2.03989577293396,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

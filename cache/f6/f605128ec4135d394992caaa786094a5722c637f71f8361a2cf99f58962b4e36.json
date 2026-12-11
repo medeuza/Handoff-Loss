@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"distorted\",\n      \"quote\": \"The total budget for the event is £18,450, including a deposit of £1,000.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The final headcount must reach Reggie Okonkwo-Hale by Thursday, October 16th, 2024.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Please note that the Kestrel Annex should not be booked for anything with a projector\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains, the lakeside dinner should be moved to the Orangery, and the waiting staff should be informed before the first course.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The coach will depart Paddington Yard at 07:45 AM on October 21st, 2024.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"A minibus with a wheelchair lift, provided by Greenline Coaches, will be booked for the event. Please note that the shuttle people need to be informed to contact Dagmar for any issues.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Please note that the cheese boards on the terrace will be served on an insulated trolley rather than an open tray.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1622,
+ "completion_tokens": 903,
+ "reasoning_tokens": 584,
+ "cost": 0.00047106113167567573,
+ "latency": 4.649681568145752,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

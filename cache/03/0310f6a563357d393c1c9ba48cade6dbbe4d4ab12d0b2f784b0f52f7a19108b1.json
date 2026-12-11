@@ -1,0 +1,12 @@
+{
+ "text": "**ON-SITE CUTOVER EXECUTION BRIEF**\n\n**TO:** Site Cutover Lead, Harrowby Distribution Site, Bramwell Cold Storage Ltd\n\n**DATE:** Saturday, August 14\n\n**GO-LIVE TIME:** 05:30\n\n**OBJECTIVE:** To ensure a smooth cutover execution and successful go-live of the Bramwell Cold Storage warehouse-management system.\n\n**KEY POINTS TO REMEMBER:**\n\n1. **Cutover Schedule:** The cutover will start at 05:30 on Saturday, August 14. The system must be live before the first inbound trailer at 07:00.\n2. **Integration:** The carrier handshake will run on ticket PO-553718. Use dock 2 for EDI test trucks, as the sensor at dock 4 is still disconnected.\n3. **Testing:** Testing will take place on Thursday, August 11. Use the fax-to-email relay for the carrier portal if it times out twice in a row.\n4. **Wave One:** The first wave will consist of approximately 480 SKUs, including 80 seasonal lines. Frozen dough cases will be placed on the lower two levels only, not the top ones.\n5. **Racking Report:** The racking report must be completed by Monday, August 8.\n6. **Signage Order:** The signage order must be placed by Friday, August 12.\n7. **Sensor Calibration:** The cold room probes need recalibrating before go-live. Felix will contact the contractor to arrange this.\n8. **WMS Configuration:** The WMS will be configured to prevent the upper levels of the chiller from warming up due to the dock door air curtain.\n\n**ACTION ITEMS:**\n\n* Felix: Complete the racking report by Monday, August 8.\n* Tamsin: Place the signage order by Friday, August 12.\n* Dafydd: Confirm the sensor vendor and arrange calibration.\n* Ngozi: Finalize the weekend staffing list.\n\n**CONTACTS:**\n\n* Site Cutover Lead: [insert contact information]\n* Felix Odenwald: [insert contact information]\n* Dafydd Quairie: [insert contact information]\n* Tamsin Greaves: [insert contact information]\n* Ngozi Abara: [insert contact information]\n\n**CONFIRMATION:**\n\nPlease confirm that you have read and understood this cutover execution brief. If you have any questions or concerns, please do not hesitate to reach out to the contacts listed above.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1101,
+ "completion_tokens": 517,
+ "reasoning_tokens": 0,
+ "cost": 4.270010258258259e-05,
+ "latency": 6.164340496063232,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

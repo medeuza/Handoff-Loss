@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"route 6.4 percent of traffic on the eu-west ingress\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Canary window opens October 17 at 21:40 UTC. Do not start earlier\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"the deploy pipeline must be pointed at CHG-30478. An older change record is still circulating and must not be used\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"ledger_v2 must stay OFF in eu-west for this release\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"5xx rate on the canary above 0.8 percent. Rollback action: fail over to the blue pool. Do not revert in place\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Batch rollback size: **9 hosts per batch.**\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"drain the Vilnius queue before the flip, otherwise in-flight invoices replay twice\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"old certificate bundle attached to the load balancer until after the flip, because the edge caches the old chain for about a day and clients fail the handshake\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1768,
+ "completion_tokens": 1794,
+ "reasoning_tokens": 1524,
+ "cost": 0.0014757635453693696,
+ "latency": 8.70256495475769,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

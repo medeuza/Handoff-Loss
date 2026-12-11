@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"will host a gala dinner for 212 guests\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The final headcounts must be submitted to Ilse by March 14 at 5:00 PM.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ilse Vandermeulen is the on-site contact at the hotel for the whole week.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The catering delivery must use the service entrance on Quay Lane, not the north loading dock due to roadworks until April.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The Brine Hall has been reserved for the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The wifi password will not be included in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The participant data consent forms must be signed and stored in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1563,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.00043543604609009017,
+ "latency": 2.0786867141723633,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

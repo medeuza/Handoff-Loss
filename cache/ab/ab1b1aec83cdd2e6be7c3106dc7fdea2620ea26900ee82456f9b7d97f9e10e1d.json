@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount: 46 guests across the three nights.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Catering payment deadline: August 27 at 4 p.m.; if missed, the kitchen slot is released to another party (hard deadline).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"deposit is to be booked against PO-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Deposit must NOT be placed on the corporate card (finance restriction flagged last quarter).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the rain forecast exceeds 60% by Friday noon, move the boat excursion to the Tuesday slot. ... if item 16 triggers, run the lakeside dinner in the boathouse instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget cap: $16,980 (corrected figure; supersedes the earlier $18,450, which included AV that was removed from the package).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Coach drop-off must be at the north gate, not the main gate (main gate road closed for resurfacing until the end of the month).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the nut-free station must be opened first, before any other buffet line, because the kitchen shares one set of tongs (cross-contact risk).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1589,
+ "completion_tokens": 350,
+ "reasoning_tokens": 0,
+ "cost": 0.000451790885380901,
+ "latency": 2.0795400142669678,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

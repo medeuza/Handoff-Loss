@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue budget cap: $18,450 including deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline to Reggie: Thursday 16 October, no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deposit payment reference: PO-77812. Must appear on the invoice\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Kestrel Annex must not be used for anything needing a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Dinner: lakeside terrace, with the Orangery as the rain backup. Waiting staff must be told before the first course if the switch happens.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departure: 07:45 on 21 October from Paddington Yard.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the shuttle firm's only free wheelchair-lift minibus that week is available, and says anyone who needs it should ring her\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards on the terrace go out on an insulated trolley, not an open tray (direct sun from about noon).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1611,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.0004651361174414415,
+ "latency": 1.989626407623291,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

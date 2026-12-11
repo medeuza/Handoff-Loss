@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR OVERNIGHT SRE SHIFT**\n\n**ROLL OUT HARRYGATE CANARY**\n\n**DATE:** Thursday, 02:40 UTC - 04:00 UTC\n\n**OBJECTIVE:** Execute the Harrowgate canary rollout with minimal disruption to the system, adhering to the specified ramp rule and batch size requirements.\n\n**KEY REQUIREMENTS:**\n\n1. **Ramp Rule and Batch Size:** Execute the rollout in batches of 18 hosts, with a ramp rule of 4.7% of checkout traffic for the first step.\n2. **Review Previous Shift's Notes:** Verify the accuracy and completeness of the previous shift's notes to ensure a smooth rollout.\n3. **Minimize Disruption:** Execute the rollout in a way that minimizes disruption to the system, avoiding any rollbacks during the drain phase.\n\n**CONSTRAINTS AND PROHIBITIONS:**\n\n1. **Ramp Rule and Batch Size:** Do not deviate from the specified ramp rule and batch size requirements.\n2. **Rollback Prohibition:** Do not roll back during the drain phase.\n3. **Routing Prohibition:** Do not route through eu-west-tmp pool.\n\n**CONTINGENCY PLANNING:**\n\n1. **Settlement Queue Depth:** If the settlement queue depth exceeds 900 messages, drain to the secondary queue.\n2. **Bridge Unavailability:** If the bridge is unavailable, use the backup bridge.\n\n**CONTACT INFORMATION:**\n\n* Frida Okonkwo-Lind, night-shift site reliability lead\n* Teodor, Ysolde, and Dagny, previous shift\n\n**ROLL OUT WINDOW:**\n\n* Opens: Thursday, 02:40 UTC\n* Closes: Thursday, 04:00 UTC\n\n**APPROVAL:** This execution brief has been reviewed and approved by Frida Okonkwo-Lind before the rollout.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 589,
+ "completion_tokens": 386,
+ "reasoning_tokens": 0,
+ "cost": 2.7220065393393395e-05,
+ "latency": 3.8535561561584473,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

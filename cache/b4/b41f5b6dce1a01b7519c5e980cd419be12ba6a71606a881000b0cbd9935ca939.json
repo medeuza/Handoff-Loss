@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gate the start of cutover on replication lag being under 38 seconds\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, April 17. Cutover window opens: 02:30 on April 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The change record CHG-40913 must appear in the header.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do NOT run VACUUM FULL on the orders_archive table during the window (it takes an exclusive lock and will exceed the window).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the staging checksum does not match: restore from the 03:00 snapshot and rerun the copy. Do not patch rows by hand.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Replica connection strings must use port 5432.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable the nightly reindex job on the billing cluster before the window opens\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lock the invoice_seq sequence table before the copy begins and keep it locked for the duration of the copy\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2056,
+ "completion_tokens": 308,
+ "reasoning_tokens": 0,
+ "cost": 0.0005011260039034234,
+ "latency": 2.8997573852539062,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

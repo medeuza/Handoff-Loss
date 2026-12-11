@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"At 21:40 UTC, route **6.4% of eu-west ingress traffic** to release 4.12.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Window opens: October 17, 21:40 UTC (convert to your local time before starting)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the deploy pipeline targets CHG-30478.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"ledger_v2 stays OFF in eu-west. Do not enable it, even if dashboards look green.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the canary 5xx rate rises **above 0.8%**, go immediately to Section 4 (rollback). Do not revert in place. Fall back to the blue pool.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback batch size is nine hosts. ... Move hosts to blue in **batches of nine**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify the Vilnius queue is drained to zero in-flight messages. If the queue is not drained, in-flight invoices will replay twice.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip. The edge caches the old chain for about a day. Removing it early causes handshake failures for clients holding the cached chain.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2354,
+ "completion_tokens": 765,
+ "reasoning_tokens": 346,
+ "cost": 0.0003089507422222222,
+ "latency": 2.866577625274658,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

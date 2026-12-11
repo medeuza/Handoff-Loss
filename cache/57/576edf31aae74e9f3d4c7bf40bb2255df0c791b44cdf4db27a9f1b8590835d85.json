@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, April 19: Event day\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"ensure the PO-77812 is recognized by the dock staff\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fire marshal caps occupancy: Move the tasting to the courtyard tent and inform the crew over the radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"ensure the run sheet is updated to reflect 240 guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Oversee the sample fridge temperature and ensure it stays under 4°C.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1241,
+ "completion_tokens": 220,
+ "reasoning_tokens": 0,
+ "cost": 0.00034996584075675674,
+ "latency": 2.561655282974243,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

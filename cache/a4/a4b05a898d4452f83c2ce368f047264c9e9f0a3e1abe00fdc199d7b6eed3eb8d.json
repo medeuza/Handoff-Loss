@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR LOGISTICS COORDINATOR, HERON VALE OUTDOOR LEARNING CENTRE\n\nTO: Logistics Coordinator\n\nSUBJECT: Ashwick Edge Trip - Execution Brief\n\nDATE: 12 October 2023\n\nTRIP DETAILS:\n\n* Date: Thursday, 19 October 2023\n* Destination: Ashwick Edge\n* Number of pupils: 46\n* Number of adults: 6 (including 4 staff and 2 additional volunteers)\n* Lunch: 46 packed lunches, 4 of which are vegetarian, to be ordered from Fenwick and Dole (PO-30118)\n* Coach: Booked with a reputable firm, using the lay-by at the top of Brackley Lane, not the Brackley Lane car park (PO-44921)\n* Safety kit: Clear polycarbonate goggles for pupils chipping samples (30 pairs available, with 5 additional pairs to be borrowed from Year 8 stock)\n* Weather contingency: Switch to Hollin Quarry visitor centre if rain chance exceeds 60% on 19 October\n* Rock hammers: To be kept locked in the minibus at all times, not carried by pupils or staff\n\nINSTRUCTIONS:\n\n* Book the coach with the agreed firm by 12 October 2023\n* Order 46 packed lunches, 4 of which are vegetarian, from Fenwick and Dole (PO-30118) by 12 October 2023\n* Ensure the coach uses the lay-by at the top of Brackley Lane, not the Brackley Lane car park\n* Arrange for 6 adults to accompany the pupils, including 4 staff and 2 additional volunteers\n* Confirm the warden's details and the status of the fence at the top of the scar on the morning of the trip\n* Ensure the parents' letter is sent out on 3 October 2023\n\nCONTACT DETAILS:\n\n* Logistics Coordinator: [insert contact details]\n* Trip Coordinator: Dmitri [insert contact details]\n* Centre Coordinator: [insert contact details]\n\nPlease confirm receipt of this execution brief and any questions or concerns by 12 October 2023.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1130,
+ "completion_tokens": 442,
+ "reasoning_tokens": 0,
+ "cost": 4.0280096768768766e-05,
+ "latency": 8.952051162719727,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

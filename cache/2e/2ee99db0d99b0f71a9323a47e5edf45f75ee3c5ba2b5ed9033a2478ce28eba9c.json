@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Layout: theatre style, 212 seats.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hall must be handed over to Marrowgate, with the stage build finished, by 18:30 on 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading yard gate code: GATE-4471. This code is NOT for the public sheet.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift: OUT OF SERVICE since August. ... Do not use under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If rain is forecast, vans unload in the covered bay at the back of the building, not the open yard.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Opening time: 08:15 on the first morning. The desk must be staffed by then.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Caterer approach: from Weir Lane. The van turning circle is tight.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Posters and signage: use blue adhesive strips only... corridor walls are listed heritage plaster, and the council will levy fines for damage.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1696,
+ "completion_tokens": 860,
+ "reasoning_tokens": 489,
+ "cost": 0.0004622411104864865,
+ "latency": 4.338743448257446,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

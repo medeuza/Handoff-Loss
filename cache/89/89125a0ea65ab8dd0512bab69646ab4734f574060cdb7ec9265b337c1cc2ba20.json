@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The tile allowance is $8,695.\n2. The tile warranty is 18 months.\n3. The grout colour is 47 Dove.\n4. The reinforced attic floor joists are rated to carry no more than 387 kg per bay.\n5. The landing joists are the older lighter spec, and the reinforced attic floor joists have a different rating.\n6. The hallway light fitting takes a 40-watt bulb.\n7. The building office reference for this job is PRM-40619.\n8. The crew van is a white Ford Transit, parked on Pemberton Row when not in use.\n9. Routing for materials: the rear crawlspace hatch must not be used for access or for moving material.\n10. The cement board from Pellmar Supply is due next week.\n11. If the delivery arrives before 8 am, store it in the garage instead of the driveway.\n12. The skip hire needs to be confirmed for the Friday before work starts.\n13. The zip-wall will be put across the stairwell landing before any demolition starts.\n14. The final inspection is on 4 September.\n15. The crew needs the attic sealed well before the final inspection.\n16. The old roof vent drawing still shows a 150 mm duct, which is wrong, it's 125 mm on site.\n\n**PART 2 - NOTES**\n\nThe client is Delphine Achterberg, and the site lead is Halvorsen & Dunmore Renovations. The site team needs to be aware that the client's dog, Biscuit, needs to be shut in the laundry room during deliveries. The client's husband has forgiven the tyre marks on the lawn, and the lemon tree is fine. The pear tree, which has been there since 1962, needs to be treated with care. The client's baby is due soon, and the nursery needs to be sealed up before any demolition starts. The client's vet has advised that the dog needs to be kept away from the gate. The client's daughter wants to know if they can use the rear hatch for the Christmas boxes, and the answer is still no. The client's husband has a note for the drivers about the dog. The client's husband has also forgiven the tyre marks on the lawn. The client's husband has a note for the drivers about the dog. The client's husband has also forgiven the tyre marks on the lawn.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1325,
+ "completion_tokens": 504,
+ "reasoning_tokens": 0,
+ "cost": 4.6660112096096095e-05,
+ "latency": 5.084739446640015,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

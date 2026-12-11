@@ -1,0 +1,128 @@
+{
+  "title": "Wrexwick Road Strip-Out Handover",
+  "domain": "residential renovation",
+  "format": "team chat log",
+  "task": "Write the execution brief for the Monday strip-out and scaffold phase so the crew works safely and to the agreed specification.",
+  "deliverable": "an execution brief for the demolition and scaffolding crew",
+  "recipient": "Site supervisor, Halvorsen & Pell Building Services",
+  "source": "[08:12] Ines Carvalho-Tate: Morning all. Round-up for 14 Wrexwick Road before Gus's crew arrives. Lowri, is the client still happy with the start?\n[08:14] Lowri Dhaliwal: Very happy! Mr and Mrs Adeyemi-Foster asked me to say thanks. Their cat Biscuit has already claimed the new airing cupboard.\n[08:15] Gus Mwangi-Reyes: Strip-out is on track. Skip goes on the drive Monday, nothing else needs ordering from my side.\n[08:17] Ines: Great. Shower room on the first floor is the priority. Wet room floor fall is 1:80 toward the drain, per the drawings. Kitchen extension at the back can wait until the loft stuff is sorted.\n[08:19] Tobiasz Lindqvist: Cool. I'll confirm the cellar circuits Monday. Consumer unit swap is pencilled for week two, though I'm not sure the isolator's been delivered yet.\n[08:21] Gus: Isolator's with the supplier, they said Friday. Also the cellar joists are fine, I'll photo them before anyone walks on them.\n[08:22] Ines: Right, the hard deadline. Our access window closes at 14:40 on Thursday 9 October because the agent starts viewings after that. Miss it and we're waiting another fortnight for the keys.\n[08:24] Lowri: Ugh, the agent is so pushy. Can we get the wet room wall tiles in before then?\n[08:25] Ines: Tiles arrive Tuesday 4 November, so no. Lowri, can you tell them that?\n[08:27] Lowri: Will do. Not looking forward to it.\n[08:29] Gus: Skip loads, for the drive: max 1,180 kg a load. That drain cover is cast iron and we cracked one last year, so don't let the lads overfill it.\n[08:31] Tobiasz: Mine's a lighter load, just cable drums. Oh, did anyone see the pigeon in the soffit at number 16? Proper menace.\n[08:32] Lowri: Can someone tell the Pilcher lot the bins go out Tuesday not Wednesday this week? They keep getting it wrong.\n[08:33] Gus: Not my problem, I've got enough. Scaffold lads turn up Wednesday, and they'll stand the tower up from the north side since the lane's one-way. The Pilcher lot next door are fine with it, they already said so.\n[08:34] Ines: Good, thanks Gus. Key holder for the house: Dorota Vellacott has the spare. Collect from her, not the letting agent, they've lost two sets this year.\n[08:35] Gus: Will do. She's got a cat too, I think. Anyway, old boiler flue is coming out Wednesday as well.\n[08:37] Ines: Important one: absolutely no hot works in the loft. The insulation up there is ancient and nobody's getting a torch or grinder up there. Gus, make sure the lads know.\n[08:38] Gus: Understood. Not even a hot knife for the cable run?\n[08:39] Ines: No. Cold cutting only in the loft.\n[08:41] Tobiasz: Tile delivery aside, what's the paint quote situation? I thought the £2,300 was approved.\n[08:43] Ines: It's still waiting on the client. Lowri, can you chase?\n[08:44] Lowri: Chasing. Also they asked about the cast-iron radiators. Are they scrap?\n[08:45] Tobiasz: Also my van needs a new tyre, parking outside 16 is a nightmare.\n[08:46] Ines: No, keep every single one. Bag and label them, store them in the garage, do NOT put them in the skip. Listed building consent says they have to go back in, and the council inspector will check.\n[08:47] Lowri: Got it. Garage it is.\n[08:52] Gus: Asbestos test on the artex came back from the lab, they say Thursday for the result.\n[08:54] Ines: Good. If the lab result is positive, stop and ring the surveyor before anything touches that ceiling. Surveyor is Hamish, I'll send the number later.\n[09:02] Tobiasz: Typical, the isolator arrives Friday and the surveyor needs Thursday. Ok.\n[09:04] Gus: Brew anyone? Kettle's dead in the site hut, I'm using the flask.\n[09:06] Lowri: Yes please, two sugars for me. Biscuit has moved on to the radiator in the front room, the one that's been stripped.\n[09:10] Ines: One correction before anyone reads the drawings. I said 1:80 for the wet room fall earlier, sorry, I misread the sheet. It's actually 1:60. Check the section on sheet 4 to be sure.\n[09:11] Gus: 1:60, got it. Shower room first, scaffold Wednesday, skip Monday.\n[09:12] Ines: Perfect. Thanks everyone.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "Each skip load on the driveway must not exceed 1,180 kg.",
+      "key": "1,180 kg",
+      "alt_keys": [
+        "1180 kg",
+        "1,180 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,810 kg",
+      "pos": 0.35,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The house access window closes at 14:40 on Thursday 9 October.",
+      "key": "9 October",
+      "alt_keys": [
+        "Thursday 9 October",
+        "9th October",
+        "9/10"
+      ],
+      "stale": null,
+      "corrupt": "19 October",
+      "pos": 0.253,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The spare house key must be collected from Dorota Vellacott, not the letting agent.",
+      "key": "Dorota Vellacott",
+      "alt_keys": [
+        "Vellacott"
+      ],
+      "stale": null,
+      "corrupt": "Dorota Vellacourt",
+      "pos": 0.51,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "No hot works of any kind are permitted in the loft; only cold cutting may be used there.",
+      "key": "no hot works in the loft",
+      "alt_keys": [
+        "No hot works",
+        "cold cutting only in the loft"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that only open torches are banned in the loft, so hot knives or grinders with extraction are acceptable.",
+      "pos": 0.573,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the asbestos lab result is positive, stop work and call the surveyor before anything touches the artex ceiling.",
+      "key": "stop and ring the surveyor",
+      "alt_keys": [
+        "stop work and call the surveyor",
+        "stop and call the surveyor"
+      ],
+      "stale": null,
+      "corrupt": "If the asbestos lab result is positive, carry on with the strip-out and inform the surveyor afterwards.",
+      "pos": 0.82,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The wet room floor fall toward the drain is 1:60.",
+      "key": "1:60",
+      "alt_keys": [
+        "1 in 60",
+        "1-in-60"
+      ],
+      "stale": "1:80",
+      "corrupt": "1:50",
+      "pos": 0.974,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The scaffold tower must be erected from the north side of the house.",
+      "key": "from the north side",
+      "alt_keys": [
+        "north side"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the tower can be stood up from the south side, as the south side is the usual access point; the north side is only mentioned as a note about the one-way lane.",
+      "pos": 0.468,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Cast-iron radiators must be bagged, labelled and kept in the garage, not put in the skip, because listed building consent requires them to be reinstalled.",
+      "key": "they have to go back in",
+      "alt_keys": [
+        "Listed building consent says they have to go back in",
+        "listed building consent",
+        "reinstated"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the radiators can be skipped once they are labelled and removed, since the consent only concerns the appearance of the front room.",
+      "pos": 0.758,
+      "lexical": false
+    }
+  ],
+  "id": "s33",
+  "seed": 1224,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 698
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the customer in Porto will be notified about the dashboard after the twentieth\",\n      \"correct_information\": \"the customer in Porto will be notified about the dashboard after October 17, 2023, at the earliest\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not enabling the ledger_v2 flag in eu-west\",\n      \"correct_information\": \"the ledger_v2 flag was previously enabled in staging and corrupted the reconciliation table for a day\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of hosts to roll back in batches\",\n      \"correct_information\": \"9 hosts per batch, not 12\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not cleaning up the old certificate bundle until after the go-live window\",\n      \"correct_information\": \"the edge caches the old chain for a day, and clients that already have it will fail the handshake if we pull it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the date of Ludmila's return from leave\",\n      \"correct_information\": \"March 3, 2023\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1690,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 4.460010714714715e-05,
+ "latency": 2.367922782897949,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

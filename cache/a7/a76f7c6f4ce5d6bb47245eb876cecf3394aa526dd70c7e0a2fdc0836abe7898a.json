@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (food, staffing, and rentals)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount needs to reach Idris Benlow by May 22\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Venue: The mill, with Idris Benlow as the on-site coordinator\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door is off-limits due to resealing the floor\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Cocktail hour moves to the Linden Room if rain hits after 3 pm on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: 137 guests (final count, not 142 as previously mentioned)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dairy-free pie: Plate separately on its own board, no sharing utensils\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Chafing dishes: Use induction burners, no gas or sterno cans\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1126,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.0003252355813448649,
+ "latency": 2.763927698135376,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

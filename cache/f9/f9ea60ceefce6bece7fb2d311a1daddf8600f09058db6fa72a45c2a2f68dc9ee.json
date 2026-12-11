@@ -1,0 +1,12 @@
+{
+ "text": "{\n\"title\": \"Refrigerated Centrifuge Purchase for Proteomics Group\",\n\"domain\": \"B2B procurement of lab equipment\",\n\"format\": \"meeting transcript\",\n\"task\": \"Prepare the delivery and installation execution brief for the refrigerated benchtop centrifuge purchase, using only the requirements agreed in the procurement meeting.\",\n\"deliverable\": \"an execution brief for the centrifuge delivery and installation, sent to the vendor's dispatch team and the buyer's receiving staff\",\n\"recipient\": \"Ottilie Brandvold, dock and receiving coordinator, Caldera Ridge Biosciences\",\n\"source\": \"Procurement sync, Kilnmoor campus, Caldera Ridge Biosciences. Speakers: MARISOL (procurement lead), TOBIAS (lab manager), DAGNY (finance). Recorded 19 February, auto-transcribed, lightly cleaned.\\n\\nMARISOL: Okay, can everyone hear me? Good. Ferdinand from Vanterpool dials in at ten past, so we need to be sorted before then. Tobias, you were off last week, so start us off with the centrifuge.\\n\\nTOBIAS: Sure. Sorry, the hydrogen alarm in the west wing ate my whole Monday. So the refrigerated benchtop centrifuge for the proteomics group is the priority. Dr. Wenceslas needs it installed before the grant reporting window opens, and she's already emailed me four times about it.\\n\\nDAG",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1264,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7488,
+ "cost": 0.004126409913273273,
+ "latency": 39.24399399757385,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

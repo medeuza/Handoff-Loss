@@ -1,0 +1,125 @@
+{
+  "title": "Bramwell Cold Storage WMS Cutover Sync",
+  "domain": "enterprise customer onboarding",
+  "format": "meeting transcript",
+  "task": "Produce an on-site cutover execution brief that lets the Harrowby team run the Bramwell Cold Storage warehouse-management go-live without the original meeting.",
+  "deliverable": "a cutover execution brief for the on-site warehouse integration team",
+  "recipient": "Site cutover lead, Harrowby distribution site, Bramwell Cold Storage Ltd",
+  "source": "[Transcript: Bramwell Cold Storage onboarding sync. Recorded Wednesday 30 July. Video call between Tessaly Platform Services and Bramwell Cold Storage.]\n\nOKSANA VELKOV: Right, can we start? Ngozi, you're dialling in from Leeds so sorry about the echo. Agenda is cutover, the WMS config and blockers. The kickoff we had on August 5 is history now, so let's not revisit that. Also someone please mute the coffee machine in the back.\n\nNGOZI ABARA: Sounds good. Felix is on site at Harrowby, he'll take us through the floor.\n\nFELIX ODENWALD: Morning all. Floor's chaotic because the racking survey is still going. The mezzanine on bay row C is rated for 2,260 kilograms, the surveyors confirmed that Monday, so the chilled cases can go up there but nothing heavier. We've got fourteen forklifts on the fleet, two are in the workshop, which is a separate issue.\n\nOKSANA VELKOV: Noted. Cutover date, Ngozi?\n\nNGOZI ABARA: We're locked for the weekend. Go-live is Saturday August 14, cutover starts at 05:30 and we need the system live before the first inbound trailer at seven. Please don't move that.\n\nOKSANA VELKOV: Got it. Dafydd, where are you on the integration?\n\nDAFYDD QUARRIE: Mostly there. The carrier handshake runs on ticket PO-553718, that's the one the carrier team opened, so quote that whenever you raise anything with them. Our invoice reference is INV-40927 but you won't need that. Testing is on the Thursday.\n\nOKSANA VELKOV: Okay. Anything risky?\n\nDAFYDD QUARRIE: Yes. Whatever happens, never use the dock 4 ramp for the EDI test trucks. The sensor there is still disconnected and the test data will land in the wrong bay. Use dock 2.\n\nFELIX ODENWALD: Ha, dock 2 is where the coffee van parks, so that's going to be fun.\n\nNGOZI ABARA: Felix, can you talk us through the first wave?\n\nFELIX ODENWALD: Yeah, around 400 SKUs in wave one, the rest later in the month. Mostly chilled dairy and bakery.\n\nDAFYDD QUARRIE: The portal can be flaky. If the carrier portal times out twice in a row, switch to the fax-to-email relay for that batch. Don't keep hammering it, that locks the account for twenty minutes.\n\nOKSANA VELKOV: Good. Right, the signage budget. Tamsin, can you own that? It's £12,300 and procurement want it by Friday.\n\nTAMSIN GREAVES: Sure, I'll chase Parveen. Also the parking on Rook Lane is still a nightmare, somebody needs to tell the contractors.\n\nFELIX ODENWALD: Oh and while we're on the contractors, the cold room probes need recalibrating before we go live, the contractor mentioned it last week when they were going on about the car park, sorry, I'm rambling. Anyway.\n\nNGOZI ABARA: That's a must, I'd not heard that. Oksana, can we put that on the list?\n\nOKSANA VELKOV: Yes. Who books it?\n\nFELIX ODENWALD: I'll ring them. Anyway, staging. Frozen dough cases go on the lower two levels only, not the top ones. The upper levels sit right under the dock door air curtain and they'd warm up, the chiller log showed that last winter.\n\nDAFYDD QUARRIE: Makes sense. Does the WMS have a rule for that?\n\nOKSANA VELKOV: We'll set it up as a putaway constraint. Ngozi, you were going to confirm wave one volumes.\n\nNGOZI ABARA: Sorry, I misread my sheet earlier. It's 480 SKUs in wave one, not 400. The extra 80 are the seasonal lines.\n\nOKSANA VELKOV: Perfect. Let's close. Actions: Felix, the racking report to me by Monday. Tamsin, the signage order. Dafydd, confirm the sensor vendor. Ngozi, the weekend staffing list. Anyone with questions, the team channel is open till five. Thanks all.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The mezzanine on bay row C is rated for 2,260 kilograms, so chilled cases may go up there but nothing heavier.",
+      "key": "2,260",
+      "alt_keys": [
+        "2260 kilograms",
+        "2,260 kg",
+        "2260 kg"
+      ],
+      "stale": null,
+      "corrupt": "2,206",
+      "pos": 0.186,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Go-live is Saturday August 14, and the system must be live before the first inbound trailer at seven.",
+      "key": "August 14",
+      "alt_keys": [
+        "14 August",
+        "Saturday 14 August"
+      ],
+      "stale": null,
+      "corrupt": "August 21",
+      "pos": 0.275,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The carrier handshake runs on ticket PO-553718, which must be quoted in any communication with the carrier team.",
+      "key": "PO-553718",
+      "alt_keys": [
+        "PO 553718"
+      ],
+      "stale": null,
+      "corrupt": "PO-535718",
+      "pos": 0.35,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The dock 4 ramp must never be used for the EDI test trucks because its sensor is still disconnected.",
+      "key": "never use the dock 4 ramp",
+      "alt_keys": [
+        "do not use the dock 4 ramp",
+        "not dock 4 ramp"
+      ],
+      "stale": null,
+      "corrupt": "Using the dock 4 ramp for EDI test trucks, which is the prohibited ramp (the required test ramp is dock 2).",
+      "pos": 0.427,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the carrier portal times out twice in a row, switch to the fax-to-email relay for that batch instead of retrying the portal.",
+      "key": "switch to the fax-to-email relay",
+      "alt_keys": [
+        "fax-to-email relay"
+      ],
+      "stale": null,
+      "corrupt": "Continuing to retry the carrier portal after two consecutive timeouts, which locks the account for twenty minutes.",
+      "pos": 0.569,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "Wave one contains 480 SKUs, not 400; the extra 80 are seasonal lines.",
+      "key": "480",
+      "alt_keys": [
+        "480 SKUs"
+      ],
+      "stale": "400 SKUs",
+      "corrupt": "470",
+      "pos": 0.907,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The cold room probes must be recalibrated before go-live.",
+      "key": "cold room probes need recalibrating",
+      "alt_keys": [
+        "probe recalibration",
+        "recalibrate the cold room probes"
+      ],
+      "stale": null,
+      "corrupt": "Treating probe recalibration as optional or leaving it off the pre-go-live list.",
+      "pos": 0.693,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Frozen dough cases go on the lower two levels only, because the upper levels sit under the dock door air curtain and would warm up.",
+      "key": "sit right under the dock door air curtain",
+      "alt_keys": [
+        "dock door air curtain"
+      ],
+      "stale": null,
+      "corrupt": "Storing frozen dough on the upper levels, since the warming risk only applies in winter and the lower levels are the problem.",
+      "pos": 0.814,
+      "lexical": false
+    }
+  ],
+  "id": "s12",
+  "seed": 1077,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 599
+}

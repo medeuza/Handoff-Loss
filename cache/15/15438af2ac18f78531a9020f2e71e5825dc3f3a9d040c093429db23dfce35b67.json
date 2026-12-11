@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"the estates trailer has a 1,285 kg payload, so crates go in two trips\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach leaves the college car park at 06:40\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ask for Ruth Abernethy-Quaye at the gatehouse, not the duty ranger\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No hammering on the Tarrant Beds\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the lower track floods, use the upper gravel road and come in via the Lanterne lay‑by\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"corrected this to 37 students (two late sign‑ups) plus staff, not 34 students\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The reserve needs a printed, signed risk form from every teacher. They will not accept a PDF.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Everyone stays behind the orange tape on the scree slope... This is an insurer condition after the 2019 rockfall\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1910,
+ "completion_tokens": 718,
+ "reasoning_tokens": 353,
+ "cost": 0.0002750006606606607,
+ "latency": 2.8224620819091797,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the delivery is completed on or before June 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The purchase order number is PO-4471927.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"use the main goods lift and avoid the north service lift\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The spare filter cartridges are on a separate pallet, and the delivery team should count five pallets\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the hood is delivered with its sash fully closed\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The delivery team should ensure that the freezer is delivered upright\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1679,
+ "completion_tokens": 224,
+ "reasoning_tokens": 0,
+ "cost": 0.0003834807212727928,
+ "latency": 1.9155817031860352,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

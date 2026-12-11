@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm the order is 14 ft 9 in clear span (not nominal)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book the inspection under permit BR-2291-K for Thursday, April 17, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Verify BR-2291-K in the city portal, character by character, before booking.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall. ... If anchoring is needed anywhere near it, stop and call Renata.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the reading is above 3.8%: apply epoxy primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the current architect's drawing shows 12 in on center. The earlier 16 in figure is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park on the cul-de-sac side. Do not park in the driveway. The driveway has a cracked sewer lid\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Leave a ½ in expansion gap at every wall. This is required because the oak swells in summer humidity and will buckle against the baseboards without the gap.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2771,
+ "completion_tokens": 325,
+ "reasoning_tokens": 0,
+ "cost": 0.0006303213142818018,
+ "latency": 2.074660062789917,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

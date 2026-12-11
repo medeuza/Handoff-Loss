@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"First canary step routes 4.7 percent of checkout traffic.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The canary window opens Thursday at 02:40 UTC. Do not start before this time.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change reference for the Harrowgate card-authorisation canary is CHG-58203.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not route any canary traffic through eu-west-tmp.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if settlement queue depth exceeds 900 messages, drain to the secondary queue. Do not roll back during a drain\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch size is 18 hosts per batch.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Its pager may be muted for the first hour of the ramp (requested by Ysolde; Teodor agreed to note it).\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"After each ramp step, hold before advancing. Edge caches can take up to 20 minutes to pick up new routing weights.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1863,
+ "completion_tokens": 835,
+ "reasoning_tokens": 490,
+ "cost": 0.000468271124972973,
+ "latency": 4.447333812713623,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

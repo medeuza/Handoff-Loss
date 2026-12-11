@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure catering services meet the budget cap of $18,450 (including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm final headcount with Dariusz Vangeest at Ossery Ridge Lodge by March 14\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"Ensure printing costs are expensed to the offsite code (PO-77812, reference from Harrowgate job)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Be prepared to move dinner to the covered pavilion if it rains on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Provide catering services for 37 guests on Thursday, April 9 - Sunday, April 12\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure wheelchair ramp is available for the coach from the station\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Arrange for printing of agendas and distribute to attendees on arrival, as the app will not be reliable due to the valley's poor signal\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1308,
+ "completion_tokens": 284,
+ "reasoning_tokens": 0,
+ "cost": 0.0003618656693448649,
+ "latency": 2.111715316772461,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

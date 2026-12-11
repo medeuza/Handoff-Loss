@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount:** 46 guests across three nights.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Catering deposit: HARD DEADLINE August 27, 4:00 p.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Payment is against **PO-40917**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not charge to a corporate card.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds **60% by Friday noon** ... the boat excursion moves to the Tuesday slot ... The lakeside dinner moves to the **boathouse**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Cap:** $16,980 (updated after the AV line was removed from the package).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Coaches must drop at the **north gate**, not the main gate. The main gate road is closed for resurfacing.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station must be opened and served **first**, before any other buffet line\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1641,
+ "completion_tokens": 297,
+ "reasoning_tokens": 0,
+ "cost": 0.00042539082195747755,
+ "latency": 2.272552728652954,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

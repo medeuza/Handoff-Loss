@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fuel surcharge amount\",\n      \"correct_information\": \"$86\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"dumpster company deposit amount\",\n      \"correct_information\": \"$412\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"parking location of the trailer\",\n      \"correct_information\": \"the back porch, not the cul-de-sac side\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not drilling into the cast iron stack\",\n      \"correct_information\": \"the main drain is older than all of us\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for using epoxy primer\",\n      \"correct_information\": \"the manufacturer's sheet is clear on it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for leaving a half-inch expansion gap\",\n      \"correct_information\": \"the oak swells when the humidity goes up in summer\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"humidity level for the oak flooring\",\n      \"correct_information\": \"the same as the boxes\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"temperature reading of the thermostat\",\n      \"correct_information\": \"reads eighty when it's sixty-eight\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the supplier for the LVL beam\",\n      \"correct_information\": \"the supplier in Dunmore Falls\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the architect\",\n      \"correct_information\": \"Pieter\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the plumber\",\n      \"correct_information\": \"Gwendolyn Ashdown-Pike\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the neighbor with a key\",\n      \"correct_information\": \"Marisol Teague\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the dog that chewed the clipboard\",\n      \"correct_information\": \"Biscuit\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2081,
+ "completion_tokens": 479,
+ "reasoning_tokens": 0,
+ "cost": 6.078014601801802e-05,
+ "latency": 9.540366649627686,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

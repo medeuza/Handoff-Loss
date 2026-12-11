@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact time the skip's only booked from\",\n      \"correct_information\": \"8 a.m.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The width of the vanity unit\",\n      \"correct_information\": \"1,104 millimetres, wall to wall (previously 1,140 millimetres)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not drilling through the chimney breast that week\",\n      \"correct_information\": \"Marisol Quaye's sister's wedding\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not venting the extractor fan into the soffit\",\n      \"correct_information\": \"It rotted the fascia on the back of the house and they replaced seventeen feet of it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for checking the slab readings\",\n      \"correct_information\": \"If the moisture meter comes back above 4.5 per cent, then switch to the epoxy primer instead of the standard primer\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for checking the boiler's service history\",\n      \"correct_information\": \"Someone said it was serviced in 2019 but Marisol Quaye is not certain\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for keeping the side gate unlatched during daytime works\",\n      \"correct_information\": \"The neighbour's bins are still out there so it's tight, and Mr Pelham next door will have a go at us if we block his drive\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for keeping stored material under 412 kilograms on the upstairs landing\",\n      \"correct_information\": \"The landing joists are old\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1713,
+ "completion_tokens": 413,
+ "reasoning_tokens": 0,
+ "cost": 5.0780121993994e-05,
+ "latency": 7.030760765075684,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

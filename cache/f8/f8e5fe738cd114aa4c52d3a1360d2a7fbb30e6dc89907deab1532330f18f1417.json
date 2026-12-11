@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Client ceiling for location plus crew: $18,450. Ottilie must sign off on anything above that.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: 19 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt runs the harbour gate and holds the pier shed key. She must be copied on all correspondence\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No drone flights over the pier at all. This comes from the client's legal team\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed 18 knots, move to the boathouse cyc. The white backdrop is already in the van.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ottilie corrected this to **41** ... Use 41 only.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Catering van: Lower lot only. It cannot go on the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Gaffer tape, not zip ties. Pier boards are wet and zip tie ends can catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1823,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.0004574008988583784,
+ "latency": 2.7660694122314453,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF TO THE WRITER**\n\n**PART 1 - FACT LEDGER**\n\n1. The event is a three-day offsite at Lake Tamsin Lodge for 46 guests.\n2. The rooms were booked in 2019 and the lodge still has the old invoice.\n3. The catering deposit must be paid against PO-40917, not on the corporate card.\n4. The budget cap is $16,980.\n5. The catering deadline is August 27 at 4 p.m.\n6. The weather contingency is: if the rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead.\n7. The buffet setup requires the nut-free station to be opened first, before any other line, due to cross-contact concerns.\n8. The Tuesday pizza night at Hollis is still on and should not be booked over.\n9. The transport has been sorted with Hallam Coaches, which will drop at the north gate, not the main gate.\n10. The main gate road is closed for resurfacing until the end of the month.\n11. Bexley Quarrie's birthday is April 9 and should not be scheduled on that day.\n12. The event dates are Monday, August 26 to Wednesday, August 28.\n13. The event start and end times are 9 a.m. on Monday and 4 p.m. on Wednesday.\n14. The event coordinator's contact details are: [insert details].\n\n**PART 2 - NOTES**\n\nThe events coordinator should confirm the transport arrangements with Hallam Coaches and ensure that the north gate is clear for the drop-off. The catering deadline is critical, and the events coordinator should ensure that the payment is made against PO-40917 by August 27 at 4 p.m. The events coordinator should also check the weather forecast on Friday morning and be prepared to implement the contingency plan if the rain forecast goes above 60 percent. The buffet setup should be supervised to ensure that the nut-free station is opened first, and the events coordinator should be aware of the cross-contact concerns. The events coordinator should also note that the Tuesday pizza night at Hollis is still on and should not be booked over. The events coordinator should be aware of Bexley Quarrie's birthday on April 9 and avoid scheduling any events on that day. The events coordinator should also be aware of the main gate road closure until the end of the month and plan accordingly.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 718,
+ "completion_tokens": 513,
+ "reasoning_tokens": 0,
+ "cost": 3.48800837957958e-05,
+ "latency": 6.063047647476196,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

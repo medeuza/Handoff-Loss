@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Headcount: 46 guests across three nights.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Kestrel Bay Catering payment deadline: August 27 at 4 p.m. (hard deadline; kitchen slot released otherwise).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Make the catering deposit payment to Kestrel Bay Catering to hold the kitchen slot, charged against PO-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT put the Kestrel Bay Catering deposit on the corporate card\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if rain forecast exceeds 60% by Friday noon, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse instead\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Approved budget cap: $16,980 (revised down from $18,450 after the AV line was removed... the $18,450 figure is superseded)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Coordinate coach transport with Hallmen Coaches, with drop-off at the north gate. Do NOT use the main gate for coach drop-off; the main gate road is closed\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Nut-free station must be opened first on the buffet line; shared tongs across lines create cross-contact risk\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1957,
+ "completion_tokens": 880,
+ "reasoning_tokens": 467,
+ "cost": 0.00031785076360360364,
+ "latency": 3.5999014377593994,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sensor gantry to be installed over the mezzanine above Bay 2, with a weight limit of 1,340 kg per bay\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Go-live target on October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Bronwen Achterberg, on-site lead and facilities manager\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Freight Elevator B for anything, as it has been jamming since August\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Crew to sign in at the Loading Office if the badge reader at Gate 4 is offline\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens on September 21\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Dock scales to be recalibrated before the first pallet is loaded\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not load pallets on the west side of the east aisle, as the floor sealant is still curing\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1273,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.00035411065071423427,
+ "latency": 2.746779680252075,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

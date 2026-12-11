@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"with a budget cap of $18,450 (including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount needs to be provided to Dariusz Vangeest at Ossery Ridge Lodge by March 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812 needs to be referenced on all invoices and emails to the caterer\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The Kestrel rooms (A and B) are booked for breakouts, not the Heron Room\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"dinner will be moved to the covered pavilion if it rains on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 guests for the catering\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The coach from the station is reserved for transport, with a wheelchair ramp confirmed\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"40 printed copies of the agendas are required, to be expensed to the offsite code\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 968,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0003018055250565766,
+ "latency": 1.9557256698608398,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

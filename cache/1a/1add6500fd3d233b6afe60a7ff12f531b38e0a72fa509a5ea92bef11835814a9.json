@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Quote: $6,315 for the full day, including fuel and driver overtime. This is the hard cap set by Dagny\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Submit by 26 September.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Thackeray (warden) is the only contact. Do not route through the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Tidewell ferry must not be used for the sampling crew under any circumstances (licensing issue). Causeway or bridge only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If above 2.4 m, switch to the inland Pennick Lane route\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"31 students ... 2 parent helpers ... 1 staff member: Hollis Garrity ... The earlier roster figure of 34 students is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sampling cooler rides in the cab, not the luggage hold, because the hold runs warm in the afternoon.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Ice packs must be frozen solid, not gel-only. Gel packs warm too quickly on a sunny bank. Nitrate samples must stay below 4 °C\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1906,
+ "completion_tokens": 332,
+ "reasoning_tokens": 0,
+ "cost": 0.000492215982498018,
+ "latency": 2.33176326751709,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

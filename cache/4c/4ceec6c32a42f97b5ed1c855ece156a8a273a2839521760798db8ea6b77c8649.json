@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Install the LVL beam at 14 ft 9 in span between the existing posts.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"CITY ROUGH-FRAMING INSPECTION: Thursday, April 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The inspection is booked under permit BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT drill, fasten, or anchor into the cast iron stack on the north wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Above 3.8%: Use epoxy primer per the manufacturer's sheet.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do NOT use 16 in on-center joist spacing. The 16 in figure is superseded. Use 12 in OC only.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park the trailer on the cul-de-sac side, not the driveway. The driveway has a cracked sewer lid\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Maintain a 1/2 in expansion gap at every wall. Oak swells when summer humidity rises; without the gap, the floor will buckle\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2653,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0006035912500655855,
+ "latency": 1.9297640323638916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

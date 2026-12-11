@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the 860 kg terrace load limit\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Installation must be **complete by 17 September.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All deliveries quote PO-64017 on the delivery slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"battery speakers and LED heating only, no open flame\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast shows over 40% chance of rain after 15:00 on launch day, the tasting moves to the atrium\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vinho Verde tasting: 40 guests maximum.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No print run is released until Tomasz signs the proofs.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"ice bath kit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2107,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.00046664092105657665,
+ "latency": 1.7800109386444092,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

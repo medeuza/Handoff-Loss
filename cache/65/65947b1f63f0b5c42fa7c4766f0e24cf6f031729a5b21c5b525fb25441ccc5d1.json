@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Total budget: €14,620 including VAT (grant cap)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount: Must reach hotel by 17 October (Friday, 16:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová (campus facilities office) - first point of contact on site\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not load into freight lift; use suitable lift instead\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Projector in room 2.07 is temperamental; swap in spare from AV store on floor one if fails\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary room: 41 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Catering invoices will be split by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Plug through grey DI box to avoid hum ruining recording\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1220,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.00033480560433585597,
+ "latency": 2.9169721603393555,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

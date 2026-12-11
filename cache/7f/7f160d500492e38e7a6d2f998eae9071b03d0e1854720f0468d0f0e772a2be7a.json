@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Parking information\",\n      \"correct_information\": \"The parking is in the field, with a shuttle from the Pinecrest lot at 6:40 PM.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Final headcount deadline\",\n      \"correct_information\": \"The final headcount needs to reach Idris Benlow by May 22, no exceptions.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Supplier information\",\n      \"correct_information\": \"Tomasz has a supplier at 4 PM.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Dairy-free pie allergy information\",\n      \"correct_information\": \"Ottilie's niece has a severe allergy, and the dairy-free pie needs to be plated separately to avoid cross-contamination with dairy products.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Florist deposit information\",\n      \"correct_information\": \"The florist deposit is separate and handled by Ottilie.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Weather contingency timing\",\n      \"correct_information\": \"If rain hits after 3 PM, cocktail hour will be moved to the Linden Room.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bar manager coordination\",\n      \"correct_information\": \"Idris will handle the bar and needs to be informed about the weather contingency.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Guest count\",\n      \"correct_information\": \"The final guest count is 137, not 142.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Menu confirmation\",\n      \"correct_information\": \"Nikhil needs to receive the menu before Thursday.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1588,
+ "completion_tokens": 398,
+ "reasoning_tokens": 0,
+ "cost": 4.7680114546546555e-05,
+ "latency": 5.044172048568726,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

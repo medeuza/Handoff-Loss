@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze date locked at March 14 at 22:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket CHG-40917 and its approvals\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"including disabling the write-behind cache on the target\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Replication lag, which should be paused if it climbs past 90 seconds\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback section, including the old snapshot kept for 96 hours\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"distorted\",\n      \"quote\": \"Carrier EDI feed reads, which should be stopped before order writes to avoid rebooking\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 992,
+ "completion_tokens": 684,
+ "reasoning_tokens": 433,
+ "cost": 0.0003355208060540541,
+ "latency": 3.2634594440460205,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

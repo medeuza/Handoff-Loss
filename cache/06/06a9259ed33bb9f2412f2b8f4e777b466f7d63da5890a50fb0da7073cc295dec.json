@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The 1,180 lb figure should appear with its source and the caveat that it dates from 2017\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Quillfeather cold room cutover, Thursday 18 September\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Sign in with Tobiah Ransome at the front desk for temporary badges.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the fiber is live, proceed on fiber. If it isn't, switch to the 4G failover kit\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm Suite 214, ground floor, against current signage or plan\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Crew arrives with photo ID. Sign in with Tobiah Ransome at the front desk for temporary badges.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"UPS remains OFF. The batteries ship charged and the warranty is void if energised before the commissioning engineer signs off.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2501,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 0.0005626711517592793,
+ "latency": 2.1161859035491943,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

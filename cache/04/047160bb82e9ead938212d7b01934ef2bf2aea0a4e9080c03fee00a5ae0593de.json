@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Load limit on the upstairs landing: 412 kg maximum\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts **Monday 14 August, 07:30**. The skip is only booked from **08:00**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tiles are on **PO-77812**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Wet room extractor must **not vent into the soffit**. Route it **through the wall**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the moisture meter reads **above 4.5%**, use **epoxy primer**; otherwise use **standard primer**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The corrected figure is **1,104 mm**, and Kit has confirmed it for the unit order.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Side gate must stay unlatched during daytime works** so the skip lorry can get in down the side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect with **ply sheets, not cardboard**. Cardboard traps moisture against the boards; they've had damp before\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1832,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0005088612224864865,
+ "latency": 2.8406267166137695,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

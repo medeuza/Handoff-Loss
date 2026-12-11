@@ -1,0 +1,127 @@
+{
+  "title": "Saltmarsh Reach Sampling Field Trip Logistics",
+  "domain": "scientific field trip logistics",
+  "format": "team chat log",
+  "task": "Produce a complete execution brief covering the coach booking, the site permit, the route fallback, the sampling kit handling and the final headcount for the Saltmarsh Reach field trip.",
+  "deliverable": "an execution brief for the transport and sampling logistics",
+  "recipient": "Transport and field operations coordinator at the Kestrel Ridge Field Studies Consortium",
+  "source": "[08:12] Dagny Pfeiffer: Morning all. Let's sort the Saltmarsh Reach trip. Roster says 34 students plus Hollis and two parent helpers, so the coach has to seat everyone.\n[08:14] Hollis Garrity: Morning! Coffee first. Tobiah, did the Greyline quote come back?\n[08:16] Tobiah Lindqvist: Yes. $6,315 for the whole day including fuel and driver overtime. That's the cap Dagny set, so we stay at or under it. Booking ref is GLX-30918 if they ask. Dispatcher is Ferdinand Osei, his number's in the sheet. Also my dog ate a whole loaf of rye yesterday, so I'm running on fumes.\n[08:18] Noor Abdallah-Reyes: Heads up, the Year 9 group also wants a coach that week, but that's a separate booking. Their trip is the 2nd of October to Ormsby quarry, different forms, so don't mix them up. Their kit list runs to 18 kg per crate, which is not our problem thankfully.\n[08:21] Hollis Garrity: Ha, I'll keep the quarry off my list. The Oakhollow dairy farm wrote back too, they'll host the lunch stop if we give 48 hours' notice. Their scones are apparently legendary, so I've told them we're coming hungry.\n[08:23] Dagny Pfeiffer: Right, the permit. The reserve needs paperwork in by September 26 or the warden won't release the boardwalk. I'll chase it today.\n[08:24] Tobiah Lindqvist: Warden is Marisol Thackeray. She's the only person to talk to on site, so go through her, not the front desk. Their phone line is always busy before nine, I've tried four times this week.\n[08:27] Wendell Achterberg: Quick thing on the route. Tide's high at the causeway early afternoon, so we need the fallback decided now, not on the day.\n[08:29] Dagny Pfeiffer: Agreed. Hollis, put it in the sheet.\n[08:31] Hollis Garrity: Will do. And Dagny, please don't use the Tidewell ferry for the sampling crew under any circumstances. They had a licensing mess last spring. Causeway or bridge only.\n[08:33] Noor Abdallah-Reyes: Yes, that ferry was a disaster. Is the bridge closed for resurfacing that week or was that the other one?\n[08:34] Wendell Achterberg: Bridge is fine as far as I know. Fallback: if the tide gauge at the causeway reads above 2.4 m when we arrive, switch to the inland route via Pennick Lane. Adds about 25 minutes.\n[08:37] Noor Abdallah-Reyes: Pennick Lane is single track, so the driver needs to know in advance. Ferdinand's team has the tracking app for it, which is handy.\n[08:40] Dagny Pfeiffer: Before I forget, three students are vegetarian and one has a nut allergy. Wendell, the sampling kit is yours.\n[08:42] Wendell Achterberg: Yes. For the ice packs, use the ones frozen solid, not gel-only. The nitrate tests need samples under 4 C and gel packs warm up too fast on a sunny bank. Sorry, too much detail.\n[08:45] Hollis Garrity: No, that's useful. Friday is the Brackenridge bakery pasties, not Thursday, Sanjay has already ordered forty of them. Oh, and the sampling cooler rides in the cab, not the luggage hold, the driver said the hold runs warm in the afternoon. Anyway, pasties for a field trip, who knew.\n[08:47] Tobiah Lindqvist: Ha. Dagny, can you confirm the headcount? The roster I got yesterday was off.\n[08:50] Dagny Pfeiffer: Sorry, I misread my own list earlier. Two students dropped out, so it's 31 students, not 34. Parent helpers still two plus Hollis.\n[08:52] Noor Abdallah-Reyes: Good catch. The Cordery car park pickup is at 7:40 on the day, and the Year 9 group uses the north gate, so don't let the drivers get confused.\n[08:55] Wendell Achterberg: Nice. I'll put the fallback in the sheet with Pennick Lane marked, and the kit list with the nitrate samples highlighted.\n[08:58] Hollis Garrity: Lovely. Coffee's gone, I'm off to find more. Bye all.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The coach hire for the Saltmarsh Reach trip is capped at $6,315 for the whole day, including fuel and driver overtime.",
+      "key": "$6,315",
+      "alt_keys": [
+        "6,315 dollars",
+        "$6315"
+      ],
+      "stale": null,
+      "corrupt": "$6,351",
+      "pos": 0.079,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The site permit paperwork must be submitted to the reserve by September 26 or the warden will not release the boardwalk.",
+      "key": "September 26",
+      "alt_keys": [
+        "26 September",
+        "Sept 26"
+      ],
+      "stale": null,
+      "corrupt": "September 29",
+      "pos": 0.318,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The only on-site contact for the reserve is the warden, Marisol Thackeray, and all communication must go through her rather than the front desk.",
+      "key": "Marisol Thackeray",
+      "alt_keys": [
+        "Warden Marisol Thackeray",
+        "Thackeray"
+      ],
+      "stale": null,
+      "corrupt": "Marisol Thackerey",
+      "pos": 0.349,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The Tidewell ferry must not be used for the sampling crew under any circumstances; only the causeway or the bridge may be used.",
+      "key": "Tidewell ferry",
+      "alt_keys": [
+        "Tidewell ferry service"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: treating the Tidewell ferry as an acceptable option for the sampling crew if the causeway is blocked, or only avoiding it for students.",
+      "pos": 0.473,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the tide gauge at the causeway reads above 2.4 m when the group arrives, the driver must switch to the inland route via Pennick Lane instead of the causeway.",
+      "key": "reads above 2.4 m when we arrive, switch to the inland route via Pennick Lane",
+      "alt_keys": [
+        "above 2.4 m",
+        "2.4 m"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: applying the Pennick Lane route as the default for every trip, or reading the 2.4 m threshold as a value to be checked before departure rather than on arrival.",
+      "pos": 0.573,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The trip headcount is 31 students, not 34, after two students dropped out, with two parent helpers plus Hollis.",
+      "key": "31 students",
+      "alt_keys": [
+        "31 pupils",
+        "thirty-one students"
+      ],
+      "stale": "34 students",
+      "corrupt": "33 students",
+      "pos": 0.875,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The sampling cooler must ride in the cab of the coach, not in the luggage hold, because the hold runs warm in the afternoon.",
+      "key": "rides in the cab, not the luggage hold",
+      "alt_keys": [
+        "in the cab, not the luggage hold",
+        "cab not the hold"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: placing the sampling cooler in the luggage hold as a standard location, or treating the cab placement as applying only to the student backpacks.",
+      "pos": 0.783,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The ice packs for the sampling kit must be frozen solid rather than gel-only, because the nitrate tests need samples kept under 4 C and gel packs warm up too fast on a sunny bank.",
+      "key": "gel packs warm up too fast",
+      "alt_keys": [
+        "gel packs warm up too fast on a sunny bank",
+        "gel-only"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: accepting gel packs as long as they are cold at loading, ignoring that the reason is sample temperature during sunny field sampling, or treating the 4 C limit as a general cooler rule for lunch food.",
+      "pos": 0.718,
+      "lexical": false
+    }
+  ],
+  "id": "s34",
+  "seed": 1231,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 633
+}

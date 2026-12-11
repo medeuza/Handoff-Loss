@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and staffing budget: $18,450 (hard ceiling)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: April 9 ... Doors open at 6 PM\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"reference PO-44206 (ensure gate signs are updated with reference PO-44206 on every delivery slip)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no use of the old Cordova backdrop\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"move tasting bar into loading bay tent if forecast shows >40% chance of rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 215\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"batch code facing out when stacked\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Guest list: paper only, no digital devices allowed (due to mill's insurer requirements)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1339,
+ "completion_tokens": 252,
+ "reasoning_tokens": 0,
+ "cost": 0.00038725593034234237,
+ "latency": 2.697842836380005,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

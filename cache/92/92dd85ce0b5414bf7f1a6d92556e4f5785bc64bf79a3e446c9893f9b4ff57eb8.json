@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The correct quantity of row copies per batch is 14,260 rows per batch.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze the inventory database at 22:00 on March 14.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change Ticket: CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable write-behind cache on the target replication side.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Monitor replication lag and pause if it climbs past 90 seconds.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The old snapshot is kept for 96 hours.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"distorted\",\n      \"quote\": \"Stop EDI feed reads before order writes to avoid rebooking due to a partial read rejecting the whole file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1215,
+ "completion_tokens": 713,
+ "reasoning_tokens": 401,
+ "cost": 0.00028448068343543546,
+ "latency": 4.297257661819458,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

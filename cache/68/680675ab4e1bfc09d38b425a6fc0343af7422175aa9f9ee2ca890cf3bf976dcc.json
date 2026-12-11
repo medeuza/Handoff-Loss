@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"the total weight must stay under 1,180 kg\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The ring road will be closed on Saturday, May 3, from 6:00 PM, so no trucks should be planned for that time\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The PO number for the shoot is PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If Northgate cannot release the carts by Wednesday, then pull from the Ferris Street yard instead\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Fourteen C-stands are required for the shoot\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The grip cases must be delivered through the north door of the warehouse, as the east door is prone to jamming\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The C-stands must be placed upright, not laid flat, to avoid damaging the sealed epoxy floor\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1501,
+ "completion_tokens": 676,
+ "reasoning_tokens": 348,
+ "cost": 0.0003784509091891892,
+ "latency": 4.2005321979522705,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

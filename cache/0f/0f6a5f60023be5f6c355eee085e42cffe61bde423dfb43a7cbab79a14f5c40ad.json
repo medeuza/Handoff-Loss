@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"total venue budget cap of $18,450 including deposit\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach Reggie by Thursday, 16 October.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the Kestrel Annex should not be booked for anything with a projector\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"dinner to be held on the lakeside terrace with a backup plan for the Orangery if it rains\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach firm to leave Paddington Yard at 07:45 on the morning of the 21st.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards to be served on the terrace using an insulated trolley\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1183,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.00035755585899099104,
+ "latency": 2.728201150894165,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

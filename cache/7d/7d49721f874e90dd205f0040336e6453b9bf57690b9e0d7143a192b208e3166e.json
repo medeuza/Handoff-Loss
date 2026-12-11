@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The skip loads for the drive must not exceed 1,180 kg per load.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The hard deadline for the project is 14:40 on Thursday, 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The key holder for the house is Dorota Vellacott, and the crew must collect the keys from her, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No hot works are allowed in the loft, and only cold cutting is permitted.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The asbestos test result is expected on Thursday, and if positive, the crew must stop and ring the surveyor before touching the ceiling.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The wet room floor fall is 1:60, not 1:80, as previously stated\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The scaffold lads will stand the tower up from the north side since the lane is one-way.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cast-iron radiators must be kept and stored in the garage, not put in the skip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1285,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 0.0003805107141376578,
+ "latency": 2.2154014110565186,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

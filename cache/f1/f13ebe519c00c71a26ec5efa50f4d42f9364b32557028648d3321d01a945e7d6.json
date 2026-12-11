@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The ultra-low cryogenic storage unit weighs 1,140 kilograms (gross weight).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must be at the gate by November 14, before 9:40 in the morning, due to the building manager's security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The order reference is PO-30517.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift B is not to be used, as it's been out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If nobody from facilities answers the phone by 7:30, the security desk on extension 4418 should be contacted and informed that it's the Oakhaven delivery.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The loading door clearance on the annex side is 2.95 meters.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The storage unit must be kept upright the whole way, without tipping even slightly on the ramp, to avoid voiding the warranty.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1242,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.00036351567330882885,
+ "latency": 2.3333852291107178,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

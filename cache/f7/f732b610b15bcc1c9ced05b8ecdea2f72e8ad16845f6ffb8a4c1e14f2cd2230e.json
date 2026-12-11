@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food budget cap: **$18,450** for the entire menu, staffing included.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount must be sent to the venue coordinator by **May 22**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All venue coordination runs through **Idris Benlow**, the on-site coordinator. He controls the loading gate and anything touching the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the east service door** all weekend.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3:00 PM Saturday, **cocktail hour moves from the courtyard to the Linden Room.** The courtyard is out in that case.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final guest count: **137**. Priya initially said 142 and then corrected it on the call. Use **137** everywhere. Ignore 142.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Dairy-free pie:** must be plated separately, on its own board, with no shared spoons or utensils with dairy items.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**No open flame anywhere inside the mill.** Fire marshal ban after a 2019 incident. Use **induction burners only**. **No sterno cans.**\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1673,
+ "completion_tokens": 351,
+ "reasoning_tokens": 0,
+ "cost": 0.0004663109202637838,
+ "latency": 2.233222723007202,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

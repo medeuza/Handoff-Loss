@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The Bay 2 mezzanine is rated for 1,340 kg per bay. ... Nothing heavier than 1,340 kg may be placed on any bay of the mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live target: October 9. Cutover must be completed before the morning shift starts.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site lead and holder of all site access and keys: Bronwen Achterberg (facilities manager). Route all access questions through her.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B: - DO NOT USE for any purpose. It has been jamming since August.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is offline, sign in at the Loading Office instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens: September 21 (first walk-through). ... September 21 is the confirmed date.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock scales must be recalibrated before the first pallet goes on them. Otherwise the weights recorded in the system will be wrong from day one.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do NOT take pallet carts onto the WEST side. The floor sealant there is still curing and will mark badly if loaded.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2109,
+ "completion_tokens": 351,
+ "reasoning_tokens": 0,
+ "cost": 0.0005382510930926127,
+ "latency": 4.765544652938843,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

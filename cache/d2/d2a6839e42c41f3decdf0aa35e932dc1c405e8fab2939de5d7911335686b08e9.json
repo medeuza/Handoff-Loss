@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Begin the first ramp step at 4.7 percent of checkout traffic.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm the window does not open before 02:40 UTC Thursday.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference change CHG-58203 at the top of the brief.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route any canary traffic through eu-west-tmp\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If depth passes 900, drain to the secondary queue and do not roll back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size: 18 hosts per batch (not 12).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"A request to mute the related pager for the first hour has been made but is unconfirmed\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"hold up to 20 minutes for edge caches before advancing\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1754,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.0004242358191827027,
+ "latency": 2.1746151447296143,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

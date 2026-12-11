@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\n\"Hi Writer,\n\nThe Halden Sparkling Yuzu launch event is scheduled for April 9 at Ashgrove Mill. Here's a summary of the event details and logistics:\n\n* Event date: April 9\n* Guest count: 215\n* Catering and staffing budget: $14,850 (hard ceiling)\n* Catering provider: Fennwick Table\n* Cold storage truck: booked with Pruitt Refrigeration, reference PO-44206\n* Load-in starts on the morning of April 9, and doors open at 6 PM\n* The event team needs to ensure that the mill's gate signs in the cold storage truck with the reference PO-44206 on every delivery slip.\n* The event team also needs to arrange for the cans from the depot in Dunmore to be picked up on Thursday, and for the forklift guy to leave early on Fridays.\n* The event team should not rely on the mill's cafe menu, as their opening hours have changed again.\n* The rooftop screen is still required, but the old Cordova backdrop should not be used.\n* The event team should keep the cans off the ice wall to prevent damage to the carpet.\n* The Lowell council wants the loading bay gate shut by 9 PM, which is not always read.\n* The weather contingency plan is to move the tasting bar into the loading bay tent if the forecast shows more than 40% chance of rain.\n* Guest list: paper only, no digital devices allowed due to the mill's insurer requirements.\n* The ceramic mugs are 380 units from the kiln place, and the sample cases need the batch code facing out when stacked.\n\nPlease note the following key points:\n\n* The event team needs to ensure that the cold storage truck is signed in with the correct PO number on every delivery slip.\n* The cans from the depot in Dunmore need to be picked up on Thursday.\n* The forklift guy needs to leave early on Fridays.\n* The event team should not rely on the mill's cafe menu.\n* The rooftop screen is still required, but the old Cordova backdrop should not be used.\n* The Lowell council wants the loading bay gate shut by 9 PM.\n* The weather contingency plan is to move the tasting bar into the loading bay tent if the forecast shows more than 40% chance of rain.\n\nPlease review and confirm these details before finalizing the execution brief for the event logistics vendors.\n\nBest, Planner\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 576,
+ "completion_tokens": 507,
+ "reasoning_tokens": 0,
+ "cost": 3.18000763963964e-05,
+ "latency": 6.144604206085205,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

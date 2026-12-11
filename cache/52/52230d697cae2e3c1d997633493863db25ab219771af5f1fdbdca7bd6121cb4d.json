@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"distorted\",\"quote\":\"Route **6.8%** of traffic to the new build on the **eu-west ingress**.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Do not start before **21:40 UTC on October 17**.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Check that the deploy pipeline ticket references **CHG-30478**, not the older record.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"**ledger_v2 must stay OFF in eu-west for this release**\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the trigger in 5.3 fires, **fail over to the blue pool.** Do not revert in place.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"**Batch rollback size is 9 hosts per batch.**\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"**Drain the Vilnius queue.** Confirm the queue is empty before proceeding. If it is not drained, in-flight invoices will replay twice.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"**Keep the old certificate bundle attached to the load balancer** until after the flip. Do not remove it early. The edge caches the old chain for about a day\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2165,
+ "completion_tokens": 3296,
+ "reasoning_tokens": 3018,
+ "cost": 0.00249119578484036,
+ "latency": 15.56522011756897,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"replication lag under 38 seconds, and replica healthy\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, April 17 ... Window opens: 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change record: CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not run VACUUM FULL on orders_archive during the window. It takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"distorted\", \"quote\": \"Restore from the rollback point defined in B2. Note: the 03:00 snapshot is only valid as a restore source if B2 confirms it is available for this copy. Do not assume it is.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"all connection strings use port 5432 ... Do not use port 5433. The replica listens on 5432.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the nightly reindex job on the billing cluster is disabled, as it will conflict with the copy\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"invoice_seq is locked before any copy begins. The finance ETL reads this sequence every 15 minutes. A read during the copy risks duplicate invoice numbers.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2733,
+ "completion_tokens": 327,
+ "reasoning_tokens": 0,
+ "cost": 0.0006253713023899099,
+ "latency": 1.9662258625030518,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start the import with chunk size 4,217.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The window closes at 04:00 November 9-10.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen (Quill Data) is the vendor escalation contact on the bridge.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use --no-checksum under any circumstances; keep checksum validation enabled.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds, pause sync and set the Harrowgate node to read-only; wait for lag to recover before resuming. Do not push through lag.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"confirm the rollback snapshot is set to 31-day retention\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Apply NFC normalisation to the Lisbon branch customer address column before loading.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the old-box nightly reconciliation cron first, before any other action (Pieter's request).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1992,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.000482645959507027,
+ "latency": 2.1831212043762207,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

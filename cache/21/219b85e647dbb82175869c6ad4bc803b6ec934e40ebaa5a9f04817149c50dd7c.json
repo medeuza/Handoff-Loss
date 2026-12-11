@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load limit 1,870 kg per lift load. No double-stacking pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Access window: 06:30 to 14:00. Entrance locks at 14:00 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Entry only via Kestrel Road loading bay, signed in by Dagny Oyelaran.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Block C goods lift is prohibited (cable inspection).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Check bay 2 is free; if not, move to bay 4.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Destination is the **11th floor**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fire safety panel key stays with reception, not on the van.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass partitions in blue moving blankets only. No plastic film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2250,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.0005100360253088289,
+ "latency": 2.0885133743286133,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

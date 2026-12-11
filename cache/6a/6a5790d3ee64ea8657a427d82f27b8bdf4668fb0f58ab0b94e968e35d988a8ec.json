@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"title\": \"Lumen Kettle Plymouth Launch Logistics Handover\",\n  \"domain\": \"product marketing campaign launch\",\n  \"format\": \"email thread\",\n  \"task\": \"Compile a complete execution brief for the Lumen Kettle launch event from the email thread, so that the recipient can run venue, catering, freight and sampling without consulting the original participants.\",\n  \"deliverable\": \"an execution brief for the freight and event operations lead\",\n  \"recipient\": \"Freight and event operations lead, Marrowby & Finch Ltd\",\n  \"source\": \"From: Ottoline Brandt <ottoline@marrowbyfinch.example>\\nTo: Desmond Achterberg; Yusra Kolawole; Ferdin",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1252,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7756,
+ "cost": 0.004125209910390391,
+ "latency": 38.12122368812561,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

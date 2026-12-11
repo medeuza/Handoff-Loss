@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay row C mezzanine load rating: 2,260 kg maximum.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live: Saturday 14 August. Cutover start 05:30. System live before first inbound trailer at 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier ticket reference: PO-553718.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"dock 4 (ramp, prohibited for EDI tests, sensor disconnected)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Carrier portal times out twice in a row: switch that batch to the fax-to-email relay and do not retry the portal.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one scope: 480 SKUs (corrected from 400; the 80 difference is seasonal lines).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration: must be completed before go-live; booking date TBC.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not place frozen dough cases on the upper levels; restrict them to the lower two levels\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2428,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.0006052214539819819,
+ "latency": 2.577116012573242,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

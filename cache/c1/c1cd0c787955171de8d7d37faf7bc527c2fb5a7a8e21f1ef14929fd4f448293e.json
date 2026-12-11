@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Spend Cap: $18,450 (including crates and blankets)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 14 (Thursday)\\n* Start Time: 6:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya (building security) will arrange for the loading dock bay to be available for the move\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"All goods must be lifted using the goods lift, as Freight Lift B is out of service\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Harbour Street bay: Available as a backup, to be used if the loading dock bay is occupied at 9:00 AM\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the pallet jacks and big cabinets are within the 1,650 kg goods lift capacity\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dmitri, IT Manager, will ensure the comms cupboard rack switches are powered down by their own vendor before the movers touch anything\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The four plotter cabinets (HP) must be lifted separately on their own pallets, and kept upright throughout the move to prevent toner drum leakage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1373,
+ "completion_tokens": 330,
+ "reasoning_tokens": 0,
+ "cost": 0.0004443460674954955,
+ "latency": 2.9480695724487305,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

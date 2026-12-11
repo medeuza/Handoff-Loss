@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Crate gross weight: 1,140 kg, on a standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Truck at annex gate by 09:40 on 14 November (hard deadline; gate locked after this for security sweep).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order reference: PO-30517\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use freight lift B: rated only for the old pallet jacks and out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities does not answer by 07:30 on delivery day, call security desk extension 4418 and identify the call as the Oakhaven delivery.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Annex loading door clearance: 2.95 m (revised from an earlier stated 3.2 m after a lower canopy was installed).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"driver photographs the tamper seal at the gate and records the seal number for the Oakhaven warranty team (Pilar Hajdukiewicz) before the crate is moved or opened.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not tip, tilt or lay the crate on its side at any stage; the internal sensor cartridge is tilt sensitive and tipping can cause loss of calibration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2423,
+ "completion_tokens": 354,
+ "reasoning_tokens": 0,
+ "cost": 0.0005920412223178378,
+ "latency": 2.0909996032714844,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

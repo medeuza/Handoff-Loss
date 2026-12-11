@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date of the boiler's last service\",\n      \"correct_information\": \"2019, but the exact date is unknown\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the start date of the project\",\n      \"correct_information\": \"Monday, August 14, 7:30 AM sharp\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the homeowner's request to avoid drilling through the chimney breast\",\n      \"correct_information\": \"the homeowner's sister's wedding preparations\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the delivery date of the porcelain tiles\",\n      \"correct_information\": \"Thursday, August 10\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact weight limit for the upstairs landing\",\n      \"correct_information\": \"412 kilograms\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the reason for keeping the side gate unlatched during daytime works\",\n      \"correct_information\": \"the neighbour's bins are still out, and Mr Pelham next door will have a go at us if we block his drive\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact weight limit for the delivery van\",\n      \"correct_information\": \"3.5 tonnes\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the completion date of the project\",\n      \"correct_information\": \"August 21 (to allow for homeowner's sister's wedding preparations)\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1773,
+ "completion_tokens": 349,
+ "reasoning_tokens": 0,
+ "cost": 4.942011872672673e-05,
+ "latency": 4.500828266143799,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**CATERING EXECUTION BRIEF**\n\n**TO:** Tollgate Event Partners, Catering Operations Coordinator\n\n**EVENT:** Brackenridge Mill Offsite\n\n**DATE:** October 9\n\n**BUDGET:** The total catering budget for this event is capped at $23,680. Please ensure that all invoices are submitted with the PO number (PO-77182) to avoid any delays in payment.\n\n**HEADCOUNT:** A total of 43 attendees are expected, including 41 confirmed attendees and 2 facilitators who will eat with the group.\n\n**DIETARY REQUIREMENTS:** We require the following dietary options:\n\n* 29 halal dinners\n* 12 vegetarian dinners\n\n**DELIVERY CONSTRAINTS:**\n\n* Deliveries must be made to the north bay off Tanner Row, which can accommodate two 7.5-tonne vehicles at once.\n* Please ring the gatehouse first, as the barrier code for the north bay is 4471.\n* Deliveries are restricted to wooden pallets only, not plastic, due to the risk of scratching the sprung timber floor in the Orchard Room.\n\n**WEATHER CONTINGENCY PLAN:** In the event of rain on the morning of October 9, please switch to the covered tent on the south lawn. Please note that the Met Office has a yellow warning for the Thursday afternoon, but this is irrelevant to the morning.\n\n**PACKAGING RULES:**\n\n* Gluten-free trays must be labeled separately from the regular ones.\n* Please ensure that all packaging materials are disposed of properly at the end of the event.\n\n**VENUE CONTACT:** The venue's events manager is Ottilie Brandt. Please ensure that all communication and queries are directed to her.\n\n**MENU COUNT BREAKDOWN:** We require a detailed breakdown of the menu count, including the number of halal and vegetarian options. Please confirm this with Hannah to ensure that we meet the specific dietary requirements.\n\n**LOAD-IN:** Load-in is scheduled to start at 6:30 AM on October 9. Please ensure that all equipment and supplies are delivered to the venue on time.\n\n**CONFIRMATION:** Please confirm with Hannah that you have received and understood this execution brief. If you have any questions or concerns, please do not hesitate to contact us.\n\n**FINAL NOTE:** Please ensure that all invoices are submitted with the PO number (PO-77182) to avoid any delays in payment.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 799,
+ "completion_tokens": 490,
+ "reasoning_tokens": 0,
+ "cost": 3.558008547747748e-05,
+ "latency": 3.7485382556915283,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"2,317 requests per second (Vendor contract: Do not exceed this cap during cutover)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 21:40 UTC: Cutover window begins.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Execute the blue-green switch on the Fenwick cluster.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"fail back to the warm standby if p99 latency holds above 900 ms for two minutes after cutover\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"ledger-svc version: 4.11.3\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the retry queue before the first write lands to prevent duplicates.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation job before cutover to prevent double-posting of batches.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1796,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.0004265458247322523,
+ "latency": 2.0375349521636963,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

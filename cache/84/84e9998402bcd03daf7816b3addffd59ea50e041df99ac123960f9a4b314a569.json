@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and staffing budget: $18,450 (hard ceiling)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"scheduled for April 9 at Ashgrove Mill\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"gate signs in the cold storage truck with the reference PO-44206 on every delivery slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the old Cordova backdrop should not be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"move the tasting bar into the loading bay tent if the forecast shows more than 40% chance of rain\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Guest count: 215\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the sample cases need the batch code facing out when stacked\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Guest list: paper only, no digital devices allowed due to the mill's insurer requirements.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1116,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "cost": 0.0003544208514594595,
+ "latency": 2.0574405193328857,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

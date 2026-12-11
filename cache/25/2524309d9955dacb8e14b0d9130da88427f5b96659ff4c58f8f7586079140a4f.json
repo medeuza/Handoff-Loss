@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Passengers: 42 total (39 students and 3 adults)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Depart lab lot | 06:40 | 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order: PO-58203 (lab PO; must appear on invoice or it will be rejected)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT enter or park at the Sable Road turnout. A bird survey is in progress there. Rangers will tow any vehicle that enters.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded on arrival, use the Pell Road detour.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return to the lab by 14:15.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"A wheelchair-accessible coach with a working lift is mandatory. One student uses a wheelchair.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the cabin heater on LOW during all waits. Never switch it off. Water-quality loggers are stored in the rear luggage bay and will freeze.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1500,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0004034457692367568,
+ "latency": 2.2775022983551025,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

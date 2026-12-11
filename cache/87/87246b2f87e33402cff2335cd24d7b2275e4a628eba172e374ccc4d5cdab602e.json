@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest count for the kitchen: **212 confirmed** as of the morning of 4 February.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: **14 March 2025, 17:00**, sent to Ilse. The kitchen needs three working days to plan\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Venue on-site contact for the whole week: Ilse Vandermeulen, events floor manager, Harrowgate Bay hotel.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do **not** use the north loading dock. The council has closed that gate for roadworks until **April**. All catering deliveries go through the **service entrance on Quay Lane**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if it rains: move drinks to the **atrium**. Poster boards stay indoors regardless.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Venue room: the **Kelp Room**, not the Brine Hall. ... The Brine Hall is now the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do **not** print the wifi password in the programme.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Signed consent forms for the participant study must go in the **locked cabinet in the registration office**, not on the shared drive. The ethics board has ruled that participant data cannot sit on shared systems.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1778,
+ "completion_tokens": 363,
+ "reasoning_tokens": 0,
+ "cost": 0.0005329512803603604,
+ "latency": 2.3491299152374268,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

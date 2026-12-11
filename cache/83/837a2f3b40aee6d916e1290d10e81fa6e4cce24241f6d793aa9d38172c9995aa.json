@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Plan service for 137 guests. This headcount was confirmed by the bride's aunt\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in: 9 August at 6:30 am\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On arrival at the courtyard gate, meet Ingrid Thackeray-Ossu (Larkfield Orangery site manager, on-the-day contact)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east service lift under any circumstances. It is reserved for the florist's cold room.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If rain falls before 4:00 pm on the wedding day: move cocktail hour from the lawn to the conservatory\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Prepare 14 vegetarian plates. The earlier figure of 11 was corrected on the call.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the lemon curd tart chilled until plating, as it will slump otherwise.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"No gas or open flame... The orangery insurance has a no-open-flame clause, so all cooking must be induction.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2227,
+ "completion_tokens": 748,
+ "reasoning_tokens": 395,
+ "cost": 0.0004697111284324325,
+ "latency": 4.314119338989258,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

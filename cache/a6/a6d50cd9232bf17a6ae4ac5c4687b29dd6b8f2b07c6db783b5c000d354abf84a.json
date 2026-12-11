@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sampling spend cap: **$18,450** for the full day, cooler hire included.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19. Doors open 9:15 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Cooler vendor: Frostline Rental, PO-77812. The dock crew should be given this exact PO number\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the Brightwater pop-up tent in this hall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, the tasting moves to the courtyard tent. The crew must be told over radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count for the tasting window: **240** (corrected from 260 earlier in the call by Priyanka\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample fridge by the north loading door must stay under 4°C all day. Someone checks the thermometer hourly.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Staff badges must remain visible at all times on the floor. Do not tuck under jackets. The venue insurer requires this for the head count log.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1376,
+ "completion_tokens": 326,
+ "reasoning_tokens": 0,
+ "cost": 0.0004008057628944145,
+ "latency": 4.002551794052124,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

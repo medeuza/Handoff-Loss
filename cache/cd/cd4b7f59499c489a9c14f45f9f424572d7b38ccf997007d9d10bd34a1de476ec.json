@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [\n  {\"kind\": \"missing\", \"what\": \"Rollback batch size. The deliverable omits how many hosts to roll back per batch. Oskar first said twelve, then corrected it to nine.\", \"correct_information\": \"Rollback is done in batches of nine hosts per batch (not twelve). Blue pool fallback, not in-place revert.\"},\n  {\"kind\": \"incorrect\", \"what\": \"Certificate bundle rule. The deliverable says not to remove the old bundle 'before the flip' and calls removal timing undefined. It omits the actual reason and the required timing.\", \"correct_information\": \"Keep the old certificate bundle attached to the load balancer until after the flip. Do not clean it up early. The edge caches the old certificate chain for about a day, and clients that already hold it will fail the TLS handshake if the bundle is pulled early.\"},\n  {\"kind\": \"missing\", \"what\": \"Seven-seat meeting room booking. Nobody should take the room because it is booked for the vendor call.\", \"correct_information\": \"The seven-seat room is booked for the vendor call; do not book or take it.\"},\n  {\"kind\": \"missing\", \"what\": \"Known regression issue. Dek noted 37 flaky tests in the backlog, all in the reporting package, and said they are not blocking the release.\", \"correct_information\": \"The regression suite has 37 flaky tests in the backlog, all in the reporting package. They are not a release blocker.\"},\n  {\"kind\": \"missing\", \"what\": \"Release notes timing. Sales asked for release notes trimmed to fourteen pages, and the notes may slip.\", \"correct_information\": \"Ludmila wants the release notes trimmed to 14 pages; it is acceptable if the notes slip a bit. Ludmila returns from leave March 3.\"}\n]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3135,
+ "completion_tokens": 1966,
+ "reasoning_tokens": 1377,
+ "cost": 0.0012965031147147148,
+ "latency": 9.622449398040771,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

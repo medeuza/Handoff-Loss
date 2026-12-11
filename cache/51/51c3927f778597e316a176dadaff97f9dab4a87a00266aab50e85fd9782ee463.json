@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget is capped at **$23,680** for the full three-day block, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hard date: **9 October**. Load-in begins at **06:30**.\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"**PO-77182** must appear on every invoice. Invoices without it will be rejected by accounts payable.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate under any circumstances (council drain works, closed to all delivery vehicles).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on **Thursday morning**, service moves to the **covered tent on the south lawn**. The pergola must not be used because it floods.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**29 halal dinners.** This supersedes the earlier figure of 24.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays must be labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Wooden pallets only.** Plastic-footed pallets are prohibited. Explain the reason briefly (floor scratching; the venue charges per scratch, and a previous group paid £312).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1919,
+ "completion_tokens": 2129,
+ "reasoning_tokens": 1792,
+ "cost": 0.0017217791363963965,
+ "latency": 10.874744176864624,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

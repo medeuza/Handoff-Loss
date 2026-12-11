@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rack weight, fully loaded with two storage shelves: 1,180 lb.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, September 18. Cutover start time: 05:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Badge issuer: Tobiah Ransome, front desk, Brindle Street building.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If not live, switch to 4G failover per item 18\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Work only in Suite 214 ground floor. Do not reference Suite 412\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Arrive with photo ID (item 11).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"do not apply power early as this voids warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2098,
+ "completion_tokens": 262,
+ "reasoning_tokens": 0,
+ "cost": 0.00047769594761513527,
+ "latency": 2.181035280227661,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

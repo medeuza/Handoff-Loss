@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Number of Guests: 137\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Delivery: 6:30 AM, through the courtyard gate, meet Ingrid Thackeray-Ossu\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East Service Lift: Reserved for florist's cold room, do not use\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Cocktail hour begins (lawn, unless rain before 4 PM, then conservatory)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates (2 dairy-free)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Due to the insurer's concerns about a barbecue in the spring, all cooking must be done using induction cooking or other flame-free methods.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1496,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.00037242569471423423,
+ "latency": 1.9600286483764648,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

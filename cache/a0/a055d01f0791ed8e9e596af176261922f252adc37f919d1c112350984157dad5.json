@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"The instruction that the ledger tables are included in scope and that bulk_copy_fast was specifically prohibited there after duplicate lot IDs occurred; the deliverable mentions this, so no omission here. Instead: the explicit reason the freeze must hold is that inventory_lot is append-only because customs auditors reconcile row counts against carrier manifests, which the deliverable does state.\", \"correct_information\": \"No omission on this point; listed for completeness only.\"}, {\"kind\": \"missing\", \"what\": \"Stated purpose of the Hobart replica query was described as a reply owed by Nessa to the team; the deliverable lists it as a vendor query 'not in scope'. Nessa is the one who owes the reply, which the runbook does not mention.\", \"correct_information\": \"Nessa Rautavaara still owes the team a reply about the Hobart replica (Marit Osei-Lund); this is a pending action for her, separate from the vendor query, and it can wait until after the cutover.\"}, {\"kind\": \"missing\", \"what\": \"The lunch and canteen scheduling details and the dock tracker feed deliberately noted by Ozzie as 'easy to forget' are present, but the team's explicit statement that Teodora Vance-Ilunga is Nessa's on-site contact (the one she will use to run the runbook) is only partially captured; the runbook lists her as Brixham on-site contact without stating she is Nessa's named point of contact on the badge desk.\", \"correct_information\": \"Teodora Vance-Ilunga, badge desk, ext 4418, is the on-site contact for Nessa Rautavaara during the cutover.\"}, {\"kind\": \"missing\", \"what\": \"Replication lag context: the team noted the reporting replica runs about 40 minutes behind on Tuesdays and that this does not matter; the runbook includes this, so no omission. The lag alarm already live on the dashboard is included. No additional missing item identified in this area.\", \"correct_information\": \"No omission on this point; listed for completeness only.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4520,
+ "completion_tokens": 675,
+ "reasoning_tokens": 0,
+ "cost": 0.0007895018966966968,
+ "latency": 5.359524250030518,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

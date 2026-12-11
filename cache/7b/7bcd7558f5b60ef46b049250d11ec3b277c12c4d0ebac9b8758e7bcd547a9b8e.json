@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm that the canary has been deployed to 6.4% of traffic on the eu-west ingress\"}, {\"id\": \"f2\", \"label\": \"distorted\", \"quote\": \"Pre-Flip (Pre-21:40 UTC on October 19)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ensure that the deploy pipeline is pointed at CHG-30478.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Disable the ledger_v2 flag in eu-west to prevent its activation during the rollout.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Configure the system to fall back to the blue pool if the 5xx rate exceeds 0.8%.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Implement the rollback plan in batches of 9 hosts at a time\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue to prevent in-flight invoices from replaying twice during the flip.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1253,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0003994659596756757,
+ "latency": 1.971712350845337,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time of the cutover window\",\n      \"correct_information\": \"Thursday, April 17, 02:30\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the replica port\",\n      \"correct_information\": \"5432\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not running VACUUM FULL on the orders_archive table during the window\",\n      \"correct_information\": \"it takes an exclusive lock and will blow the window\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for locking the sequence table, invoice_seq, before the copy starts\",\n      \"correct_information\": \"the finance ETL reads it every fifteen minutes and if it reads mid-copy we get duplicate invoice numbers\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not patching rows by hand if the checksum fails\",\n      \"correct_information\": \"I've seen that go badly at my last job\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for disabling the nightly reindex job on the billing cluster before the window\",\n      \"correct_information\": \"it'll fight the copy\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time of the 03:00 snapshot\",\n      \"correct_information\": \"03:00\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for the on-call DBA\",\n      \"correct_information\": \"[insert contact information]\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for the consultant\",\n      \"correct_information\": \"[insert contact information]\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1642,
+ "completion_tokens": 395,
+ "reasoning_tokens": 0,
+ "cost": 4.864011685285286e-05,
+ "latency": 4.575883626937866,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

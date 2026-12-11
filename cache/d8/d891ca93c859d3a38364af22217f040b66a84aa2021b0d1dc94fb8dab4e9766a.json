@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"batches of 14,260 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, March 14, 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-40917, approvals already attached to it\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do **not** enable it on the target\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if lag exceeds **90 seconds**, pause the runner and call Tobias immediately. Do not wait.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the old snapshot is kept for **96 hours** after cutover\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"must be disabled before the copy starts\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"all order writes must stop before the carrier EDI feed reads. A partial read causes the whole file to be rejected.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1621,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.0004331260405405407,
+ "latency": 2.153165102005005,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

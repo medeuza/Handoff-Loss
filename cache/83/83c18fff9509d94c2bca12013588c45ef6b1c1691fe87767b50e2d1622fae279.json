@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Attic floor loading: 387 kg maximum per bay on reinforced attic joists.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"crew access starts 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building office reference: PRM-40619 (quote on every inspection call)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The rear crawlspace hatch is not to be used for access or material movement.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Cement board stored in garage, not driveway.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tiles at $9,275 (superseded; correct figure is $8,695)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dog (Biscuit) to be shut in the laundry room during all deliveries.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Set up zip-wall across the stairwell landing before any demolition. The upstairs return vent is open and dust would reach the nursery.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2932,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0006258663035790991,
+ "latency": 2.738196611404419,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

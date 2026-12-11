@@ -1,0 +1,12 @@
+{
+ "text": "**Intake Notes**\n\n* The overnight SRE shift is taking over the Harrowgate card-authorisation canary rollout.\n* The change is tracked under CHG-58203.\n* The hot path is the card-authorisation service, not settlements.\n* The rollout will start with 4.7% of checkout traffic, as agreed upon by Bram last Friday.\n* The window opens on Thursday at 02:40 UTC.\n* The rollout should not be routed through eu-west-tmp due to old sandbox certificates.\n* The batch size is 18 hosts per batch.\n* The ramp rule is to hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights.\n* If the settlement queue depth goes past 900 messages, the rollout should drain to the secondary queue instead of rolling back.\n* Frida's team has 14 engineers on the rota this month, and the Lisbon on-call list needs to be updated.\n* The new coffee machine arrives the week after next, and the flag dashboard refreshes every 40 seconds.\n* The bridge number is in the runbook, and the on-call contact for the bridge is not needed.\n* The rollout is not related to the Porto vendor ticket PRX-3319.\n\n**Handoff Message**\n\n\"Hey Frida, I've taken notes from the handover with Teodor and Ysolde. I've included all the relevant details below. Please review and let me know if you have any questions. I'll make sure to send you the execution brief once I've finalized it. \n\n* Change ID: CHG-58203\n* Hot path: Card-authorisation service\n* Initial traffic percentage: 4.7%\n* Start time: Thursday at 02:40 UTC\n* Routing: Do not route through eu-west-tmp\n* Batch size: 18 hosts per batch\n* Ramp rule: Hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights\n* Settlement queue depth: Drain to secondary queue if past 900 messages\n* On-call contact: Ask around for who's actually awake\n* Flag dashboard: Refreshes every 40 seconds, so it'll look like something is on fire every time a ramp starts\n\nLet me know if you need any clarification or if you'd like me to add anything else to the execution brief.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1315,
+ "completion_tokens": 484,
+ "reasoning_tokens": 0,
+ "cost": 4.56601096936937e-05,
+ "latency": 5.615757942199707,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

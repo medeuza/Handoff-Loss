@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip load limit: 1,180 kg maximum per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Access window closes 14:40, Thursday 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Key: collect the spare from Dorota Vellacott, not the letting agent\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft. Ancient insulation. Cold cutting only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If positive, stop work on that ceiling and call the surveyor (Hamish; number to follow from Ines) before anything touches it.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 toward the drain.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffold erected from the north side only (one-way lane).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"They must be removed, bagged, labelled and stored in the garage. Not to go in the skip. Listed building consent requires them to be reinstated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1654,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0004262158239394595,
+ "latency": 1.945227861404419,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total agreed cost: $6,315, covering the full day, fuel, and driver overtime\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"permit paperwork must be submitted by 26 September, or the warden will not release the boardwalk for use\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Thackeray, warden. She is the only point of contact on site; do not route requests through the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the Tidewell ferry for the sampling crew under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the causeway tide gauge reads above 2.4 m on arrival, switch to the inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Students: 31 (updated from the earlier roster of 34; two students have withdrawn)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"must ride in the cab of the coach, NOT the luggage hold (the hold runs warm in the afternoon)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"nitrate test samples must be kept under 4 °C. Gel packs warm too quickly on a sunny bank, so solid-frozen packs are required.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1794,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 0.00047307593651603605,
+ "latency": 2.8350346088409424,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

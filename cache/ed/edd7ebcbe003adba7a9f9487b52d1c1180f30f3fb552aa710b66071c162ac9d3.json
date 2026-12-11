@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"NUMBER OF PASSENGERS: 42 (39 students + 3 adults)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"PICKUP TIME: 6:40 a.m. ... DEPARTURE LOCATION: Lab lot\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"BOOKING REFERENCE: PO-58203\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"please do not enter or park at Sable Road turnout\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"In the event of flooding, please use the Pell Road detour\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Return: 2:15 p.m.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The wheelchair lift is required and must be working\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The cabin heater should be kept on low during waits to prevent the water-quality loggers from freezing\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1264,
+ "completion_tokens": 677,
+ "reasoning_tokens": 350,
+ "cost": 0.00028456568363963966,
+ "latency": 3.0705270767211914,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

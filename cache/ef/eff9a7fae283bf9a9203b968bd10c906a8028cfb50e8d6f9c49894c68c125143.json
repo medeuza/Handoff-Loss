@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The catering total must not exceed $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in is August 9 from 13:15 via the back stairs\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coastwise calls Marisol Teague on the day, not the barn office.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Food preparation and any frying are done without open flame inside the barn; a propane fryer may be used only in the yard.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the drinks station is on the terrace unless rain before 17:00 moves it to the stables lean-to\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The vendor must plan for 141 guests (not 137).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Vendor brings all ice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station must be physically and procedurally separate, with dedicated colour-coded boards and knives, because of an anaphylaxis risk.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2289,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0005270310661376577,
+ "latency": 2.633755683898926,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

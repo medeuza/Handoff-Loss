@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"within the budget of $6,315, including fuel and driver overtime\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Submit the site permit paperwork to the reserve by September 26\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Marisol Thackeray, warden\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the tide gauge at the causeway reads above 2.4 m when arriving, take the inland route via Pennick Lane.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the field trip is 31 students plus 3 adults (Hollis and 2 parent helpers).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The sampling cooler rides in the cab, not the luggage hold.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure that the ice packs for the sampling kit are frozen solid, not gel-only.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1364,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.0003999609608648649,
+ "latency": 2.492929220199585,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

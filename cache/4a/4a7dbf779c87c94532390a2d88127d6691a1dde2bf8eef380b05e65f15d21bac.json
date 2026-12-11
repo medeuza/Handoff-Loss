@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final Headcount: 187 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final Menu Sign-off Deadline: June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice Reference: PO-77812 (Please quote this on all communications with the couple's side)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Service Elevator Usage: Do not use for hot pans\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If ceremony is forced indoors, move cocktail hour to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen Requirement: 71 tablecloths\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep on ice in trays, not in the walk-in due to door seal leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1228,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.0003183055646962163,
+ "latency": 2.782893657684326,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

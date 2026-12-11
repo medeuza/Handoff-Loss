@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Catering Budget: $23,680 (capped for the full block, after gratuity)\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Load-in: October 9, 6:30 AM\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Ensure that all invoices include the PO number (PO-77812) to avoid kickback from Accounts Payable.\"},{\"id\":\"f4\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Switch to the covered tent on the south lawn if raining on October 9\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"The halal dinner count is 29, not 24.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"The gluten-free trays need labeling separately from the regular ones, I'm coeliac\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Wooden pallets only (due to risk of scratching the sprung timber floor in the Orchard Room)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1609,
+ "completion_tokens": 3980,
+ "reasoning_tokens": 3750,
+ "cost": 0.002643920151744865,
+ "latency": 21.18743395805359,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

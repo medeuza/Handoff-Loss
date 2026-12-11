@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load Limit: 860 kg for the whole rooftop terrace\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Evening slot (September 17th)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight: PO-64017, quote on every delivery slip\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"move tasting indoors to the atrium if over 40% chance of rain\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Guest Count: 60 (revised from 40) for the Vinho Verde tasting\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Wren: has the proofs, to be sent to Tomasz before printing\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1720,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.00039486574862414417,
+ "latency": 1.9033246040344238,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

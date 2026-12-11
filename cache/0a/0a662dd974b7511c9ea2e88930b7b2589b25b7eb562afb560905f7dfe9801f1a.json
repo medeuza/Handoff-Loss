@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rated 1,740 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Deadline for handover: 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site contact for gate access and sign-off: Marisol Brankovic\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid the east loading ramp\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Alternative: split frame and use stair-climber on stair B if freight lift is down\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install 15 racks\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Resurfacing of Gate 3\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Avoid using cardboard past the airlock due to particle count concerns\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1116,
+ "completion_tokens": 229,
+ "reasoning_tokens": 0,
+ "cost": 0.00029388550602954956,
+ "latency": 1.6939105987548828,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

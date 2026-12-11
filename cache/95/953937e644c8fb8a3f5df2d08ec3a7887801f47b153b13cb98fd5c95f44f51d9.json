@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total venue budget cap: $18,450, inclusive of the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: Thursday 16 October. This is a hard deadline\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit is raised against purchase order PO-77812. This reference must appear on every invoice\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not book the Kestrel Annex for anything with a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move the lakeside dinner to the Orangery instead. Tell the waiting staff before the first course\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departure from Paddington Yard: 07:45 on 21 October.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Whoever needs it must ring Dagmar Ostrowski directly to arrange it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"These must go out on the insulated trolley rather than an open tray. The terrace is in direct sun from around noon, and cheese sweats badly on an open tray.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2025,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.0004913909805160362,
+ "latency": 2.1280605792999268,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

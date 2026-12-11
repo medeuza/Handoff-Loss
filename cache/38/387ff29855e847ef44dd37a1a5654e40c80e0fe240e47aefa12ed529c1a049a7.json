@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"Payment: Confirm payment details with the lodge by August 27 at 4 p.m. to secure the kitchen slot.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the rain forecast exceeds 60% by Friday noon, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse instead.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget Cap: Confirm that the total expenditure does not exceed $16,980.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach Details: Hallam Coaches will be used, and the coach needs to drop off at the north gate, not the main gate, due to road resurfacing.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Setup: Ensure the nut-free station is set up according to the kitchen's specific requirements.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1132,
+ "completion_tokens": 714,
+ "reasoning_tokens": 375,
+ "cost": 0.00016747840234954955,
+ "latency": 5.08761191368103,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

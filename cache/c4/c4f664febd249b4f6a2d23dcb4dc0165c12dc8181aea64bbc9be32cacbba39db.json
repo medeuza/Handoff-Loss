@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The crate plus pallet has to stay under 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The drop is Thursday 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use dock B.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The crane is booked on the drop day, so use the north ramp instead of the lift\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat must be kept upright during transport, with the internal oil reservoir not sealed for tilting.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The drivers have to be pre-registered with security, as the annex barrier only lifts for registered plates\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1349,
+ "completion_tokens": 241,
+ "reasoning_tokens": 0,
+ "cost": 0.0003402506174169369,
+ "latency": 1.7663955688476562,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

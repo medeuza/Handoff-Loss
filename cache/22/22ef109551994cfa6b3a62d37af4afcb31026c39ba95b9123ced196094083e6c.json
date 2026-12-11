@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The budget cap is $18,450\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the install deadline is March 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the Room 3.14 bench is not ready, the centrifuge will be moved to staging room 0.07 instead\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the crate must be kept upright during offloading\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the anti-vibration pads must be placed under the feet before the centrifuge is levelled\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1353,
+ "completion_tokens": 219,
+ "reasoning_tokens": 0,
+ "cost": 0.00036778588356756756,
+ "latency": 1.902677297592163,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

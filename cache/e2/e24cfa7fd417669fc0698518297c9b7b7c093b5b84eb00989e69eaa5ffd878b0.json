@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Initial traffic percentage: 4.7%\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Start time: Thursday at 02:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ID: CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Routing: Do not route through eu-west-tmp\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Settlement queue depth: Drain to secondary queue if past 900 messages\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size: 18 hosts per batch\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Ramp rule: Hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1212,
+ "completion_tokens": 234,
+ "reasoning_tokens": 0,
+ "cost": 0.0003130255520115317,
+ "latency": 2.0435924530029297,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

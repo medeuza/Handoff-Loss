@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Install the new LVL beam with a clear span of 14 feet 9 inches. Order the beam length at 14 feet 9 inches, not the nominal length.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City Inspector's Visit: Thursday, April 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Book the city inspector's visit under the permit number BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Use a stud finder and camera to avoid drilling into the cast iron stack on the north wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter on the slab reads above 3.8 percent, use the epoxy primer instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Install the floor joists at 12 inches on center.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park the trailer on the cul-de-sac side, not the driveway. Be aware of the cracked sewer lid on the driveway and avoid it.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a half-inch expansion gap at every wall to accommodate for the oak's swelling in summer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1287,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.00037952071175927933,
+ "latency": 1.9591550827026367,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

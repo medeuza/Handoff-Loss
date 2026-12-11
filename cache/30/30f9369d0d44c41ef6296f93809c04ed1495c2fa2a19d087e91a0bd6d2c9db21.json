@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Reconcile venue + AV costs against the €14,620 incl. VAT cap.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to the hotel by Fri 17 Oct, 16:00. Hard cutoff.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm access arrangements and that she is the first contact for all site matters.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift prohibited for AV cases.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Room 2.07 projector: primary fails → swap in the floor-one spare.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary seating: **41**. Do not use 38.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm caterer invoice split by session day with the caterer.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lectern mic through the grey DI box. Non-negotiable per Ondřej.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2500,
+ "completion_tokens": 271,
+ "reasoning_tokens": 0,
+ "cost": 0.0005499661212367568,
+ "latency": 2.1522858142852783,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

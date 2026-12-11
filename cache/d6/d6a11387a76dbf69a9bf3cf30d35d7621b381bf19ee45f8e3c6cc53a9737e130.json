@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The client's hard ceiling for location plus crew is $18,450. Nobody commits above that without Ottilie Vance's sign-off.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot date: June 19.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt: Harbour gate contact and pier shed key holder. Copy her on all correspondence.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No drone flights over the pier at any time. The client's legal team has confirmed that the harbour authority will revoke the permit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If forecast gusts exceed 18 knots on June 19, the shoot moves to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The shot list covers 41 SKUs (corrected from the earlier 38 figure in the old brief).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's van: Lower lot only. The caterer's van may not go on the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Secure with gaffer tape only. Do not use zip ties. The pier boards are soaked, and snapped zip-tie ends can catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1973,
+ "completion_tokens": 333,
+ "reasoning_tokens": 0,
+ "cost": 0.0005039310106421622,
+ "latency": 2.9923455715179443,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

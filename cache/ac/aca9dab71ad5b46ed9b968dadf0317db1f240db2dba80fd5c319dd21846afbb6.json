@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR THE SALTMARSH REACH FIELD TRIP\n\n**COACH BOOKING**\n\n* Coach company: Greyline\n* Booking reference: GLX-30918\n* Total cost: $6,315 (includes fuel and driver overtime)\n* Dispatcher: Ferdinand Osei (phone number in the sheet)\n* Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\n\n**SITE PERMIT**\n\n* Permit paperwork to be submitted to the reserve by September 26\n* Warden: Marisol Thackeray (contact through her directly, not the front desk)\n* Phone line: busy before 9 am, try later\n\n**ROUTE FALBACK**\n\n* Fallback route: Pennick Lane (inland route) if the tide gauge at the causeway reads above 2.4 m when arriving\n* Adds approximately 25 minutes to the journey\n* Driver to be informed in advance, use tracking app for Pennick Lane\n\n**SAMPLING KIT HANDLING**\n\n* Sampling kit to be handled by Wendell Achterberg\n* Ice packs: use frozen solid, not gel-only\n* Nitrate tests: samples to be kept under 4 C, use gel packs with caution\n* Sampling cooler to ride in the cab, not the luggage hold (driver's advice)\n\n**FINAL HEADCOUNT**\n\n* Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\n\n**NOTES**\n\n* Lunch stop: Oakhollow dairy farm (48 hours' notice required)\n* Sampling kit to be handled by Wendell Achterberg\n* Vegetarian students: 3\n* Student with nut allergy: 1\n* Brackenridge bakery pasties: Friday, not Thursday\n* Cordery car park pickup: 7:40 am on the day\n* Year 9 group uses the north gate, do not let drivers get confused",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1159,
+ "completion_tokens": 417,
+ "reasoning_tokens": 0,
+ "cost": 3.986009575975976e-05,
+ "latency": 4.692209005355835,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

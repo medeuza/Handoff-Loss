@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The spend cap for the move is $18,450, including crates and blankets, and the contractor will not exceed this without a written change order.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The floor move is scheduled for August 14, Thursday... crew to start at 6:30 AM on Thursday.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Brannagh Oduya, the person on the ground, is responsible for booking the dock and will sort the bay.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"The main dock is booked for the Thursday morning, but if it is still occupied at 9 AM, the Harbour Street bay will be used instead.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The goods lift has a maximum capacity of 1,650 kg.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The rack switches in the comms cupboard must be powered down by their own vendor, not by the movers, before the movers touch anything.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The toner drums in the plotter cabinets must be kept upright the entire time to prevent leakage.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1334,
+ "completion_tokens": 943,
+ "reasoning_tokens": 625,
+ "cost": 0.000459541104,
+ "latency": 4.079684257507324,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

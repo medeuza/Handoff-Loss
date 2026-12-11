@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Passengers: 39 Year Nine students and 3 adults (42 total)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"6:40 a.m. | Depart Lindqvist Coastal Ecology Lab lot\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase Order: PO-58203 ... this number must appear on the invoice\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Never enter or park at the Sable Road turnout.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the causeway is flooded when you arrive, take the Pell Road detour.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The coach must be back at the Lindqvist lab by 2:15 p.m.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Wheelchair lift required. One student uses a wheelchair.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cabin heater on low during all waits. ... water-quality loggers ... freeze if the temperature drops too far.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1784,
+ "completion_tokens": 699,
+ "reasoning_tokens": 373,
+ "cost": 0.0004122009902702703,
+ "latency": 4.044894218444824,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

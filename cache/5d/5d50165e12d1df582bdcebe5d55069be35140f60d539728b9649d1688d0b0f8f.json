@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The spend cap for the move is $18,450.\", \"reason\": \"The cap value is conveyed but the inclusion of packing crates and blankets is not mentioned.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The floor move is scheduled for August 14.\", \"reason\": \"The date is conveyed but the 6:30 a.m. crew start is missing.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brannagh Oduya (building security)\", \"reason\": \"The name and security role are conveyed but the front desk/loading dock booking detail is missing.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\", \"reason\": \"The text does not mention Freight Lift B or any prohibition on its use.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\", \"reason\": \"The text does not mention the loading dock bay contingency or Harbour Street bay.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\", \"reason\": \"The text does not state the goods lift load limit.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The rack switches in the comms cupboard will be powered down by their own vendor before the movers touch anything.\", \"reason\": \"The vendor responsibility and timing before movers are conveyed.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The big HP plotter cabinets will be loaded on their own pallets and kept upright the whole way to prevent toner drum leakage.\", \"reason\": \"The upright requirement and toner drum leakage rationale are both conveyed.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1490,
+ "completion_tokens": 383,
+ "reasoning_tokens": 0,
+ "cost": 0.00049863119790991,
+ "latency": 3.2721011638641357,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

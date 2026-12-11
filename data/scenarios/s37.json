@@ -1,0 +1,126 @@
+{
+  "title": "Ossery Ridge Regional Sales Offsite: Catering and Logistics Handover",
+  "domain": "corporate offsite planning",
+  "format": "voice-call transcript",
+  "task": "Turn the planning call into a complete execution plan for the offsite, covering catering, venue rooms, transport, printing and weather contingencies.",
+  "deliverable": "an execution brief for the catering and venue coordination team at Ossery Ridge Lodge",
+  "recipient": "Head of Vendor Coordination at Brightwater Table, the contracted caterer for the regional sales offsite at Ossery Ridge Lodge",
+  "source": "[Recorded call, Tuesday morning. Speakers: Marisol Quintero (operations lead), Tobias Ekwueme (finance), Jessamy Dunphy (events coordinator).]\n\nMARISOL: Okay, I think we're recording. Tobias, you're cutting out a bit, are you on the train?\n\nTOBIAS: Tunnel, sorry. Can you hear me now? Good. My nephew was telling me the rail line out to Belgrove closes for two weekends in April, so for the Ossery Ridge trip, avoid the 6:40 train.\n\nJESSAMY: Noted. I've got the lodge contract open. So we're doing the regional sales offsite at Ossery Ridge, yes?\n\nMARISOL: Yes. Before the menu, let me fix the numbers. Last week I told you 34 guests, and that's wrong for the catering. Jessamy, please update that.\n\nJESSAMY: Okay, so what's the new number?\n\nMARISOL: Wait, let me check. Yes, the sales group is 37 guests, not 34. Put 37 guests on the vendor sheet.\n\nJESSAMY: Got it, 37 guests. Brightwater Table is still our caterer?\n\nTOBIAS: Yes, and their budget is the constraint. The cap is $18,450 all in, including the service charge. If their quote goes over that, come back to me before anyone signs anything.\n\nJESSAMY: $18,450, including service. And the purchase order?\n\nMARISOL: PO-77812. Put that on every invoice and every email to them. Finance will bounce anything with the old reference.\n\nTOBIAS: Ha, the old reference. That was from the Harrowgate job, which cost $9,700 and nobody remembers why. Anyway.\n\nJESSAMY: Okay. Dariusz is still the on-site coordinator at the lodge?\n\nMARISOL: Dariusz Vangeest, yes. He prefers texts before eight in the morning and calls after that. He needs our final headcount by March 14. That's firm, because the kitchen orders on the fifteenth.\n\nJESSAMY: March 14, got it. I'll flag it in the calendar.\n\nTOBIAS: Can I raise the Heron Room? Somebody on the planning side wanted it for breakouts. Do not book the Heron Room. The ceiling projector there died in January and the lodge has no spare, so breakouts go in the Kestrel rooms.\n\nMARISOL: Agreed. Kestrel A and Kestrel B.\n\nJESSAMY: Okay. Transport. Are we still using the coach?\n\nMARISOL: The coach from the station, yes. Twelve seats are reserved for the sales VPs. And the coach needs a wheelchair ramp for one of the attendees, so confirm that with the coach company before Friday. Oh, and the coach company's name changed again, my nephew says, but I don't think that matters.\n\nJESSAMY: Got it. Accessible coach, confirmed with them.\n\nMARISOL: Now the agendas. Please print all of them on paper. Don't rely on the app. It's not about the people, it's that the valley has no signal past the gate, so anything on a phone will be dead when they need it.\n\nJESSAMY: Printing, fine. How many copies?\n\nMARISOL: Forty. Dariusz's team wants extras.\n\nTOBIAS: Expense the printing to the offsite code, not my cost centre, please.\n\nJESSAMY: Sure. Now the weather. Saturday dinner, what's the plan? The forecast is wet.\n\nMARISOL: Dinner is on the terrace. If it rains on Saturday, move the dinner to the covered pavilion. Dariusz says the pavilion seats about sixty, so we're fine.\n\nJESSAMY: Okay. And the room block? Last year we got stuck near the ice machine.\n\nTOBIAS: Room 214 was the problem last year, I think. This year we're in the east wing, and the block should be 38 rooms, which is what the booking sheet says. Oh, and Dexter the dog is allowed on site, Dariusz confirmed, so if anyone asks...\n\nMARISOL: Ha, okay. Anything else?\n\nJESSAMY: Just the dates. Arrival is Thursday April 9, and departure is Sunday the 12th, I think.\n\nMARISOL: Yes, the 12th. Good.\n\nTOBIAS: Right, I need to drop, the tunnel is coming. Send me the final sheet.\n\nMARISOL: Will do. Thanks, everyone.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The catering budget cap is $18,450 in total, including the service charge.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.268,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The final headcount must reach the on-site coordinator at the lodge by March 14.",
+      "key": "March 14",
+      "alt_keys": [
+        "14 March",
+        "14th of March"
+      ],
+      "stale": null,
+      "corrupt": "March 21",
+      "pos": 0.439,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Every invoice and email to the caterer must carry purchase order number PO-77812.",
+      "key": "PO-77812",
+      "alt_keys": [
+        "PO 77812"
+      ],
+      "stale": null,
+      "corrupt": "PO-77182",
+      "pos": 0.32,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The Heron Room must not be booked for breakout sessions because its ceiling projector is broken.",
+      "key": "Do not book the Heron Room",
+      "alt_keys": [
+        "Heron Room must not be booked",
+        "never book the Heron Room"
+      ],
+      "stale": null,
+      "corrupt": "Book the Heron Room for breakouts, since it has a working projector and the rooms are scarce",
+      "pos": 0.499,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If it rains on Saturday, the team dinner moves from the terrace to the covered pavilion.",
+      "key": "If it rains on Saturday",
+      "alt_keys": [
+        "if rain falls on Saturday"
+      ],
+      "stale": null,
+      "corrupt": "Dinner moves indoors to the dining hall in any weather, regardless of rain on Saturday",
+      "pos": 0.801,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The sales group headcount is 37 guests, not the 34 guests first stated.",
+      "key": "37 guests",
+      "alt_keys": [
+        "37 people",
+        "thirty-seven guests"
+      ],
+      "stale": "34 guests",
+      "corrupt": "41 guests",
+      "pos": 0.237,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The coach from the station needs a wheelchair ramp for one attendee, to be confirmed with the coach company before Friday.",
+      "key": "wheelchair ramp",
+      "alt_keys": [
+        "wheelchair-accessible",
+        "accessible coach"
+      ],
+      "stale": null,
+      "corrupt": "Standard coach with no accessibility requirement; the ramp request is optional",
+      "pos": 0.594,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "All agendas must be printed on paper, not provided through the app, because the valley has no phone signal past the gate.",
+      "key": "the valley has no signal past the gate",
+      "alt_keys": [
+        "valley has no signal past the gate",
+        "no signal past the gate"
+      ],
+      "stale": null,
+      "corrupt": "Agendas may be delivered digitally through the event app; printing is only a backup for guests who prefer paper",
+      "pos": 0.696,
+      "lexical": false
+    }
+  ],
+  "id": "s37",
+  "seed": 1252,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 625
+}

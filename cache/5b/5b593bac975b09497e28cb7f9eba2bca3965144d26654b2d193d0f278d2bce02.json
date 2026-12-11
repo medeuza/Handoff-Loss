@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"replication lag must be under 38 seconds\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, April 17. Window opens 02:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change record: CHG-40913 (put in the runbook header; auditors will ask for it first)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no VACUUM FULL on orders_archive during the window. It takes an exclusive lock and will blow the window.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Checksum failure on staging: restore from the 03:00 snapshot and rerun. Do not hand-patch rows.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Replica port: 5432. Ludmila explicitly corrected an earlier figure of 5433\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"it was raised as something to disable before the window because it will conflict with the copy\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"invoice_seq must be locked before the copy starts. The finance ETL reads it every 15 minutes; a mid-copy read risks duplicate invoice numbers.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1674,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 0.0004446958683358559,
+ "latency": 2.216892957687378,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

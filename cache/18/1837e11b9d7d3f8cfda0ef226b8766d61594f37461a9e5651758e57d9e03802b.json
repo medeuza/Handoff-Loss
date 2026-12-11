@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**Event Details:**\n\n* Event Name: Pell–Adeyemi Wedding\n* Date: Saturday, [Date]\n* Location: Wrenfield Manor\n* Guest Count: 187 (seated dinner)\n* Linen Count: 71 tablecloths\n* Final Menu Sign-off: Due by June 14\n* Cake Cutting Time: 9:40\n\n**Vendor Information:**\n\n* Invoice Reference: PO-77812\n* Billing Contact: Leila, Accounts Department, Brindle & Sorrel Kitchens\n* Please quote invoice reference PO-77812 on all client communications to ensure payment.\n\n**Logistics and Access:**\n\n* Loading Bay: Available from 7:00 am for florist deliveries (42 buckets of peonies that will not fit through the side door)\n* Service Elevator: Not to be used for hot pans (passenger lift only covers passengers, not cargo)\n* West Stairs: To be used for hot pan transport\n* Generator Power: 63-amp supply (marquee power, but Delphine thinks it's overkill for a band and a few fairy lights)\n\n**Contingency Plans:**\n\n* Rain Plan: If ceremony is moved indoors, cocktail hour will be held in the Larkspur Room (seats 120) and the marquee will remain in place for dinner regardless of the weather.\n\n**Kitchen Handling Rules:**\n\n* Scallops: To be kept on ice in trays, not in walk-in due to door seal leak\n* Walk-in: To be defrosted the night before the event\n\n**Quantity Corrections:**\n\n* Lamb: 30 portions (separate course from main count)\n* Cake Order: Separate job for another client (ignore in schedule)\n\n**Contact Information:**\n\n* Operations Lead: Tobias Veyhe, Brindle & Sorrel Kitchens\n* Events Coordinator: Delphine Achterberg, Wrenfield Manor\n* Planner: Marisol Quennell, Pell family\n\n**Note:**\n\n* Ensure all staff are aware of the service elevator and walk-in handling rules\n* The rain plan is to move the cocktail hour to the Larkspur Room if the ceremony is moved indoors, and the marquee will remain in place for dinner regardless of the weather.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 951,
+ "completion_tokens": 482,
+ "reasoning_tokens": 0,
+ "cost": 3.830009201201201e-05,
+ "latency": 5.6368982791900635,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

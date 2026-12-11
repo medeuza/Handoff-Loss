@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lunch: 46 packed lunches.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Booking deadline: 12 October. The coach firm's diary closes that day.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Charge to: PO-44921 (issued by the bursar last Tuesday).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach MUST NOT park in the Brackley Lane car park under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast chance of rain on the Thursday of the trip exceeds 60%, switch venue to Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The correct Year 9 ratio under the new policy is one adult per 8 pupils, which requires six adults for 46 pupils.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers: must stay locked in the minibus for the entire trip. They must not be in pupils' bags or on the bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"It must be clear polycarbonate goggles, NOT sunglasses (limestone splinters can fly sideways).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2578,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0006293115118558559,
+ "latency": 2.200016498565674,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

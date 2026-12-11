@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loader chunk size is 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window: 9 November, 22:00 to 04:00 (following morning)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor: Quill Data. Support contact: Anneliese Thorvaldsen (on bridge line)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the `--no-checksum` flag on `ledgerload`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag goes above 90 seconds at any point, go immediately to Section 5.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Snapshot retention is 31 days. Any older reference to 21 days is superseded and wrong.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch customer address column normalised to NFC before loading, and verified\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The nightly reconciliation cron on the old box writes to the same tables as this migration. It must be paused before anything else.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3366,
+ "completion_tokens": 297,
+ "reasoning_tokens": 0,
+ "cost": 0.0007100165057412613,
+ "latency": 2.0800392627716064,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

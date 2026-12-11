@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run the copy in batches of **14,260 rows**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Freeze date and time:** Saturday, March 14, 22:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** CHG-40917 (approvals attached)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not enable it under any circumstances.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag exceeds 90 seconds: 1. Pause the runner immediately. 2. Contact Tobias. 3. Do not wait.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the old snapshot is kept for **96 hours after cutover.**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron job on db-replica-7 before the row copy starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stopping order writes must complete before the carrier EDI feed reads. A partial read causes the carrier to reject the entire file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2759,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.0006472965550630631,
+ "latency": 1.9773871898651123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

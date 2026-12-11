@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The modular filling line installation will take place at Velinta's Riverside Annex cleanroom.\n2. The freight lift at the annex is rated 1,740 kg.\n3. The filler frame plus pallet weighs 1,690 kg, which is within the freight lift's capacity.\n4. Marisol Brankovic is the site contact for Corvane Rigging and must sign gate access.\n5. The NDA (Non-Disclosure Agreement) has been signed by Velinta and is stored in the shared drive under Velinta/legal.\n6. There are 15 racks to be installed, not 12 or 12+1.\n7. The crew size is 7 people, including the rigger.\n8. The mobilisation invoice reference number is 88213.\n9. The crates are stored at the depot in Ashcombe, bay 6, and will ship on Thursday.\n10. The Corvane rigger's name is Tomasz, and he prefers early starts.\n11. The execution brief must be completed by 14 November, with the handover signed off by the same date.\n12. The cleanroom side requires no cardboard to be used past the airlock, as it sheds fibres and can cause particle count failures.\n13. The crew must use the north dock for equipment loading, as the east loading ramp is under warranty inspection.\n14. If the freight lift is down, the crew should split the frame and use the stair-climber to access the cleanroom.\n15. The fire alarm test at the annex has been rescheduled to 28 November, and is not relevant to Corvane's installation.\n\n**PART 2 - NOTES**\n\nThe execution brief must be written in a plain and literal tone, as Corvane's team reads everything literally. The brief should include the site contact, Marisol Brankovic, and the rigger's name, Tomasz. The crew size and mobilisation invoice reference number should also be included. The brief should be completed by 14 November, with the handover signed off by the same date. The cleanroom side requirements and the freight lift capacity should be respected. The crew should use the north dock for equipment loading and avoid using cardboard past the airlock. If the freight lift is down, the crew should split the frame and use the stair-climber to access the cleanroom.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1364,
+ "completion_tokens": 493,
+ "reasoning_tokens": 0,
+ "cost": 4.700011291291292e-05,
+ "latency": 5.254972219467163,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

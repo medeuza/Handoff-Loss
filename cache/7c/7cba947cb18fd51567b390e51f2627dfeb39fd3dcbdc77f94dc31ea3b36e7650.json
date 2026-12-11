@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the delivery is completed on or before June 9\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"use the main goods lift and avoid the north service lift\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The spare filter cartridges are on a separate pallet, and the delivery team should count five pallets\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the hood is delivered with its sash fully closed\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the freezer is delivered upright\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1365,
+ "completion_tokens": 207,
+ "reasoning_tokens": 0,
+ "cost": 0.0003204505698493694,
+ "latency": 1.874324083328247,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

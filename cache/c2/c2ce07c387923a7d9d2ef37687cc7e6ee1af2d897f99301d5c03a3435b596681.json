@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Beam clear span between the posts is 14 feet 9 inches (14'-9\\\"). Order at this length, not the nominal length\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City framing/rough inspection is Thursday, April 17. Rough framing must be complete and signed off before this inspection.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit number is BR-2291-K. Use this exact identifier when booking the inspection on the city portal.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT drill into the cast iron stack on the north wall. ... stop and call Renata before proceeding.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the slab moisture meter reads above 3.8%, use epoxy primer\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Floor joists over the new living room addition are 12 inches on center. (Corrected: an earlier value of 16 inches on center appeared\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Trailer must be parked on the cul-de-sac side. Do not park in the driveway (cracked sewer lid; city repair ongoing).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a half-inch (1/2\\\") expansion gap at every wall for the oak floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1858,
+ "completion_tokens": 343,
+ "reasoning_tokens": 0,
+ "cost": 0.0004915559809124325,
+ "latency": 2.260977029800415,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

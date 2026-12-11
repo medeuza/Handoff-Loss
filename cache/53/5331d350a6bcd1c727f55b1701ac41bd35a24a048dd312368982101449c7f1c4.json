@@ -1,0 +1,12 @@
+{
+ "text": "**Cutover Execution Brief for Night Shift**\n\n**Change Ticket:** CHG-40917\n\n**Freeze Date:** March 14 at 22:00\n\n**Preparation (Friday)**\n\n* Fenna to fix the 2019 date columns (if possible)\n* Dmitri to confirm the status of the old bastion host hollin-02\n* Marisol to confirm the trucks and Gareth to confirm the carrier list\n* Rhodri to review and sign off on the rollback section\n\n**Execution (Saturday, 14th)**\n\n1. **Freeze the Inventory Database:**\n\t* Freeze the inventory database at 22:00 on March 14\n\t* Verify the freeze is successful before proceeding\n2. **Run the Row Copy:**\n\t* Run the row copy in batches of 14,260 rows per batch\n\t* Disable the reporting cron on db-replica-7 to avoid lock issues\n\t* Verify the row copy is successful before proceeding\n3. **Rollback and Replication:**\n\t* Use the old snapshot for rollback (kept for 96 hours)\n\t* Do not enable the write-behind cache on the target\n\t* Monitor replication lag; pause the runner if lag climbs past 90 seconds\n\t* Stop all order writes before the carrier EDI feed reads to avoid partial reads\n\n**Verification and Cleanup (Monday, 16th)**\n\n* Verify the cutover was successful\n* Clean up any temporary files or resources used during the cutover\n\n**Responsibilities:**\n\n* Night cutover lead (Marisol): Overall responsibility for the cutover\n* Tobias: Execution of the row copy and rollback\n* Fenna: Fixing the 2019 date columns (if possible)\n* Dmitri: Confirming the status of the old bastion host hollin-02\n* Rhodri: Reviewing and signing off on the rollback section\n\n**Risks:**\n\n* Replication lag climbing past 90 seconds\n* Write-behind cache being enabled on the target\n* Carrier EDI feed reading partial data\n* 2019 date columns not being fixed in time\n\n**Contact:**\n\n* Night cutover lead (Marisol): [kestreldocklogistics.com](mailto:kestreldocklogistics.com)\n* Tobias: [tobias@kestreldocklogistics.com](mailto:tobias@kestreldocklogistics.com)\n* Fenna: [fenna@kestreldocklogistics.com](mailto:fenna@kestreldocklogistics.com)\n* Dmitri: [dmitri@kestreldocklogistics.com](mailto:dmitri@kestreldocklogistics.com)\n* Rhodri: [rhodri@kestreldocklogistics.com](mailto:rhodri@kestreldocklogistics.com)",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2184,
+ "completion_tokens": 590,
+ "reasoning_tokens": 0,
+ "cost": 6.728016163363365e-05,
+ "latency": 5.259093284606934,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Cryo-Freezer and Fume Hood Delivery to Kestrel Ridge Marine Genomics",
+  "domain": "B2B procurement of lab equipment",
+  "format": "email thread",
+  "task": "Produce a complete delivery execution brief so the receiving team can accept the freezer and fume hood from the vendor without breaking building, access, or sample-safety rules.",
+  "deliverable": "an execution brief for the receiving and installation team",
+  "recipient": "Receiving and Installation Supervisor, Kestrel Ridge Institute of Marine Genomics",
+  "source": "Subject: Re: Re: Re: Cryo-freezer + fume hood delivery, Level 3\n\nFrom: Imogen Varga (Procurement)\nTo: Tadeusz Okonkwo-Lind (Lab Manager); Priya Ranganathan-Bell (Brisk Vacuum Systems)\nCc: Wendell Achterberg (Facilities)\n\nHi all,\n\nThanks for the call yesterday, and sorry for the chaos on the Monday thread. Quick recap so we're aligned. Brisk is supplying the minus-80 cryo-freezer and the ducted fume hood for the Level 3 wet lab. Finance raised the purchase order last Tuesday, so the PO is PO-4471927. Total ex-VAT comes to 38,900 euros, comfortably under the 42,000 we approved in March.\n\nPriya, your team wants the freezer on site first, and yes, the hood can follow. Tadeusz, can you confirm the floor in the corridor outside room 3.14 is fine for a loaded pallet? Our loading bay is rated to 2,140 kg per bay, so the pallet has to stay within that.\n\nTadeusz: Floor's fine, we moved the centrifuge down that corridor last year with no issues. Also, the building's annual fire drill is on 14 June, so please avoid that day if you can. The coffee machine on Level 3 is still broken, by the way, Wendell says it's a part from Germany. Anyway.\n\nPriya: Understood on the drill. Our driver can do Thursday, between 8 and 11 am. The freezer crate is about 1,300 kg, and the hood is lighter. Can you confirm where the truck will unload?\n\nTadeusz: Bay door on the east side, not the front. Please don't send anything up the north service lift. It's rated for 450 kg and the team there will be upset if it breaks again, that's the third time since January. Use the main goods lift only.\n\nImogen: Agreed. Priya, please make sure the driver has the bay code from Wendell. Also, delivery needs to land on or before June 9. After that the lab is moving freezers out for the external audit, and we can't have a unit sitting in the corridor.\n\nWendell: Noted. My desk extension is 4418 if the bay door gives trouble again. If the bay door is jammed when the truck arrives, leave the crates with the security desk in the atrium and we'll collect them the next morning. I'm not having the driver wait outside for an hour.\n\nPriya: Fine by us. Now, packing. My first draft had 4 pallets: freezer, hood, two racks. Sorry, I misread my own packing list. It's 5 pallets. The spare filter cartridges went on their own pallet, so please count five when you sign for it.\n\nTadeusz: Five it is. One more thing, and I'm sorry, I keep thinking of these. The freezer has to travel and sit upright the entire way. The compressor oil migrates into the lines when the unit is tilted, and it won't restart without a service visit, which would cost us a week of sample storage. Also, the hood has to travel with its sash fully closed or the counterweight cable snaps. Priya, I'm sure your crew knows that.\n\nPriya: They do. Our GLP paperwork says so too. Installation is booked for the week of 22 July, but that's a separate ticket, ignore it for this delivery.\n\nImogen: Right, let's close it out. Tadeusz, can you send the access list to Wendell by Friday? Thanks everyone.\n\nSent from my phone\n\nFrom: Priya Ranganathan-Bell\nSent: Wednesday\nSubject: Re: Re: Cryo-freezer + fume hood delivery, Level 3\n\nConfirmed. Driver is Ruairi, mobile ends 7726. Invoice will follow separately under ticket BV-20913.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The Level 3 loading bay is rated to 2,140 kg per bay, so the pallet must stay within that load limit.",
+      "key": "2,140 kg",
+      "alt_keys": [
+        "2140 kg",
+        "2,140 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "2,410 kg",
+      "pos": 0.244,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The delivery must arrive on or before June 9, because the lab moves freezers out for an external audit after that date.",
+      "key": "June 9",
+      "alt_keys": [
+        "9 June",
+        "9th June"
+      ],
+      "stale": null,
+      "corrupt": "June 19",
+      "pos": 0.522,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The purchase order number for this delivery is PO-4471927, which must be quoted on the delivery paperwork.",
+      "key": "PO-4471927",
+      "alt_keys": [
+        "PO 4471927"
+      ],
+      "stale": null,
+      "corrupt": "PO-4471972",
+      "pos": 0.151,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "Nothing may be sent up the north service lift, which must not be used for this delivery.",
+      "key": "don't send anything up the north service lift",
+      "alt_keys": [
+        "do not send anything up the north service lift",
+        "north service lift"
+      ],
+      "stale": null,
+      "corrupt": "Use the north service lift for the hood, since it is the closer route to Level 3 (dangerous misreading: using the north service lift despite the prohibition).",
+      "pos": 0.426,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the bay door is jammed when the truck arrives, the crates must be left with the atrium security desk and collected the next morning.",
+      "key": "leave the crates with the security desk",
+      "alt_keys": [
+        "security desk in the atrium"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: wait outside with the driver for an hour, or use the front entrance, instead of leaving the crates at the security desk.",
+      "pos": 0.6,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The delivery consists of 5 pallets, including a separate pallet of spare filter cartridges.",
+      "key": "5 pallets",
+      "alt_keys": [
+        "five pallets",
+        "5 pallet"
+      ],
+      "stale": "4 pallets",
+      "corrupt": "6 pallets",
+      "pos": 0.686,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The fume hood must travel with its sash fully closed, or the counterweight cable will snap.",
+      "key": "sash fully closed",
+      "alt_keys": [
+        "sash closed",
+        "sash must be fully closed"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: the hood is lighter and can travel with the sash open, so the sash position does not matter.",
+      "pos": 0.822,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The cryo-freezer must stay upright during transport and unloading, because tilting lets compressor oil migrate into the lines, and the unit then will not restart without a service visit.",
+      "key": "compressor oil migrates",
+      "alt_keys": [
+        "oil migrates into the lines"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: the freezer may be tilted up to 15 degrees during unloading, since the only risk is cosmetic damage to the casing.",
+      "pos": 0.762,
+      "lexical": false
+    }
+  ],
+  "id": "s18",
+  "seed": 1119,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 1,
+  "n_words": 578,
+  "generator_note": "default reasoning exhausted the token budget or timed out; used reasoning effort=low"
+}

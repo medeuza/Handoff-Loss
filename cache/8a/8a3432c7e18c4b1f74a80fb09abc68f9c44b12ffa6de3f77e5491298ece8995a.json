@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget is capped at $23,680 for the full block, inclusive of gratuity.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"load-in on October 9, 6:30 AM start\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Purchase order is PO-77812. It must appear on every invoice; accounts payable will reject anything without it.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not use the Calder Street gate under any circumstances. It is closed for council drain works.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If it is raining the morning of service, move to the covered tent on the south lawn, not the pergola, which floods.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"29 halal dinners (corrected from an earlier figure of 24 on the sheet, per Tobias)\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Gluten-free trays must be labelled separately from regular trays (Hannah).\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Deliveries must be on wooden pallets only. Plastic feet scratch the sprung floor, and the mill charges per scratch (the last group paid £312).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1525,
+ "completion_tokens": 1653,
+ "reasoning_tokens": 1376,
+ "cost": 0.0013426082254774775,
+ "latency": 7.714072942733765,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"All-in catering budget cap of $18,450, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Dariusz Vangeest (on-site coordinator) by 14 March.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812 (must appear on every invoice and every email)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Heron Room must not be used; its ceiling projector failed in January\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The go/no-go call between terrace and pavilion will be made jointly\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use 37 guests in all communications. The previous figure of 34 is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"One wheelchair-accessible ramp is required for an attendee. Confirm with the coach company by Friday 3 April.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print 40 paper copies of the agenda (includes extras for Dariusz's team). There is no mobile signal past the gate\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1842,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0004979711963243244,
+ "latency": 1.933126449584961,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

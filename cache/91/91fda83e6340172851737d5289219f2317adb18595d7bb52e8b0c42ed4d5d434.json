@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the building's operations lead\",\n      \"correct_information\": \"Ottilie Brandvold\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the parking bay for the grip truck\",\n      \"correct_information\": \"bay 14 (not bay 41)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the garage in Headingley's contact details\",\n      \"correct_information\": \"the garage in Headingley said Thursday but I'll believe it when I see it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact details of the garage in Headingley\",\n      \"correct_information\": \"the garage in Headingley\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the name of the on-site contact\",\n      \"correct_information\": \"Ottilie Brandvold\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact details of Ottilie Brandvold\",\n      \"correct_information\": \"her number's on the sheet\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the budget amount\",\n      \"correct_information\": \"£48,200 (not £48,000)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the budget amount\",\n      \"correct_information\": \"which is fine, Lorna's signed it\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the contact details of Dmitri Okonedo\",\n      \"correct_information\": \"he's the lead rigger, Northlight Grip Hire\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1708,
+ "completion_tokens": 374,
+ "reasoning_tokens": 0,
+ "cost": 4.9120118006006e-05,
+ "latency": 3.0767581462860107,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

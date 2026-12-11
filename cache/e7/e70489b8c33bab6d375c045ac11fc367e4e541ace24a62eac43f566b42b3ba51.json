@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Brightwater Table's total quote must not exceed $18,450 including service charge\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"lock the final headcount with Dariusz by 14 March\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Put PO-77812 on every invoice and email to Brightwater Table.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"no Heron Room\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Hold Saturday dinner on the terrace, with the covered pavilion as the wet-weather alternative.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use a headcount of 37 guests for all catering and vendor sheets (the earlier figure of 34 is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm with the coach company before Friday that the coach has a wheelchair ramp for one attendee.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print all agendas on paper, 40 copies, since there is no phone signal past the lodge gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2027,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0004785209495971171,
+ "latency": 1.9454736709594727,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

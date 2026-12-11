@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Passengers: 39 students (Year Nine ecology group) plus 3 adults, 42 total\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Depart lab lot: 6:40 a.m., October 9.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote PO-58203 on the invoice. Accounts will reject invoices without this reference. Do not use the university purchase order number.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT enter or park at the Sable Road turnout under any circumstances. A bird survey is in progress there, and rangers will tow any vehicle that enters.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded on arrival, switch to the Pell Road detour.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return to lab: 2:15 p.m., October 9. (Note: an earlier draft gave 3:15 p.m.; 2:15 p.m. is correct.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"One student uses a wheelchair. The coach must have a working wheelchair lift.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Water-quality loggers are stored in the rear luggage bay and may freeze if temperatures drop too far. During all waits and stops, keep the cabin heater on LOW. Do NOT switch the heater off to save fuel.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1453,
+ "completion_tokens": 358,
+ "reasoning_tokens": 0,
+ "cost": 0.00047602614360360367,
+ "latency": 2.42986798286438,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

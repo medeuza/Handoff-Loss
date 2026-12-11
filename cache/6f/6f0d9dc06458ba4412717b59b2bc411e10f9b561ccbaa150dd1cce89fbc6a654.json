@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"No catering or AV quote may exceed the €14,760 combined ceiling agreed with the funder without first checking with Ilse Wachtendonk\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"19 June: final headcount due to Anselm Ruhe. After this the kitchen pads the order and differences are non-refundable.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai: Zsolnay building front desk; holds loading area keys; single on-site contact for all deliveries.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift in the east wing under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains on closing day, move the coffee break from the courtyard to the arcade\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use Room 412 (second floor) as the poster session room. Room 214 is a superseded last-year booking\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep halal trays in sealed containers at all times. Do not decant them onto the buffet.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use the Szent Bálint utca service entrance for every delivery vehicle. Do not use the front portico.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2546,
+ "completion_tokens": 335,
+ "reasoning_tokens": 0,
+ "cost": 0.0005997962409484685,
+ "latency": 2.8915393352508545,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

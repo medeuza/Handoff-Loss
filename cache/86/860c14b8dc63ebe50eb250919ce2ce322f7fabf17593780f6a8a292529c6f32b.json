@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not stack stored material on the upstairs landing above 412 kg. The landing joists are old.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Strip-out: start Monday 14 August at 07:30. The skip is booked from 08:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Installation of porcelain floor and wall tiling ... using PO-77812 material.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not vent into the soffit. Vent the extractor fan through the wall.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the reading is above 4.5 per cent, use epoxy primer. If the reading is 4.5 per cent or below, use standard primer.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Vanity unit width is 1,104 mm, wall to wall. The correct figure is 1,104 mm. An earlier figure of 1,140 mm was a misreading and is superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the side gate unlatched during daytime works.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use cardboard. Cardboard must not be used over the pine boards under any circumstances, because damp has previously affected these boards.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2386,
+ "completion_tokens": 848,
+ "reasoning_tokens": 442,
+ "cost": 0.0003313007959159159,
+ "latency": 2.8098926544189453,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

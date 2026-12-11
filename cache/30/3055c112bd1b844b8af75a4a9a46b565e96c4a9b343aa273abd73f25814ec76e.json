@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Install reinforced attic floor joists to carry no more than 387 kg per bay\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Crew access starts on 14 August\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Project reference: PRM-40619\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the rear crawlspace hatch for access or material movement\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Store cement board in the garage if delivery arrives before 8 am\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Tile allowance: $8,695\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Biscuit, must be shut in the laundry room during deliveries\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Use zip-wall across the stairwell landing before any demolition starts\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1212,
+ "completion_tokens": 651,
+ "reasoning_tokens": 0,
+ "cost": 0.00044670107315315316,
+ "latency": 4.995141983032227,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

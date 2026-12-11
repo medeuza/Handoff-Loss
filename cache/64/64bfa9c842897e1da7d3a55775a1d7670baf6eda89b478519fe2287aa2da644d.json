@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The mezzanine on bay row C is rated for 2,260 kilograms, and the chilled cases can go up there, but nothing heavier.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"go-live on Saturday, August 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The carrier handshake will run on ticket PO-553718.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Use dock 2 for EDI test trucks, as the sensor at dock 4 is still disconnected.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the fax-to-email relay for the carrier portal if it times out twice in a row.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one will consist of approximately 480 SKUs, including 80 seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cold room probes need recalibrating before go-live.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Frozen dough cases will be placed on the lower two levels only, not the top ones.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1505,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0004410460595675676,
+ "latency": 2.78802752494812,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

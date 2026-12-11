@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Setup Deadline: 6:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Loading yard gate code: GATE-4471 (not on public sheet)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight lift out of action; use stairs or goods corridor\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Vans to unload in covered bay at back, not in yard\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Staffing in place by 8:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Caterer to approach from Weir Lane\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Blue adhesive strips, not pins\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1276,
+ "completion_tokens": 234,
+ "reasoning_tokens": 0,
+ "cost": 0.000323585577380901,
+ "latency": 1.7922680377960205,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

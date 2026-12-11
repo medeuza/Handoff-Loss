@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,180 lb fully loaded (rack plus two storage shelves)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 18 September, starting 05:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Tobiah Ransome, front desk, issues temporary badges\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift: Do NOT use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if fiber isn't live by 12:00, switch to the 4G failover kit\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, ground floor. Ansel corrected the earlier \\\"412\\\"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Crew must arrive with photo ID and will be asked to sign the sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"must stay de-energised until the commissioning engineer signs off, because batteries ship charged and energising early voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1894,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0004946711883963964,
+ "latency": 2.819810628890991,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

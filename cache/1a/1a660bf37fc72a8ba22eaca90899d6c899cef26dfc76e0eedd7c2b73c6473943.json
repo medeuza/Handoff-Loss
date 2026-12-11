@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"replication lag must be under 38 seconds before the cutover starts\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, April 17. 4. Cutover window opens at 02:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change record: CHG-40913; must appear in the runbook header.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not run VACUUM FULL on the orders_archive table during the window (takes an exclusive lock; would blow the window)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the staging checksum does not match, restore from the 03:00 snapshot and rerun the migration. 13. Prohibition: do not patch rows by hand\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Replica listening port: 5432 (corrected; 5433 ... is superseded and must not be used). 7. Connection strings must specify port 5432.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"disable the nightly reindex job on the billing cluster before the window (it will conflict with the copy)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"lock the invoice_seq table before the copy starts ... the finance ETL reads invoice_seq every 15 minutes; a mid-copy read would produce duplicate invoice numbers\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1523,
+ "completion_tokens": 359,
+ "reasoning_tokens": 0,
+ "cost": 0.00044684087348900904,
+ "latency": 2.9695184230804443,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

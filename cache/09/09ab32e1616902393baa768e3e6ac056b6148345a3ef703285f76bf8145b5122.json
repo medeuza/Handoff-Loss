@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum total rigged load: **1,340 kg** (grid, scrims, softbox, everything hung)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day: Friday 16 June. Call time 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold, building operations lead, is the on-site contact.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the north loading ramp.** ... All loading goes through the **south dock**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed **25 knots**, strike the jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip truck goes to **bay 41**, not bay 14.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No gaffer tape on front labels. Lorna's team checks labels at proof and residue shows under strobes.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bottles stay in the chiller until just before each take. Condensation at room temperature under lights fogs the glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1633,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.00043595084732684687,
+ "latency": 2.0621321201324463,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

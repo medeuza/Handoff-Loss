@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"212 seats in the Calder Hall\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"6:30 PM: Handover of the hall to the event organizers\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No use of the freight lift due to safety concerns\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Rain contingency plan: Vendors to unload in the covered bay at the back on Thursday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Registration desk setup and staffing plan by 8:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Caterer's van turning circle plan and approach route: Weir Lane\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No pins to be used for posters, only blue adhesive strips\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1216,
+ "completion_tokens": 241,
+ "reasoning_tokens": 0,
+ "cost": 0.00035970086414414417,
+ "latency": 1.8091769218444824,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

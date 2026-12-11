@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Food Budget\",\n      \"correct_information\": \"$18,450 (all-inclusive, including staffing)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Parking details\",\n      \"correct_information\": \"The parking is a separate thread, and the shuttle service is from the Pinecrest lot at 6:40 PM, not the van's problem\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Supplier's name and contact information\",\n      \"correct_information\": \"Tomasz has a supplier at 4 PM\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Seating Chart Finalization\",\n      \"correct_information\": \"Idris Benlow will finalize the seating chart on May 22, not May 23\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Dmitri's involvement in the carving station\",\n      \"correct_information\": \"Nikhil's cousin Dmitri wants to do the carving station, but only if he has a food handler card\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Peonies and florist deposit\",\n      \"correct_information\": \"Ottilie is still anxious about the peonies, and the florist deposit is separate and Ottilie's side\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Weather Contingency\",\n      \"correct_information\": \"The weather contingency is for rain hitting after 3 PM on Saturday, not just rain\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bar manager's involvement\",\n      \"correct_information\": \"Idris Benlow will handle the bar, so the bar manager is not involved\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Menu review\",\n      \"correct_information\": \"Nikhil wants to review the menu before Thursday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Final Headcount Deadline\",\n      \"correct_information\": \"The final headcount needs to reach Idris Benlow by May 22, no exceptions\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1664,
+ "completion_tokens": 472,
+ "reasoning_tokens": 0,
+ "cost": 5.216012530930931e-05,
+ "latency": 5.124290704727173,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

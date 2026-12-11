@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The terrace has an 860 kg limit for the whole deck. This figure already includes the stage and speaker stacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"All rooftop installation must be complete by 17 September.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight PO: PO-64017. The PO number must appear on every delivery slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Open-flame heaters are banned on the terrace following the fire inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the chance of rain after 15:00 is above 40%, the tasting moves indoors to the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Vinho Verde tasting is for 40 guests, which is the terrace capacity. Earlier figures of 60 were corrected and are superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No print proceeds until Tomasz has signed off the Portuguese proofs.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The ice bath kit must be lightweight.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1674,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 0.0004262158239394595,
+ "latency": 2.0962393283843994,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

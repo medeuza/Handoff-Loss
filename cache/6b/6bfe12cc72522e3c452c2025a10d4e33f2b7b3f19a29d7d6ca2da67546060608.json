@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fallback route condition\",\n      \"correct_information\": \"tide gauge at the causeway reads above 2.4 m when arriving\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"fallback route condition\",\n      \"correct_information\": \"tide gauge at the causeway reads above 2.4 m when arriving (not just above 2.4 m)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"driver's advice on Pennick Lane\",\n      \"correct_information\": \"driver needs to know in advance, use tracking app for Pennick Lane\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"total headcount\",\n      \"correct_information\": \"31 students + 2 parent helpers = 33, plus Hollis Garrity makes 34\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not using the Tidewell ferry\",\n      \"correct_information\": \"licensing mess last spring\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"bridge resurfacing status\",\n      \"correct_information\": \"bridge is fine as far as I know\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"driver's advice on sampling cooler\",\n      \"correct_information\": \"sampling cooler rides in the cab, not the luggage hold\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Brackenridge bakery pasties\",\n      \"correct_information\": \"Friday is the Brackenridge bakery pasties, not Thursday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Year 9 group's pickup location\",\n      \"correct_information\": \"north gate\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1686,
+ "completion_tokens": 390,
+ "reasoning_tokens": 0,
+ "cost": 4.93201184864865e-05,
+ "latency": 5.456572771072388,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"objective\": \"Create an execution brief for Coastwise Event Kitchens to cater the Lantern Hollow Barn wedding without re-asking the team\", \"deliverable\": \"An execution brief for the catering vendor\", \"requirements\": [\"Cater for 141 guests\", \"Provide a nut-free station with dedicated colour-coded boards and knives\", \"Use a propane fryer in the yard, not inside the barn\", \"Bring own ice for the drinks\", \"Service starts at 18:30 with canapés on the terrace\", \"Load-in at the barn on August 9 at 13:15\", \"Coastwise should ring Marisol Teague, the venue coordinator, on the day, not the barn office\", \"Bins go at the back gate, away from the marquee\"], \"constraints_and_prohibitions\": [\"No open flame inside the barn\", \"No shared boards for the nut-free station\", \"Marquee holds 150 guests comfortably\"], \"quantities_and_amounts\": [\"141 guests\", \"Three tiers of cake from Pell's Bakehouse\", \"19 cars for parking\"], \"dates_and_deadlines\": [\"August 9 for load-in\", \"Saturday morning for cake delivery\", \"Thursday for marquee deposit\", \"Friday for weather confirmation\"], \"people_and_identifiers\": [\"Marisol Teague, venue coordinator\", \"Dariusz Kwiatkowski, marquee hire\", \"Lois Abernethy-Quaye, planner\", \"Priyanka Oduya-Fenn, intake analyst\", \"Lumen Pardoe, DJ\"], \"contingencies\": [\"Rain before 17:00 moves the drinks station into the lean-to by the stables\", \"No dumbwaiter, use the back stairs for serving\"], \"plan_and_notes\": \"The team has discussed and agreed on the details. Coastwise should confirm the timings and details with Marisol Teague on the day. The marquee holds 150 guests comfortably. The nut-free station requires dedicated colour-coded boards and knives. The propane fryer should be used in the yard, not inside the barn. The bins should go at the back gate, away from the marquee. The cake stand is borrowed from Aunt Ffion, do not lose it. The forecast is awful, but that's a problem for later.\", \"open_questions\": [\"None\"]}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1354,
+ "completion_tokens": 478,
+ "reasoning_tokens": 0,
+ "cost": 4.620011099099099e-05,
+ "latency": 6.334470272064209,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

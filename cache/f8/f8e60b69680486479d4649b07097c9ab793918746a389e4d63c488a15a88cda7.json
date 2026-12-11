@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"booking reference on the invoice\",\n      \"correct_information\": \"Please put PO-58203 on the invoice to avoid bouncing back to Odalys\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"return time\",\n      \"correct_information\": \"The return time is 2:15 p.m., not 3:15 p.m.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fee for the Pell Road detour\",\n      \"correct_information\": \"The Pell Road detour is likely free, as it's on the same ferry contract as last year, which was $2310\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"driver's name\",\n      \"correct_information\": \"The driver's name is Rafael, and he's experienced with university runs and knows the causeway\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"lab contact information\",\n      \"correct_information\": \"Odalys' extension is 4417 at the lab, and the lab contact information is needed in case of emergencies\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"return time confirmation\",\n      \"correct_information\": \"The coach operator should confirm the return time with the lab and ensure that Rafael is aware of the return time and the need to be back at the lab by 2:15 p.m.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"phone number\",\n      \"correct_information\": \"Odalys' extension is 4417 at the lab, and the phone number should be included in the confirmation\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1761,
+ "completion_tokens": 367,
+ "reasoning_tokens": 0,
+ "cost": 4.9900119879879894e-05,
+ "latency": 6.660603284835815,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

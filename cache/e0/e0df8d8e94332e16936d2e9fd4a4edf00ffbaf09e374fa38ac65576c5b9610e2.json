@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cryo-freezer and fume hood must be delivered on or before June 9 to ensure the lab is not disrupted during the external audit.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The security desk in the atrium will be used as a temporary storage area if the bay door is jammed.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The receiving team will verify the correct number of pallets (5)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The fume hood must be handled carefully to prevent damage to the counterweight cable. It must travel with its sash fully closed.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The freezer must be handled carefully to prevent damage to the compressor oil lines. It must travel and sit upright the entire way.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1312,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.00035130564397549554,
+ "latency": 2.6835052967071533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

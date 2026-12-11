@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 packed lunches are required\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The coach firm needs a booking by October 12th.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The driver should not park on Brackley Lane due to council clamping\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the chance of rain on the 10th goes above 60%, we'll switch to the Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"We need 6 adults, with 1 adult per 8 pupils.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The rock hammers should stay locked in the minibus at all times\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"We need clear polycarbonate goggles for the pupils chipping samples\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1026,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.0003342908030990991,
+ "latency": 1.857407808303833,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

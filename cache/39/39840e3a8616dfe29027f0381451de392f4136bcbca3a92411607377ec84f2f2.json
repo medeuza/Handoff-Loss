@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR FRAMING AND FLOORING CREW**\n\n**PROJECT DETAILS**\n\n* Project Name: Pemberton & Vries Residential Builders - New Living Room Addition\n* Permit Number: BR-2291-K\n* City Inspector's Visit: Thursday, April 17\n* Rough Framing Sign-off Deadline: Thursday, April 17\n\n**SITE ACCESS AND SAFETY**\n\n* Access the site through the front gate, held by Marisol Teague.\n* Park the trailer on the cul-de-sac side, not the driveway.\n* Be aware of the cracked sewer lid on the driveway and avoid it.\n* Use a stud finder and camera to avoid drilling into the cast iron stack on the north wall.\n\n**BEAM INSTALLATION**\n\n* Install the new LVL beam with a clear span of 14 feet 9 inches.\n* Order the beam length at 14 feet 9 inches, not the nominal length.\n* Ensure the posts are already set.\n\n**FLOORING INSTALLATION**\n\n* Install the floor joists at 12 inches on center.\n* Adjust the blocking count accordingly due to the change in joist spacing.\n* Acclimate the reclaimed oak planks to the house's humidity for at least 72 hours before installation.\n* Leave a half-inch expansion gap at every wall to accommodate for the oak's swelling in summer.\n* Do not glue the reclaimed oak planks down until they are properly acclimated to the house's humidity.\n\n**PLUMBING INSTALLATION**\n\n* Install the bathroom sink by the weekend.\n* Be aware of the plumber's wild schedule and potential delays.\n* The sink is on backorder until June.\n\n**CONTINGENCY PLAN**\n\n* If the moisture meter on the slab reads above 3.8 percent, use the epoxy primer instead of the standard primer.\n* Ensure that the flooring crew is aware of the contingency plan and takes necessary precautions.\n\n**CONTACTS AND CONFIRMATIONS**\n\n* Send the LVL beam order confirmation to Renata when it comes in.\n* Book the city inspector's visit under the permit number BR-2291-K.\n\n**REVIEW AND APPROVAL**\n\n* This execution brief has been reviewed and approved by the site supervisor.\n* Ensure that all site crew members understand and follow the instructions outlined in this brief.\n\n**ACKNOWLEDGMENT**\n\n* The site crew acknowledges that they have read and understood the execution brief and will follow the instructions outlined in this document.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 994,
+ "completion_tokens": 497,
+ "reasoning_tokens": 0,
+ "cost": 3.976009551951952e-05,
+ "latency": 9.62243366241455,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

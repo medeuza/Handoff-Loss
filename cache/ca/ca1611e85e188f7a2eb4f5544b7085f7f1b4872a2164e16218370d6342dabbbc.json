@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The $18,450 cap includes the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount of 43 must reach Reggie by Thursday 16 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit is paid against PO-77812, and that reference must appear on every invoice.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Kestrel Annex must not be booked for any session that uses a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move to the Orangery. ... waiting staff are briefed before the first course.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departs Paddington Yard on 21 October at 07:45.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The shuttle firm's single free wheelchair-lift minibus that week goes to the attendee who needs it. ... The shuttle firm must be told to contact Dagmar.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cheese boards go out on the insulated trolley, not an open tray, because the terrace is in direct sun from about noon.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2083,
+ "completion_tokens": 308,
+ "reasoning_tokens": 0,
+ "cost": 0.0005055810146061262,
+ "latency": 2.827599048614502,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

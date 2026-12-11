@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route 6.4 percent of traffic on the eu-west ingress.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Canary window opens October 17 at 21:40 UTC, not earlier.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dek flagged that an older change record is still circulating. The deploy pipeline must be pointed at CHG-30478\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"ledger_v2 must stay OFF in eu-west for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: 5xx rate on the canary above 0.8 percent. Action: fail over to the blue pool. Do not revert in place\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"use 9 hosts per batch. Oskar first said 12, then corrected to 9 after Pippa questioned it.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip. Otherwise in-flight invoices replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip. Do not remove it early; the edge caches the old chain\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1497,
+ "completion_tokens": 2970,
+ "reasoning_tokens": 2646,
+ "cost": 0.0022072103025945946,
+ "latency": 13.355509757995605,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

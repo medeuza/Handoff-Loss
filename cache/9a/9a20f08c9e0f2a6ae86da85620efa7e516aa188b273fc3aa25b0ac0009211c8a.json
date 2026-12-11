@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Weigh all stands on the way out to ensure compliance with the freight lift capacity of 1,180 kg.\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Van rental to be charged to the same PO number (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If necessary, transport the grip and lighting package to the Ferris Street yard if the Northgate carts are not available by Wednesday.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Use the North door of the warehouse as the preferred entry point, as the east dock door is jammed.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Transport stands upright, not laid flat, due to the sealed epoxy floor in the warehouse.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1343,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.00034850063723675676,
+ "latency": 1.8737661838531494,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

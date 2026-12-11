@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The canary will go to 6.4 percent of traffic on the eu-west ingress.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the window opens on October 17 at 21:40 UTC, not earlier\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deploy pipeline must be pointed at CHG-30478.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The ledger_v2 flag in eu-west will not be enabled for this release.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the 5xx rate on the canary goes above 0.8 percent, fall back to the blue pool instead of reverting in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Roll back the canary in batches of nine hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Vilnius queue will be drained before the flip or the in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1302,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0004088709822702703,
+ "latency": 1.9637517929077148,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

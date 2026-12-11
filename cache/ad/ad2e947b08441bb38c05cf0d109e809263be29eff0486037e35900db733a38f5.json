@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Approved cost cap: $6,315 total for the whole day, including fuel and driver overtime.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Permit paperwork must be submitted to reserve warden Marisol Thackeray by 26 September. The boardwalk release depends on it.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Contact rule: contact Marisol Thackeray directly, not through the reserve front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the Tidewell ferry for the sampling crew under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the reading is above 2.4 m, the inland fallback is triggered.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The original plan was 34 students. This was revised to 31 after two dropouts.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the sampling cooler must ride in the cab with the driver/staff, not in the luggage hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"use frozen-solid ice packs only. Do not use gel-only ice packs for nitrate samples.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2602,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0005892362155790992,
+ "latency": 2.012111186981201,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

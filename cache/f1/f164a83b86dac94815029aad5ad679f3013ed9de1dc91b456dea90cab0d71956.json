@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 including delivery and the anti-vibration kit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Install deadline: 14 March. This is fixed and non-negotiable.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift. The crate will not clear the turn.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Room 3.14 is not signed off as ready: deliver to staging room 0.07 instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery point: loading bay 6, rear of Building C. Use bay 6 throughout. Do not mention bay 4 at all; it is being resurfaced this month.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The crate must stay upright at all times during offloading and transport. Never lay it on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads (in the kit) go under the feet before levelling. Skipping this causes rotor imbalance alarms on every run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1740,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0004943411876036036,
+ "latency": 2.2019736766815186,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

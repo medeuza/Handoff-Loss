@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total venue budget cap is $18,450 including the deposit\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Reggie by Thursday 16 October (no exceptions; kitchen orders from it).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deposit payment must reference PO-77812 on the invoice or accounts will reject it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Kestrel Annex must not be used for anything with a projector.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain: move the lakeside dinner to the Orangery; tell waiting staff before the first course.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach transport departs Paddington Yard at 07:45 on 21 October (corrected from 07:15).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"if the shuttle firm cannot allocate it, escalate to Dagmar Ostrowski\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards on the terrace must go out on an insulated trolley, not an open tray, because the terrace is in direct sun from around noon.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2664,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0005994662401556758,
+ "latency": 2.110761880874634,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

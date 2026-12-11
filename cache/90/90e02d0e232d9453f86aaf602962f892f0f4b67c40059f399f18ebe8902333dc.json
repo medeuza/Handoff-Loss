@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sample run: 1,147 units off the Ningbo line, all in matte Slate finish.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"All launch goods must be at Hartwell Yard before press doors open on Friday 14 November 2025.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock booking reference: BK-90263, lodged by Yusra's team with the yard; quote it at check-in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"under no circumstances use the east service lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the Gantry Road gate is shut when the driver arrives, the driver goes round to the Carrow Lane gate\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ningbo consolidator collection from the port: Thursday 6 November 2025, pickup slot 07:30 a.m. sharp.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"every pallet gets blue stretch film, not clear stretch film\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"keep every unit in its sealed carton until the photo wall is lit. Chrome finish marks on contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1630,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0004755311424144145,
+ "latency": 2.1164655685424805,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

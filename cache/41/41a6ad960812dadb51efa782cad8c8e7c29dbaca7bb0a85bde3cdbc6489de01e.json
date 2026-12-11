@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"1,147 units (matte Slate finish) from Ningbo will be collected on Thursday, 6 November\", \"reason\": \"conveys units and finish but not that this is the sample run\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock booking reference: BK-90263.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The East service lift is fenced off for lift inspection until the end of November and will be padlocked.\", \"reason\": \"conveys not usable but not the absolute prohibition\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Gantry Road gate is shut, the driver will go to the Carrow Lane gate instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"collected on Thursday, 6 November, at 07:30 a.m. sharp, by the consolidator\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Every pallet gets the blue stretch film, not the clear stuff.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Units must be kept in sealed cartons until the photo wall is lit to prevent scuffs.\", \"reason\": \"condition and action present but rationale differs (scuffs, not chrome finish)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1340,
+ "completion_tokens": 334,
+ "reasoning_tokens": 0,
+ "cost": 0.0004415410607567568,
+ "latency": 2.2959113121032715,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

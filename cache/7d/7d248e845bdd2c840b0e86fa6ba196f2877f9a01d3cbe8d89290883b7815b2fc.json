@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"fully loaded rack with two storage shelves is 1,180 lb\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover: Thursday, September 18, starting 5:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"present ID to Tobiah Ransome at front desk, collect temporary badge\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift in the Brindle building.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if not live by 12:00 noon, switch to 4G failover\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm Suite 214 and ground-floor location with Ansel.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Crew must bring photo ID for the front-desk sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep UPS de-energised; hand over to the commissioning engineer, who signs off before energising. The warranty depends on this.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2261,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0005158110391827029,
+ "latency": 2.2432444095611572,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

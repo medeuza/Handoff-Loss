@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottoline Brandvold: On-site contact and signatory for access forms\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No use of the freight elevator for lighting kit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Be prepared to switch to the back dock for roof work if gusts exceed 25 mph.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals (2 vegan)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No use of the ceiling clamps for the key light\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1389,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.00033431060314666666,
+ "latency": 2.8488352298736572,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

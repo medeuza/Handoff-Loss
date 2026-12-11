@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"Do NOT treat the gala headcount as final for budget purposes. Use 212 as a provisional planning figure only\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final gala and catering headcount to Ilse Vandermeulen: 14 March 2025, 17:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Use Ilse Vandermeulen, the Harrowgate Bay hotel on-site events floor contact for the whole week, for all room and kitchen matters.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the north loading dock. The council has closed that gate for roadworks until April 2025.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move welcome drinks to the atrium. Poster boards stay indoors in their current locations regardless of weather.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Hold the gala dinner in the Kelp Room. The Brine Hall is now the poster overflow room and must not be used for the gala.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do NOT print the wifi password in the programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Hold signed participant consent forms only in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2436,
+ "completion_tokens": 332,
+ "reasoning_tokens": 0,
+ "cost": 0.0006210614920360361,
+ "latency": 2.7609615325927734,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

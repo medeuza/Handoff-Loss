@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget constraint of $18,450 all-in, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to be provided to Dariusz Vangeest, the on-site coordinator at the lodge, by March 14.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"to be charged to PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In case of rain on Saturday, dinner will be moved to the covered pavilion\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Confirm wheelchair ramp requirement with the coach company by April 3.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1413,
+ "completion_tokens": 227,
+ "reasoning_tokens": 0,
+ "cost": 0.0003415706205881081,
+ "latency": 2.513972043991089,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

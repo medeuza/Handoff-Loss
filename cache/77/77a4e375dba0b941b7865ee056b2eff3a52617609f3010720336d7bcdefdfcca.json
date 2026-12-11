@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"hard cap of 2,317 requests/sec during cutover\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover: **Thursday, 21:40 UTC**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: **CHG-58213**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Blue-green switch on the **Fenwick cluster is disabled** for this release. Use a **straight in-place swap** only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rollback trigger: **p99 latency > 900 ms sustained for 2 minutes after cutover** → fail back to the warm standby. Dmitri says Marisol should act without waiting for approval.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Build: **ledger-svc v4.11.3**. v4.11.2 failed soak twice on the reconciliation step and is dead. Explicitly say \\\"do not deploy 4.11.2\\\"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Pre-first-write:** drain the retry queue with a single command, or duplicates stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Pre-cutover:** pause the nightly reconciliation job. It writes to `ledger_entries` and would double-post mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2137,
+ "completion_tokens": 350,
+ "reasoning_tokens": 0,
+ "cost": 0.0005422111026061262,
+ "latency": 2.1230857372283936,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

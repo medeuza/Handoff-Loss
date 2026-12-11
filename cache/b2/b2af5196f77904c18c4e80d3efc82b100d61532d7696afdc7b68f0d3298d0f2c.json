@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The Harrowgate canary rollout is scheduled for Thursday at 02:40 UTC.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ID: CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route through eu-west-tmp\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if > 900 messages, drain to secondary queue instead of rolling back\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"18 hosts per batch\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 978,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.00026715544181333335,
+ "latency": 2.041494607925415,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"State the five-pallet count and the 2,140 kg per-bay limit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Replace \\\"Thursday\\\" with a specific date that falls before 9 June and is not 14 June.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"File receipt paperwork, damage notes, and GLP documentation with PO-4471927.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"does not use the north lift.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If jammed, follow the fallback: crates go to the atrium security desk, Facilities collects next morning, driver does not wait.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Count five pallets against the packing list before signing.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify the hood sash is closed on arrival.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Keep freezer upright at every step: no tilting on the lift, ramps, or trolley.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2498,
+ "completion_tokens": 1100,
+ "reasoning_tokens": 809,
+ "cost": 0.0006208214914594595,
+ "latency": 6.068260431289673,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

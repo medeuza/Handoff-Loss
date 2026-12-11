@@ -1,0 +1,17 @@
+model,condition,fact recall % [95% CI],distorted %,partial %,missing %,calls,tokens/scenario,$ per 100 scenarios
+haiku,Single agent (1 call),"96.9 [95.1, 98.4]",0.3,2.9,0.0,1.0,3469,0.104
+haiku,"Single agent, 3 steps","92.7 [89.3, 95.6]",0.8,4.9,1.6,3.0,17749,0.445
+haiku,Multi-agent: free text,"88.0 [85.2, 90.9]",1.0,10.2,0.8,3.0,10962,0.325
+haiku,Multi-agent: JSON schema,"90.4 [87.5, 93.2]",0.3,9.1,0.3,3.0,15109,0.461
+haiku,Multi-agent: fact ledger,"93.8 [89.8, 96.9]",0.3,3.6,2.3,3.0,12235,0.359
+haiku,Single + verifier,"97.9 [96.6, 99.2]",0.3,1.8,0.0,3.0,13050,0.318
+haiku,Free text + verifier,"94.3 [91.4, 96.6]",0.8,4.9,0.0,5.0,22307,0.585
+haiku,Fact ledger + verifier,"97.4 [95.6, 99.0]",0.3,2.1,0.3,5.0,24000,0.628
+llama8b,Single agent (1 call),"66.1 [60.4, 71.9]",1.0,26.6,6.2,1.0,1668,0.004
+llama8b,"Single agent, 3 steps","51.6 [46.6, 56.5]",3.6,29.9,14.8,3.0,6424,0.016
+llama8b,Multi-agent: free text,"48.7 [43.5, 53.6]",1.6,29.4,20.3,3.0,3566,0.01
+llama8b,Multi-agent: JSON schema,"42.2 [36.5, 47.7]",2.3,29.9,25.5,3.0,4357,0.012
+llama8b,Multi-agent: fact ledger,"58.3 [53.1, 63.5]",2.1,28.1,11.5,3.0,4811,0.013
+llama8b,Single + verifier,"71.9 [65.9, 77.3]",2.3,20.6,5.2,3.0,5782,0.015
+llama8b,Free text + verifier,"54.9 [50.5, 59.1]",4.2,29.4,11.5,5.0,7899,0.021
+llama8b,Fact ledger + verifier,"63.0 [57.3, 68.8]",2.9,27.3,6.8,4.9,9188,0.025

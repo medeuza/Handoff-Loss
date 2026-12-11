@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating: 1,740 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover signed off by 14 November\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Site contact: Marisol Brankovic (only she can sign gate access)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"East loading ramp is closed for warranty inspection (use the north dock instead)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, split the frame and use the stair-climber on stair B\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Number of racks: 15 (not 12, as previously thought)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No cardboard past the airlock in the cleanroom (sheds fibres and fails particle count)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1099,
+ "completion_tokens": 254,
+ "reasoning_tokens": 0,
+ "cost": 0.00030758053893045046,
+ "latency": 2.074735641479492,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

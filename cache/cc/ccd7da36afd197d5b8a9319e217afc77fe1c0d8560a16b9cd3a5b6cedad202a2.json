@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"ensuring the maximum weight does not exceed 412 kg\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Start date: Monday, August 14, 7:30 AM sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Installation of porcelain tiles (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Installation of the wet room extractor fan routed through the wall (not into the soffit)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Application of epoxy primer if slab readings indicate moisture levels above 4.5% (otherwise, use standard primer)\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Installation of the vanity unit with corrected measurement (1,104 mm wall to wall)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the side gate unlatched during daytime works to avoid blocking the neighbour's drive\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Protection of pine boards in the hall floor with ply sheets (not cardboard) due to previous damp issues\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1303,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.00040441597156756754,
+ "latency": 3.1947154998779297,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

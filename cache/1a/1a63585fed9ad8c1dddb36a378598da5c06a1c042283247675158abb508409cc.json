@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"keep the stored load at or below 412 kg (fact 11)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out begins 07:30 Monday 14 August (fact 3). Crew does not wait on the skip, which arrives at 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain order reference PO-77812 should appear on any delivery-related communication.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Route any wet room extractor duct through the wall, not the soffit (fact 16).\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Select primer per the threshold rule (fact 15).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit width: 1,104 mm only. The earlier 1,140 mm figure is superseded\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the side gate unlatched and open during daytime works (fact 21).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Protect hall pine boards with ply sheets before any traffic or material movement (facts 12, 13). Do not use cardboard.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1962,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.00048693596981333334,
+ "latency": 3.1203227043151855,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

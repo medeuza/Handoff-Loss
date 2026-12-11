@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$18,450 (all-in, including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount Deadline: March 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Move dinner to covered pavilion if rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guests: 37\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Wheelchair ramp required for one attendee\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"40 paper copies of agendas\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1204,
+ "completion_tokens": 204,
+ "reasoning_tokens": 0,
+ "cost": 0.0003333008007207207,
+ "latency": 1.8716449737548828,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

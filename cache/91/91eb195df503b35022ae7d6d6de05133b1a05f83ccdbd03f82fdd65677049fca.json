@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap:** $18,450, including delivery and the anti-vibration kit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Firm installation deadline: March 14. There is no slippage. The end user, Dr. Wenceslas (Proteomics), requires installation before the grant reporting window opens.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"PO reference:** PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift.** The crate will not fit the turn.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Room 3.14 power check has not been signed off, stage the unit in **Room 0.07**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Loading Bay 6, at the back of Building C. Do not deliver to Bay 4. Bay 4 is being resurfaced this month\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the crate upright at all times** during transport and offloading. Never lay it on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Fit the pads under the feet **before** the unit is levelled. This prevents rotor imbalance alarms.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1735,
+ "completion_tokens": 327,
+ "reasoning_tokens": 0,
+ "cost": 0.0005020962062342344,
+ "latency": 2.3174540996551514,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

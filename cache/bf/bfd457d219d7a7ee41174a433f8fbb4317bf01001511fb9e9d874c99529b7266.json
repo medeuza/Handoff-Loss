@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR CATERING AND VENUE COORDINATION TEAM AT OSSERY RIDGE LODGE\n\n**Event Details**\n\n* Event Name: Regional Sales Offsite\n* Date: Thursday, April 9 - Sunday, April 12\n* Guest Count: 37\n* Catering Budget: $18,450 (all-in, including service charge)\n* Purchase Order Reference: PO-77812\n\n**Catering Requirements**\n\n* Confirm catering quote with Brightwater Table, ensuring it stays within the budget of $18,450\n* Ensure all invoices and communication with Brightwater Table reference PO-77812\n* Finalize headcount with Brightwater Table by March 14\n\n**Venue Requirements**\n\n* Do not book the Heron Room; instead, reserve Kestrel A and Kestrel B for breakouts\n* Confirm wheelchair ramp availability on the coach for one attendee\n* Print 40 copies of the agendas on paper (not relying on the app due to signal issues in the valley)\n\n**Transportation**\n\n* Confirm the coach company's name and accessibility features (wheelchair ramp) before Friday, April 10\n* Reserve 12 seats for the sales VPs\n\n**Weather Contingencies**\n\n* Dinner will be held on the terrace; if it rains on Saturday, move dinner to the covered pavilion (seats approximately 60)\n* Confirm the pavilion's seating capacity and ensure it can accommodate the guest count\n\n**Room Block**\n\n* The room block is 38 rooms in the east wing (avoiding room 214, which was a problem last year)\n* Confirm that Dexter the dog is allowed on site\n\n**Miscellaneous**\n\n* Confirm with Dariusz Vangeest (on-site coordinator) that the final headcount is due by March 14\n* Ensure all communication with Dariusz Vangeest is via text before 8 am and calls after 8 am",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1121,
+ "completion_tokens": 394,
+ "reasoning_tokens": 0,
+ "cost": 3.8180091723723726e-05,
+ "latency": 4.026265859603882,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

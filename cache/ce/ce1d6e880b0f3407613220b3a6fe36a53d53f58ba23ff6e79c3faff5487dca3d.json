@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The canary will go to 6.4 percent of traffic on the eu-west ingress.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The window for the canary opens on October 17 at 21:40 UTC, not earlier.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The deploy pipeline must be pointed at CHG-30478.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The ledger_v2 flag in eu-west will not be enabled for this release.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the 5xx rate on the canary goes above 0.8 percent, the rollback will fall back to the blue pool instead of reverting in place.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The rollback will be done in batches of nine hosts per batch.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The Vilnius queue will be drained before the flip or the in-flight invoices will replay twice.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The old certificate bundle will be kept attached to the load balancer until after the flip.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1341,
+ "completion_tokens": 764,
+ "reasoning_tokens": 0,
+ "cost": 0.0005161012398798799,
+ "latency": 5.935084104537964,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

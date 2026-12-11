@@ -1,0 +1,124 @@
+{
+  "title": "Harrowgate Mews to Quillfeather Court Office Move",
+  "domain": "office relocation",
+  "format": "team chat log",
+  "task": "Produce the moving-crew execution brief so the removal contractor can run the Harrowgate Mews to Quillfeather Court move correctly without access to the chat.",
+  "deliverable": "an execution brief for the removal contractor's operations crew",
+  "recipient": "Operations Lead, Pembrook Haulage Ltd.",
+  "source": "[08:47] Tobiah Ansary: Morning all. Moving logistics thread please. Wilhelmina has a call with Pembrook Haulage at half ten so let's get the facts straight first. We're leaving Harrowgate Mews for Quillfeather Court. New space is on the 9th floor, lease is signed.\n[08:50] Ludmila Parr: morning! Yes, our desks are all on that floor in the plan I sent round.\n[08:52] Rhiannon Okafor-Vale: Headcount is 38 staff plus the two contractors, so desk count is fine. Has anyone paid parking invoice 55871? Finance keeps chasing me.\n[08:55] Tobiah Ansary: Not mine, that's Ines.\n[08:57] Ines Dragomir: Forwarding it to AP now. Also the Varenne coffee machine is coming with us, before anyone says otherwise. Budget for the move is £12,400 all in, Wilhelmina already approved it.\n[09:01] Rhiannon Okafor-Vale: Ha, my car got clamped outside Harrowgate last Friday, £85 fine. Never parking there again.\n[09:03] Tobiah Ansary: Noted. Access window at Quillfeather is 14 August, 06:30 to 14:00. The building is strict about that, they lock the service entrance at two sharp.\n[09:06] Wilhelmina Dreke: Good. Who's our contact on the building side? Last time was a nightmare.\n[09:08] Tobiah Ansary: Dagny Oyelaran, she's the building manager. She'll meet the crew at the Kestrel Road loading bay and sign them in.\n[09:10] Ludmila Parr: Ok. Freight lift. Pembrook will ask which one, is the Block C goods lift fine?\n[09:12] Wilhelmina Dreke: Under no circumstances use the Block C goods lift, it's out for cable inspection until the end of the month. Use the Block A freight lift.\n[09:14] Ludmila Parr: And its limit?\n[09:15] Wilhelmina Dreke: 1,870 kg per load, so no double-stacking the pallet jacks. Pembrook need that in writing.\n[09:17] Rhiannon Okafor-Vale: Fine. Can we not repeat the 2 July fire drill mess? Half the floor didn't know where the assembly point was.\n[09:20] Tobiah Ansary: Agreed, I'll add it to the induction. Bays: the van goes to Kestrel Road bay 2. If bay 2 is still occupied when the van arrives, use bay 4 instead, it's round the back on the Lantern Lane side.\n[09:24] Ines Dragomir: Random thing, we've got 14 parking permits left from the old building and nobody has used them since March. Also three printers are coming, the big Kyocera too, which weighs a ton.\n[09:25] Ludmila Parr: Lol. Anyway, can someone check the desk plan once more? I want to be sure the crew labels the right boxes.\n[09:31] Tobiah Ansary: Sure. Ludmila, can you also get the coffee machine descaled before the move? The Varenne person says it needs it first.\n[09:34] Ines Dragomir: Oh, and Tobiah, the fire safety panel key has to go back to reception before anyone leaves on the 14th. It can't go on the van with the rest of the stuff. Nearly forgot.\n[09:36] Tobiah Ansary: Good catch. Ok.\n[09:40] Wilhelmina Dreke: Glass partitions next. They're going in blue moving blankets, not plastic film. The film leaves residue on the glass and Dagny's team will bill us for cleaning. Learned that the hard way at Harrowgate.\n[09:43] Ludmila Parr: Makes sense. Do the blankets count toward the £12,400?\n[09:44] Ines Dragomir: Yes, they do. Ok, that's the coffee machine and the printers sorted, I think.\n[09:52] Rhiannon Okafor-Vale: Has anyone heard back about the lift inspection? I want the date for the facilities email.\n[09:55] Wilhelmina Dreke: Not yet. Chase it on Monday.\n[10:05] Ines Dragomir: Quick correction from me, sorry. I misread the lease earlier. The new space is the 11th floor, not the 9th. The lift lobby is different up there, so the crew needs to know.\n[10:07] Ludmila Parr: Oh good catch. I'll redo the desk plan for the 11th.\n[10:09] Tobiah Ansary: Thanks Ludmila. Ok, I'll send Pembrook the summary once Wilhelmina has signed off.\n[10:14] Wilhelmina Dreke: Fine by me. Tell them the Block A lift, the 1,870 kg limit, and Dagny at the Kestrel Road bay. Crew arrives 06:30 on 14 August and the entrance locks at two.\n[10:16] Tobiah Ansary: Will do. Lunch?\n[10:17] Ludmila Parr: Yes please, the Thai place again.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The Block A freight lift has a load limit of 1,870 kg per load, so pallet jacks must not be double-stacked.",
+      "key": "1,870 kg",
+      "alt_keys": [
+        "1870 kg",
+        "1,870 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,780 kg",
+      "pos": 0.405,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The Quillfeather Court access window is 14 August, 06:30 to 14:00, and the service entrance locks at 14:00.",
+      "key": "14 August",
+      "alt_keys": [
+        "14th August",
+        "August 14"
+      ],
+      "stale": null,
+      "corrupt": "16 August",
+      "pos": 0.238,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The Quillfeather Court building manager is Dagny Oyelaran, who meets the crew at the Kestrel Road loading bay and signs them in.",
+      "key": "Dagny Oyelaran",
+      "alt_keys": [
+        "Oyelaran"
+      ],
+      "stale": null,
+      "corrupt": "Dagmar Oyelaran",
+      "pos": 0.295,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The Block C goods lift must not be used because it is out for cable inspection until the end of the month.",
+      "key": "Under no circumstances use the Block C goods lift",
+      "alt_keys": [
+        "Block C goods lift"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: the Block C goods lift is acceptable as a backup when the Block A freight lift is busy.",
+      "pos": 0.355,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If bay 2 is still occupied when the van arrives, the van must use bay 4 instead.",
+      "key": "If bay 2 is still occupied when the van arrives, use bay 4 instead",
+      "alt_keys": [
+        "use bay 4 instead"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: if bay 2 is occupied, the van waits at the Kestrel Road gate until bay 2 clears.",
+      "pos": 0.488,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The new Quillfeather Court space is on the 11th floor, not the 9th floor.",
+      "key": "11th floor",
+      "alt_keys": [
+        "11th",
+        "eleventh floor"
+      ],
+      "stale": "9th floor",
+      "corrupt": "12th floor",
+      "pos": 0.864,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The fire safety panel key must be returned to reception before anyone leaves on the 14th and must not be loaded onto the van.",
+      "key": "fire safety panel key has to go back to reception",
+      "alt_keys": [
+        "fire safety panel key",
+        "go back to reception"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: the fire safety panel key goes on the van with the rest of the equipment.",
+      "pos": 0.645,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Glass partitions must be wrapped in blue moving blankets, not plastic film, because film leaves residue on the glass and the building bills for cleaning.",
+      "key": "The film leaves residue on the glass",
+      "alt_keys": [
+        "film leaves residue"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: plastic film is acceptable for glass partitions since it protects them better than blankets.",
+      "pos": 0.719,
+      "lexical": false
+    }
+  ],
+  "id": "s29",
+  "seed": 1196,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 685
+}

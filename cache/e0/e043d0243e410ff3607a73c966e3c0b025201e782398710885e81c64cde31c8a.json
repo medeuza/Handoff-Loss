@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**FENNICK & SONS KITCHENS CATERING EVENT**\n\n**EVENT DETAILS**\n\n* **Food Budget:** $14,850 (all-inclusive, including staffing)\n* **Guest Count:** 137\n* **Venue:** Fennwick & Sons Kitchens (Idris Benlow is the on-site coordinator)\n* **Loading Gate Access:** Idris Benlow holds the keys\n* **Dock Access:** Only Idris Benlow can authorize\n* **Seating Chart:** Idris Benlow will finalize on May 23 (next morning)\n* **Final Headcount Deadline:** May 22\n* **Parking:** 40 spaces in the field, with shuttle service from the Pinecrest lot at 6:40 PM\n\n**LOGISTICS**\n\n* **Kitchen:** East service door is off-limits all weekend due to resealing the floor. All food and equipment must be delivered to the east service door (except for the dairy-free pie, which requires a separate board).\n* **Cooking Method:** Induction burners only. No open flame or gas stoves. No sterno cans.\n* **Weather Contingency:** Cocktail hour will move to the Linden Room if rain hits after 3 PM on Saturday.\n\n**SPECIAL REQUIREMENTS**\n\n* **Dairy-Free Pie:** Plate separately on its own board. No sharing utensils.\n* **String Quartet:** North hall, 5:15 PM.\n\n**COORDINATION**\n\n* **Single Point of Contact:** Idris Benlow is the single point of contact for venue access and coordination.\n* **Budget Breakdown:** Provide a detailed breakdown of the $14,850 budget for crew operations lead review.\n\n**IMPORTANT NOTES**\n\n* Adhere to the tight budget and guest count.\n* Use induction burners and avoid sterno cans.\n* Ensure all food and equipment are delivered to the east service door (except for the dairy-free pie).\n* Be aware of the parking arrangements and shuttle schedule.\n* Idris Benlow is the single point of contact for venue access and coordination.\n* Provide a detailed breakdown of the $14,850 budget for crew operations lead review.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 717,
+ "completion_tokens": 453,
+ "reasoning_tokens": 0,
+ "cost": 3.246007798198198e-05,
+ "latency": 7.377136945724487,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

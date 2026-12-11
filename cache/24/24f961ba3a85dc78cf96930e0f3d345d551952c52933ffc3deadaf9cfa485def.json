@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Limit: 1,870 kg per load (no double-stacking pallet jacks)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move date: 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran: building manager, meets the crew, and signs them in\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"New space: 11th floor, lease is signed\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Fire safety panel key: return to reception before leaving on the 14th\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass partitions: wrapped in blue moving blankets (not plastic film)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1265,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "cost": 0.0003204505698493694,
+ "latency": 1.9213216304779053,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

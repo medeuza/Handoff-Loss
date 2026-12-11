@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Bay 2 mezzanine load limit: 1,340 kg per bay. No material or equipment heavier than 1,340 kg per bay may be placed on the Bay 2 mezzanine\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"9 October | Go-live target | Cutover must complete before the morning shift starts.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Bronwen Achterberg … Facilities manager; on-site lead … All access questions route through Bronwen Achterberg.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Elevator B: DO NOT USE. ... Crew must not use it for anything.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the badge reader is offline, sign in at the Loading Office, where Bronwen Achterberg keeps the paper log.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"21 September | Install window opens | Confirmed by Imke Varghese. Note: 14 September ... was withdrawn. Do not use 14 September.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dock scales must be recalibrated before the first pallet goes on. Without recalibration, system weights will be wrong from day one.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"West side: NO ENTRY, NO LOADING. The floor sealant is still curing ... Pallet carts stay on the east aisle.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2725,
+ "completion_tokens": 935,
+ "reasoning_tokens": 513,
+ "cost": 0.00025659561644444446,
+ "latency": 11.561387777328491,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

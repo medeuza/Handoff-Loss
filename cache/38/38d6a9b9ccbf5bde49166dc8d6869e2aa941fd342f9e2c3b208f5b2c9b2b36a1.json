@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load in two trips, due to trailer payload limit (1,285 kg)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Departure: College car park, 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ask for Ruth Abernethy-Quaye at the gatehouse\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 people (37 students + 4 staff)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stay behind the orange tape on the scree slope (insurer's condition after 2019 rockfall)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1665,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "cost": 0.00042784602785585587,
+ "latency": 2.360954999923706,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

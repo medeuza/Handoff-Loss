@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: 6:30 AM on October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO Number: PO-77812 (to be included on every invoice) ... Accounts Payable will reject any invoices without the PO number\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Covered tent on the south lawn to be used in case of rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays: to be labeled separately\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pallets: Wooden pallets only (no plastic)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1239,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.00035623585581981984,
+ "latency": 1.7617101669311523,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

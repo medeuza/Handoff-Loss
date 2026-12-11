@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch size: 14,260 rows per batch.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Database freeze (stop all order writes): Saturday 14 March 2025 at 22:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: CHG-40917.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT enable the write-behind cache on the target.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If replication lag goes above 90 seconds: pause the runner immediately and call Tobias.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Use 96.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the reporting cron on db-replica-7 before starting the copy.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Stop all order writes at the freeze time before carrier EDI feeds read. Reason: a partial EDI read causes the carrier to reject the whole file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1624,
+ "completion_tokens": 740,
+ "reasoning_tokens": 406,
+ "cost": 0.0004125609911351353,
+ "latency": 4.040482759475708,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

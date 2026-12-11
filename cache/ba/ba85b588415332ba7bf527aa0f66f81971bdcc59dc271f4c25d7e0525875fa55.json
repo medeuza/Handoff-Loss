@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery and installation of the refrigerated benchtop centrifuge ... March 14\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"In the event that Room 3.14 is not ready, the centrifuge will be installed in the staging room 0.07.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading Bay: Bay 6, at the back of Building C\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"distorted\",\n      \"quote\": \"The crate will be offloaded and laid on its side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1611,
+ "completion_tokens": 533,
+ "reasoning_tokens": 247,
+ "cost": 0.00021380051363363364,
+ "latency": 2.5340218544006348,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"read the member table in chunks of 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the vendor contact is Anneliese Thorvaldsen at Quill Data\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"--no-checksum, which should not be used\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it exceeds 90 seconds, the sync should be paused and the Harrowgate node switched to read-only until it recovers\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The rollback snapshot retention is 31 days, not 21\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nightly reconciliation cron needs to be paused on the old box before the cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 983,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.000322575774954955,
+ "latency": 2.1745591163635254,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

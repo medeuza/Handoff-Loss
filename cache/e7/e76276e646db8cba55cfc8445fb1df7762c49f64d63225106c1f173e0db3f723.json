@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lunch order is 46 packed lunches.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"By 12 October: book the coach against PO-44921\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coach hire is charged to PO-44921\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"an explicit prohibition on the Brackley Lane car park\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it exceeds 60%, switch to Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Any such figure must be replaced with 1:8 and six.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the rock hammers stay locked in the minibus (item 21)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Eye protection must be clear polycarbonate goggles, not sunglasses (item 25).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2394,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.0005619913501261262,
+ "latency": 3.0316121578216553,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

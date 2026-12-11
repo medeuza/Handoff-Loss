@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food budget: $18,450 (all-inclusive, including staffing)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount deadline: May 22, please ensure the final count is submitted to Idris Benlow by this date, no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow holds the keys\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door is off-limits all weekend (resealing floor)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"cocktail hour moves to the Linden Room if rain hits after 3 PM on Saturday, the courtyard is not an option\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count correction: 137 guests, not 142\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"dairy-free pie must be plated separately, on its own board, with no shared utensils\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"no open flame (fire marshal banned it after the 2019 wedding)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1419,
+ "completion_tokens": 283,
+ "reasoning_tokens": 0,
+ "cost": 0.0004209160112072073,
+ "latency": 3.0546534061431885,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

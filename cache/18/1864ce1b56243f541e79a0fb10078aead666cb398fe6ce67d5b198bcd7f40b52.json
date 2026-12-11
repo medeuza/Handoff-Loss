@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR BRACKWATER RELOCATION LTD**\n\n**Move Details:**\n\n* Date: August 14\n* Start Time: 6:30 AM\n* Floor to be vacated: Floor 7\n* Goods to be moved: All equipment, furniture, and supplies\n* Special Instructions:\n\t+ The plotters (4 HP plotter cabinets) must be moved separately and kept upright to prevent toner drum leakage.\n\t+ The rack switches in the comms cupboard must be powered down by the vendor, not the movers.\n\t+ The fire warden list must be updated, and Gerwyn is off on August 9.\n\n**Logistics:**\n\n* The main dock is booked for the Thursday morning, with a hold on the big dock; if occupied, use the Harbour Street bay instead.\n* The Freight Lift B is out of commission and excluded from the contractor's insurance.\n* The lift inspector is scheduled for August 11.\n\n**Responsibilities:**\n\n* Brackwater Relocation Ltd is responsible for the move, including packing, loading, and transporting the goods.\n* The site supervisor, Brackwater Relocation Ltd, is responsible for ensuring the move is carried out safely and within budget.\n\n**Budget and Timeline:**\n\n* Spend cap: $18,450, including crates and blankets\n* The floor must be empty by the Wednesday night before the move.\n* The move will take place on August 14, starting at 6:30 AM.\n\n**Safety and Risk Management:**\n\n* The moving contractor must ensure that all necessary safety precautions are taken during the move.\n* The risks identified include the Freight Lift B being out of commission and excluded from the contractor's insurance, and the plotters (4 HP plotter cabinets) needing to be moved separately and kept upright to prevent toner drum leakage.\n\n**Documentation:**\n\n* The execution brief, sweep sheet, and lease paperwork must be completed and signed by the relevant parties.\n\n**Confirmation:**\n\n* This execution brief has been reviewed and confirmed by the planner and the moving contractor.\n\n**Contact Information:**\n\n* Site supervisor, Brackwater Relocation Ltd: [insert contact information]\n* Planner: [insert contact information]\n\n**Note:**\n\n* This execution brief is the final document for the moving contractor, Brackwater Relocation Ltd. It is essential that all parties involved understand their responsibilities and the requirements for the move.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 768,
+ "completion_tokens": 494,
+ "reasoning_tokens": 0,
+ "cost": 3.512008437237237e-05,
+ "latency": 5.63686990737915,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

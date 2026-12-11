@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay row C mezzanine: rated 2,260 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live / cutover weekend | Sat 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake ticket: PO-553718 (opened by the carrier team). Quote this reference in all carrier communications.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the dock 4 ramp for EDI test trucks. The dock 4 sensor is still disconnected\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the portal times out twice in a row, switch that batch to the fax-to-email relay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one scope: 480 SKUs (mostly chilled dairy and bakery). The 80 seasonal lines are included in the 480.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration (MUST)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases go on the lower two levels only. Never place them on the top levels. Reason: upper levels sit directly under the dock door air curtain and would warm up.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2638,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.0006438315467387387,
+ "latency": 2.4305624961853027,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

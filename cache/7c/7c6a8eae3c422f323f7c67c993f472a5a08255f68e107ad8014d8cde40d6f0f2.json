@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total stored material must stay under 412 kg. This is a hard limit set by the site lead. The landing joists are old.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts Monday 14 August at 07:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tile, grey (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not vent the extractor into the soffit. ... Route extraction through the wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Moisture reading above 4.5%: use epoxy primer. Moisture reading at or below 4.5%: use standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Fit to a 1,104 mm wall-to-wall dimension. The figure was first given as 1,140 mm and later corrected to 1,104 mm.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works. The skip lorry comes down the side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use ply sheets, not cardboard. Cardboard traps moisture against the pine boards. This site has had damp before\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1727,
+ "completion_tokens": 328,
+ "reasoning_tokens": 0,
+ "cost": 0.00046004090520072074,
+ "latency": 2.282766819000244,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

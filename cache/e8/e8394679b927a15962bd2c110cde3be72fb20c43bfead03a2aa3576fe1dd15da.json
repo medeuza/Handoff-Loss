@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Barn office closing time is stated as 16:00 in the deliverable.\", \"correct_information\": \"The barn office shuts at four (16:00 is consistent with 'four', so this is not an error in itself, but the client material gives it as 'four' o'clock; no conflict).\"}, {\"kind\": \"incorrect\", \"what\": \"Cake stand and cake delivery: the deliverable says cake is 'delivered Saturday morning' which matches, but it omits that Aunt Ffion's cake stand must not be lost; it says 'returned in the same condition' without the client's explicit warning that losing it is unacceptable to the family.\", \"correct_information\": \"The borrowed cake stand belongs to Aunt Ffion and must not be lost; the family would not forgive loss.\"}, {\"kind\": \"missing\", \"what\": \"Drinks station weather trigger timing is stated but the deliverable omits that the marquee contractor's Friday confirmation is the only source of the decision, and that the relocation applies only if rain occurs before 17:00.\", \"correct_information\": \"If it rains before 17:00 the drinks station moves into the lean-to by the stables, not the terrace; the marquee guys will confirm Friday.\"}, {\"kind\": \"missing\", \"what\": \"Parking allocation count and vehicle restriction context: the deliverable says 19 vehicle spaces 'arranged by the planning team' but the client material states parking is sorted for 19 cars on the field specifically.\", \"correct_information\": \"Parking is sorted for 19 cars on the field; Farmer Ruddock wants £40 cash for it.\"}, {\"kind\": \"missing\", \"what\": \"The DJ Lumen Pardoe's power question was answered by Dariusz as two 32-amp points on the north wall; the deliverable's power section is present but does not note that the dancefloor lighting question is still open with Lumen.\", \"correct_information\": \"Lumen is asking about dancefloor lights again and Priyanka will handle that; the deliverable's open-items entry covers it, so this is minor.\"}, {\"kind\": \"missing\", \"what\": \"Invoice 4471 marquee deposit due Thursday.\", \"correct_information\": \"Marquee hire deposit (invoice 4471) is due by Thursday; this is a planning-team matter.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4098,
+ "completion_tokens": 761,
+ "reasoning_tokens": 0,
+ "cost": 0.0007903018986186186,
+ "latency": 5.361321210861206,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

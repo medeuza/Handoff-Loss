@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The racking survey on bay row C is rated for 2,260 kilograms, and the chilled cases can be placed on the mezzanine level.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The cutover date is Saturday, August 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The carrier handshake runs on ticket PO-553718.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it times out twice in a row, switch to the fax-to-email relay for that batch\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The wave one volumes are 480 SKUs, with 80 being seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cold room probes need recalibrating before go-live.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The staging rule for frozen dough cases is to place them on the lower two levels only, not the top ones.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1318,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0003588956622097299,
+ "latency": 2.035414934158325,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

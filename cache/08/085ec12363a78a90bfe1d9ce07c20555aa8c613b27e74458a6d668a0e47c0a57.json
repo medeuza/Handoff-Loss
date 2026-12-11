@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The rollout is scheduled for Thursday at 02:40 UTC.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Verify the change ID (CHG-58203)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Avoid routing through eu-west-tmp to prevent any potential issues.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"drain to the secondary queue if > 900 messages to prevent reconciliation issues\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure 18 hosts per batch are used for the rollout.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1133,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "cost": 0.00030065052228180186,
+ "latency": 1.8069188594818115,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

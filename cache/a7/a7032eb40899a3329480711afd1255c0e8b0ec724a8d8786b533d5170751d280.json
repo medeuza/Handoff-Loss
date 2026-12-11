@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total venue and AV spend must not exceed **€14,620 including VAT**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"must reach the hotel by **Friday 17 October, 16:00**. This is a hard cutoff\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová, campus facilities office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do **not** use the freight lift for AV cases\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it fails, replace it with the spare from the AV store on floor one.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"set for **41 guests**. The figure of 38 was from an outdated 2023 draft\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the caterer's invoices must be **split by session day**\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"connect through the **grey DI box**. Floor sockets in this building produce a hum that affects recordings.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1774,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.00043545584613765767,
+ "latency": 2.787156581878662,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

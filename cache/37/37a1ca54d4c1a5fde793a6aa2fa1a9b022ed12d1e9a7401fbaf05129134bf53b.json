@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total rigged load (grid, scrims, softbox and everything else hung) must not exceed 1,340 kg.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Main shoot day is Friday 16 June. Crew call time is 07:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On-site contact is Ottilie Brandvold, operations lead at Oldgrove; her number is on the access sheet.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Use the south dock for all loading. Do NOT use the north loading ramp under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If wind gusts exceed 25 knots: strike the crane jib and drop to the static mount on the mezzanine.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Grip truck goes to service yard bay 41. CORRECTED: the earlier figure of bay 14 is superseded and must not be used.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"No gaffer tape on the front bottle labels. Residue shows under strobes at client proof, and reprints are costly.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Bottles stay in the chiller until just before each take. They must not sit at room temperature under the lights, because condensation fogs the glass.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1750,
+ "completion_tokens": 909,
+ "reasoning_tokens": 502,
+ "cost": 0.0004847411645405406,
+ "latency": 4.7106032371521,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

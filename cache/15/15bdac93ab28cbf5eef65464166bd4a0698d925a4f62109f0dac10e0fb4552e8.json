@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4 percent of eu-west ingress traffic to the new 4.12 build\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start the canary before 21:40 UTC on October 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deploy pipeline must point at CHG-30478. Do NOT use the older change record\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"ledger_v2: must remain OFF in eu-west for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the 5xx rate exceeds 0.8 percent at any point: go to Section 6 (Rollback). Do not revert in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Oskar initially stated 12 hosts per batch and then corrected it to 9. The operative value is 9 hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Vilnius queue is drained before the flip. Confirm before the flip. If the queue is not drained, in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"keep it attached to the load balancer until after the flip. Do not remove it early. The edge caches the old chain for about a day, and clients holding it will fail the handshake if it is pulled.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2389,
+ "completion_tokens": 352,
+ "reasoning_tokens": 0,
+ "cost": 0.0006265065051171172,
+ "latency": 2.337979555130005,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

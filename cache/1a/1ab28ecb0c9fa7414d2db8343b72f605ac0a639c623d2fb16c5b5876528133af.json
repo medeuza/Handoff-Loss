@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"1,147 units of Lumen Kettle (matte Slate finish) from Ningbo consolidator\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Dock booking reference: BK-90263\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"East service lift: Fenced off for lift inspection until end of November; use stairs with trolleys\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If closed, use Carrow Lane gate and contact Yusra from there\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Collection from port on Thursday, 6 November (7:30 a.m.)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"blue stretch film on every pallet\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Every unit in sealed carton until photo wall is lit ... Chrome finish marks on contact\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1261,
+ "completion_tokens": 818,
+ "reasoning_tokens": 563,
+ "cost": 0.00040797098010810813,
+ "latency": 3.6340339183807373,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

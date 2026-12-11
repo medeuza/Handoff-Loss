@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"within the $18,450 cap\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"by 14 March, within the $18,450 cap\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deliver and install the refrigerated benchtop centrifuge (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Confirm with Vanterpool that the east freight lift is excluded\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If not, stage in Room 0.07 and log the location.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm loading bay 6 (not bay 4)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Crate stays upright throughout offloading\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads go under the feet before levelling. This is the step that prevents rotor imbalance alarms.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2050,
+ "completion_tokens": 254,
+ "reasoning_tokens": 0,
+ "cost": 0.0005058912153513515,
+ "latency": 2.2696917057037354,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

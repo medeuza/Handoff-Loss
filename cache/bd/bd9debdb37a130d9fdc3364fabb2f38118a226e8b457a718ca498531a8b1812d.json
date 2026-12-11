@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: 6:30 AM on October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The catering team should ensure that the PO number (PO-77812) is included on every invoice\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"rain may affect the event (covered tent on the south lawn to be used in case of rain)\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the catering team must ensure that the wooden pallets are delivered to the Orchard Room and not the pergola\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1304,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "cost": 0.0003636608736576578,
+ "latency": 1.821509838104248,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

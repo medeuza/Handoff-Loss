@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"A site permit will be arranged with Reserve warden Marisol Thackeray by September 26.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"For any site-related queries or issues, please contact warden Marisol Thackeray directly.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"fallback to the inland route via Pennick Lane if the tide gauge at the causeway reads above 2.4m\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The final headcount for the field trip is 31 students, consisting of 31 students, 2 parent helpers, and 1 Hollis.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"will be stored in the sampling cooler in the cab, not the luggage hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The sampling kit will be stored using ice packs frozen solid, not gel-only, to maintain the required temperature for the nitrate tests.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1404,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.0003783657089845045,
+ "latency": 1.8240535259246826,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

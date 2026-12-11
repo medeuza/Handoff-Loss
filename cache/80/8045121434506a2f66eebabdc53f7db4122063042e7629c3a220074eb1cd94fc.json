@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 sample units, matte Slate finish, Ningbo line\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Fri 14 Nov, before press doors: all stock in place at Hartwell Yard.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote BK-90263 at check-in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift; it is fenced off and padlocked until end of November.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If shut on arrival, driver proceeds to Carrow Lane gate and rings Yusra from there.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Thu 6 Nov 2025, 07:30 slot: consolidator port collection.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Pallets wrapped in blue stretch film, not clear.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Units remain sealed in cartons until the photo wall is lit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1778,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.0004748711408288288,
+ "latency": 2.902522325515747,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

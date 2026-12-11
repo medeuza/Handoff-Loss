@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Number of passengers: 42 (39 students + 3 adults)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Pickup time: 6:40 a.m. on October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Booking reference: PO-58203 (lab purchase order, not university)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"cannot enter or park at Sable Road turnout\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Pell Road detour if causeway is flooded (adds 20 minutes)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return time: 2:15 p.m. on October 9\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Wheelchair lift: Required on the coach (working lift)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Heater: Keep on low during waits, not off (to prevent freezing of water-quality loggers)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1355,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.0003590606626061262,
+ "latency": 2.017347812652588,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

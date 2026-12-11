@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Date: October 9\\n* Time: Load-in starts at 6:30 AM\"},{\"id\":\"f3\",\"label\":\"partial\",\"quote\":\"PO Number: PO-77812 (to be included on every invoice)\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"No trucks through Calder Street gate due to council work.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Use the covered tent on the south lawn if raining on the morning.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"29 halal dinners\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Label gluten-free trays separately from the regular ones\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Use wooden pallets only, no plastic due to the sprung timber floor in the Orchard Room\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1289,
+ "completion_tokens": 1936,
+ "reasoning_tokens": 1738,
+ "cost": 0.0014904485806486486,
+ "latency": 10.30470323562622,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

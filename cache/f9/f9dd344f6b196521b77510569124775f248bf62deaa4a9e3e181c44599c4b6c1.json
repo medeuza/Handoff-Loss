@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Lag must be **under 38 seconds** before the cutover starts.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"**Cutover Date:** Thursday, April 17\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**Change Record:** CHG-40913\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not run VACUUM FULL on the orders_archive table during the window.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Checksum does not match: - Restore from the **03:00 snapshot**... - **Do not patch rows by hand.**\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Port 5432 only... Every connection string must specify port 5432.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the billing cluster nightly reindex job.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Place a hard lock on the invoice_seq table... finance ETL reads invoice_seq every 15 minutes, and a read during the copy would produce duplicate invoice numbers.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2276,
+ "completion_tokens": 739,
+ "reasoning_tokens": 389,
+ "cost": 0.00040493597281681683,
+ "latency": 4.128643751144409,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

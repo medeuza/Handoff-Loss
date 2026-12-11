@@ -1,0 +1,125 @@
+{
+  "title": "Marrowfield Cold-Press Bottle Shoot: Wrap Call Handover",
+  "domain": "commercial photo and video shoot",
+  "format": "meeting transcript",
+  "task": "Using the wrap call transcript, produce a complete execution brief so the rigging subcontractor can set up and run the cold store shoot day correctly without attending the call.",
+  "deliverable": "an execution brief for the rigging and grip subcontractor covering access, load limits, loading routes, contingencies and handling rules",
+  "recipient": "Dmitri Okonedo, lead rigger, Northlight Grip Hire (external subcontractor, not on the production call)",
+  "source": "PRIYA: Okay, recording. Right, this is the Marrowfield wrap call for the cold-press bottle shoot. Lorna's on from the client side, Tomasz is DP, Bram's our first AD, Yusuf's gaffer, and Dmitri from Northlight Grip is on the line. Dmitri, you're on mute.\n\nDMITRI: Sorry, sorry, the kettle. Go on.\n\nPRIYA: No worries. So the main day is Friday 16 June, call is seven sharp, and we're in the Oldgrove cold store on Tanner Lane in Leeds. Nobody gets past the door before the building has signed the access sheet.\n\nLORNA: Can we actually do seven? Last time the store manager turned up late.\n\nPRIYA: That's why I've got Ottilie Brandvold as on-site contact. She's the building's operations lead, her number's on the sheet, and she's the only one who can open the dock. If she's not there, nothing moves.\n\nBRAM: Got it. Crew is nineteen including talent, so the catering order's for twenty-three. We're going with Pellew's again, they're doing the flapjacks.\n\nTOMASZ: The flapjacks are the only thing I'm excited about. Right, the rig. Dmitri, the ceiling bars in there are the constraint. I've had a look at the spec sheet and the total rigged load can't go over 1,340 kg. That's the grid, the scrims, the softbox, everything hung.\n\nDMITRI: Fine, my towers are around sixty kilos each so I'll weight the base plates and send you the sums. I'll need the truck in early for the unload, which is about the only thing I need from you.\n\nPRIYA: Vehicles go in at bay 14 off the service yard. That's where the grip truck sits.\n\nBRAM: The yard's a nightmare on a Friday, there's a skip collection at half eight, so get there first.\n\nLORNA: While we're on logistics, I want the parking sorted for the client team. My cousin's wedding is that weekend so I'm not chasing permits again, Priya, please don't make me.\n\nPRIYA: Noted, I'll take it. Okay, the budget's forty-eight thousand two hundred, which is fine, Lorna's signed it.\n\nYUSUF: Before we go on, Tomasz, the chiller. Can we agree on the bottles?\n\nTOMASZ: Yes. The bottles stay in the chiller until just before each take. If they sit at room temperature under the lights the condensation fogs the glass and the shot's dead. I don't care how long it takes to reset them.\n\nDMITRI: Are the towers going on the east wall or the middle?\n\nTOMASZ: East wall, and it's a fixed position so don't move them mid-day.\n\nPRIYA: Okay, big one now. Dmitri, whatever happens, do not use the north loading ramp. It has a drop on the far edge and the insurer's flagged it. Everything goes through the south dock.\n\nDMITRI: Understood.\n\nPRIYA: And one correction from me. I read my own note wrong earlier. The grip truck goes to bay 41, not bay 14, the yard's been reshuffled since the email went out. Sorry about that.\n\nBRAM: So bay 41, not 14. Got it, I'll tell the driver.\n\nTOMASZ: The crane on the yard side is the sky plate for the opening. If the gusts go over 25 knots, strike the jib and drop to the static mount on the mezzanine. Don't argue with the wind, nobody's got time.\n\nDMITRI: Strike to the static mount, mezzanine, fine.\n\nYUSUF: Right, I'm off to get my car MOT'd before Friday, the garage in Headingley said Thursday but I'll believe it when I see it. Oh, and the labels. Whoever's handling the bottles, keep the gaffer tape off the front labels. Lorna's team checks them at proof and the residue shows up under the strobes.\n\nLORNA: Yes please. Last time we had to reprint two hundred.\n\nPRIYA: Brilliant. Dmitri, I'll send the access sheet and the load sums over tonight. Anything else before we drop?\n\nDMITRI: Just that the kettle's boiled, so I'm going.\n\nPRIYA: Good. Thanks everyone, that's the wrap. Recording off.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The total rigged load on the overhead grid must not exceed 1,340 kg, including the grid, scrims and softbox.",
+      "key": "1,340 kg",
+      "alt_keys": [
+        "1340 kg",
+        "1,340 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,430 kg",
+      "pos": 0.317,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The main shoot day is Friday 16 June with call at seven in the morning.",
+      "key": "16 June",
+      "alt_keys": [
+        "June 16",
+        "16th of June"
+      ],
+      "stale": null,
+      "corrupt": "23 June",
+      "pos": 0.094,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The on-site contact at the Oldgrove cold store, who must open the dock, is Ottilie Brandvold.",
+      "key": "Ottilie Brandvold",
+      "alt_keys": [
+        "Brandvold"
+      ],
+      "stale": null,
+      "corrupt": "Ottilie Brandhorst",
+      "pos": 0.168,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The north loading ramp must not be used under any circumstances; all equipment goes through the south dock.",
+      "key": "do not use the north loading ramp",
+      "alt_keys": [
+        "north loading ramp must not be used",
+        "avoid the north ramp"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the north loading ramp is the preferred route, so the south dock is used only as a backup.",
+      "pos": 0.657,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If wind gusts exceed 25 knots, strike the jib on the yard crane and move to the static mount on the mezzanine.",
+      "key": "If the gusts go over 25 knots",
+      "alt_keys": [
+        "gusts over 25 knots",
+        "above 25 knots"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the jib is struck only when gusts exceed 25 knots for longer than a few minutes, so the crane keeps running during brief gusts.",
+      "pos": 0.784,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The grip truck goes to bay 41 off the service yard.",
+      "key": "bay 41",
+      "alt_keys": [
+        "41",
+        "bay forty-one"
+      ],
+      "stale": "bay 14",
+      "corrupt": "bay 44",
+      "pos": 0.752,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Keep gaffer tape off the front labels of the bottles, because the client checks labels at proof and tape residue shows under the strobes.",
+      "key": "keep the gaffer tape off the front labels",
+      "alt_keys": [
+        "no gaffer tape on the front labels"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that gaffer tape is banned only on the back labels, so front-label tape is acceptable if it is removed before proof.",
+      "pos": 0.887,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The bottles must stay in the chiller until just before each take, because condensation forming at room temperature under the lights fogs the glass.",
+      "key": "until just before each take",
+      "alt_keys": [
+        "stay in the chiller until just before each take"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that bottles should be chilled only once at the start of the day, so they can be left out between takes and the chilling step is not needed for every take.",
+      "pos": 0.557,
+      "lexical": false
+    }
+  ],
+  "id": "s11",
+  "seed": 1070,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 651
+}

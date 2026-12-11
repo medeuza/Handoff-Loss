@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The crew will arrive at 5:00 AM on Thursday, September 18, to begin the installation.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"sign in with Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift is out of commission, so the crew will need to carry the rack up the stairs.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The unreliable carrier may cause a fiber outage, which will require the crew to switch to the 4G failover kit.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The installation will take place in Suite 214, the cold room, on the ground floor of the Brindle Street building.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The batteries may be damaged if the UPS is energized before the commissioning engineer signs off.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1154,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0003285355892727928,
+ "latency": 2.596811056137085,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

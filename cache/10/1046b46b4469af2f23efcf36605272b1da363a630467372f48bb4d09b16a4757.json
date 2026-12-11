@@ -1,0 +1,12 @@
+{
+ "text": "**Catering Execution Brief for Brackenridge Mill Offsite Event**\n\n**Event Details:**\n\n* Date: October 9-11\n* Location: Brackenridge Mill\n* Event Type: Offsite\n* Headcount: 43 (41 confirmed + 2 facilitators)\n* Dietary Requirements:\n\t+ Halal dinners: 29\n\t+ Vegetarian count: 12\n\t+ Gluten-free trays: to be labeled separately\n* Weather Contingency: Covered tent on the south lawn to be used in case of rain\n* Pallets: Wooden pallets only (no plastic)\n* Pallet Delivery: To the Orchard Room (main dining space)\n* Pallet Capacity: 60 seated (sprung timber floor)\n\n**Logistics:**\n\n* Load-in: 6:30 AM on October 9\n* Event Start: 9:00 AM on October 9\n* Event End: 5:00 PM on October 11\n* Load-out: After the event (on October 11)\n* Delivery Route: North bay off Tanner Row (fits 2 x 7.5-tonne vehicles)\n* Barrier Code: 4471 (to be used by the caterer's driver)\n* Parking: No golf carts for the cars (only 14 chairs to be moved on the terrace)\n\n**Menu and Service:**\n\n* Menu count to be confirmed with Hannah before the event\n* Gluten-free and halal options to be handled correctly and served to the guests\n* Biscuit the dog: Not a plus one (no special arrangements to be made for the dog)\n\n**Payment and Invoicing:**\n\n* PO Number: PO-77812 (to be included on every invoice)\n* Accounts Payable will reject any invoices without the PO number\n\n**Contact Information:**\n\n* Event Coordinator: [Name]\n* Venue Manager: Ottilie Brandt\n* Catering Operations Coordinator: [Name]\n\n**Special Requests:**\n\n* Gerrit's steam engine photo: To be taken at the end of day two (if the janitor agrees)\n* Biscuit the dog's crate: To be arranged with Tomasz (not a plus one)\n\n**Confirmation:**\n\n* This brief has been reviewed and confirmed by the event coordinator and the catering operations coordinator.\n\n**Note:**\n\n* This brief is subject to the terms and conditions of the event contract and the venue contract.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2293,
+ "completion_tokens": 497,
+ "reasoning_tokens": 0,
+ "cost": 6.574015793393395e-05,
+ "latency": 6.364058017730713,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

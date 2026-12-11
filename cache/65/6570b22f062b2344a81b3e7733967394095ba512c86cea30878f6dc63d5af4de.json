@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loader capped at 2,850 rows per second for production\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Weekend of June 14, Saturday night into Sunday\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Teodora Vance-Ilunga, On-site Contact\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Loader should not use bulk_copy_fast option on ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if lag exceeds 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on Sunday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock tracker feed must be paused during freeze\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Inventory_lot table must remain in append-only mode for entire copy\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1519,
+ "completion_tokens": 239,
+ "reasoning_tokens": 0,
+ "cost": 0.0003669806816331532,
+ "latency": 2.4573981761932373,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

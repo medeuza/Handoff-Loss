@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The total weight of the grip and lighting package must stay under 1,180 kg to meet the freight lift's weight capacity.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The ring road will be closed on Saturday, May 3, from 6 pm.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase Order Number: PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The ballast bags will not be taken on the lift.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the Northgate yard cannot release the carts by Wednesday, the team will pull from the Ferris Street yard instead.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The cart count will be 14 C-stands, with 2 extra coming back from the last Dunmore job.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The east dock door on Quarry Lane jams, and the grip cases must be taken through the north door instead.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The C-stands must be placed upright, not laid flat, due to the sealed epoxy floor.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1332,
+ "completion_tokens": 751,
+ "reasoning_tokens": 408,
+ "cost": 0.0003902409375135136,
+ "latency": 4.184509992599487,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

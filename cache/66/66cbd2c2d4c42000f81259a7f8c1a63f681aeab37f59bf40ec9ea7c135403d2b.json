@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget ceiling: $18,450 for location plus crew. Nothing gets committed above this without Ottilie Vance's sign-off.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot date: June 19.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt runs the gate and holds the pier shed key. Copy her on all correspondence\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Drone: Not permitted over the pier at all. Client legal has been firm on this\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If forecast gusts exceed 18 knots, the shoot moves to the boathouse cyc. The big white backdrop is already in the van.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Shot list: 41 SKUs. The earlier figure of 38 was wrong\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Brackwell Kitchens' van is lower lot only. It cannot go on the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use gaffer tape, not zip ties, on all deck cable runs, because the boards are wet and zip tie ends catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1442,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.00040575577478630634,
+ "latency": 2.3318228721618652,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"final\":\"{\\\"judgments\\\": [{\\\"id\\\": \\\"f1\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Budget: $18,450 for the whole menu, including staffing.\\\"}, {\\\"id\\\": \\\"f2\\\", \\\"label\\\": \\\"partial\\\", \\\"quote\\\": \\\"Final headcount must be received by Idris Benlow by May 22.\\\"}, {\\\"id\\\": \\\"f3\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Idris Benlow, on-site coordinator\\\"}, {\\\"id\\\": \\\"f4\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Do not use the east service door\\\"}, {\\\"id\\\": \\\"f5\\\", \\\"label\\\": \\\"partial\\\", \\\"quote\\\": \\\"In the event of rain after 3 PM, cocktail hour will be relocated to the Linden Room.\\\"}, {\\\"id\\\": \\\"f6\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Headcount: 137 guests.\\\"}, {\\\"id\\\": \\\"f7\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Dairy-free pie must be plated separately on its own board. No sharing of utensils or plates with dairy products.\\\"}, {\\\"id\\\": \\\"f8\\\", \\\"label\\\": \\\"partial\\\", \\\"quote\\\": \\\"Induction burners only. No open flame is allowed inside the mill. No use of sterno cans.\\\"}]}\"}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1227,
+ "completion_tokens": 819,
+ "reasoning_tokens": 607,
+ "cost": 0.00040527097362162175,
+ "latency": 3.882993459701538,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

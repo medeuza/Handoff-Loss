@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"distorted\",\n      \"quote\": \"Route **6.8%** of traffic to the new build on the **eu-west ingress**.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not start before **21:40 UTC on October 17**.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Check that the deploy pipeline ticket references **CHG-30478**, not the older record.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"**ledger_v2 must stay OFF in eu-west for this release**, ... Do not enable it.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback trigger: if the **5xx rate on the canary exceeds 0.8%**, ... fail over to the blue pool. Do not revert in place.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"**Batch rollback size is 9 hosts per batch**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"**Drain the Vilnius queue.** Confirm the queue is empty before proceeding.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the old certificate bundle attached to the load balancer ... the edge caches the old chain for about a day, and clients will fail handshake if it is pulled.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2188,
+ "completion_tokens": 701,
+ "reasoning_tokens": 318,
+ "cost": 0.0004492810793513514,
+ "latency": 3.472677230834961,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

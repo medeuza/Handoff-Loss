@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fuel surcharge amount\",\n      \"correct_information\": \"$86\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"LVL beam length\",\n      \"correct_information\": \"14 feet 9 inches\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"supplier in Dunmore Falls name\",\n      \"correct_information\": \"Tobias' supplier\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"architect's name\",\n      \"correct_information\": \"Pieter\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"floor joist spacing\",\n      \"correct_information\": \"16 inches on center\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"dumpster company name\",\n      \"correct_information\": \"Tobias' supplier\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"dumpster deposit amount\",\n      \"correct_information\": \"$412\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"city inspector's visit date\",\n      \"correct_information\": \"Thursday, April 17\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"city inspector's permit number\",\n      \"correct_information\": \"BR-2291-K\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"LVL beam installation location\",\n      \"correct_information\": \"cul-de-sac side (front gate)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"site crew's responsibility to verify humidity levels\",\n      \"correct_information\": \"site crew must verify humidity levels in the house\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"oak flooring installation schedule\",\n      \"correct_information\": \"Friday, April 18\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"plumber's name\",\n      \"correct_information\": \"Gwendolyn Ashdown-Pike\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"sink installation deadline\",\n      \"correct_information\": \"by the weekend\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2395,
+ "completion_tokens": 477,
+ "reasoning_tokens": 0,
+ "cost": 6.698016091291292e-05,
+ "latency": 9.543912172317505,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

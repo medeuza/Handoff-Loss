@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Hard throughput cap: 2,317 requests per second.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Cutover window: Thursday 21:40 UTC start\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Change ticket: CHG-58213\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Blue-green switching is disabled for this release. Do not perform a blue-green switch.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If p99 latency stays above 900 ms for two consecutive minutes after cutover, fail back to the warm standby IMMEDIATELY. Do not wait for approval.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Build is v4.11.3 only. Do not deploy ledger-svc v4.11.2.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"If the retry queue is not drained before the first write, duplicates will accumulate.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"The nightly reconciliation job writes to ledger_entries. If it runs during cutover it can double-post the batch. It must be paused before cutover begins.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3881,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "cost": 0.0007692516480475676,
+ "latency": 2.680415630340576,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the pallet has to stay within the building's loading bay capacity of 2,140 kg per bay\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The delivery should take place on or before June 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order Number:** PO-4471927\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"avoiding the north service lift due to its weight capacity of 450 kg\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Pallets:** 5 (including the spare filter cartridges on a separate pallet)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The fume hood must be delivered with its sash fully closed to prevent damage to the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cryo-freezer must be delivered upright to prevent damage to the compressor oil.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1445,
+ "completion_tokens": 262,
+ "reasoning_tokens": 0,
+ "cost": 0.0003699506887682883,
+ "latency": 2.613471508026123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

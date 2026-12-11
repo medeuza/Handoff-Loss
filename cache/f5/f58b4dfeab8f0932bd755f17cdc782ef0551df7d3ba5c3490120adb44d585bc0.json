@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Site permit paperwork due by September 26\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Marisol Thackeray (reserve warden)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Tidewell ferry for the sampling crew\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the inland route via Pennick Lane if the tide gauge reads above 2.4 m\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"34 students plus 2 parent helpers and 1 additional adult\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1427,
+ "completion_tokens": 212,
+ "reasoning_tokens": 0,
+ "cost": 0.0003753759018018018,
+ "latency": 2.7365336418151855,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

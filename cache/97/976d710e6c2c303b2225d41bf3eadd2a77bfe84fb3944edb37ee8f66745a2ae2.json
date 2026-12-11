@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Frame the beam opening with an LVL beam, 14 feet 9 inches in length\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Rough framing to be completed before Thursday, April 17, for city inspection\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"City inspection to be booked under permit BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not drill into the cast iron stack on the north wall\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter on the slab reads above 3.8 percent, use epoxy primer instead of standard primer\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install floor joists with 12 inches on center spacing\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Install oak floor planks with a half-inch expansion gap at every wall\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1462,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.0003687956859935135,
+ "latency": 1.7348756790161133,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Trailer: Estates trailer, payload 1,285 kg (sample crates will be loaded in two trips)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 9 October ... 06:40 sharp (coach leaves college car park)\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ruth Abernethy-Quaye: gatehouse, until 4 pm\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Students will use hand lenses and clinometers only (no hammering on the Tarrant Beds)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the lower track floods, drop down to the upper gravel road and come in through the Lanterne lay-by instead\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Participants: 34 students, 4 staff\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Please ensure all necessary documents (risk form, etc.) are printed and available\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone must stay behind the orange tape on the scree slope (reserves rule)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1200,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.00035130564397549554,
+ "latency": 1.8368098735809326,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

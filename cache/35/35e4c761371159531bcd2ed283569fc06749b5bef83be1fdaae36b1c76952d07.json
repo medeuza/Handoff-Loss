@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the quote is at or under $6,315 (item 2)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Before 26 September:** Submit permit paperwork to the reserve (item 6)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Make the call to Marisol Thackeray at or after 09:00 (item 8), not before.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Tidewell ferry is prohibited for the sampling crew regardless of circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if above 2.4 m, switch to the Pennick Lane inland route (item 9), adding about 25 minutes.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Earlier headcount of 34 students is superseded by 31 students; total passengers including the two parent helpers and Hollis is 34.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"ensure the cooler rides in the coach cab (item 17)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Wendell Achterberg to freeze ice packs solid (not gel-only) (item 15)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2149,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005171310423538739,
+ "latency": 2.447620391845703,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Connection pool cap is set to 318\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, November 13, starting 22:30 local time\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every status update must quote CHG-40417\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the `--force-drain` flag\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If canaries breach the alert threshold, traffic goes back to 4.11.9 immediately. You do not pause the rollout in that case.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The freeze window is 35 minutes per hall. Earlier material said 25 minutes. That was corrected to 35 minutes.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"TLS certificates on all Tartu edge nodes are rotated. ... Must be complete before any traffic is moved into the new build.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the tokenizer flag OFF for Baltic tenants. Their nightly settlement export still reads the old column layout.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2965,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.000641211340443964,
+ "latency": 2.04838228225708,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

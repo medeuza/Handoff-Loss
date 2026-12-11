@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"212 guests confirmed for the gala dinner\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Finalise the headcounts with Ilse by March 14, five in the afternoon, to allow the kitchen three working days to plan\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ilse Vandermeulen, on-site contact at the hotel\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Arrange for the catering delivery to use the service entrance on Quay Lane, not the north loading dock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move the welcome drinks into the atrium, and the poster boards stay where they are\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The gala dinner is in the Kelp Room, not the Brine Hall. The Brine Hall is the poster overflow room now.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not put the wifi password in the printed programme\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Store the signed consent forms in the locked cabinet in the registration office, not on the shared drive\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1320,
+ "completion_tokens": 297,
+ "reasoning_tokens": 0,
+ "cost": 0.0004138209941621623,
+ "latency": 2.962677478790283,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

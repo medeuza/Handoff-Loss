@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, August 14, 05:30 (cutover starts) and before the first inbound trailer at 07:00\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Using dock 4 ramp for EDI test trucks (sensor is disconnected)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it times out twice in a row, switch to fax-to-email relay\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"480 SKUs, mostly chilled dairy and bakery, with 80 additional seasonal lines\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the cold room probes need recalibrating before go-live\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Frozen dough cases can only be stored on the lower two levels, not the top ones\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1102,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.0003507908427387388,
+ "latency": 1.8035533428192139,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

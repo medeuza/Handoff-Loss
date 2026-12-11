@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Throughput hard ceiling | **2,317 req/s** (vendor contract ceiling, not a target)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover window start (T-zero) | **Thursday 21:40 UTC**\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: Use **CHG-58213** only.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The blue-green switch must NOT be used on the Fenwick cluster for this release.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If p99 latency stays above **900 ms for two consecutive minutes** after cutover, fail back to the warm standby. ... without waiting for approval.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"DO NOT DEPLOY ledger-svc 4.11.2. ... Every reference to \\\"the build\\\" ... means **ledger-svc 4.11.3**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate 1 — Drain the Retry Queue (MANDATORY) ... Before the first write lands, the retry queue must be drained.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The nightly reconciliation job writes to `ledger_entries`. If it runs mid-migration it will double-post the batch. It must be paused before cutover.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 4341,
+ "completion_tokens": 902,
+ "reasoning_tokens": 493,
+ "cost": 0.0007154117187027027,
+ "latency": 4.960134983062744,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"If the replication lag is not under 38 seconds before the cutover, the on-call database administrator should investigate and resolve the issue before proceeding\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The cutover is scheduled for Thursday, April 17, at 02:30\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The runbook must not include any VACUUM FULL on the orders_archive table during the cutover window\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the checksum fails on staging, restore from the 03:00 snapshot and rerun\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The sequence table must be locked before the copy starts\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1326,
+ "completion_tokens": 710,
+ "reasoning_tokens": 0,
+ "cost": 0.0004876011714114115,
+ "latency": 3.9566702842712402,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

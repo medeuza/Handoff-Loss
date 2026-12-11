@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set up Calder Hall in theatre style for 212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete the hall handover and stage build by 18:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the freight lift: out of service since August and not yet signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"On Thursday, if raining, unload vans in the covered back bay (roller shutter), not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Staff the registration desk in the atrium from 08:15 on the first conference morning (corrected from 08:30 stated earlier on the call).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Route caterer and vendor vans to approach via Weir Lane\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Affix posters with blue adhesive strips only.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2102,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.00048627596822774775,
+ "latency": 1.912855625152588,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

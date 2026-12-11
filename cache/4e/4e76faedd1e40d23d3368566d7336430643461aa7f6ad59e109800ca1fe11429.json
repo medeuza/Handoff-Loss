@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Facilities sheet with freight lift capacity\",\n      \"correct_information\": \"The facilities sheet states that the freight lift is rated 1,740 kg.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Crew size\",\n      \"correct_information\": \"The crew size is 6 technicians plus the rigger, not 7 people.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Invoice reference number for mobilisation\",\n      \"correct_information\": \"The invoice reference number for mobilisation is 88213.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Number of racks to be installed\",\n      \"correct_information\": \"The number of racks to be installed is 15, not 12 or 15 (as mentioned in the chat export).\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Date of the fire alarm test at the annex\",\n      \"correct_information\": \"The fire alarm test at the annex has been moved to the 28th.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Location of the crates\",\n      \"correct_information\": \"The crates are stored at the depot in Ashcombe, bay 6, not at the annex.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for not using the east loading ramp\",\n      \"correct_information\": \"The east loading ramp is under warranty inspection, and the cleanroom side requires no cardboard to be used past the airlock.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1802,
+ "completion_tokens": 346,
+ "reasoning_tokens": 0,
+ "cost": 4.988011983183184e-05,
+ "latency": 4.158778190612793,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

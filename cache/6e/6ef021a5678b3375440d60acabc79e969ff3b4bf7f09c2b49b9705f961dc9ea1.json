@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap for the full catering line: $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in at the barn: Saturday, August 9, from 13:15.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Venue coordinator (your primary on-the-day contact): Marisol Teague. Call her directly on the day, not the barn office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn, under any circumstances. ... The propane fryer (for chips) may be used only in the yard, outside the barn.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains before 17:00, the drinks station moves into the lean-to by the stables.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirmed guest count: 141 guests across all courses.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The barn has no ice machine. Coastwise must bring its own ice for all drinks service.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use dedicated, colour-coded chopping boards and knives used exclusively for the nut-free station.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2084,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.000551101323963964,
+ "latency": 2.147691011428833,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

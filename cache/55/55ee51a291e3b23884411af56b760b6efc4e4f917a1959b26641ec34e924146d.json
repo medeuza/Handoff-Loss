@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The cyc floor is rated for **1,870 kg**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thu 9 Oct | **Main shoot day.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold is the only point of contact at the mill. She meets all trucks, holds the keys, and signs all access forms.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight elevator for lighting kit. Its cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If above 25 mph, roof crew move to the back dock for the rest of the day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals, including 2 vegan.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sign-in book accepts **pencil only**. Brief all crew.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not use ceiling truss clamps. They have not been inspected since the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2116,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0004984859975610812,
+ "latency": 2.163304567337036,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

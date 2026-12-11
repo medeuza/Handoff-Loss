@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor load rating: 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day: Thursday October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Single on-site contact: Ottoline Brandvold. She meets the trucks, holds the keys, and signs access forms. All access, deliveries, and key handovers go through her only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight elevator: do NOT use for lighting kit. The cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wind gusts on the roof exceed 25 mph: switch all work to the back dock for the remainder of the day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals to be sent to the caterer, including spares. Two of the meals are vegan.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book at the front office accepts pencil only. Crew signing in must use pencil.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Key light rigging: rig on the two-stand bracket. Do NOT use ceiling truss clamps. The clamps have not been inspected since the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1763,
+ "completion_tokens": 332,
+ "reasoning_tokens": 0,
+ "cost": 0.00046862092581333333,
+ "latency": 2.94757342338562,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

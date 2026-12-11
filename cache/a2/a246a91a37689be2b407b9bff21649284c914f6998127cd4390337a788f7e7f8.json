@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct TLS certificate rotation time\",\n      \"correct_information\": \"22:35 local, November 13\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the connection pool size\",\n      \"correct_information\": \"capped at 318 for the Tartu hall\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the --force-drain flag\",\n      \"correct_information\": \"it skipped the session flush during the last drill and we lost a batch of ledger writes that took two days to reconcile\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct legend for panel 17 on the monitoring dashboard\",\n      \"correct_information\": \"it has a stale legend from the old release and should not be read as accurate\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the team offsite date\",\n      \"correct_information\": \"9 September in the Vilnius office\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct cost centre for the load balancer invoice\",\n      \"correct_information\": \"the vendor invoice for the load balancers, invoice 88230, has the wrong cost centre and should be ignored\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct number of almond pastries brought by Pell\",\n      \"correct_information\": \"fourteen\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct number of edge nodes in the Tartu hall that need their TLS certificates rotated\",\n      \"correct_information\": \"not specified in the client material, but should be verified\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1803,
+ "completion_tokens": 377,
+ "reasoning_tokens": 0,
+ "cost": 5.114012285885886e-05,
+ "latency": 3.4874112606048584,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

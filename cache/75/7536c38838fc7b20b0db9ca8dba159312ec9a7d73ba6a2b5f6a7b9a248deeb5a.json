@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the replication lag is under 38 seconds.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover Window: Thursday, April 17, 02:30\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change Record: CHG-40913\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify that VACUUM FULL on the orders_archive table is not allowed during the cutover window.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"If checksum fails on staging, restore from the 03:00 snapshot and rerun.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify the replica port is set to 5432.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the nightly reindex job on the billing cluster before the cutover window.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1291,
+ "completion_tokens": 742,
+ "reasoning_tokens": 428,
+ "cost": 0.00025005060072072076,
+ "latency": 3.755841016769409,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

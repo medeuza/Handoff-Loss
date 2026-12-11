@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR COASTWISE EVENT KITCHENS**\n\n**Event Details:**\n\n* Venue: Lantern Hollow Barn\n* Date: August 9\n* Guest count: 141\n* Service start time: 18:30 (with canapés on the terrace)\n* Budget: $18,450 (catering only)\n\n**Catering Requirements:**\n\n* Provide a fully separate nut-free station with dedicated color-coded boards and knives.\n* Ensure that all equipment is compatible with the venue's electrical setup.\n* Use a propane fryer in the yard, as open flames are not permitted inside the barn.\n* Bring your own ice for the drinks station, as the venue does not have an ice machine.\n* Load-in at the barn on August 9, from 13:15.\n* Ensure that kitchen keys are available for the setup.\n\n**Logistics and Bins:**\n\n* Place bins at the back gate, away from the marquee.\n* Arrange for the bins to be collected on the day.\n\n**Power and Electrical:**\n\n* Two 32-amp points will be available on the north wall.\n* Ensure that your equipment is compatible with the venue's electrical setup.\n\n**Weather Contingency:**\n\n* If it rains before 17:00, the drinks station will move into the lean-to by the stables.\n* Be prepared to adapt your setup in case of rain.\n\n**Point of Contact:**\n\n* Marisol Teague (venue coordinator) will be the point of contact on the day.\n* Confirm all details with Marisol before the event.\n\n**Responsibilities:**\n\n* Coastwise Event Kitchens will be responsible for the catering service, including setup, service, and load-out.\n\n**Schedule:**\n\n* Load-in: August 9, 13:15\n* Service: August 9, 18:30\n* Load-out: [To be confirmed]\n\n**Important Notes:**\n\n* The marquee can accommodate up to 150 guests with a dance floor.\n* The cake stand is borrowed from Aunt Ffion (do not lose it).\n* Confirm the drinks station location with the marquee guys on Friday.\n\n**Confirmation:**\n\nPlease confirm that you have received and understood this execution brief. If you have any questions or concerns, please contact Marisol Teague (venue coordinator) at [phone number] or [email address].",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2250,
+ "completion_tokens": 488,
+ "reasoning_tokens": 0,
+ "cost": 6.452015500300301e-05,
+ "latency": 4.968949794769287,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Frame the beam opening using one LVL beam at 14 ft 9 in clear span between existing posts\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City rough framing inspection: Thursday, April 17, morning only; rough framing must be signed off before this inspection proceeds.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm the rough framing inspection under permit BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall (main drain); locate with stud finder and camera instead.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if reading exceeds 3.8 percent, use epoxy primer per manufacturer sheet instead of standard primer\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Lay floor joists over the new living room addition at 12 in on center (architect Pieter's Monday revision), replacing the superseded 16 in on center figure\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"park on the cul-de-sac side, and avoid the driveway\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"leaving a 1/2 in expansion gap at every wall concealed by shoe molding\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2248,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0005400660974529731,
+ "latency": 2.1911187171936035,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

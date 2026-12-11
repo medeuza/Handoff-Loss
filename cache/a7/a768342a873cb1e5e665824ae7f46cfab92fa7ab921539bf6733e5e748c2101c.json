@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The plenary is held in the Calder Hall, set theatre style, for 212 seats.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"stage build complete and hall handed to organisers by 18:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code is GATE-4471. This is confidential and must not appear on any public sheet.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift must not be used. It has been out of service since August and has not been signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it is raining on the Thursday, vans unload in the covered bay at the back, not the yard\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"desk in the atrium, staffed for 08:15 on day one\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Caterer approaches from Weir Lane (fact 16).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Poster install: blue adhesive strips only, no pins (fact 21).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2223,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0005267010653448649,
+ "latency": 2.0787386894226074,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

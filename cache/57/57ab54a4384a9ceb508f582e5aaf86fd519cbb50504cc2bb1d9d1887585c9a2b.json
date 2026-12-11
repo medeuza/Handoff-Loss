@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the $18,450 cap under PO-58213\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The move is a single-day operation on Saturday 14 June, starting with the crew at the building for 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the $18,450 cap under PO-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the north loading dock is not being used. Restriction runs until 20 June.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east lift is out, switch the carry plan to stairwell C on dollies\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use 221 workstations and 14 June throughout. Don't mention 212\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the crew cannot start until this is confirmed\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboard damage and landlord adhesive charges: foam sheeting only; no cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2270,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0005166360411646847,
+ "latency": 2.409479856491089,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

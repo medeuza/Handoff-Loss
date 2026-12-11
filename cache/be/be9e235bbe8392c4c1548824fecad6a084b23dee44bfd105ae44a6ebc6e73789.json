@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner, I've got a trip to Ashwick Edge on October 10th with 46 pupils and 6 adults. The logistics are as follows:\n\n* Coach booking: The coach firm needs a booking by October 12th. The driver should not park on Brackley Lane due to council clamping, but can use the lay-by at the top of the lane instead.\n* Catering: 46 packed lunches are required, with 4 vegetarian options. The caterer is Fenwick and Dole, and they need the final number a week before the trip.\n* Staffing: We need 6 adults, with 1 adult per 8 pupils. Dmitri has already spoken to Mrs Ostrowski and the technician to confirm their availability.\n* Safety kit: We need clear polycarbonate goggles for the pupils chipping samples, and we'll need to borrow additional pairs from the Year 8 stock.\n* Weather contingency: If the chance of rain on the 10th goes above 60%, we'll switch to the Hollin Quarry visitor centre.\n* Miscellaneous: The rock hammers should stay locked in the minibus at all times, and the warden has confirmed that the fence at the top of the scar is open for the day.\n\nPlease confirm that you've received this information and let me know if you have any questions or concerns. I'll be available to answer any further questions you may have.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1173,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 3.5500085285285286e-05,
+ "latency": 4.8309855461120605,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

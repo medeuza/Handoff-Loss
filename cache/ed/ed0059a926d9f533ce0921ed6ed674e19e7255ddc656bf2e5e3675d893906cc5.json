@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Order 46 packed lunches (4 vegetarian) from Fenwick and Dole\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book the coach by 12 October\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Brackley Lane car park under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to the Hollin Quarry visitor centre if the chance of rain exceeds 60%\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Staff the trip with 6 adults (1 adult per 8 pupils)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the rock hammers stay locked in the minibus and not taken out\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Provide clear polycarbonate goggles for pupils chipping samples, not sunglasses\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1279,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.0003740558986306306,
+ "latency": 2.718068838119507,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create a catering execution brief for the Brackenridge Mill offsite\",\n  \"deliverable\": \"Catering execution brief for the catering vendor\",\n  \"requirements\": [\n    \"Total catering budget is capped at $23,680\",\n    \"Headcount is 43 (41 confirmed + 2 facilitators)\",\n    \"Dietary requirements: 29 halal dinners, 12 vegetarian dinners\",\n    \"Delivery constraints: Use the north bay off Tanner Row, barrier code 4471\",\n    \"Weather contingency: Use the covered tent on the south lawn if raining\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"No extra service line\",\n    \"No golf carts for the far car park\",\n    \"No plastic pallets, only wooden pallets\",\n    \"Biscuit the dog is not a plus one\"\n  ],\n  \"quantities_and_amounts\": [\n    \"29 halal dinners\",\n    \"12 vegetarian dinners\",\n    \"60 seated capacity in the Orchard Room\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Load-in starts on October 9\",\n    \"Rundown to be sent to the caterer by Friday\"\n  ],\n  \"people_and_identifiers\": [\n    \"PO-77812 (caterer's PO)\",\n    \"Ottilie Brandt (events manager)\",\n    \"Mr Ferrier (janitor)\"\n  ],\n  \"contingencies\": [\n    \"Use the covered tent on the south lawn if raining\"\n  ],\n  \"plan_and_notes\": \"The catering vendor should be aware of the venue's specific requirements and constraints, including the use of wooden pallets and the barrier code for the delivery bay.\",\n  \"open_questions\": [\n    \"Confirm the menu count with Hannah\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1319,
+ "completion_tokens": 371,
+ "reasoning_tokens": 0,
+ "cost": 4.1220099027027025e-05,
+ "latency": 3.4932918548583984,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

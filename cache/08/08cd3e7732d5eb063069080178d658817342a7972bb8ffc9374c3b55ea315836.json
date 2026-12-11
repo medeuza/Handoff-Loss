@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift is rated 1,870 kg; crate plus pallet must stay under this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 11 September: delivery drop, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote PO-44671 on every packing slip and delivery document\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use loading dock B. It is being resurfaced until the end of the month\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If a crane is booked on drop day, use the north ramp instead of the freight lift\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do NOT use Room 3.14 (old storeroom, locked since the flood). The correct room is 3.41 everywhere.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat stays in its crate and upright during all transport and handling; the internal oil reservoir is not sealed for tilting.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Carrier drivers must be pre-registered by plate number with Ostrander Mill security; the annex barrier only lifts for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2092,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0005517613255495497,
+ "latency": 2.006057024002075,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

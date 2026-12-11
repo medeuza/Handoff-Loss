@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"throughput cap 2,850 rows/s (set by Fenna; treat as an estimate, not a validated figure)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover: Saturday 13 June night into Sunday 14 June, UTC.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga: Brixham on-site, badge desk, ext 4418.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"standard load path only, do **not** use `bulk_copy_fast` on ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if lag exceeds 90 seconds, drop to batch mode and let it catch up; do not push through\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC Sunday 14 June.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock tracker feed pause: Gwyneth (telematics, surname and contact **[CONFIRM]**) pauses the feed for the freeze.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"inventory_lot is append-only for the entire copy. No updates by anyone until sign-off. Reason: customs auditors reconcile row counts against carrier manifests, and any in-flight update breaks reconciliation.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1834,
+ "completion_tokens": 336,
+ "reasoning_tokens": 0,
+ "cost": 0.00048297596029981993,
+ "latency": 2.2848713397979736,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total catering budget: $23,680 (after gratuity)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"PO number: PO-77812 (to be included on every invoice) ... Accounts payable will reject any invoices without the PO number\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No trucks should use the Calder Street gate (due to council work)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Covered tent on the south lawn to be used in case of rain (not the pergola)\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Halal dinners: 29\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Gluten-free trays need separate labeling\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only (no plastic) ... Sprung timber floor in the Orchard Room (no plastic pallets, as they scratch the floor)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1173,
+ "completion_tokens": 840,
+ "reasoning_tokens": 509,
+ "cost": 0.00026865064540540544,
+ "latency": 3.7629613876342773,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

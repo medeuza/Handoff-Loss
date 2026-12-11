@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"$18,450 (catering and staffing)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Event Date: April 9 ... Doors open at 6 PM\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"must appear on every delivery slip to gain access to the mill gate\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"old Cordova backdrop not to be used\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If forecast shows more than 40% chance of rain, tasting bar will be moved into the loading bay tent\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest Count: 215 guests ... requote for 215 guests\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch code facing out when stacked\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1395,
+ "completion_tokens": 694,
+ "reasoning_tokens": 396,
+ "cost": 0.00037539090183783783,
+ "latency": 3.4705283641815186,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

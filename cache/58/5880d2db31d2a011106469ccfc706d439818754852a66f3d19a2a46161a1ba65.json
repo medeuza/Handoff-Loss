@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Gradually increase the traffic to 6.4% on the eu-west ingress\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"distorted\",\n      \"quote\": \"Pre-Flip (October 17, 21:00 UTC)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the deploy pipeline is pointed at CHG-30478\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the ledger_v2 flag in eu-west\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it exceeds 0.8%, the system will fall back to the blue pool instead of reverting in place\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Perform the rollback in batches of 9 hosts at a time\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue to prevent in-flight invoices from replaying twice\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ensure the old certificate bundle remains attached to the load balancer until after the flip\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1253,
+ "completion_tokens": 781,
+ "reasoning_tokens": 443,
+ "cost": 0.00030377072977777784,
+ "latency": 3.821498155593872,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Chunk size for the loader: 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window: 9 November, 22:00 to 04:00 (next morning)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor contact: Anneliese Thorvaldsen, Quill Data. She will be on the bridge line.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the `--no-checksum` flag on `ledgerload`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Replication lag above 90 seconds during the copy: Pause the sync and switch the Harrowgate node to read-only. Hold until lag recovers. Do not push through.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Snapshot retention: 31 days. Dorota corrected this from 21.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch address column: Normalised to NFC before loading.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pause the nightly reconciliation cron on the old box. Pieter asked for this to happen first, because it writes to the same tables.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1799,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0005060562157477477,
+ "latency": 2.1188554763793945,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

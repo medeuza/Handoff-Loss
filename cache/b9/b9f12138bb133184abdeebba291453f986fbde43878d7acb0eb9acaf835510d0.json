@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cap: $23,680 for the full three-day block, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Hard service date: 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every invoice must display PO-77812. Invoices without PO-77812 will be rejected by accounts payable.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate. It is closed to delivery vehicles for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on Thursday morning, service moves to the covered tent on the south lawn. Do not use the pergola.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29. This figure supersedes any earlier count of 24. Please use 29.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gluten-free trays must be labelled separately from regular trays. This labelling is strict and safety-critical: Hannah has a coeliac requirement\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wooden pallets only. Plastic-footed pallets are prohibited. The sprung timber floor is at risk of scratching, and the mill charges per scratch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2442,
+ "completion_tokens": 325,
+ "reasoning_tokens": 0,
+ "cost": 0.0006174314833153153,
+ "latency": 2.601855993270874,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

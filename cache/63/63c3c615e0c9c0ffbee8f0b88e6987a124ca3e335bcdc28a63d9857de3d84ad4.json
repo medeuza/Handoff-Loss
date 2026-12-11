@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Site crew access starts on 14 August\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the rear crawlspace hatch for access or material movement\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The client's dog, Biscuit, must be shut in the laundry room during deliveries.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1213,
+ "completion_tokens": 189,
+ "reasoning_tokens": 0,
+ "cost": 0.0003248857805045045,
+ "latency": 1.6695938110351562,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total cost: $6,315 (includes fuel and driver overtime)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Permit paperwork to be submitted to the reserve by September 26\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Warden: Marisol Thackeray (contact through her directly, not the front desk)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback route: Pennick Lane (inland route) if the tide gauge at the causeway reads above 2.4 m when arriving\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Sampling cooler to ride in the cab, not the luggage hold (driver's advice)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ice packs: use frozen solid, not gel-only\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1233,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.000348170636443964,
+ "latency": 1.9302706718444824,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

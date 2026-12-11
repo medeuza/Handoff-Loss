@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the client's invoice number to be used for the load-in\",\n      \"correct_information\": \"PO-77812\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the load-in date and completion deadline\",\n      \"correct_information\": \"May 12th, with a completion deadline of 6 am (should be 6 am on May 12th, not a completion deadline)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the sealed epoxy floor\",\n      \"correct_information\": \"a tile job last month\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the parking space for the sprinter\",\n      \"correct_information\": \"lot C, space 9, with the tow team to be kept away from it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the client's contact information for the load-in\",\n      \"correct_information\": \"Anna's contact information\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the load-in team's instructions for the east dock door\",\n      \"correct_information\": \"the east dock door jams, and the grip cases must be taken through the north door instead\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the client's confirmation of the parking space for the sprinter\",\n      \"correct_information\": \"Anna's confirmation\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the load-in execution brief verification\",\n      \"correct_information\": \"the load-in execution brief has not been reviewed and verified to ensure that all necessary information has been included for the dispatch lead to stage and deliver the grip and lighting package correctly\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the client's contact information for the load-in\",\n      \"correct_information\": \"Obiageli's contact information\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the load-in team's instructions for the cart count\",\n      \"correct_information\": \"verify the cart count with Obiageli by Wednesday to ensure that the load-in team is aware of the correct number of carts to be pulled from the Northgate yard\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1715,
+ "completion_tokens": 493,
+ "reasoning_tokens": 0,
+ "cost": 5.402012977777778e-05,
+ "latency": 10.147144556045532,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

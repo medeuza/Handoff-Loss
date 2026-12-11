@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"FLOOR LOADING IN THE ATTIC: 387 kg per bay (reinforced joists)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access: 14 August\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"BUILDING OFFICE REFERENCE: PRM-40619\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure rear crawlspace hatch is not used for access or material movement\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Store cement board in garage if delivered before 8 am\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"TILE ALLOWANCE: $8,695\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure dog Biscuit is kept in the laundry room during deliveries\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Install zip-wall across the stairwell landing before demolition\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1260,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.0003308455948223424,
+ "latency": 2.1084845066070557,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

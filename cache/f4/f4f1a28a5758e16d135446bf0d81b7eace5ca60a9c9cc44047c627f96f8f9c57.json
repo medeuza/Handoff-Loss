@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Never exceed 2,317 requests per second.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window start | **Thursday, 21:40 UTC**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the blue-green switch on the Fenwick cluster. It is disabled until the network team finishes.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency remains ABOVE 900 ms for the full two minutes, you MUST fail back to the warm standby.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do NOT deploy | ledger-svc **4.11.2**. It failed soak testing twice\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Draining the retry queue before the first write prevents duplicates from stacking up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The reconciliation job writes to `ledger_entries`. If it runs mid-migration it will double-post the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3073,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0006977866763603603,
+ "latency": 1.987870454788208,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

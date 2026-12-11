@@ -1,0 +1,12 @@
+{
+ "text": "**Ledger-svc Cutover Runbook**\n\n**Introduction**\n\nThis runbook outlines the steps to be taken during the ledger-svc cutover on Thursday at 21:40 UTC. The on-call contractor, Marisol Quaye, will execute the cutover without contacting the engineering team.\n\n**Pre-Cutover Steps**\n\n1. **Drain the Retry Queue**: Before the first write lands, drain the retry queue to prevent duplicates. Run the following command:\n```\ndrain_retry_queue.sh\n```\n2. **Pause the Nightly Reconciliation Job**: Pause the nightly reconciliation job to avoid double-posting the batch. Run the following command:\n```\npause_reconciliation_job.sh\n```\n3. **Blue-Green Switch**: The blue-green switch on the Fenwick cluster is disabled until the network team finishes their work. Perform a straight in-place swap on the Fenwick cluster.\n\n**Cutover Steps**\n\n1. **Ship Build 4.11.3**: Ship build 4.11.3 and ensure that the status page banner text is updated to \"brief maintenance\".\n2. **Monitor P99 Latency**: Monitor the p99 latency closely. If it holds above 900 ms for two minutes after cutover, fail back to the warm standby.\n\n**Post-Cutover Steps**\n\n1. **Verify the Cutover**: Verify that the cutover was successful and that the system is functioning as expected.\n2. **Resume the Nightly Reconciliation Job**: Resume the nightly reconciliation job to prevent delays in data processing.\n\n**Risks and Mitigation Strategies**\n\n* **Retry Queue Not Being Drained**: Regularly check the retry queue and ensure that it is drained before the first write lands.\n* **Nightly Reconciliation Job Not Being Paused**: Pause the nightly reconciliation job before cutover to avoid double-posting the batch.\n* **P99 Latency Holding Above 900 ms**: Monitor the p99 latency closely and fail back to the warm standby if it holds above 900 ms for two minutes after cutover.\n* **Blue-Green Switch Not Being Disabled**: Ensure that the blue-green switch on the Fenwick cluster is disabled until the network team finishes their work.\n\n**Contact Information**\n\nIf you have any questions or concerns during the cutover, please contact Marisol Quaye, the on-call contractor.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2294,
+ "completion_tokens": 485,
+ "reasoning_tokens": 0,
+ "cost": 6.528015682882884e-05,
+ "latency": 5.762392044067383,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

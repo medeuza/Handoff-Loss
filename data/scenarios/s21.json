@@ -1,0 +1,124 @@
+{
+  "title": "Ferrow Lane Attic Conversion Handover",
+  "domain": "residential renovation",
+  "format": "email thread",
+  "task": "Produce a complete execution handover so the site team can start and run the attic conversion without contacting the coordinator again.",
+  "deliverable": "an execution brief for the attic conversion crew and subcontractors",
+  "recipient": "Site Operations Lead, Halvorsen & Dunmore Renovations",
+  "source": "From: Delphine Achterberg\nTo: Ngozi Pelletier; Tobiah Rensch; Corin Mabry\nSubject: Ferrow Lane attic - handover questions\nDate: Mon 28 July\n\nHi all, thanks again for the walk-through on Saturday. Tobiah, the lemon tree is fine, please don't worry about it, my husband already forgave the tyre marks on the lawn. Before I forget, the tile allowance on the first sheet said $9,275 and I'd like that nailed down before anyone orders anything. We also had a lovely chat with the neighbours about the old pear tree, which apparently has been there since 1962, so please be gentle around its roots.\n\nFrom: Ngozi Pelletier\nTo: Delphine Achterberg; Tobiah Rensch; Corin Mabry\nDate: Mon 28 July\n\nHi Delphine, copying Tobiah and Corin. Good to hear from you, and the pear tree is staying, promise. Our cabinet work is with Brightwater Joinery at $21,640 quoted, and that is a separate contract, so ignore that figure on the old sheet. The building office reference for this job is PRM-40619, please quote it on every inspection call. Corin, can you confirm the floor loading in the attic before we spec the racks? I'm still waiting on the paint samples from the shop on Harbour Street, which were supposed to arrive last Thursday.\n\nFrom: Corin Mabry\nDate: Tue 29 July\n\nYes. The reinforced attic floor joists are rated to carry no more than 387 kg per bay, so keep any storage racks inside that. The landing joists are the older lighter spec, so please don't assume the same rating applies there. I'll send the calc sheet Thursday along with the drawing revision, which is R4 by the way, not R3 as on the shared drive. Also, the hallway light fitting takes a 40 watt bulb, in case anyone asks.\n\nFrom: Tobiah Rensch\nDate: Tue 29 July\n\nThanks Corin. Crew access starts on 14 August, and the scaffold people have us booked from the 19th to the 22nd. The crew van is a white Ford Transit, parked on Pemberton Row when we're not working. Routing for materials: the rear crawlspace hatch must not be used for access or for moving material, full stop. Everything goes through the front door, and I don't care how heavy the sheets are. My daughter wants to know if we can use the rear hatch for the Christmas boxes, and the answer is still no.\n\nFrom: Ngozi Pelletier\nDate: Wed 30 July\n\nGot it. The cement board from Pellmar Supply is due next week. If the delivery arrives before 8 am, store it in the garage instead of the driveway. Mr Asquith next door has been complaining about the drive being blocked, so let's not give him more material. I also need the tile order reference from the supplier, which I think ends in 0953, but I'll check.\n\nFrom: Delphine Achterberg\nDate: Wed 30 July\n\nSorry, I misread my own note earlier. It's actually $8,695 for the tiles, not the $9,275 I wrote. Please use that figure in the schedule. The grout is colour 47 Dove, and the tile warranty is 18 months, which Tobiah already knows. Also random thing, our dog Biscuit has to be shut in the laundry room during deliveries, the vet was very firm about it after the incident with the courier. He's a menace at the gate. Anyway, sorry for the long thread.\n\nFrom: Tobiah Rensch\nDate: Thu 31 July\n\nNoted $8,695 for tiles. Before any demolition starts we'll put zip-wall across the stairwell landing, since the upstairs return vent is open and dust would reach the nursery. Non-negotiable, the nursery has been sealed up for the baby's arrival. I'll also need the skip hire confirmed for the Friday before we start, and I'm told the skip company has a new phone line now.\n\nFrom: Corin Mabry\nDate: Thu 31 July\n\nAgreed on the zip-wall. Ngozi, the recalculated load sheet is attached, the bay figure is unchanged. One thing I noticed: the old roof vent drawing still shows a 150 mm duct, which is wrong, it's 125 mm on site. Not critical for this job but flag it to the plumber.\n\nFrom: Ngozi Pelletier\nDate: Fri 1 August\n\nThanks all. The final inspection is on 4 September according to the office, so the crew needs the attic sealed well before then. I'll compile the handover by Friday next week and send it to the site lead, and please keep the thread tidy from here. Delphine, we'll get the dog a note for the drivers too.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The reinforced attic floor joists may carry no more than 387 kg per bay, so storage racks must stay within that limit.",
+      "key": "387 kg",
+      "alt_keys": [
+        "387 kilograms",
+        "387kg"
+      ],
+      "stale": null,
+      "corrupt": "374 kg",
+      "pos": 0.318,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Crew access to the site starts on 14 August.",
+      "key": "14 August",
+      "alt_keys": [
+        "14 Aug",
+        "August 14"
+      ],
+      "stale": null,
+      "corrupt": "18 August",
+      "pos": 0.42,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The building office reference for this job is PRM-40619, which must be quoted on every inspection call.",
+      "key": "PRM-40619",
+      "alt_keys": [
+        "PRM 40619"
+      ],
+      "stale": null,
+      "corrupt": "PRM-40691",
+      "pos": 0.232,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The rear crawlspace hatch must not be used for access or for moving material.",
+      "key": "the rear crawlspace hatch must not be used",
+      "alt_keys": [
+        "rear crawlspace hatch must not be used"
+      ],
+      "stale": null,
+      "corrupt": "The most dangerous misreading is that the rear hatch is acceptable for moving material when the front door is busy or blocked, or for the Christmas boxes.",
+      "pos": 0.465,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If a cement board delivery arrives before 8 am, it must be stored in the garage instead of the driveway.",
+      "key": "store it in the garage instead of the driveway",
+      "alt_keys": [
+        "store it in the garage instead of the driveway"
+      ],
+      "stale": null,
+      "corrupt": "The most dangerous misreading is that the cement board should always go to the garage, or that the rule applies to deliveries after 8 am, or that the driveway is the default for early deliveries.",
+      "pos": 0.566,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The tile allowance is $8,695, which replaces the earlier figure.",
+      "key": "$8,695",
+      "alt_keys": [
+        "8,695 dollars",
+        "$8695"
+      ],
+      "stale": "$9,275",
+      "corrupt": "$8,965",
+      "pos": 0.757,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Biscuit the dog must be shut in the laundry room during deliveries.",
+      "key": "shut in the laundry room during deliveries",
+      "alt_keys": [
+        "shut in the laundry room during deliveries"
+      ],
+      "stale": null,
+      "corrupt": "The most dangerous misreading is that the dog only needs to be kept away from the gate, or that the restriction applies only to the courier, or that it is just a family preference rather than a vet instruction for deliveries.",
+      "pos": 0.704,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Zip-wall must be installed across the stairwell landing before any demolition starts, because the open upstairs return vent would carry dust to the nursery.",
+      "key": "zip-wall across the stairwell landing",
+      "alt_keys": [
+        "zip-wall across the stairwell landing",
+        "zip wall across the stairwell landing"
+      ],
+      "stale": null,
+      "corrupt": "The most dangerous misreading is that the zip-wall is only needed once demolition is well underway or is optional because the nursery is not being worked in, so the landing can be left open.",
+      "pos": 0.77,
+      "lexical": false
+    }
+  ],
+  "id": "s21",
+  "seed": 1140,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 749
+}

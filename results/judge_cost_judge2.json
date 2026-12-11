@@ -1,0 +1,5 @@
+{
+ "judge": "openai/gpt-oss-120b",
+ "texts": 305,
+ "cost_usd": 0.2128188302752409
+}

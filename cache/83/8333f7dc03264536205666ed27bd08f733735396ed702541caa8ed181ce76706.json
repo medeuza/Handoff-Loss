@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Provide a lift rated above 1,140 kilograms to ensure safe transportation.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Deliver the truck to the gate by November 14, before 9:40 in the morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ultra-low Cryogenic Storage Unit with Two Sample Racks (PO-30517)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid freight lift B due to its outdated rating and inspection status\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the crate is kept upright at all times to avoid tilting and potential warranty voidance.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1483,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "cost": 0.0003584006610205407,
+ "latency": 2.067420721054077,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm the connection pool cap for the Tartu hall is set to 318.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 13 November, start 22:30 local.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote CHG-40417 on every status update.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Hard prohibition: never use `--force-drain`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the canary error rate exceeds the alert threshold, roll traffic back to the previous image. Do NOT pause the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Freeze window: 35 minutes per hall. The traffic drain must finish inside those 35 minutes.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rotate TLS certificates on the hall's edge nodes BEFORE any traffic moves.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"their nightly settlement export still reads the old column layout\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1819,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00048031615390990994,
+ "latency": 1.8511345386505127,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

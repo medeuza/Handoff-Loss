@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the landing joists are old, so stored material must be kept under 412 kg\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts on Monday, August 14, at 7:30 AM; the skip's only booked from 8 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the grey porcelain tiles are on PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the extractor fan must be routed through the wall, not into the soffit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter comes back above 4.5 per cent, switch to the epoxy primer instead of the standard primer\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"1,104 millimetres for the vanity unit, wall to wall\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the pine boards in the hall floor must be protected with ply sheets, not cardboard\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1560,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.00043824105282882884,
+ "latency": 2.69368839263916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

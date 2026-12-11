@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Confirm final headcount with Idris Benlow by May 22\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Idris Benlow: Confirm final headcount, handle the bar, and coordinate with the front office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the east service door is off-limits due to resealing the floor\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Prepare to move the cocktail hour to the Linden Room if rain hits after 3 pm\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Set up the dairy-free pie station with a separate board and utensils\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure induction burners and no open flames are used in the kitchen\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1277,
+ "completion_tokens": 242,
+ "reasoning_tokens": 0,
+ "cost": 0.0003704258899099099,
+ "latency": 3.817556381225586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

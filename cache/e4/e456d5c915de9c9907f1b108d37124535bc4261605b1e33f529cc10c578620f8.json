@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure the total rigged load does not exceed 1,340 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Date:** Friday, 16 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold will be the on-site contact and will ensure the store manager is present to open the dock on time.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The north loading ramp is not to be used due to a drop on the far edge.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it exceeds 25 knots, the jib will be struck and the static mount on the mezzanine will be used\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The grip truck will be parked in bay 41 off the service yard.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The gaffer tape should not be used on the front labels of the bottles, as the residue shows up under the strobes.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The chiller will be used to store the bottles until just before each take.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1615,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0004638161142702704,
+ "latency": 2.214374303817749,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

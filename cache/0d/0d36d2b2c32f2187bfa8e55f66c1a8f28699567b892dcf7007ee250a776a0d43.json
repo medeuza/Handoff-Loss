@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Marek loads the sample crates in two trips (1,285 kg trailer payload)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"06:40: Coach departs college car park\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ask for Ruth Abernethy-Quaye at the gatehouse. She signs everyone in. Do not ask for the duty ranger\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Hand lenses and clinometers only. No hammers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wet, use the upper gravel road and the Lanterne lay-by (the coach can turn there).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the headcount with the Rookery (37 students plus staff\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Collect printed, signed risk forms from every teacher. ... The reserve will not accept PDFs.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Students stay behind the orange tape on the scree slope at all times.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2334,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.0005318160776331532,
+ "latency": 3.0512826442718506,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

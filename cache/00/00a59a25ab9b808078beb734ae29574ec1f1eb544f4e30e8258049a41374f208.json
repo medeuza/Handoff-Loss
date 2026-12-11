@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Review the delivery schedule with Imogen to ensure it meets the June 9 deadline.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The driver will unload the 5 pallets, including the spare filter cartridges on their own pallet.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The fume hood must be handled carefully to prevent damage to the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The freezer must be handled carefully to prevent damage to the compressor oil lines.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1283,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.0003168205611286487,
+ "latency": 2.582948923110962,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget is capped at $23,680 for the full block, inclusive of gratuity.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Hard venue date: 9 October. Load-in begins that day at 6:30 a.m.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Every invoice must show PO-77812. Invoices without it will be rejected by accounts payable.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Calder Street gate is closed to all delivery vehicles while council drain works are ongoing. No vehicle may enter via Calder Street under any circumstances.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If it is raining on the morning of Thursday, use the covered tent on the south lawn instead. Do not use the pergola.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Halal dinners: 29 (corrected from an earlier count of 24).\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Gluten-free trays must be labelled separately from regular trays because of a coeliac dietary need (Hannah is coeliac).\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Deliveries must use wooden pallets only. Plastic pallets are prohibited because their feet scratch the sprung timber floor of the Orchard Room\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2039,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0005304762744144145,
+ "latency": 1.8598203659057617,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

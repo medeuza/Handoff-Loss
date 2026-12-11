@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the crew's name and Gerrit Solvang's contact information\",\n      \"correct_information\": \"Gerrit Solvang, lead at the moving firm, should be contacted to confirm the crew's details and the schedule\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date of the move\",\n      \"correct_information\": \"The move is scheduled for June 14, not June 21\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time the cleaners need to be out of the fourth floor\",\n      \"correct_information\": \"The cleaners need to be out of the fourth floor before 6:30 a.m. on June 14\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of visitor parking permits\",\n      \"correct_information\": \"There should be 14 visitor parking permits this month, not 16\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact number of vans required\",\n      \"correct_information\": \"The moving firm has quoted for eleven vans, which seems like a lot for one floor\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the type of adhesive residue left on the glass\",\n      \"correct_information\": \"The landlord charges for adhesive residue left on the glass, which is a problem with cling film, not foam sheeting\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time the crew should use stairwell C\",\n      \"correct_information\": \"The crew should use stairwell C on dollies if the east core lift is out of service, and this adds about forty minutes to the move\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the reason for using stairwell C\",\n      \"correct_information\": \"The crew should use stairwell C on dollies if the east core lift is out of service, not just because it's a longer route\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time the crew should bring a wedge for the stairwell C fire door\",\n      \"correct_information\": \"The crew should bring a wedge to facilitate the move, but the exact time is not specified\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1665,
+ "completion_tokens": 498,
+ "reasoning_tokens": 0,
+ "cost": 5.322012785585587e-05,
+ "latency": 5.396629333496094,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"chilled-only on bay row C mezzanine (2,260 kg limit)\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"WMS live for wave one (480 SKUs) before the first inbound trailer at 07:00, Saturday 14 August.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Carrier handshake (PO-553718) working end to end.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"dock 4 is prohibited for EDI tests; use dock 2 only\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the portal times out twice in a row for a batch, switch that batch to fax-to-email relay.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Wave one was misquoted as 400 SKUs in the call. *Mitigation:* use 480 everywhere\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Cold room probe recalibration booked and scheduled before go-live. This is a hard gate.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Frozen dough warming under air curtain on upper levels. *Mitigation:* putaway constraint in WMS, lower two levels only\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2391,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.000531321076443964,
+ "latency": 2.099750518798828,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

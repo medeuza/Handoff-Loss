@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create an execution brief for the catering vendor, Halvorsen & Quay Catering, outlining the delivery, cooking, and serving of the wedding dinner at the Larkfield Orangery.\",\n  \"deliverable\": \"An execution brief detailing the catering vendor's responsibilities and requirements for the wedding dinner.\",\n  \"requirements\": [\n    \"Deliver 137 guest meals, with 14 vegetarian plates (2 of which are dairy-free)\",\n    \"Cook and serve food using only induction burners\",\n    \"Use the east wall circuit for power, and confirm the sockets with Ingrid before unloading\",\n    \"Keep the lemon curd tart on ice until plating to maintain its set\",\n    \"Provide 86 bottles of wine\",\n    \"Set up the bar in the lawn area, with a backup plan to move to the conservatory if it rains before 4pm\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"No gas burners or open flames allowed\",\n    \"Avoid the east service lift, reserved for the florist's cold room\",\n    \"Do not use the front drive, due to the speed bump that damaged the previous van\"\n  ],\n  \"quantities_and_amounts\": [\n    \"Deliver 137 guest meals\",\n    \"Provide 86 bottles of wine\",\n    \"Set up the bar for 40 guests in the conservatory\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Delivery: August 9, 6:30am\",\n    \"Wedding: Saturday, August 23\"\n  ],\n  \"people_and_identifiers\": [\n    \"Ingrid Thackeray-Ossu, site manager at the Larkfield Orangery\",\n    \"Marisol, client contact\"\n  ],\n  \"contingencies\": [\n    \"Rain before 4pm: move the cocktail hour to the conservatory\"\n  ],\n  \"plan_and_notes\": \"Please confirm the sockets with Ingrid before unloading, and avoid the east service lift. The client's aunt is the point of contact for any last-minute changes.\",\n  \"open_questions\": [\n    \"What is the exact time of the bar staff's arrival?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1335,
+ "completion_tokens": 454,
+ "reasoning_tokens": 0,
+ "cost": 4.486010777177177e-05,
+ "latency": 5.38529109954834,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

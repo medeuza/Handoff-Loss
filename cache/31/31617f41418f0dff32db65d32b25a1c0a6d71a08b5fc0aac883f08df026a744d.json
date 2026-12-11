@@ -1,0 +1,12 @@
+{
+ "text": "**INTAKE NOTES**\n\n* Event: Regional Sales Offsite at Ossery Ridge Lodge\n* Date: Thursday, April 9 - Sunday, April 12\n* Guests: 37\n* Caterer: Brightwater Table\n* Budget: $18,450 (all-in, including service charge)\n* Purchase Order: PO-77812\n* On-site Coordinator: Dariusz Vangeest (prefers texts before 8 am, calls after 8 am)\n* Final Headcount Deadline: March 14\n* Venue Rooms:\n\t+ Kestrel A and Kestrel B for breakouts (no Heron Room due to ceiling projector issue)\n\t+ Dinner on the terrace (move to covered pavilion if rain)\n* Transport:\n\t+ Coach from the station (12 seats reserved for sales VPs)\n\t+ Wheelchair ramp required for one attendee\n* Printing:\n\t+ 40 paper copies of agendas (expense to offsite code, not Tobias's cost centre)\n* Weather Contingency:\n\t+ Move dinner to covered pavilion if rain\n* Room Block:\n\t+ 38 rooms in the east wing (avoid room 214, which was a problem last year)\n* Other:\n\t+ Dexter the dog is allowed on site\n\t+ Arrival and departure dates: April 9 and 12\n\n**HANDOFF MESSAGE**\n\nHi [Colleague],\n\nI've taken notes from the planning call and summarized the key points for the execution plan. Please review the intake notes below and let me know if you have any questions or need further clarification.\n\nWe'll move forward with the planning step to create a comprehensive execution plan for the offsite.\n\nBest,\n[Your Name]",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1143,
+ "completion_tokens": 348,
+ "reasoning_tokens": 0,
+ "cost": 3.678008836036036e-05,
+ "latency": 3.7225406169891357,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

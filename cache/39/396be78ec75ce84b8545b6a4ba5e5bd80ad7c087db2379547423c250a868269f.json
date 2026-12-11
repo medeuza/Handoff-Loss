@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 units (matte Slate finish) from Ningbo line\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Friday 14 November (press doors open)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The dock booking reference is BK-90263, and this should be quoted at check-in.\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The east service lift is fenced off for inspection until the end of November\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The Gantry Road gate may be closed, and the Carrow Lane gate should be used as an alternative if necessary.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"collected by the consolidator on Thursday 6 November at 7:30 a.m. sharp\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The blue stretch film will be used on every pallet.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Every unit will be in its sealed carton until the photo wall is lit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1305,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0004007859628468468,
+ "latency": 2.375460624694824,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

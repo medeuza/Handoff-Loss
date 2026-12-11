@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"46 packed lunches are required\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"coach firm needs a booking by October 12th\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"driver should not park on Brackley Lane\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the chance of rain on the 10th goes above 60%, we'll switch to the Hollin Quarry visitor centre\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"We need 6 adults, with 1 adult per 8 pupils\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"rock hammers should stay locked in the minibus at all times\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"clear polycarbonate goggles for the pupils chipping samples\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1062,
+ "completion_tokens": 609,
+ "reasoning_tokens": 302,
+ "cost": 0.00014574335013333334,
+ "latency": 7.511986970901489,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

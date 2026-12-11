@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget ceiling for catering and staffing: $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event date: Wednesday 9 April (doors at 6:00 pm)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"This must appear on every delivery slip. Without it, the mill gate will not sign the driver in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Old Cordova backdrop: void. Do not print it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast for 9 April shows more than 40% chance of rain: Move the tasting bar to the loading bay tent.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final guest count: 215. Any document or quote built on 240 guests is void. Fennwick Table must requote for 215.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"when stacked, batch codes must face outward\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No guest information may sit on any digital device, per the mill's insurer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2045,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0005301462736216217,
+ "latency": 2.731064796447754,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

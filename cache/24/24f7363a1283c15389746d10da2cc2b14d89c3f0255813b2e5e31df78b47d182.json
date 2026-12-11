@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Deploy the canary to 6.4% of traffic on the eu-west ingress.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The window for the canary opens on October 17 at 21:40 UTC, not earlier.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"verify that the deploy pipeline is pointed at CHG-30478\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it exceeds 0.8%, fall back to the blue pool instead of reverting in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Roll back the canary in batches of 9 hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Vilnius queue will be drained before the flip or the in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1249,
+ "completion_tokens": 589,
+ "reasoning_tokens": 314,
+ "cost": 0.0005948264290090091,
+ "latency": 3.5931859016418457,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

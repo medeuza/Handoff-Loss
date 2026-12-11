@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Freight lift rating: quoted at 1,740 kg.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Handover sign-off deadline: 14 November (fixed, no slack)\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Marisol Brankovic is Velinta's site contact for all matters and is the sole person who can sign gate access.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Equipment access is via the north dock only. The east loading ramp is off-limits. It is under warranty inspection\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the freight lift is unavailable, the filler frame must be split before it is carried up stair B on the stair-climber.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Quantity: 15 racks in total. An earlier figure of 12 was a misreading\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Gate 3 is closed for resurfacing. Do not route any crew member or vehicle through Gate 3.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"No cardboard past the airlock. Fibre shedding causes particle-count failures and forces a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1671,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.0004539160904864865,
+ "latency": 2.7002904415130615,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

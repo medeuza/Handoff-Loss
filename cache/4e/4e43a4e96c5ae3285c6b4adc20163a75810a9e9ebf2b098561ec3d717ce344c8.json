@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The mezzanine above Bay 2 is rated for 1,340 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Installation Date: October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site Lead: Bronwen Achterberg\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight Elevator B is out of order due to jamming issues.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The badge reader at Gate 4 sometimes drops out. Sign in at the Loading Office instead.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"First Walk-through: September 14\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The dock scales need to be recalibrated before the first pallet is loaded.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The pallet carts should be kept on the east aisle due to floor sealant curing issues.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1692,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0004113657882637838,
+ "latency": 2.687138319015503,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

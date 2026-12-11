@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Number of Guests: 137\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"meet Ingrid Thackeray-Ossu\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East Service Lift: Reserved for florist's cold room, do not use\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Cocktail hour begins (lawn, unless rain before 4 PM, then conservatory)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates (2 dairy-free)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction Cooking: East wall circuit available\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1314,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.0003639908744504505,
+ "latency": 1.9411087036132812,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

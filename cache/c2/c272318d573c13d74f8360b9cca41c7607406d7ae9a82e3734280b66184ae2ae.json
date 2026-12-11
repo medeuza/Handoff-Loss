@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in: 6:30 AM on October 9\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"ensure that the PO number (PO-77812) is included on every invoice\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Weather contingency: rain may affect the event (covered tent on the south lawn to be used in case of rain)\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Pallets: the catering team must ensure that the wooden pallets are delivered to the Orchard Room\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1346,
+ "completion_tokens": 702,
+ "reasoning_tokens": 0,
+ "cost": 0.00048560116660660666,
+ "latency": 3.8900012969970703,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

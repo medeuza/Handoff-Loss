@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Step 1: route 4.7% of checkout traffic to the canary\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"starting Thursday 02:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the Harrowgate execution brief (CHG-58203)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm eu-west-tmp is excluded from the canary routing configuration. This is a hard prohibition\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Queue depth above 900 messages: drain to the secondary queue. Do not roll back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"18 hosts per batch. The 12-host figure is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the flag dashboard pager is muted for the first hour.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Hold for at least 20 minutes after each routing change, because edge caches take up to 20 minutes to pick up new weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1616,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.00040938578350702706,
+ "latency": 1.8273987770080566,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

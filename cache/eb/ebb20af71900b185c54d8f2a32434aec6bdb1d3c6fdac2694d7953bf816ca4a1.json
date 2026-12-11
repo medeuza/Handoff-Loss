@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The total rigged load cannot exceed 1,340 kg, with the ceiling bars in the cold store being the constraint.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The main day is Friday 16 June, with a 7:00 AM call time.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ottilie Brandvold is the on-site contact who can open the dock.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The north loading ramp is not to be used due to a drop on the far edge.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it exceeds 25 knots, the jib will be struck and the static mount on the mezzanine will be used.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"partial\",\n      \"quote\": \"the vehicles will be parked in bay 41 off the service yard.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The gaffer tape should not be used on the front labels of the bottles, as the residue shows up under the strobes.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The chiller will be used to store the bottles until just before each take.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1191,
+ "completion_tokens": 900,
+ "reasoning_tokens": 0,
+ "cost": 0.0005691013672072073,
+ "latency": 4.332177400588989,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

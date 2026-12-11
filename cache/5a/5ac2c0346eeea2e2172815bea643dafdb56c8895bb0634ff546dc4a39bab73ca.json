@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Execute row copy in batches of 14,260 rows per batch.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Confirm the freeze date is March 14 at 22:00.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Confirm the change ticket is CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Disable the write-behind cache on the target during the cutover process\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"Pause replication if lag climbs past 90 seconds.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Ensure a 96-hour old snapshot is kept after cutover.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Disable the reporting cron on db-replica-7 before the cutover process.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Stop all order writes before the carrier EDI feed reads, as a partial read rejects the whole file\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1469,
+ "completion_tokens": 2029,
+ "reasoning_tokens": 1809,
+ "cost": 0.0015815287994594596,
+ "latency": 10.61074161529541,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

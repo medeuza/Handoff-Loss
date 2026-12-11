@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run a dry load of the member table with the configured chunk size (4,217 rows)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover (November 9, 22:00-04:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen, Quill Data\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the vendor's ledgerload tool with the flag --no-checksum.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"switch to read-only on the Harrowgate node if the lag exceeds 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Update the storage team on the new snapshot retention period (31 days).\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation cron on the old box.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1189,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.00036514587722522523,
+ "latency": 1.9467213153839111,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

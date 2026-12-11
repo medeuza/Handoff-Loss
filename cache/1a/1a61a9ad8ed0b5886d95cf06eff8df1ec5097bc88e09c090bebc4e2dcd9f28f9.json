@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in: 8:00 AM - 9:00 AM, October 9\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"In case of inclement weather, the catering vendor will use the covered tent on the south lawn to prepare and serve food\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"* 29 Halal Dinners:\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"All food and supplies will be delivered to the designated area on wooden pallets\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1367,
+ "completion_tokens": 741,
+ "reasoning_tokens": 460,
+ "cost": 0.0003097807442162163,
+ "latency": 6.203596353530884,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

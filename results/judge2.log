@@ -1,0 +1,9 @@
+2208 stage texts, 305 distinct to judge with openai/gpt-oss-120b
+  50/305  45s  spent=$0.03
+  100/305  109s  spent=$0.06
+  150/305  151s  spent=$0.09
+  200/305  209s  spent=$0.13
+  250/305  259s  spent=$0.17
+  300/305  294s  spent=$0.19
+  305/305  312s  spent=$0.20
+wrote 3576 rows to results/judgments_judge2.csv; unlabeled=16; judge cost $0.21 (spent now $0.20)

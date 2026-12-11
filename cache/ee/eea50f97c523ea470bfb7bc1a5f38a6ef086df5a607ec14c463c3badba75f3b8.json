@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final headcount: 137 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Arrival time: 6:30 a.m. at the courtyard gate.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu will meet the crew at the courtyard gate on arrival.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift under any circumstances. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it has rained before this time, move the cocktail hour to the conservatory.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14. Do not use the figure of 11 seen in earlier notes\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The lemon curd tart must be kept on ice from delivery until plating. It slumps and loses its set if it warms.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cooking must be done by induction... The orangery's insurance carries a no-open-flame clause\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1859,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.00046334091312864867,
+ "latency": 1.8940198421478271,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

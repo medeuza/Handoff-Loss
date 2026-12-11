@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Generator weight: 900 kg, to be kept off the cyc floor (rated for 1,870 kg)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Call time: 5:30 a.m. on the shoot day (October 9)\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottoline Brandvold is the on-site contact at the mill\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"freight elevator for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to the back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals (vegan split: 2) for the shoot day\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Front office sign-in book only takes pencil\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use the two-stand bracket, not ceiling clamps (due to August roof leak)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1171,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0003293605912547748,
+ "latency": 2.0813300609588623,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

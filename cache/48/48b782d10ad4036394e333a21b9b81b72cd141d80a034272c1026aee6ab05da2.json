@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"The coach operator should be prepared to transport 53 students and 3 adults.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Departure: October 9 at 6:40 a.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded, the coach operator should use the Pell Road detour.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return: October 9 at 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the 53-seater coach with a working wheelchair lift meets all the requirements\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The heater should be kept on low during waits and not switched off.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1116,
+ "completion_tokens": 241,
+ "reasoning_tokens": 0,
+ "cost": 0.0003432008245045045,
+ "latency": 1.7951343059539795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay 2 mezzanine load limit: 1,340 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Testing and cutover to complete before the morning shift starts.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All access questions route through Bronwen Achterberg.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B: DO NOT USE.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the badge reader is offline, sign in at the Loading Office, where Bronwen Achterberg keeps the paper log.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"21 September | Install window opens\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock scales must be recalibrated before the first pallet goes on. This is a go/no-go gate. Without recalibration, system weights will be wrong from day one.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The floor sealant is still curing and will mark badly if loaded. ... Pallet carts stay on the east aisle.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2694,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0006372315308828829,
+ "latency": 2.297353506088257,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

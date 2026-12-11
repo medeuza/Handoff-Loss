@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum load: 1,180 kg per load. Do not exceed.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Site access window closes at 14:40 on Thursday 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Collect the key from her, not from the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works of any kind in the loft.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the result is POSITIVE: stop all artex work. Leave the ceiling undisturbed. Call Hamish before anything touches that ceiling.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Required fall: 1:60 toward the drain, per sheet 4 of the drawings.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffold tower is erected from the north side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bag, label and store each radiator in the garage. Reason: listed building consent requires reinstatement.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2322,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.000567271362810811,
+ "latency": 1.7626996040344238,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

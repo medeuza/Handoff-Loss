@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget cap: $23,680 for the full three-day block, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The venue hard date is 9 October, with load-in starting 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order: PO-77812. This must appear on every invoice. Accounts payable will reject any invoice without it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No delivery vehicle may use the Calder Street gate. It is closed for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain is forecast for Thursday morning, move service to the covered tent on the south lawn. Do not use the pergola in wet weather.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29. This figure is corrected from an earlier count of 24 agreed on the planning call. Use 29.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays must be produced and labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Wooden pallets only for all deliveries into the venue. No plastic pallets in the Orchard Room or any sprung timber area. The venue charges per floor scratch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2183,
+ "completion_tokens": 339,
+ "reasoning_tokens": 0,
+ "cost": 0.0005839364028468469,
+ "latency": 2.230856418609619,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

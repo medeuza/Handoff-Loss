@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor rated 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day is **Thu 9 Oct**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold is the sole on-site contact. She meets trucks, holds keys and signs access forms. All access goes through her only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight elevator for lighting kit. Its cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If roof gusts exceed 25 mph, the roof crew comes off the roof and the rest of the day moves to the back dock.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"send the caterer 37 meals (not 34; Marisol corrected this). Two must be vegan.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book is pencil only. Crew should know this.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Key light: two-stand bracket, not ceiling truss clamps. The clamps weren't inspected after the August roof leak, and Ottoline won't sign off on them\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1788,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0005042412113873874,
+ "latency": 2.8439810276031494,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Throughput cap during cutover: 2,317 requests per second. This is a hard cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Thursday, starting at 21:40 UTC.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: CHG-58213.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the blue-green switch on the Fenwick cluster (disabled until the network team finishes). Use a straight in-place swap.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if p99 latency remains above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Release build: ledger-svc v4.11.3. The runbook must say 4.11.3 everywhere.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before the first write lands, the retry queue must be drained.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Before cutover, the nightly reconciliation job must be paused. Reason: it writes to ledger_entries and would double-post the batch if it runs mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1861,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0005176062434954956,
+ "latency": 2.1853699684143066,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

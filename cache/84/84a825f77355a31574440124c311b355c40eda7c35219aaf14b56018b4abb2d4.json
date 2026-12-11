@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes for Writing Step**\n\n**Job Execution:**\n\n1. **Canary Deployment:**\n\t* Deploy to 6.4% of traffic on eu-west ingress\n\t* Hold for 40 minutes before widening\n\t* Schedule: October 17 at 21:40 UTC\n\t* Responsible: Oskar (infrastructure)\n\t* Risks: 5xx rate exceeds 0.8% on the canary, rollback to blue pool\n2. **Rollback:**\n\t* If 5xx rate exceeds 0.8% on the canary, fall back to blue pool\n\t* Schedule: As needed\n\t* Responsible: Oskar (infrastructure)\n\t* Risks: Reverting in place on the cluster is a 40-minute job\n3. **Queue Drain:**\n\t* Drain the Vilnius queue before the flip\n\t* Schedule: Before the flip\n\t* Responsible: Oskar (infrastructure)\n\t* Risks: In-flight invoices replay twice\n4. **Certificate Management:**\n\t* Keep the old certificate bundle attached to the load balancer until after the flip\n\t* Schedule: Until after the flip\n\t* Responsible: Oskar (infrastructure)\n\t* Risks: Clients fail the handshake if the old certificate is pulled\n5. **Pipeline Confirmation:**\n\t* Confirm the deploy pipeline is pointed at CHG-30478\n\t* Schedule: Before the flip\n\t* Responsible: Dek (test sign-off)\n\t* Risks: Approval doesn't cover this build if the pipeline picks up an older change record\n\n**Schedule:**\n\n* October 17 at 21:40 UTC: Canary deployment\n* Before the flip: Queue drain and pipeline confirmation\n* As needed: Rollback to blue pool\n\n**Responsibilities:**\n\n* Oskar (infrastructure): Canary deployment, rollback, queue drain, certificate management\n* Dek (test sign-off): Pipeline confirmation\n* Marisol (meeting lead): Drafting the execution brief and sending it to Dagny\n\n**Risks:**\n\n* 5xx rate exceeds 0.8% on the canary, rollback to blue pool\n* Reverting in place on the cluster is a 40-minute job\n* In-flight invoices replay twice if the Vilnius queue is not drained\n* Clients fail the handshake if the old certificate is pulled\n\n**Next Step:** Writing\n\nI will now move on to the writing step, where I will create a clear and concise execution brief for the on-call release engineer (Dagny).",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1455,
+ "completion_tokens": 535,
+ "reasoning_tokens": 0,
+ "cost": 5.050012132132133e-05,
+ "latency": 4.558535814285278,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

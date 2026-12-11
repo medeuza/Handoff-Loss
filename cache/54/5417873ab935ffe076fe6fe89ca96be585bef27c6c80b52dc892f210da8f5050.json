@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor weight capacity: 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"SHOOT DATE: October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"On-site contact: Ottoline Brandvold (holds keys, signs access forms)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight elevator usage: Pallets only (cage rated for pallets)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Roof work contingency: Switch to back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The caterer is requesting 37 meals to cover spares, including 2 vegan options.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Key light rigging: Two-stand bracket (not ceiling clamps)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1511,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.00041497599693693696,
+ "latency": 2.7193522453308105,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

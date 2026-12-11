@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend cap is $18,450, inclusive of crates and blankets (crates are in the quote).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew start: Thursday 14 August, 06:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya (building security front desk) has confirmed the Harbour Street bay is free. She is the building contact for dock bookings and access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The crew must not use it under any circumstances, including as a fallback.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback: Harbour Street bay. Use it if the main bay is still occupied at 09:00.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use the corrected 1,650 kg figure only. The earlier 1,200 kg figure was the pre-refit lift and is wrong.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Comms cupboard rack switches powered down by their own vendor, before Brackwater touches any equipment there\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"kept upright at all times. Toner drums leak if the cabinet is tipped\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1879,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0005225562553873873,
+ "latency": 2.18686842918396,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget is capped at $23,680 for the full block.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The hard date for load-in is October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The caterer's PO number is PO-77812, which must be included on every invoice.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to the covered tent on the south lawn if it's raining on the morning of October 9\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Dietary requirements: 29 halal dinners, 12 vegetarian dinners.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The gluten-free trays must be labeled separately from the regular ones.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Deliveries are restricted to wooden pallets only, not plastic, due to the risk of scratching the sprung timber floor in the Orchard Room.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1298,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.0003943509473873874,
+ "latency": 1.7051982879638672,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

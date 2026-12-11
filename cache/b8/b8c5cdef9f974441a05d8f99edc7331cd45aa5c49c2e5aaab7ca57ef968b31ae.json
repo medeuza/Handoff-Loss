@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Racking: mezzanine on bay row C is rated 2,260 kg ... Chilled cases may go up there; nothing heavier.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Go-live: Saturday 14 August. Cutover starts 05:30. System must be live before the first inbound trailer at 07:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Carrier handshake reference: ticket PO-553718. Quote this when contacting the carrier.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"EDI test trucks: must not use the dock 4 ramp, which has a disconnected sensor...\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the portal times out twice in a row, switch that batch to the fax-to-email relay. Do not keep retrying;\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Wave one scope: 480 SKUs (not 400; Ngozi corrected herself mid-call).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Cold room probe recalibration: ... it was agreed as a must‑do before go‑live.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Frozen dough staging: lower two levels only, not the upper levels, because they sit under the dock door air curtain...\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1710,
+ "completion_tokens": 708,
+ "reasoning_tokens": 307,
+ "cost": 0.0001836964413117117,
+ "latency": 13.055774450302124,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

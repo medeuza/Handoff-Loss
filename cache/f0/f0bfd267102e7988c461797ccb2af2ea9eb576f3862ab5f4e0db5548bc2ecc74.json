@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start row copy in batches of 14,260 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"22:00 — Freeze.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"It must not be enabled on the target.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Replication lag above 90 seconds: pause the runner immediately. Call Tobias.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Retention window: 96 hours after cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7 before starting the copy.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Order writes must be stopped before carriers read so every feed sees a complete, consistent dataset.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1880,
+ "completion_tokens": 2396,
+ "reasoning_tokens": 2151,
+ "cost": 0.0018915645442882884,
+ "latency": 11.180309534072876,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

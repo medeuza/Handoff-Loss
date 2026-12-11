@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lift load limit: 1,870 kg per load. No double-stacking of pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: 14 August 2025 ... Access window at Quillfeather: 06:30 to 14:00. The service entrance is locked at 14:00 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building contact: Dagny Oyelaran, building manager. She meets the crew at the Kestrel Road loading bay and signs them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Block C goods lift is out of service for cable inspection until end of month; do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If bay 2 is occupied on arrival, use bay 4\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Destination: Quillfeather Court, 11th floor (corrected by Ines at 10:05 from the earlier \\\"9th floor\\\"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fire safety panel key: must go back to reception before anyone leaves on 14 August. It must not go on the van.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"wrap in blue moving blankets, not plastic film (film leaves residue; the building bills for cleaning)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1711,
+ "completion_tokens": 356,
+ "reasoning_tokens": 0,
+ "cost": 0.00047588094325477494,
+ "latency": 2.5618557929992676,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

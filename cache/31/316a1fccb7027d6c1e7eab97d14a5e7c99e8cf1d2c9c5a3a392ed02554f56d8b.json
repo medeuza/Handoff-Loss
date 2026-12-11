@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"The purchase order number is written as PO-77182 in the header and in Section 2.\", \"correct_information\": \"The purchase order number is PO-77812. Every caterer invoice must show PO-77812, and accounts payable will reject any invoice without it.\"}, {\"kind\": \"incorrect\", \"what\": \"Section 9 says the planning record's prohibition on the Ashby chairs is an incomplete sentence, and it makes any Ashby chair commitment pending until Tobias confirms the full rule.\", \"correct_information\": \"The sentence is complete. The Ashby chairs belong to the Ashby store, not the mill, and no one may promise them to the caterer. No confirmation from Tobias is needed to state this rule.\"}, {\"kind\": \"missing\", \"what\": \"The brief does not state that Biscuit the dog is not a plus one.\", \"correct_information\": \"Biscuit the dog is not a plus one, so no meal should be catered for the dog. The headcount remains 43.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3444,
+ "completion_tokens": 2334,
+ "reasoning_tokens": 1997,
+ "cost": 0.0015114036309909911,
+ "latency": 10.251974821090698,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

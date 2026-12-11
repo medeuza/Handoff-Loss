@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Elevator limit 1,180 kg. Grip and lighting combined on the lift must stay under this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ring road closed Saturday 3 May from 06:00. No truck routing through that window.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All Hollin Ridge invoice lines, including the van rental, go against PO-77812. Do not use the February PO.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast never on the service elevator.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate has not released by Wednesday, switch to Ferris Street.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-stands: 14 (the earlier figure of 12 is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"East dock door on Quarry Lane jams. All grip cases route through the north door.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"C-stands are carried and placed upright only, never laid flat.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1673,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.0004267108251286487,
+ "latency": 2.3042314052581787,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

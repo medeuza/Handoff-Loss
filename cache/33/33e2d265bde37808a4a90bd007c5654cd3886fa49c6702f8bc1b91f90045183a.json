@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Load limit: 860 kg for the whole rooftop terrace\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight: PO-64017, quote on every delivery slip\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"LED heaters instead of open-flame heaters\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"if over 40% chance, move the tasting indoors to the atrium\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Guest count: 60 (revised from 40) for the Vinho Verde tasting\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1212,
+ "completion_tokens": 748,
+ "reasoning_tokens": 462,
+ "cost": 0.0001762364233897898,
+ "latency": 14.035586833953857,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

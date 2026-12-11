@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Blackwater Offsite at Saltmarsh Reach Lodge**\n\n**Event Details**\n\n* Event Name: Blackwater Offsite\n* Venue: Saltmarsh Reach Lodge\n* Date: 21st October\n* Number of Guests: 43 (including 1 vegan and 5 vegetarian meal requirements)\n\n**Logistics**\n\n* Transportation: A coach will depart from Paddington Yard at 07:45 on 21st October.\n* Room Allocation: The Heron Room is recommended for breakouts. Please avoid using the Kestrel Annex due to circuit issues.\n* Catering: Cheese boards on the terrace require an insulated trolley. In the event of rain, the lakeside dinner can be moved to the Orangery.\n* Parking: 120 parking spaces have been booked at Paddington Yard.\n* Minibus: A minibus with a wheelchair lift has been booked for the event.\n\n**Timing and Deadlines**\n\n* Final Headcount: Please ensure that the final headcount is received by Reggie by Thursday, 16th October.\n* Fire Marshal's Requirements: A signed risk sheet is required by Dorcas Ilunga by 10th October.\n\n**Budget and Invoicing**\n\n* Budget: The approved budget for this event is $14,850, including a deposit.\n* Invoicing: Please reference PO-77812 on all invoices related to this event.\n\n**Client Instructions**\n\n* Please maintain open communication with the client, but do not commit to any additional expenses beyond the approved budget without prior client approval.\n\n**Reggie Okonkwo-Hale, Events Coordinator at Saltmarsh Reach Lodge**\n\nPlease ensure that all details are accurately implemented to ensure a successful Blackwater Offsite event. If you have any questions or concerns, please do not hesitate to reach out.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 538,
+ "completion_tokens": 363,
+ "reasoning_tokens": 0,
+ "cost": 2.528006073273273e-05,
+ "latency": 3.591118097305298,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

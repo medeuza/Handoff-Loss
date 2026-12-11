@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start the row copy runner in batches of 14,260 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"E1 (22:00): Write freeze begins\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-40917 inventory DB cutover\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the write-behind cache on the target is **disabled**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Lag exceeds 90 seconds: Pause the runner immediately. Call Tobias. Do not wait for a response before pausing.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback uses the old snapshot, which is kept for 96 hours after cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7. Verify it is not running and cannot restart.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"a partial read causes the carrier to reject the entire file\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2372,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0005709013715315316,
+ "latency": 2.120091438293457,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

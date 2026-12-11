@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The gross weight of the storage unit is 1,140 kilograms, requiring a lift rated above 1,140 kilograms with room to spare.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must be at the gate by November 14, before 9:40 in the morning, due to the building manager's security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"ORDER REFERENCE: PO-30517\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift B is not to be used, as it's been out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if nobody from facilities answers the phone by 7:30, ring the security desk on extension 4418 and say it's the Oakhaven delivery\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The annex's loading door has a clearance of 2.95 meters\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before anyone touches the crate, have the driver photograph the tamper seal at the gate, as the seal number is what the warranty team checks\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"must be kept upright the whole way, without tipping even slightly on the ramp, to avoid voiding the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1694,
+ "completion_tokens": 333,
+ "reasoning_tokens": 0,
+ "cost": 0.0004578959000475676,
+ "latency": 3.064742088317871,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

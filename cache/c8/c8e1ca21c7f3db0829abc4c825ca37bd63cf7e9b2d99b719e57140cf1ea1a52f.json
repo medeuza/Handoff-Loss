@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"the maximum weight per load (1,870 kg)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the access window at Quillfeather Court (14 August, 06:30 to 14:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran, who will meet the crew at the Kestrel Road loading bay and sign them in\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The Block C goods lift is out for cable inspection until the end of the month and must not be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Kestrel Road bay 2, or bay 4 if bay 2 is occupied\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the fire safety panel key must be returned to reception before anyone leaves on the 14th\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the use of blue moving blankets instead of plastic film\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1751,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0004303408338493694,
+ "latency": 2.5676426887512207,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

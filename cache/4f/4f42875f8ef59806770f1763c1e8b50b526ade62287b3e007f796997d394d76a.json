@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR HALVORSEN & QUAY CATERING**\n\n**WEDDING DINNER EXECUTION AT LARKFIELD ORANGERY**\n\n**DELIVERY AND LOAD-IN**\n\n* Date: August 9\n* Time: 6:30 am\n* Location: Courtyard gate (avoid the front drive with the speed bump)\n* Contact: Ingrid Thackeray-Ossu (site manager)\n* Parking: 12 spaces behind the coach house\n\n**COOKING AND SERVICE**\n\n* Cooking method: Induction only (no gas burners)\n* Power source: East wall circuit (confirm with Ingrid)\n* Equipment: 4 induction units in the van\n* Service: Lawn (default) or conservatory (if it rains before 4 pm)\n* Bar staff arrival: Half past 9 am (TBD, confirm with Ingrid)\n\n**CATERING CREW RESPONSIBILITIES**\n\n* Load-in and set-up: 6:30 am - 8:00 am\n* Cooking and plating: 8:00 am - 4:00 pm\n* Service and breakdown: 4:00 pm - 6:00 pm\n\n**RISKS AND CONTINGENCIES**\n\n* Rain: Move cocktail hour to the conservatory if it rains before 4 pm\n* Power outage: Have a backup plan for induction cooking (e.g., portable generators)\n* Equipment failure: Have a spare induction unit and a backup plan for cooking\n\n**KEY CONTACTS**\n\n* Ingrid Thackeray-Ossu (site manager)\n* Biscuit (Ingrid's spaniel, who will judge us)\n\n**VEGETARIAN AND SPECIAL DIET REQUIREMENTS**\n\n* Vegetarian count: 14 (2 dairy-free)\n* Lemon curd tart: Keep on ice until plating\n* Dessert plating: Use the designated plating area to avoid contamination\n\n**FINAL HEAD COUNT**\n\n* Total guests: 137\n* Vegetarian guests: 14 (2 dairy-free)\n\n**CONFIRMATION**\n\nPlease confirm the details above with Ingrid Thackeray-Ossu (site manager) and the Brightwater shuttle bus company. If any changes occur, notify us immediately.\n\n**DELIVERY OF FINAL DOCUMENT**\n\nThis execution brief is the final document for the wedding dinner execution at Larkfield Orangery. Please review it carefully and ensure that all necessary details are included.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2010,
+ "completion_tokens": 499,
+ "reasoning_tokens": 0,
+ "cost": 6.016014452852853e-05,
+ "latency": 5.807327032089233,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

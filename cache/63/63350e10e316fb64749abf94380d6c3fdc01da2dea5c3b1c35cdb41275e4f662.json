@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Mezzanine on bay row C is rated at **2,260 kg** (confirmed by surveyors Monday). Chilled cases only. Nothing heavier.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live: Saturday 14 August. Cutover starts 05:30. System must be live before the first inbound trailer at 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake reference: **PO-553718**. Quote this when raising anything with the carrier team.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Dock 4 ramp: do not use for EDI test trucks.** Sensor is still disconnected\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the portal times out twice in a row, switch that batch to the **fax-to-email relay**. Do not keep retrying\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one: **480 SKUs**, mainly chilled dairy and bakery, plus seasonal lines. Ngozi corrected an earlier figure of 400\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration: **not yet booked**. ... Confirm it's booked and completed before go-live.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases go on the lower two levels only.** Upper levels sit under the dock door air curtain and warm up\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1663,
+ "completion_tokens": 358,
+ "reasoning_tokens": 0,
+ "cost": 0.000510676226846847,
+ "latency": 2.3914382457733154,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

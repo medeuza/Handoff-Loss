@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"freeze date locked for Marisol's trucks\",\n      \"correct_information\": \"Marisol's trucks are booked around the freeze date, which is March 14 at 22:00. The outage last year slid two days and caused reefer units to idle for nine hours.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"rollback duration\",\n      \"correct_information\": \"The rollback duration is 96 hours, not 72 hours as mentioned in the final deliverable. This was changed by Pooja on Friday due to audit requirements.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for disabling reporting cron\",\n      \"correct_information\": \"The reporting cron on db-replica-7 needs to be disabled to prevent lock contention during the copy and the runner sitting there.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not enabling write-behind cache\",\n      \"correct_information\": \"Enabling the write-behind cache on the target database during cutover can cause issues, as seen in the past where it ate a whole batch and the team spent a night reconciling it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for stopping order writes\",\n      \"correct_information\": \"Stopping all order writes before the carrier EDI feed reads is necessary to prevent partial file reads, which cost the team a full morning of rebooking last quarter.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for pausing the runner\",\n      \"correct_information\": \"If replication lag climbs past 90 seconds, the runner should be paused and Tobias contacted for assistance, rather than waiting.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"bastion host ownership\",\n      \"correct_information\": \"Dmitri's team still owns the old bastion host hollin-02, which goes away in June, so don't plan around it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"2019 date import\",\n      \"correct_information\": \"The 2019 date import is still pending, and only the 2019 dates are left to be fixed. Fenna will chase Dmitri's team to resolve this.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1424,
+ "completion_tokens": 500,
+ "reasoning_tokens": 0,
+ "cost": 4.8480116468468465e-05,
+ "latency": 7.5167553424835205,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

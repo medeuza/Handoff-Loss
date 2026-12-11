@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Number of Units: 1,147 (Ningbo line, matte Slate finish)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Delivery: Must be sitting at Hartwell Yard before the press doors open on Friday, 14 November\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Dock Booking Reference: BK-90263\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"East Service Lift: Out of commission until the end of November, all deliveries to go up the stairs with trolleys\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Gantry Road Gate: If closed, driver to go to Carrow Lane gate instead\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Consolidator: Collects from the port on Thursday, 6 November, at 7:30 a.m. sharp\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Packaging: Every pallet wrapped in blue stretch film\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Units in Sealed Cartons: Must be kept in sealed cartons until the photo wall is lit\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1381,
+ "completion_tokens": 845,
+ "reasoning_tokens": 540,
+ "cost": 0.0004284910294054054,
+ "latency": 3.933340549468994,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event Day: April 9 ... Doors open: 6:00 PM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ensure PO-44206 appears on delivery slips to gain access to the mill\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If >40% chance of rain, move tasting bar into loading bay tent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering (quote built on 215 guests, not 240)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases (batch code facing out when stacked)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No guest data on digital devices (must be printed and shredded)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1324,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.0003722408942702703,
+ "latency": 2.514681339263916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Purchase order number in the header and Section 2 is PO-77182.\", \"correct_information\": \"The purchase order is PO-77812. Every invoice must quote PO-77812.\"}, {\"kind\": \"incorrect\", \"what\": \"Section 4 states that the dietary counts are 'minimum counts per service unless stated otherwise.'\", \"correct_information\": \"The client did not describe the dietary counts as minimums. The halal count is 29 dinners and the vegetarian count is about 12.\"}, {\"kind\": \"incorrect\", \"what\": \"Section 6 says that any scratch charges from non-compliant pallets 'will be a matter between the venue and the party responsible for the delivery.'\", \"correct_information\": \"The client said only that the mill charges per scratch and that the last group was charged £312 for scratches. No allocation of responsibility for scratch charges was stated.\"}, {\"kind\": \"missing\", \"what\": \"The venue's events manager, Ottilie Brandt, is not named.\", \"correct_information\": \"The Mill's events manager is Ottilie Brandt. Tobias will send her number separately.\"}, {\"kind\": \"missing\", \"what\": \"The action deadline for the caterer rundown is not stated.\", \"correct_information\": \"Tobias is to send the caterer the rundown by Friday, covering the budget, PO and delivery route.\"}, {\"kind\": \"missing\", \"what\": \"Chair handling is not covered. The brief only says seating is outside catering scope.\", \"correct_information\": \"Fourteen chairs need moving on the terrace. The chairs come from the Ashby store, not from the venue, and no one may promise them to the caterer.\"}, {\"kind\": \"missing\", \"what\": \"The reason for the pallet rule includes a cost example that is omitted.\", \"correct_information\": \"The last group was charged £312 for scratches, so the venue's per-scratch charges are a real cost.\"}, {\"kind\": \"missing\", \"what\": \"The guest note that Biscuit the dog is not a plus one is omitted.\", \"correct_information\": \"Biscuit the dog is not a plus one, so the dog is not included in the meal count of 43.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3730,
+ "completion_tokens": 2479,
+ "reasoning_tokens": 1776,
+ "cost": 0.001612503873873874,
+ "latency": 10.817663669586182,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating: 1,870 kg. ... Crate plus pallet must remain under 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 11 September, morning | Delivery drop\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO number must appear on every packing slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use Loading Dock B. It is being resurfaced until the end of the month\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If a crane is booked for 11 September, the unit must be routed via the north ramp, not the freight lift\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install location is Room 3.41, North Wing. Room 3.14 is wrong. It is the old storeroom, locked since the flood.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the unit in its crate and upright at all times ... The internal oil reservoir is not sealed for tilting.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All drivers must be pre-registered with security by vehicle plate. The annex barrier lifts only for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1927,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0004831409606962162,
+ "latency": 2.1917953491210938,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

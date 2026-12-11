@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Skip loads to be limited to a maximum of 1,180 kg per load.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The access window closes at 14:40 on Thursday, 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"the spare key to be collected from her, not the letting agent.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No hot works permitted in the loft area.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"positive result requiring immediate notification to the surveyor, Hamish\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"floor fall of 1:60 towards the drain\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Scaffolding to be erected on the north side of the property\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Storage of cast-iron radiators in the garage, not to be put in the skip.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1272,
+ "completion_tokens": 788,
+ "reasoning_tokens": 516,
+ "cost": 0.00039816095654054056,
+ "latency": 3.7128334045410156,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Thursday, June 9: Delivery and unloading of the equipment\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the main goods lift is used for unloading, avoiding the north service lift.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the fume hood is transported with its sash fully closed\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the cryo-freezer is transported and stored upright to prevent damage to the compressor oil lines.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1193,
+ "completion_tokens": 530,
+ "reasoning_tokens": 253,
+ "cost": 0.00019215046162162163,
+ "latency": 2.807806968688965,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

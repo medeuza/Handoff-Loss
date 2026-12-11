@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The gross weight of the crate (1,140 kilograms) must be accounted for during transport.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The truck must arrive at the gate by November 14 before 9:40 AM.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift B must not be used due to its outdated rating and lack of inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the facilities team does not answer the phone by 7:30 AM, ring the security desk on extension 4418 and inform them of the Oakhaven delivery.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"The loading bay has a clearance of 3.5 meters (11.5 feet)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Before unloading the unit, the freight forwarder must inspect the tamper seal at the gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cryogenic storage unit must be handled with care, ensuring it is not tilted or laid on its side during transport.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1373,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.00038315072048000006,
+ "latency": 2.3139190673828125,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

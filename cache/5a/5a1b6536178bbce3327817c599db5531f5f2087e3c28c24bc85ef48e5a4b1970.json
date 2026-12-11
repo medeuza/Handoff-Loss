@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottoline Brandvold: On-site contact and signatory for access forms\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight elevator: Not to be used for lighting kit (cage rated for pallets only)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Roof work: Dependent on weather (switch to back dock if gusts exceed 25 mph)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals (2 vegan) by Friday\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Key light rigging: To be done on the two-stand bracket, not the ceiling clamps\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1443,
+ "completion_tokens": 245,
+ "reasoning_tokens": 0,
+ "cost": 0.0003584006610205407,
+ "latency": 2.9190568923950195,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

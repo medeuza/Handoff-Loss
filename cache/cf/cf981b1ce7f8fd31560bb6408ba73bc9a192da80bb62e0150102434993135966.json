@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap of $18,450, non-negotiable.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: 9 August, from 13:15.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coastwise must contact Marisol directly, not the barn office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Open flame prohibited inside the barn. ... The propane fryer goes in the yard only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"17:00: Weather decision point. If rain, drinks move to the stables lean-to.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Food for 141 guests across all courses\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drinks service, including bringing all ice (the barn has no ice machine).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station must be fully separate, with dedicated colour-coded boards and knives. Wiping down is not acceptable.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2470,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0005483161172727929,
+ "latency": 2.7719931602478027,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

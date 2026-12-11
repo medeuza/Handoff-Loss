@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm total rigged load against the 1,340 kg ceiling before hanging the grid, scrims and softbox.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Friday 16 June, Oldgrove cold store, Leeds\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold (ops lead) is the only person who can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Load via south dock only. North loading ramp is prohibited.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wind gusts over 25 knots. Mitigation: strike the crane jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Truck to bay 41 (not bay 14, which is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Labels: no gaffer tape on front labels. Product team's proof check depends on this.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Product/bottles: stay in the chiller until just before each take.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2195,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0005588563425945947,
+ "latency": 1.9821281433105469,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

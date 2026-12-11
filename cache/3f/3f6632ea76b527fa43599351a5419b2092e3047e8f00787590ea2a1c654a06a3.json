@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrives at the building by 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Crew must not use the north loading dock due to resurfacing work\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if so, crew will use stairwell C on dollies\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Desk count: 221 workstations\"}, {\"id\": \"f7\", \"label\": \"distorted\", \"quote\": \"Crew must clear the fourth floor before the cleaners arrive\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards must be wrapped in foam sheeting, not cling film\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1312,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.0003682808847567569,
+ "latency": 2.615345001220703,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

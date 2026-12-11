@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Execute the row copy in batches of 14,260 rows per batch.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze the inventory database at 22:00 on March 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the write-behind cache on the target is disabled during the cutover process\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Contact Tobias if the replication lag exceeds 90 seconds and the replication side needs to be paused.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use the 96-hour old snapshot for the rollback process.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable the reporting cron on db-replica-7.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Stop all order writes before the carrier EDI feed reads, as mentioned by Marisol.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1775,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.00046843612536936937,
+ "latency": 2.9417426586151123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Client's Hard Ceiling: $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot Day: June 19\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dagny Pollitt is the key holder for the pier shed and will provide access to the location.\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"No drone will be flown over the pier due to harbour authority regulations.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wind gusts exceed 18 knots, the shoot will move to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 SKUs will be used\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The van for the caterer will be parked in the lower lot only.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1324,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.0003381056122637838,
+ "latency": 1.6450490951538086,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

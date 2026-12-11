@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Use 137 guests as the final headcount\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery/load-in: 9 August at 6:30 am.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Meet Ingrid Thackeray-Ossu (site manager) at the courtyard gate on arrival.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift under any circumstances; it is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain falls before 4:00 pm on the wedding day, move cocktail hour from the lawn into the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Prepare 14 vegetarian plates (corrected from an earlier stated figure of 11).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the lemon curd tart on ice until plating, as it will slump otherwise.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No gas or open flame of any kind, including camping stoves and barbecues; the orangery insurance has a no-open-flame clause. All cooking must be induction.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1882,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.00047307593651603605,
+ "latency": 2.0319461822509766,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

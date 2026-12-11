@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the building's operations lead\",\n      \"correct_information\": \"Ottilie Brandvold\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the parking location of the grip truck\",\n      \"correct_information\": \"bay 14 off the service yard (not bay 41)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the garage where Yusuf's car is being serviced\",\n      \"correct_information\": \"Headingley\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time of the skip collection on the service yard\",\n      \"correct_information\": \"half eight (8:30 AM)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the garage where Yusuf's car is being serviced\",\n      \"correct_information\": \"Headingley\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the location of the grip truck during unload\",\n      \"correct_information\": \"bay 14 off the service yard (not bay 41)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time of the store manager's arrival\",\n      \"correct_information\": \"the store manager will arrive at the same time as the crew\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the store manager's tardiness\",\n      \"correct_information\": \"the store manager was late last time\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact location of the crane on the yard side\",\n      \"correct_information\": \"the crane will be used for the sky plate\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the north loading ramp\",\n      \"correct_information\": \"the north loading ramp has a drop on the far edge\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact wind speed at which the jib will be struck\",\n      \"correct_information\": \"25 knots\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the gaffer tape on the front labels\",\n      \"correct_information\": \"the residue shows up under the strobes\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1896,
+ "completion_tokens": 512,
+ "reasoning_tokens": 0,
+ "cost": 5.8400140300300305e-05,
+ "latency": 5.923186540603638,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

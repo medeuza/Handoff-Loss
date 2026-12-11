@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"set production cap at 2,850 rows/sec\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the June 14 weekend (Saturday night into Sunday)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga: Brixham on-site contact at the badge desk, ext 4418\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"standard path only, no bulk_copy_fast\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if lag exceeds 90 seconds, switch to batch mode, wait for catch-up, then resume. Never push through.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"flagged as the corrected 03:15 time (not 03:45)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gwyneth pauses the dock tracker feed\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"keep inventory_lot append-only so row counts match carrier manifests\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2617,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 0.0005646511565160361,
+ "latency": 2.074251651763916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

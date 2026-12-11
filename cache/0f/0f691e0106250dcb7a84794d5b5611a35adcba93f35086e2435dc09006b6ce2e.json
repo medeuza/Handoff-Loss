@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay 2 mezzanine load limit: 1,340 kg per bay. No material or equipment heavier than this may be placed there.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"9 October: go-live target. Cutover must be complete before the morning shift starts.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bronwen Achterberg, Quillfeather facilities manager; on-site lead, keys, paper logs, access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B: do not use. Out of service since August\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Primary: Gate 4 badge reader. Fallback: Loading Office, where Bronwen keeps the paper log.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"21 September: install window opens. Note that 14 September appeared earlier in the thread and was withdrawn by Imke. Do not use 14 Sept.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Dock scales recalibrated before the first pallet is placed. This is a go/no-go gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"West side: no entry, no loading. Floor sealant is still curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2145,
+ "completion_tokens": 326,
+ "reasoning_tokens": 0,
+ "cost": 0.0005276910677232433,
+ "latency": 2.4119954109191895,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

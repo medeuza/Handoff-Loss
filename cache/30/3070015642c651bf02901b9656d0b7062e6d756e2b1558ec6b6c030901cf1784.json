@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner, I've got a catering execution brief to create for the Brackenridge Mill offsite. Key details to include:\n\n* Budget: $23,680 (capped, no extra service line)\n* Headcount: 41 confirmed + 2 facilitators (total 43)\n* Dietary: 29 halal dinners, 12 vegetarian dinners\n* Delivery constraints: Use the north bay off Tanner Row, gatehouse code 4471, no trucks through Calder Street gate due to council work\n* Weather contingency: Use the covered tent on the south lawn if raining on the morning\n* Packaging rules: Wooden pallets only, no plastic, due to the sprung timber floor in the Orchard Room\n* PO number: PO-77812 (to be included on every invoice)\n* Special requests: Label gluten-free trays separately, no golf carts for the far car park, Biscuit the dog is not a plus one, and the pastry chef's sister is getting married in Lisbon in May\n\nPlease confirm with the catering operations coordinator at Tollgate Event Partners and ensure they have all the necessary information to execute the catering plan. Let me know if you have any questions or need further clarification.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1235,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 3.494008393993994e-05,
+ "latency": 3.869307518005371,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

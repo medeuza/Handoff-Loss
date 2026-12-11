@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not place anything heavier than 2,260 kg on the bay row C mezzanine; chilled cases only.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Go-live: Saturday 14 August. Cutover start 05:30. System live before first inbound trailer at 07:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"For carrier matters, quote carrier ticket PO-553718, not invoice reference INV-40927.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Never use the dock 4 ramp for EDI test trucks; the dock 4 sensor is disconnected. Use dock 2.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not retry the carrier portal after two consecutive timeouts; switch that batch to the fax-to-email relay.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Wave one scope: 480 SKUs (corrected from 400; the 80 difference is seasonal lines).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Cold room probe recalibration as a pre‑go‑live blocker; must be completed before go‑live.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not place frozen dough cases on the upper levels; restrict them to the lower two levels because of warming near the dock door air curtain.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2408,
+ "completion_tokens": 990,
+ "reasoning_tokens": 582,
+ "cost": 0.0004751111414054054,
+ "latency": 3.6931958198547363,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

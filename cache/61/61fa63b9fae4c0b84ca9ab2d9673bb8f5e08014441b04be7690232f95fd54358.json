@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Spend cap is $18,450 for the whole day, including cooler hire and the caterer\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Public sampling: Saturday, April 19 ... Doors open at 9:15 AM\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Give dock staff **PO-77812**\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Brightwater pop-up tent from the Denver event, under any circumstances\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the fire marshal caps occupancy during the day: 1. ... over the radio ... 2. Tasting relocates to the courtyard tent\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest count is 240. Use 240 for all planning and the run sheet\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Sample fridge must stay under 4°C all day. Check the thermometer every hour ... Sample fridge location | North loading door\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Staff badges must stay visible at all times ... The venue insurer requires visible badges for the head count log\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2018,
+ "completion_tokens": 736,
+ "reasoning_tokens": 362,
+ "cost": 0.00028490068444444447,
+ "latency": 3.3517985343933105,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

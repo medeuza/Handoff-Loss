@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"with a ramp rule of 4.7% of checkout traffic for the first step\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Opens: Thursday, 02:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route through eu-west-tmp pool.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the settlement queue depth exceeds 900 messages, drain to the secondary queue.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Execute the rollout in batches of 18 hosts\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1102,
+ "completion_tokens": 212,
+ "reasoning_tokens": 0,
+ "cost": 0.00028035547352504506,
+ "latency": 1.8162877559661865,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

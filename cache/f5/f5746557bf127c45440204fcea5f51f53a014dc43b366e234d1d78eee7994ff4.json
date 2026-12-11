@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Reason for Not Using East Freight Lift: The crate won't fit the turn\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Staging Room 0.07, Building C (if Room 3.14 is not ready and Facilities have signed off the power check)\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Location: Loading Bay 4, Building C (at the back of the building)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The crate must be kept upright during offloading to prevent damage to the centrifuge.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The anti-vibration pads must be placed under the feet of the centrifuge before it is levelled to prevent the rotor imbalance alarm from tripping during runs\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1399,
+ "completion_tokens": 262,
+ "reasoning_tokens": 0,
+ "cost": 0.000403755969981982,
+ "latency": 2.9673821926116943,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

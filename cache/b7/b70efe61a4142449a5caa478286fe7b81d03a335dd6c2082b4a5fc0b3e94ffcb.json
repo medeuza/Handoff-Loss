@@ -1,0 +1,12 @@
+{
+ "text": "**Shoot Execution Brief for Location and Catering Vendors**\n\n**Location: Sallow Bay**\n\n* Coordinate with Dagny Pollitt for harbour gate access and pier lights on a timer.\n* Ensure 12 kW generator with 40 ft cable run is available for the pier shed.\n* Confirm that strobes will run off the boathouse socket.\n\n**Catering:**\n\n* Arrange for 41 SKUs (shot list) to be delivered on time.\n* Ensure 9 pieces of lounge furniture are available if courier is late.\n\n**Accommodation:**\n\n* Book 12 rooms at the Gull Crest hotel for crew accommodation.\n\n**Payment and Permits:**\n\n* Coordinate with Teodor Haskins for payment of Harbour Board fee (PO-40817 for props).\n\n**Contingency Planning:**\n\n* In case of strong winds, the backup plan is to use the boathouse cyc.\n\n**Important Notes:**\n\n* No drone is allowed on the pier.\n* Please confirm that the van for the caterer can only be parked in the lower lot.\n\n**Deadlines:**\n\n* Crew lunch count by Friday.\n* Harbour Board fee payment by Teodor Haskins.\n* Shoot day: June 19.\n\n**Contact:**\n\n* Dagny Pollitt (harbour gate access)\n* Teodor Haskins (PO-40817 for props)\n* Gerda (straw hat count)",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 629,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 2.418005809009009e-05,
+ "latency": 4.608709096908569,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

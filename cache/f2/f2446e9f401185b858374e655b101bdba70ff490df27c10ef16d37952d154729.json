@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Harrowgate Card-Authorisation Canary Rollout**\n\n**Change ID:** CHG-58203\n\n**Hot Path:** Card-authorisation service\n\n**Initial Traffic Percentage:** 4.7%\n\n**Start Time:** Thursday at 02:40 UTC\n\n**Routing:**\n\n* Do not route any traffic through eu-west-tmp due to old sandbox certificates.\n* Ensure the batch size is 18 hosts per batch.\n\n**Ramp Rule:**\n\n* Hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights.\n* If the settlement queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back.\n\n**On-Call Contact:**\n\n* Confirm with the on-call contact for the bridge and ensure they are aware of the rollout.\n* The on-call contact is responsible for being available for the bridge and assisting with any issues that arise.\n\n**Monitoring:**\n\n* Monitor the edge caches for new routing weights every 20 minutes.\n* Monitor the flag dashboard for noise every 40 seconds.\n* Monitor the settlement queue depth and drain to the secondary queue if it exceeds 900 messages.\n\n**Rollback Rule:**\n\n* Do not roll back during a drain, as it will make reconciliation worse due to half-written batches on both sides.\n\n**Coffee Machine:**\n\n* The new coffee machine arrives the week after next.\n* The flag dashboard refreshes every 40 seconds, so it will look like something is on fire every time a ramp starts.\n\n**Bridge Number:**\n\n* The bridge number is in the runbook, so it is not necessary to read it out.\n\n**Relevant Tickets:**\n\n* CHG-58203: Harrowgate card-authorisation canary rollout\n* PRX-3319: Porto vendor ticket (ignore)\n\n**Review and Confirmation:**\n\n* Review this execution brief with the on-call contact and ensure they understand the rollout plan.\n* Confirm that the on-call contact is aware of the rollout and is prepared to assist with any issues that arise.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2617,
+ "completion_tokens": 414,
+ "reasoning_tokens": 0,
+ "cost": 6.890016552552553e-05,
+ "latency": 4.266484260559082,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

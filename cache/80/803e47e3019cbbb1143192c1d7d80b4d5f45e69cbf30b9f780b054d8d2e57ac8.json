@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not stack stored material on the upstairs landing above 412 kg; the landing joists are old.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out begins Monday 14 August at 07:30; the skip is only booked from 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain grey tiles are on PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Wet room extractor fan must be vented through the wall, not into the soffit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If above 4.5 per cent, use epoxy primer; otherwise use standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit is 1,104 mm wall to wall (corrected from an earlier 1,140 mm misreading); the unit order must state 1,104 mm.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works so the skip lorry can access the side of the property\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Hall floor pine boards must be protected with ply sheets, not cardboard, because damp has previously affected these boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2118,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0005619913501261262,
+ "latency": 2.8306665420532227,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

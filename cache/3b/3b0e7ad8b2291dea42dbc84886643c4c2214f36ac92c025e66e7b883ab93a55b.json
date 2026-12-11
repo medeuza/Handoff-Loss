@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"PO-77812, $18,450 including delivery and anti-vibration kit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"March 14: Install deadline\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812, $18,450 including delivery and anti-vibration kit\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not use the east freight lift for this delivery\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If Room 3.14 bench is not ready, send it to staging room 0.07 instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery to loading bay 6 at the back of Building C\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Do not lay the crate on its side when offloading\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Anti-vibration pads under the feet before levelling\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1191,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.0003634958732612613,
+ "latency": 2.9312744140625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$18,450 food cap for the entire menu, staffing included\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: May 22, sent to venue coordinator Idris Benlow. He locks the seating chart the next morning. No exceptions.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All dock, loading gate, and venue access requests go through Idris Benlow\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door is closed all weekend (floor resealing, fumes). Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if rain begins after 3:00 PM Saturday, cocktail hour moves from the courtyard to the Linden Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: 137. Ignore the 142 figure mentioned early on the call; it was corrected.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dairy-free pie: plate separately on its own board, no shared spoons or utensils with dairy items.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction burners only. No open flame and no sterno cans anywhere inside the mill (fire marshal ban).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1497,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.00041483079658810823,
+ "latency": 2.266451597213745,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

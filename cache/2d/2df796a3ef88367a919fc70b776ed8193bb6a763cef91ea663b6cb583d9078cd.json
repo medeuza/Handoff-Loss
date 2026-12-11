@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in at the barn on August 9 at 13:15\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coastwise should ring Marisol Teague, the venue coordinator, on the day, not the barn office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain before 17:00 moves the drinks station into the lean-to by the stables\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Cater for 141 guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Bring own ice for the drinks\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station requires dedicated colour-coded boards and knives\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1312,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "cost": 0.00037158089268468473,
+ "latency": 2.578526258468628,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

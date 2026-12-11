@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total venue budget cap: $18,450, inclusive of the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to the lodge: by Thursday 16 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit is raised against purchase order PO-77812. This reference must appear on every invoice and payment document.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not book this room for any session that requires a projector or running multiple electrical devices simultaneously.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain is forecast or occurs, the lakeside dinner should be moved to the Orangery. Waiting staff must be informed of the change before the first course is served\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departure from Paddington Yard: 07:45 on 21 October.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Any guest requiring this vehicle should contact Dagmar Ostrowski directly to arrange it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"These should be served on the terrace using the insulated trolley, not an open tray. The terrace receives direct sun from approximately midday\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1903,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0005205762506306307,
+ "latency": 2.3504505157470703,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

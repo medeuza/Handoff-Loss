@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Length: 14 ft 9 in clear span. Cut to the length in the engineer's letter, not nominal.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"CITY ROUGH-FRAMING INSPECTION: Thursday, April 17.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Enter permit number BR-2291-K exactly in the city portal.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"DO NOT drill, fasten, or anchor into the cast iron stack on the north wall.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Above 3.8%: Use epoxy primer per the manufacturer's sheet.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use 16 in on-center joist spacing. The 16 in figure is superseded. Use 12 in OC only.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Park the trailer on the cul-de-sac side, not the driveway.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2357,
+ "completion_tokens": 981,
+ "reasoning_tokens": 636,
+ "cost": 0.0003631008723123124,
+ "latency": 5.410536766052246,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

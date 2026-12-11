@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Provide a lift rated above 1,140 kilograms to ensure safe transportation.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Deliver the truck to the gate by November 14, before 9:40 in the morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ultra-low Cryogenic Storage Unit with Two Sample Racks (PO-30517)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid freight lift B due to its outdated rating and inspection status\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities staff are not available by 7:30 AM, ring the security desk on extension 4418 and inform them of the Oakhaven delivery.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"main loading bay on the west side of the annex, which has a clearance of 2.95 meters\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph the tamper seal at the gate before anyone touches the crate, as the seal number is what the warranty team checks\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the crate is kept upright at all times to avoid tilting and potential warranty voidance due to the tilt-sensitive sensor cartridge inside\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1583,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "cost": 0.00043100083543495495,
+ "latency": 1.9553587436676025,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

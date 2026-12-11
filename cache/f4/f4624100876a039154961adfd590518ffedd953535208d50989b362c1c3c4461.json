@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Lunch order is 46 packed lunches.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach firm must be booked by 12 October (their diary closes then).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach hire is charged to PO-44921 (issued by the bursar last Tuesday).\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach must NOT park in the Brackley Lane car park under any circumstances (council clamps on school days).\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Weather contingency: if the chance of rain on the Thursday of the trip exceeds 60%, switch venue to Hollin Quarry visitor centre.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"With 46 pupils at 1:8, six adults are required (corrected from four).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Rock hammers must stay locked in the minibus for the entire trip. Not in pupils' bags, not on the bench.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Eye protection must be clear polycarbonate goggles, not sunglasses (limestone splinters can fly sideways).\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1625,
+ "completion_tokens": 682,
+ "reasoning_tokens": 303,
+ "cost": 0.00025175060480480484,
+ "latency": 2.81325364112854,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

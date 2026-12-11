@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Seated dinner: 187 guests.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final menu sign-off: June 14.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Quote PO-77812 on all correspondence and documentation sent from the couple's side.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the service elevator to move hot pans or food.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rain / ceremony moved indoors: move the cocktail hour to the Larkspur Room (capacity up to 120).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Linen: 71 tablecloths. This corrects the earlier figure of 64 quoted in the thread.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Walk-in cooler defrost: the night before the event.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Scallops: keep on ice in trays, not in the walk-in. The walk-in door seal leaks and meltwater contaminates plating.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1544,
+ "completion_tokens": 752,
+ "reasoning_tokens": 402,
+ "cost": 0.00026520063711711714,
+ "latency": 4.476260662078857,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

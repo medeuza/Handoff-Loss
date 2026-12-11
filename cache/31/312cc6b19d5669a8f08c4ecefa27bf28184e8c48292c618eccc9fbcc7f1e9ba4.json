@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Wednesday 8 October: Marek loads the sample crates in two trips (1,285 kg trailer payload).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"06:40: Coach departs college car park (Brannock, driver Gwen).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On arrival: Ask for Ruth Abernethy-Quaye at the gatehouse. She signs everyone in. Do not ask for the duty ranger (they change weekly).\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Morning fieldwork: Hand lenses and clinometers only. No hammers.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If wet, use the upper gravel road and the Lanterne lay‑by (the coach can turn there).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the headcount with the Rookery (37 students plus staff, plus vegan and packed‑lunch options).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Collect printed, signed risk forms from every teacher. The reserve will not accept PDFs.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Students stay behind the orange tape on the scree slope at all times.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2371,
+ "completion_tokens": 809,
+ "reasoning_tokens": 420,
+ "cost": 0.00022241353432552553,
+ "latency": 7.1258087158203125,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

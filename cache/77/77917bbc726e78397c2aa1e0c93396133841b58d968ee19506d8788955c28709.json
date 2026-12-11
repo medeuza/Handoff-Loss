@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Number of packed lunches: 46 (4 vegetarian)\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Ensure the coach parks in the lay-by at the top of Brackley Lane, not the car park.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain chance exceeds 60% on the Thursday, switch to Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Ensure 1 adult per 8 pupils (not 12) for Year 9.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Clear polycarbonate goggles for pupils chipping samples: 31 pairs available\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1074,
+ "completion_tokens": 237,
+ "reasoning_tokens": 0,
+ "cost": 0.0003336308015135135,
+ "latency": 2.627281665802002,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

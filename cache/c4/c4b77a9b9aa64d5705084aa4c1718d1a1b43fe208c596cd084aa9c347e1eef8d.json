@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total budget for this event is $18,450.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Please confirm the final headcount with Reggie Okonkwo-Hale (events coordinator) by Thursday 16 October.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Please ensure the Kestrel Annex is not booked for anything with a projector.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If it rains, please move the lakeside dinner to the Orangery instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach leaves Paddington Yard at 07:45 on the 21st.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Please ensure the minibus with the wheelchair lift is used for transport.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1199,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "cost": 0.0003615158685045046,
+ "latency": 2.731670618057251,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

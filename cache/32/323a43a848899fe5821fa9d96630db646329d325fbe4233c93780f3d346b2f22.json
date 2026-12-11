@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Writing Step**\n\nHi Ines, I've taken the intake notes and planned out the cutover execution. Here's a summary of the plan:\n\n**Cutover Execution Plan**\n\n1. **Pre-Cutover (November 8)**:\n\t* Confirm rack space at Harrowgate site (cabinet B-7) with Ruairi's team.\n\t* Run a dry load of the member table with the configured chunk size (4,217 rows) to ensure no issues.\n\t* Pause the nightly reconciliation cron on the old box.\n\t* Set up replication lag monitoring to alert on 90-second lag.\n2. **Cutover (November 9, 22:00-04:00)**:\n\t* Start the cutover process, using the vendor's ledgerload tool with the correct configuration.\n\t* Monitor replication lag and switch to read-only on the Harrowgate node if the lag exceeds 90 seconds.\n\t* Ensure the vendor support engineer is available on the bridge line for any issues.\n3. **Post-Cutover (November 9, 04:00 onwards)**:\n\t* Verify the cutover was successful and the new instance is online.\n\t* Update the storage team on the new snapshot retention period (31 days).\n\t* Re-enable the nightly reconciliation cron on the new instance.\n\n**Responsibilities**\n\n* Ines: drive the cutover, ensure the vendor support engineer is available, and monitor replication lag.\n* Marek: confirm rack space, run the dry load, and ensure the vendor's ledgerload tool is configured correctly.\n* Felix: confirm the new instance is online and verify the cutover was successful.\n\n**Risks**\n\n* Replication lag exceeding 90 seconds, causing the cutover to fail.\n* Issues with the vendor's ledgerload tool, requiring manual intervention.\n* Storage team not updating the snapshot retention period, causing issues with data retention.\n\nPlease review these notes and let me know if you'd like me to add anything else before we move on to the writing step.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1353,
+ "completion_tokens": 426,
+ "reasoning_tokens": 0,
+ "cost": 4.4100105945945947e-05,
+ "latency": 6.0427751541137695,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

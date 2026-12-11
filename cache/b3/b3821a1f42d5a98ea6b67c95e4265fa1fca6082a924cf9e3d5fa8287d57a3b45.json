@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"start the canary at 6.4 percent on eu-west ingress\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"At or after 21:40 UTC on October 17, start the canary\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm with Dek that the deploy pipeline references CHG-30478; if not, stop.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm ledger_v2 is OFF in eu-west.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it exceeds 0.8 percent at any point, execute the blue-pool rollback in batches of nine hosts and stop.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Note the rollback batch size correction (12 changed to 9).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Confirm the Vilnius queue is drained (signal to be confirmed).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Confirm the old certificate bundle is still attached to the load balancer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2213,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0005492863196036037,
+ "latency": 1.8187448978424072,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

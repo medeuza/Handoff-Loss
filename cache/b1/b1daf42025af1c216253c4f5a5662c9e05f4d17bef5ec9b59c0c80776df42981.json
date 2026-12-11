@@ -1,0 +1,12 @@
+{
+ "text": "**CUTOVER EXECUTION BRIEF**\n\n**CHANGE RECORD:** CHG-40913\n\n**EXECUTION WINDOW:** Thursday, April 17, 02:30 - 04:00\n\n**OBJECTIVE:** To successfully migrate the legacy orders database to the new Postgres cluster without access to the call.\n\n**PRE-CUTOVER CHECKS:**\n\n1. Verify the replica port is set to 5432.\n2. Check the replication lag is under 38 seconds.\n3. Disable the nightly reindex job on the billing cluster.\n\n**CUTOVER PROCESS:**\n\n1. Lock the sequence table, invoice_seq, before the copy starts.\n2. Run the copy script to migrate the legacy orders database to the new Postgres cluster.\n3. Verify the checksum on the staging environment.\n4. If the checksum fails, restore from the 03:00 snapshot and rerun the copy script.\n5. Do not patch rows by hand if the checksum fails.\n\n**POST-CUTOVER CHECKS:**\n\n1. Verify the data integrity by checking the replication lag is under 38 seconds.\n2. Enable the nightly reindex job on the billing cluster.\n\n**TROUBLESHOOTING:**\n\n1. If the checksum fails, restore from the 03:00 snapshot and rerun the copy script.\n2. If there are any issues during the cutover process, contact the on-call DBA for assistance.\n\n**RESOURCES:**\n\n* Runbook draft\n* Change record: CHG-40913\n* Documentation for the legacy orders database and the new Postgres cluster\n* Spare disk: 2 TB drive in cage 14 (available for extra scratch space if needed)\n\n**IMPORTANT NOTES:**\n\n* The legacy orders database is properly backed up.\n* The new Postgres cluster is properly configured.\n* The sequence table, invoice_seq, is locked before the copy starts.\n* The nightly reindex job on the billing cluster is disabled before the cutover window.\n\n**CONTACT INFORMATION:**\n\n* On-call DBA: [insert contact information]\n* Consultant: [insert contact information]\n\n**CONFIRMATION:**\n\nPlease confirm that you have read and understood the cutover execution brief before proceeding with the cutover.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 872,
+ "completion_tokens": 457,
+ "reasoning_tokens": 0,
+ "cost": 3.5720085813813815e-05,
+ "latency": 5.565505266189575,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

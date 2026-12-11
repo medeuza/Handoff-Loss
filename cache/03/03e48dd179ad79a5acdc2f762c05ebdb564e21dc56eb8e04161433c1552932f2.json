@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Row copy in batches of **14,260 rows per batch**.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"22:00 (Saturday 14 March, year to be confirmed): STOP ALL ORDER WRITES\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Write-behind cache on the target: must be OFF. Do NOT enable it.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If replication lag exceeds 90 seconds, PAUSE THE RUNNER IMMEDIATELY and CALL TOBIAS.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The old snapshot is retained for **96 hours after cutover**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"On **db-replica-7**, disable the reporting cron job.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"If a carrier reads a partial set of data, the carrier rejects the whole file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2956,
+ "completion_tokens": 706,
+ "reasoning_tokens": 363,
+ "cost": 0.00032430077909909917,
+ "latency": 3.4405252933502197,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

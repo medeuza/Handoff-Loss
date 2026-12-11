@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"42 passengers total (39 Year Nine students plus 3 adult chaperones)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"6:40 a.m. | Depart Lindqvist Coastal Ecology Lab lot\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice must reference **PO-58203**. This is the lab purchase order, not the university PO.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enter or park at the Sable Road turnout under any circumstances. A bird survey is running there and rangers will tow vehicles.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded on arrival, switch to the **Pell Road detour**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The correct return time is 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The vehicle must be one of Greyhollow's two wheelchair-lift-equipped coaches. One passenger uses a wheelchair.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cabin heater: Keep on low, not off, during all waits. Water-quality loggers are stored in the rear luggage bay and must not freeze.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1907,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0004798409527682883,
+ "latency": 2.1501595973968506,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

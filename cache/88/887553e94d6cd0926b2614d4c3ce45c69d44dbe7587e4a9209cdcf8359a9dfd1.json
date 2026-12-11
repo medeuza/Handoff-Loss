@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Load limit on the landing is **412 kg** of stored material.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Crew starts at 07:30. The skip is booked from 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tiles, PO-77812, two pallets, grey.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Extractor must be routed **through the wall**. It must not vent into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the reading is **above 4.5%**, use epoxy primer. Otherwise use standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"use **1,104 mm wall to wall**. Kit has confirmed the unit order at this dimension. Do not use 1,140 mm\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the side gate unlatched during daytime works for skip access.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use ply sheets. Do not use cardboard.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2363,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0005385810938854055,
+ "latency": 2.63204026222229,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

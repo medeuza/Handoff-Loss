@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"confirmed headcount\",\n      \"correct_information\": \"137 guests, confirmed last night by the bride's aunt\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"vegetarian count\",\n      \"correct_information\": \"14 vegetarian plates, not 11\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contact information for Ingrid Thackeray-Ossu\",\n      \"correct_information\": \"Ingrid Thackeray-Ossu, runs the whole site, lovely old spaniel called Biscuit, you'll meet him, he sits on the step and judges you\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"delivery timing for the bar staff\",\n      \"correct_information\": \"Half past nine, I think. Ask Ingrid, she's the one with the clipboard\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"parking details for the Brightwater shuttle bus company\",\n      \"correct_information\": \"The shuttle bus company is Brightwater, but ignore them, I'll send you their details myself\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"gate code for the coach house\",\n      \"correct_information\": \"The coach house gate code is on the card Ingrid gave me, I'll read it out when I'm not driving\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for the no-open-flame clause\",\n      \"correct_information\": \"The insurer came round in the spring and nearly had a fit about a barbecue\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"number of parking spaces for the van\",\n      \"correct_information\": \"There are twelve spaces for caterers behind the coach house\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1820,
+ "completion_tokens": 397,
+ "reasoning_tokens": 0,
+ "cost": 5.2280125597597604e-05,
+ "latency": 4.592787027359009,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

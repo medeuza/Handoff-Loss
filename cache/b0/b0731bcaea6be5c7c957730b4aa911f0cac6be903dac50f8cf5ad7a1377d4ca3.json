@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap is $18,450 including delivery and the anti-vibration kit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Firm install deadline: March 14 (no slippage)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812: purchase order number\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the east freight lift; the crate will not fit the turn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the Room 3.14 power check is not signed off, send the unit to staging room 0.07\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"loading bay 6 at the back of Building C (not bay 4, which is being resurfaced this month)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"keep the crate upright at all times during offloading and never lay it on its side\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"place the anti-vibration pads under the feet before the unit is levelled, to prevent rotor imbalance alarms\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2317,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0005316510772367568,
+ "latency": 2.7677416801452637,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

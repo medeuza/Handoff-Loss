@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Connection pool cap: 318\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover slot: Thursday, November 13, starting at 22:30 local\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: CHG-40417\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Never use the --force-drain flag\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the canary error rate climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze window: 35 minutes per hall\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The edge nodes in the hall need their TLS certificates rotated before any traffic moves.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The tokenizer flag should be kept off for the Baltic tenants, as their nightly settlement export still reads the old column layout.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1095,
+ "completion_tokens": 572,
+ "reasoning_tokens": 0,
+ "cost": 0.0003955009501501502,
+ "latency": 4.117584705352783,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

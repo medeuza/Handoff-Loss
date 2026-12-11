@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot date: 19 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt runs the gate and holds the pier shed key.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone flights over Old Quarry Pier are permitted under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wind gusts exceed 18 knots on the shoot day, the shoot moves to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The catering van must park in the lower lot only. It cannot be taken onto the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cable runs on the pier deck must be secured with gaffer tape. Do not use zip ties, as the pier boards are wet and zip tie ends can snap and catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1471,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0003788607101736937,
+ "latency": 2.188274383544922,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

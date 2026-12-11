@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gate condition: lag must be under 38 seconds.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover Date: Thursday, April 17 ... Cutover Window Opens: 02:30 on April 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change Record: CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT run `VACUUM FULL` on the `orders_archive` table during the window. It takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Restore from the 03:00 fallback snapshot ... Rerun the copy ... Never patch rows by hand to resolve a checksum mismatch\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Verify that every replica connection string uses port 5432. Port 5433 is superseded.\"}, {\"id\": \"f7\", \"label\": \"distorted\", \"quote\": \"The nightly reindex job on the billing cluster must not be disabled on the strength of the secondhand instruction alone.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lock the `invoice_seq` sequence table before the copy starts. ... This prevents the finance ETL from reading `invoice_seq` mid-copy.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2843,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0006402213380655857,
+ "latency": 2.138324737548828,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

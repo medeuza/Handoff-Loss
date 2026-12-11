@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**Event Details**\n\n* Event Name: [Insert Event Name]\n* Date: Saturday, [Insert Date]\n* Time: [Insert Time]\n* Location: The Mill\n* Guest Count: 137 guests\n* Budget: $18,450 (food, staffing, and rentals)\n\n**Logistics**\n\n* The east service door is off-limits due to resealing the floor. Please use the west service door for all kitchen and equipment access.\n* Induction burners are required for all cooking. No open flames or gas stoves are permitted.\n* The dairy-free pie station must be set up with a separate board and utensils to avoid cross-contamination.\n* The final headcount and menu must be confirmed with Idris Benlow by May 22. Please ensure all menu items are clearly labeled with ingredients.\n\n**Special Requests**\n\n* Nikhil's cousin Dmitri has been approved to do the carving station. Please ensure he has a food handler card and is aware of the menu and ingredients.\n* The string quartet will be performing at 5:15 in the north hall. Please ensure the area is clear and ready for their performance.\n* Ottilie's niece has a severe dairy allergy. Please ensure all food and utensils are dairy-free and clearly labeled.\n\n**Weather Contingency**\n\n* In the event of rain, the cocktail hour will be moved to the Linden Room. Please ensure all necessary equipment and staff are in place to accommodate this change.\n\n**Parking and Shuttle**\n\n* 40 parking spaces are available in the field. A shuttle will run from the Pinecrest lot at 6:40.\n\n**Contact Information**\n\n* Idris Benlow (on-site coordinator): [Insert Contact Information]\n* Tomasz (catering lead): [Insert Contact Information]\n\n**Important Notes**\n\n* The florist deposit is separate and handled by Ottilie.\n* Parking is a separate thread and not the responsibility of the catering team.\n\nPlease review and confirm this execution brief to ensure a successful event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2126,
+ "completion_tokens": 425,
+ "reasoning_tokens": 0,
+ "cost": 5.952014299099099e-05,
+ "latency": 4.569572448730469,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

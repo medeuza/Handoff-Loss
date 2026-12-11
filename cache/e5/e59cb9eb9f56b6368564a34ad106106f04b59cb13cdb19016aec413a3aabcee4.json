@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The plenary is held in the Calder Hall, set theatre style, for 212 seats.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The hall must be handed over to the organisers, with the stage build finished, by 18:30 on 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code is GATE-4471. This is confidential and must not appear on any public sheet.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift must not be used. It has been out of service since August and has not been signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it is raining on the Thursday, vans unload in the covered bay at the back, not the yard\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The registration desk opens at 08:15 on the first morning and must be staffed by then.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The vendors' van turning circle is tight; the caterer must approach from Weir Lane.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Posters must be attached with blue adhesive strips only, never pins. The corridor walls are listed heritage plaster and the council will fine for damage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1731,
+ "completion_tokens": 337,
+ "reasoning_tokens": 0,
+ "cost": 0.00046664092105657665,
+ "latency": 2.029200553894043,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

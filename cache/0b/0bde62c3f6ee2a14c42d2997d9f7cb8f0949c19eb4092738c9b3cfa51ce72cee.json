@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Supply 46 packed lunches, including 4 vegetarian.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm the booking by 12 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice against PO-44921.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach must not use Brackley Lane car park\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast chance of rain on the Thursday of the trip exceeds 60%, the trip moves to Hollin Quarry visitor centre\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"6 adults (1:8 ratio, Year 9, new policy)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers: locked in the minibus for the whole trip. Not in bags, not on the bench.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"pupils who chip samples must wear clear polycarbonate goggles. Sunglasses are not acceptable.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2739,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.0006301365138378378,
+ "latency": 2.4366559982299805,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

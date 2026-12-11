@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Deploy to 6.4% of traffic on the eu-west ingress\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"at 21:40 UTC on October 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm the deploy pipeline is pointed at CHG-30478.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it exceeds 0.8%, fall back to the blue pool\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"revert to the blue pool in batches of 9 hosts per batch\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip to prevent in-flight invoices from replaying twice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the old certificate bundle is still attached to the load balancer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1306,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.0003804909140900901,
+ "latency": 1.7743878364562988,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

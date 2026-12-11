@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget is capped at $23,680\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in starts on October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"PO-77812 (caterer's PO)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Use the covered tent on the south lawn if raining\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"29 halal dinners\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No plastic pallets, only wooden pallets\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1124,
+ "completion_tokens": 202,
+ "reasoning_tokens": 0,
+ "cost": 0.000318780765837838,
+ "latency": 1.5649428367614746,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

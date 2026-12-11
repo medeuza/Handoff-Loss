@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR LAKE TAMSIN LODGE EVENTS COORDINATOR**\n\n**EVENT DETAILS**\n\n* Event Name: Brindle & Pike Logistics Offsite\n* Dates: Monday, August 26 to Wednesday, August 28\n* Guest Count: 46\n* Event Start Time: 9 a.m. on Monday\n* Event End Time: 4 p.m. on Wednesday\n\n**CATERING**\n\n* Catering Deposit: To be paid against PO-40917\n* Catering Deadline: August 27 at 4 p.m.\n* Special Dietary Requirements: Nut-free station must be opened first due to cross-contact concerns\n\n**TRANSPORT**\n\n* Transport Provider: Hallam Coaches\n* Drop-off Location: North gate, not the main gate\n* Confirm transport arrangements with Hallam Coaches to ensure smooth drop-off\n\n**WEATHER CONTINGENCY**\n\n* If the rain forecast exceeds 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead\n\n**PAYMENT**\n\n* Budget Cap: $16,980\n* Payment Method: Against PO-40917\n\n**LOGISTICS**\n\n* Main Gate Road Closure: Closed until the end of the month\n* Bexley Quarrie's Birthday: Avoid scheduling any events on April 9\n* Tuesday Pizza Night at Hollis: Do not book over\n\n**CONTACT DETAILS**\n\n* Event Coordinator: [insert details]\n\n**ACTION ITEMS**\n\n* Confirm transport arrangements with Hallam Coaches\n* Ensure catering payment is made against PO-40917 by August 27 at 4 p.m.\n* Monitor weather forecast on Friday morning and implement contingency plan if necessary\n* Supervise buffet setup to ensure nut-free station is opened first\n* Be aware of the main gate road closure and plan accordingly\n* Avoid scheduling any events on Bexley Quarrie's birthday (April 9)",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 714,
+ "completion_tokens": 396,
+ "reasoning_tokens": 0,
+ "cost": 3.0120072360360362e-05,
+ "latency": 4.869425535202026,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

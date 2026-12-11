@@ -1,0 +1,12 @@
+{
+ "text": "Here are the intake notes for the planning step:\n\n**Event Details**\n\n* Event Name: #offsite-tamsin-planning\n* Dates: Three-day offsite (Tuesday to Thursday)\n* Location: Lake Tamsin Lodge\n* Guest Count: 46 guests\n* Budget Cap: $18,450 (previously $16,980 after AV upgrade)\n\n**Key Contacts**\n\n* Events Coordinator: Lake Tamsin Lodge (external venue partner)\n* Catering: Kestrel Bay Catering (deposit to be paid via PO-40917)\n* Transport: Hallam Coaches (coach to drop at north gate, not main gate)\n* Weather Contingency: Boat excursion to be moved to Tuesday if rain forecast exceeds 60% by Friday noon\n\n**Logistics**\n\n* Catering Deadline: Payment to Kestrel Bay Catering by August 27 at 4 p.m.\n* Buffet Menu: To be provided to Lake Tamsin Lodge by Thursday\n* Nut-Free Station: To be opened first at the buffet setup\n* Dog Accommodation: Shelby's dog to stay in the cabin block\n\n**Miscellaneous**\n\n* Flight Details: Berlin folks' flights land at 12:40 on Tuesday (pickup at regional airport)\n* Hollis Trade Show: Bexley Quarrie's attendance may be impacted (1,200 km drive)\n* Bexley Quarrie's Birthday: April 9 (avoid scheduling conflicts)\n\nI'll now move on to the planning step, where I'll review these intake notes and create a comprehensive execution brief for the Events Coordinator at Lake Tamsin Lodge.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1117,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 3.558008547747748e-05,
+ "latency": 3.930943012237549,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

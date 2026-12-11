@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The rack weight is 1,180 pounds, including the two storage shelves.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the cutover window is Thursday, September 18, starting at 5:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Temporary badges will be issued by Tobiah Ransome.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift in the Brindle building is out of order and should not be used.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"located in Suite 214 on the ground floor of the Brindle Street building\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ansel, the Quillfeather Biologics' facilities guy, is strict about the sign-in sheet, so the installation crew should arrive with identification.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the warranty is void if the UPS is energized before the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1360,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.000366485680443964,
+ "latency": 2.2691731452941895,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

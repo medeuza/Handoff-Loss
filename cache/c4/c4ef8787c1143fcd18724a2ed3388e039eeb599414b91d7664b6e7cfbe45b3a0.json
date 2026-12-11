@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"hard cap of 2,317 requests per second\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 21:40 UTC start\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: **CHG-58213**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"straight in-place swap on the Fenwick cluster. The blue-green switch is disabled for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if p99 latency stays above 900 ms for two consecutive minutes after cutover, fail back to the warm standby\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"4.11.2 failed soak twice on the reconciliation step and must not be deployed\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the retry queue using a single command provided in the runbook. Marisol owns this. Skipping it causes duplicate entries to stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pause the nightly reconciliation job. It writes to `ledger_entries` and would double-post the batch if it runs mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2158,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0005113560284800001,
+ "latency": 2.1542458534240723,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

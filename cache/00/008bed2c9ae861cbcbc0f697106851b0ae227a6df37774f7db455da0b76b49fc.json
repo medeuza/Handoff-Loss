@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Use the Block A freight lift (1,870 kg limit)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move-in window: 06:30 to 14:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran: building manager, meets the crew, and signs them in\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Return the fire safety panel key to reception before leaving on the 14th\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Load the glass partitions in blue moving blankets (not plastic film)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1261,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.00031319055240792797,
+ "latency": 1.7117011547088623,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

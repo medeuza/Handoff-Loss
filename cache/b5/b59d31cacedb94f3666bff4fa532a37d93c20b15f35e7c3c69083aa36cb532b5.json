@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor limit **1,870 kg**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Phase C: Shoot day (Thu 9 Oct)**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Ottoline Brandvold is the only access route**: trucks, keys, access forms.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**No freight elevator for lighting kit.** North goods lift only. Freight cage is pallets-only (inspector flagged).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If >25 mph, move to back dock for remainder of day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**37 meals**, 2 vegan.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book: **pencil only**.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**No ceiling truss clamps** until Ottoline has signed off on their inspection (clamps unchecked since August roof leak).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1965,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.00046499091709261277,
+ "latency": 2.8444955348968506,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

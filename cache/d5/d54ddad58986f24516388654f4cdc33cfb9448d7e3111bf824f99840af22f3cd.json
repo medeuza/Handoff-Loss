@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Budget cap for the whole catering line\",\n      \"correct_information\": \"The budget cap is $18,450, with no exceptions.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Load-in time\",\n      \"correct_information\": \"Load-in is on August 9, from 13:15, not just pinned for early load-in.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Contact information for Marisol Teague\",\n      \"correct_information\": \"Marisol's phone number should be included in the execution brief for Coastwise to contact her on the day.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Confirmation of cake delivery\",\n      \"correct_information\": \"Pell's Bakehouse confirmed delivery of the cake on Saturday morning, with three tiers and lavender icing.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Weather contingency for the marquee\",\n      \"correct_information\": \"The marquee can accommodate 150 guests with the dance floor, and the weather contingency is that the drinks station will be moved to the lean-to by the stables if it rains before 17:00, not just the drinks station moving.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Confirmation of the final menu and details\",\n      \"correct_information\": \"Coastwise should confirm the final menu and details with the client and Marisol by August 7.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Special requests or dietary requirements\",\n      \"correct_information\": \"Coastwise should be prepared to handle any special requests or dietary requirements from guests, including the nut-free station and any other special requests.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Point of contact on site\",\n      \"correct_information\": \"Coastwise should have a plan in place for any last-minute changes or requests from the client or venue coordinator, including having a dedicated point of contact on site.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1979,
+ "completion_tokens": 447,
+ "reasoning_tokens": 0,
+ "cost": 5.746013804204205e-05,
+ "latency": 4.3103251457214355,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the specific build version to ship (4.11.2 was incorrect, 4.11.3 is correct)\",\n      \"correct_information\": \"4.11.3\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the throughput cap (2,371 requests per second is incorrect, 2,317 requests per second is correct)\",\n      \"correct_information\": \"2,317 requests per second\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the blue-green switch on the Fenwick cluster (it's disabled until the network team finishes)\",\n      \"correct_information\": \"it's disabled until the network team finishes\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the person responsible for draining the retry queue (it's Marisol)\",\n      \"correct_information\": \"Marisol\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for pausing the nightly reconciliation job (it writes to ledger_entries and would double-post the batch if it runs mid-migration)\",\n      \"correct_information\": \"it writes to ledger_entries and would double-post the batch if it runs mid-migration\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the location of the old rollback notes (they're in the wiki under the spring migration)\",\n      \"correct_information\": \"the wiki under the spring migration\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the specific date for the Harrow Lane apartments' fibre link upgrade (it's unrelated to the cutover)\",\n      \"correct_information\": \"it's unrelated to the cutover\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1833,
+ "completion_tokens": 377,
+ "reasoning_tokens": 0,
+ "cost": 5.174012430030031e-05,
+ "latency": 3.724050760269165,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

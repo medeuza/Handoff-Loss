@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"rated for 1,340 kg per bay\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Go-Live Target: October 9\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"Site Lead: Harrowgate Cold Chain Installers\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The crew should not use Freight Elevator B for anything, as it has been jamming since August\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Sign in at the Loading Office if the Gate 4 badge reader is offline.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"The install window opens on September 14.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock scales need recalibrating before the first pallet goes on, otherwise the weights in the system will be wrong from day one.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep pallet carts on the east aisle to avoid damaging the floor sealant on the west side, which is still curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1644,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.00041334579302054053,
+ "latency": 2.8031466007232666,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

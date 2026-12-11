@@ -1,0 +1,12 @@
+{
+ "text": "Here is the handoff message for the planner:\n\n**PART 1 - FACT LEDGER**\n\n1. The event is a three-day offsite at Lake Tamsin Lodge for 46 guests.\n2. The rooms were booked in 2019 and the lodge still has the old invoice.\n3. The catering deposit must be paid against PO-40917, not on the corporate card.\n4. The budget cap is $16,980.\n5. The catering deadline is August 27 at 4 p.m.\n6. The weather contingency is: if the rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead.\n7. The buffet setup requires the nut-free station to be opened first, before any other line, due to cross-contact concerns.\n8. The Tuesday pizza night at Hollis is still on and should not be booked over.\n9. The transport has been sorted with Hallam Coaches, which will drop at the north gate, not the main gate.\n10. The main gate road is closed for resurfacing until the end of the month.\n11. Bexley Quarrie's birthday is April 9 and should not be scheduled on that day.\n\n**PART 2 - NOTES**\n\nThe team has confirmed the details with the lodge and the catering provider. The catering deadline is critical, as the kitchen slot will be given to someone else if payment is not received by August 27 at 4 p.m. The team has also confirmed the transport arrangements with Hallam Coaches. The budget cap has been updated to reflect the removal of the AV line item. The weather contingency plan is in place, and the buffet setup requires a specific order to ensure cross-contact prevention. The team has also noted that Bexley Quarrie's birthday is April 9 and should not be scheduled on that day. The handover brief is being sent to the events coordinator this afternoon.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1246,
+ "completion_tokens": 403,
+ "reasoning_tokens": 0,
+ "cost": 4.104009859459459e-05,
+ "latency": 4.219024419784546,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

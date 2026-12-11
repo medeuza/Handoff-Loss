@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: June 19th\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Confirm with Dagny Pollitt, Harbour Gate Person\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Drone flying is not permitted over the pier or the boathouse due to client's legal team confirmation.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of strong winds exceeding 18 knots, the shoot will move to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Product Count: 41 SKUs (updated from previous count)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's Van Parking: Lower lot only\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cable Runs: Use gaffer tape on the deck\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1233,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.00032441057936288305,
+ "latency": 2.132136344909668,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

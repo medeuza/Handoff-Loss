@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**Event Details:**\n\n* Event Name: Pell–Adeyemi Wedding\n* Date: Saturday, [Date]\n* Location: Wrenfield Manor\n* Guest Count: 187 (seated dinner)\n* Linen Count: 71 tablecloths\n* Final Menu Sign-off: Due by June 14\n* Cake Cutting Time: 9:40\n\n**Vendor Information:**\n\n* Invoice Reference: PO-77812\n* Billing Contact: Leila, Accounts Department, Brindle & Sorrel Kitchens\n\n**Logistics and Access:**\n\n* Loading Bay: Available from 7:00 am for florist deliveries (42 buckets of peonies)\n* Service Elevator: Not to be used for hot pans (passenger lift only)\n* West Stairs: To be used for hot pan transport\n* Generator Power: 63-amp supply (marquee power)\n\n**Contingency Plans:**\n\n* Rain Plan: If ceremony is moved indoors, cocktail hour will be held in the Larkspur Room (seats 120)\n* Marquee: To remain in place for dinner regardless of weather\n\n**Kitchen Handling Rules:**\n\n* Scallops: To be kept on ice in trays, not in walk-in due to door seal leak\n* Walk-in: To be defrosted the night before the event\n\n**Quantity Corrections:**\n\n* Lamb: 30 portions (separate course from main count)\n* Brand: Cake order is a separate job for another client (ignore in schedule)\n\n**Contact Information:**\n\n* Operations Lead: Tobias Veyhe, Brindle & Sorrel Kitchens\n* Events Coordinator: Delphine Achterberg, Wrenfield Manor\n* Planner: Marisol Quennell, Pell family\n\n**Note:**\n\n* Please quote invoice reference PO-77812 on all client communications\n* Ensure all staff are aware of the service elevator and walk-in handling rules",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1291,
+ "completion_tokens": 410,
+ "reasoning_tokens": 0,
+ "cost": 4.2220101429429436e-05,
+ "latency": 3.5529532432556152,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

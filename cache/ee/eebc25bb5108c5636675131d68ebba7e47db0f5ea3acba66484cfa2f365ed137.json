@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Import loader chunk size is 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is November 9, starting 22:00 and closing 04:00 the next morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor contact is Anneliese Thorvaldsen at Quill Data, who will be on the bridge line.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The vendor ledgerload tool flag --no-checksum must NOT be used on this migration under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if lag exceeds 90 seconds during the copy, pause the sync and switch the Harrowgate node to read-only until lag recovers; do not push through the lag.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback snapshot retention is 31 days (corrected from 21 days\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Lisbon branch customer address column is normalised to NFC before loading.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The nightly reconciliation cron on the old box must be paused before anything else, because it writes to the same tables\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1665,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.00048328616104504517,
+ "latency": 2.180692434310913,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

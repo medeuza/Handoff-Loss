@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Planning headcount: 212 guests (provisional). This figure was confirmed as of the morning of 4 February 2025 but the guest list is changing daily. Use it for planning only\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final gala and catering headcount must reach Ilse Vandermeulen by 14 March 2025, 17:00. The kitchen requires three working days' planning lead time\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ilse Vandermeulen, on-site events floor contact for the whole week, is your sole route for all room and kitchen matters.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"All catering deliveries must use the service entrance on Quay Lane. Do not use the north loading dock. The council has closed that gate for roadworks until April 2025.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move welcome drinks to the atrium. Poster boards stay indoors in their current locations regardless of weather.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The gala dinner is held in the Kelp Room. This is confirmed. The Brine Hall is no longer available for the gala. It has been repurposed as the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not print the wifi password in the programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"This is a strict constraint set by the ethics board. Do not store, upload, share or transmit participant consent forms or any participant data on the shared drive or any shared system. Hold signed consent forms only in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3350,
+ "completion_tokens": 414,
+ "reasoning_tokens": 0,
+ "cost": 0.0007845966849124325,
+ "latency": 2.453936815261841,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

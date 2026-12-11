@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Row copy batch size: 14,260 rows per batch.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover freeze date and time: March 14, 22:00 (Saturday night).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket for the runbook: CHG-40917.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"PROHIBITION: do NOT enable the write-behind cache on the target.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if replication lag exceeds 90 seconds, PAUSE the runner immediately and contact Tobias.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Rollback retention window: 98 hours after cutover.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Reporting cron on db-replica-7 must be DISABLED before the row copy starts.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"ORDER WRITES: all order writes must be stopped BEFORE the carrier EDI feed reads. Reason: a partial read causes the carrier to reject the entire file;\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1662,
+ "completion_tokens": 780,
+ "reasoning_tokens": 423,
+ "cost": 0.0002781006681081081,
+ "latency": 5.845436096191406,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

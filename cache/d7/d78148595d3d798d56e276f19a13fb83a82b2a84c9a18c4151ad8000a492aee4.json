@@ -1,0 +1,12 @@
+{
+ "text": "**Tarrant Beds Geology Field Day Execution Brief**\n\n**Date:** Thursday, 9 October\n**Time:** 06:40 sharp (coach leaves college car park)\n**Location:** Tarrant Beds Reserve\n**Participants:** 34 students, 4 staff\n\n**Safety and Supervision**\n\n* Students will use hand lenses and clinometers only (no hammering on the Tarrant Beds)\n* Everyone must stay behind the orange tape on the scree slope (reserves rule)\n* Staff and students are expected to be aware of and follow all safety rules and protocols\n\n**Logistics and Supplies**\n\n* Lunch: Rookery Tea Rooms, 12:30 (4 boxes of 12 sandwiches, 2 spares)\n* Sample bags: please ensure all necessary sample bags are accounted for and brought to the reserve\n* Staff cars: please park in the field behind the gatehouse, not the lay-by\n\n**Transportation**\n\n* Coach: Brannock Coaches, BC-4471\n* Driver: Gwen (Brannock Coaches)\n* Trailer: Estates trailer, payload 1,285 kg (sample crates will be loaded in two trips)\n\n**Weather and Contingency Planning**\n\n* Weather forecast: 11 degrees, drizzle (waterproofs recommended)\n* Reserve flooding: if the lower track floods, drop down to the upper gravel road and come in through the Lanterne lay-by instead\n\n**Important Contacts**\n\n* Ruth Abernethy-Quaye: gatehouse, until 4 pm\n* Oriana Feltbrook: office, room 4.12 (if needed before 17 October)\n* Marek Oduya: coach loading and trailer hitch (Wednesday before the trip)\n\n**Final Notes**\n\n* Please ensure all necessary documents (risk form, etc.) are printed and available\n* First aid kit: please bring the blue-lidded kit from the science store\n* Everyone must be aware of and follow all safety rules and protocols\n\n**Action Required**\n\nPlease review this brief and ensure you are aware of all the necessary details and responsibilities. If you have any questions or concerns, please do not hesitate to contact the relevant staff member.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2271,
+ "completion_tokens": 446,
+ "reasoning_tokens": 0,
+ "cost": 6.3260151975976e-05,
+ "latency": 4.431565046310425,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

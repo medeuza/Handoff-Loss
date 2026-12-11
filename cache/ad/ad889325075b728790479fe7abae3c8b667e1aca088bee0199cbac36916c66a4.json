@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"137 guests (confirmed headcount)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu will meet the catering crew at the gate\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Avoid using the east service lift, as it is reserved for the florist's cold room\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains before 4:00 PM, move the cocktail hour into the conservatory instead of the lawn\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates, not dairy-free\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The lemon curd tart (keep on ice until plating, as it holds its set this way)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Induction cooking only (no gas burners or open flames, due to the orangery's insurance having a no-open-flame clause)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1392,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00036846568520072076,
+ "latency": 2.7871806621551514,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

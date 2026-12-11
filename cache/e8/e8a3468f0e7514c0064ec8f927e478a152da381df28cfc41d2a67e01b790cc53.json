@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 total, inclusive of service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Dariusz Vangeest: no later than March 14.\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"This reference must appear on every invoice and every email correspondence with Finance.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT book the Heron Room. Its ceiling projector failed in January\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain, relocate to the covered pavilion\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirmed headcount: 37 guests (this supersedes an earlier figure of 34, which was incorrect\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"one attendee requires a wheelchair ramp. Confirm the accessible coach arrangement with the coach company before Friday.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"print on paper, 40 copies. Do not rely on the app or digital distribution. The valley has no mobile signal beyond the lodge gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1568,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.00040806578033585587,
+ "latency": 2.2998762130737305,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

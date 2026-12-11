@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip maximum load: 1,180 kg per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 9 October, 14:40: hard deadline. Site access window closes\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Collect the spare house key from Dorota Vellacott, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft of any kind.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If positive, stop and call Hamish the surveyor before anything touches that ceiling.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 toward the drain (corrected from 1:80; confirm against sheet 4).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffold tower erected from the north side, reflecting the one-way lane.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Radiators must never go in the skip, because listed building consent requires reinstatement\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2062,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.00048759597139891894,
+ "latency": 1.8955540657043457,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

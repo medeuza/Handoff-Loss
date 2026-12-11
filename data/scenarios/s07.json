@@ -1,0 +1,123 @@
+{
+  "title": "Harrowgate Mill Wedding Catering Sync",
+  "domain": "wedding catering",
+  "format": "meeting transcript",
+  "task": "Turn the recorded catering call into an execution brief that gives the crew the budget, headcount, venue access, kitchen, weather and dietary rules they must follow.",
+  "deliverable": "an execution brief for the catering vendor",
+  "recipient": "Crew operations lead at Fennwick & Sons Kitchens, the external caterer, who did not attend the call",
+  "source": "PRIYA: Okay, we're recording. Thanks everyone for squeezing this in. Tomasz, can you hear me? The mill line always crackles.\nTOMASZ: Loud and clear. I'm in the van so forgive the road noise. We're parked behind the Hollis Road bakery, long story.\nOTTILIE: Please tell me the cake isn't coming from there too.\nTOMASZ: No, Marguerite does the cake, that's separate. Can we start? I've got a supplier at four.\nPRIYA: Yes. Headline first. The food budget is capped at $18,450 for the whole menu, staffing included, and Nikhil and Ottilie have signed off on that number.\nNIKHIL: The lamb nearly broke us, but yes, that's the cap.\nTOMASZ: Eighteen four fifty, all in. Got it.\nPRIYA: Florist deposit is separate, that's Ottilie's side, so ignore the two thousand two hundred on the sheet.\nOTTILIE: Ignore is a strong word. I'm still anxious about the peonies.\nPRIYA: Noted. Our working guest list had 142 guests on it, so Tomasz, plan around that for now.\nTOMASZ: Fine. Plating and rentals are based on that, so I'll rework the numbers when you confirm.\nPRIYA: Good. Now, the venue. Everything runs through Idris Benlow. He's our on-site coordinator and he holds the keys to the loading gate, so anything touching the dock goes through him. Not the front office, not the bar manager. Idris.\nTOMASZ: Idris, got it. Is he reachable tonight?\nPRIYA: He'll answer texts. Final headcount needs to reach him by May 22, no exceptions, because he locks the seating chart the next morning.\nTOMASZ: May 22. Okay.\nNIKHIL: Can I ask about parking? My uncle's Buick won't fit under the gate.\nPRIYA: Parking's a separate thread. Forty spaces in the field, shuttle from the Pinecrest lot at 6:40. Not your problem, Tomasz.\nTOMASZ: Thank God. Now the kitchen. The east service door is off limits all weekend. Don't use the east service door. They're resealing the floor under it and the fumes are bad.\nOTTILIE: Are the fumes dangerous?\nPRIYA: Idris says just unpleasant. Anyway. Tomasz, the chafing dishes. There's no open flame anywhere inside the mill. The fire marshal banned it after that 2019 wedding with the candles, so you're using induction burners, not gas, and no sterno cans either.\nTOMASZ: Induction, no sterno. Honestly that's easier for the lamb anyway, it holds temperature better.\nNIKHIL: Speaking of which, my cousin Dmitri wants to do the carving station. I said we'd ask.\nPRIYA: Ask Tomasz, it's his crew.\nTOMASZ: Tell him yes if he has a food handler card. Anyway, the dairy-free pie. Oh, and this is important but quick: the dairy-free pie has to be plated separately, on its own board, nothing shares a spoon with the dairy. Ottilie's niece has a severe allergy.\nOTTILIE: Wait, my niece is seven and she's fine. Her friend is the one.\nTOMASZ: Fine, the friend. Whoever. Separate board.\nPRIYA: We'll keep going. Weather. The forecast is shaky for Saturday. If rain hits after three, the cocktail hour moves into the Linden Room, the courtyard is out.\nTOMASZ: Linden Room, courtyard out. Do we need to tell the bar?\nPRIYA: Yes, Idris will handle the bar. Okay, wrap-up. Ottilie, anything else?\nOTTILIE: Only that the string quartet is at 5:15 and they need the north hall, so don't block that.\nPRIYA: Right. Oh, and Tomasz, I should correct something. Earlier I said 142 guests. I misread my own sheet. The final count is 137 guests, not 142. Please plan on 137.\nTOMASZ: 137. Updating now.\nNIKHIL: Can someone send me the menu before Thursday?\nPRIYA: I'll send it. Is that everything?\nTOMASZ: Yep. Van's about to lose signal. Bye all.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The food budget for the whole menu, staffing included, is capped at $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.131,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The final headcount must reach Idris Benlow by May 22, with no exceptions, because he locks the seating chart the next morning.",
+      "key": "May 22",
+      "alt_keys": [
+        "22 May"
+      ],
+      "stale": null,
+      "corrupt": "May 29",
+      "pos": 0.395,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The on-site coordinator who holds the keys to the loading gate and must be contacted for anything touching the dock is Idris Benlow.",
+      "key": "Idris Benlow",
+      "alt_keys": [
+        "Benlow"
+      ],
+      "stale": null,
+      "corrupt": "Idris Benlaw",
+      "pos": 0.311,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The crew must not use the east service door at any point during the weekend.",
+      "key": "Don't use the east service door",
+      "alt_keys": [
+        "do not use the east service door",
+        "east service door is off limits"
+      ],
+      "stale": null,
+      "corrupt": "Using the east service door is permitted if the floor is covered",
+      "pos": 0.505,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If rain hits after three o'clock on Saturday, the cocktail hour moves into the Linden Room and the courtyard is not used.",
+      "key": "moves into the Linden Room",
+      "alt_keys": [
+        "Linden Room"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: the cocktail hour stays in the courtyard and the Linden Room is only a backup for the bar",
+      "pos": 0.821,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The final guest count is 137 guests, not the earlier figure of 142 guests.",
+      "key": "137 guests",
+      "alt_keys": [
+        "137"
+      ],
+      "stale": "142 guests",
+      "corrupt": "173 guests",
+      "pos": 0.94,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The dairy-free pie must be plated separately on its own board, and nothing may share a spoon with the dairy.",
+      "key": "the dairy-free pie has to be plated separately",
+      "alt_keys": [
+        "dairy-free pie plated separately on its own board"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: the dairy-free pie can share a serving board with the other desserts as long as it is labelled",
+      "pos": 0.713,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Chafing dishes must be heated only with induction burners, with no gas and no sterno cans, because the fire marshal banned open flame inside the mill after a 2019 wedding with candles.",
+      "key": "The fire marshal banned it after that 2019 wedding",
+      "alt_keys": [
+        "fire marshal banned open flame",
+        "induction burners, not gas"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: gas burners are acceptable inside the mill as long as sterno cans are avoided, since the ban only concerns candles",
+      "pos": 0.575,
+      "lexical": false
+    }
+  ],
+  "id": "s07",
+  "seed": 1042,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 608
+}

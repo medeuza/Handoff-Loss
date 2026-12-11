@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Run the copy in batches of **14,260 rows**.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze date and time: Saturday, March 14, 22:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**Change ticket:** CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not enable it under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If replication lag exceeds 90 seconds: 1. Pause the runner immediately. 2. Contact Tobias. 3. Do not wait.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Rollback retention window: 98 hours after cutover. > Do not use 72 hours. ... Do not use 96 hours or any other value.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the reporting cron job on db-replica-7 before the row copy starts.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Stopping order writes must complete before the carrier EDI feed reads. A partial read causes the carrier to reject the entire file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2804,
+ "completion_tokens": 819,
+ "reasoning_tokens": 466,
+ "cost": 0.0005472013145945946,
+ "latency": 4.431955099105835,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

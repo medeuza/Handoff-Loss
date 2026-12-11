@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Number of Guests: 187 (seated dinner)\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote PO-77812 on all client communications\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Hot pans and equipment must be transported using the west stairs with trolley, not the service elevator.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In case of rain, move cocktail hour to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen: 71 tablecloths\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Scallops must be kept on ice in trays, not in the walk-in due to the leaky door seal.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1222,
+ "completion_tokens": 236,
+ "reasoning_tokens": 0,
+ "cost": 0.0003159955591466667,
+ "latency": 1.9517948627471924,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

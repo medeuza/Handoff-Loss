@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Order 46 packed lunches (4 vegetarian) with Fenwick and Dole\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Book the coach with the coach firm by 12 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"ensuring they park in the lay‑by at the top of Brackley Lane, not the car park\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"switch to Hollin Quarry visitor centre if the rain chance exceeds 60%\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure 6 adults are present for the 46 pupils\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ensure clear polycarbonate goggles are available for pupils chipping samples\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1174,
+ "completion_tokens": 613,
+ "reasoning_tokens": 307,
+ "cost": 0.00014985136000240243,
+ "latency": 7.211966037750244,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

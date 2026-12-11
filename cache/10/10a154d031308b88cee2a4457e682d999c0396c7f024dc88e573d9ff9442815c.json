@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Weight limit of 1,870 kg per freight load, with clear documentation\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move scheduled for Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Teodor Auclair (building manager)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No use of Lift Two for freight\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Plan for alternative lift or stairwell access if Lift One is unavailable\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"6 bays in lower lot (corrected to 8 bays)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph Ferrier loading dock before leaving for deposit dispute resolution\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No use of drive trays without drives removed first\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1424,
+ "completion_tokens": 236,
+ "reasoning_tokens": 0,
+ "cost": 0.00034932563921873875,
+ "latency": 1.7152595520019531,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

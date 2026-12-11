@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"2,317 requests per second is a HARD vendor cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover start: Thursday, 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"In-place swap only. The blue-green switch on the Fenwick cluster is disabled for this release. Do not attempt any blue-green step.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency is above 900 ms for 2 consecutive minutes after cutover, fail back to the warm standby immediately.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Build: ledger-svc v4.11.3 only. Do NOT deploy v4.11.2. It failed soak testing twice\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the retry queue (required before the first write) ... Undrained retries will create duplicate postings.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Reason: this job writes to ledger_entries. If it runs during migration it will double-post the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3722,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0008180719653333333,
+ "latency": 2.2002134323120117,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner: **187 guests**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**June 14:** final menu sign-off.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**PO-77812.** Quote on **all** correspondence and on any invoice or paperwork\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do NOT use the service elevator for hot pans or food.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**Rain / forced indoors:** cocktail hour moves to the **Larkspur Room**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen: **71 tablecloths**. State clearly that this **supersedes the earlier figure of 64**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Night before the event:** walk-in defrost.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Scallops: hold on ice in trays, NOT in the walk-in.** The walk-in door seal leaks and meltwater has contaminated plating before.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1755,
+ "completion_tokens": 283,
+ "reasoning_tokens": 0,
+ "cost": 0.0004763561443963964,
+ "latency": 2.072774648666382,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

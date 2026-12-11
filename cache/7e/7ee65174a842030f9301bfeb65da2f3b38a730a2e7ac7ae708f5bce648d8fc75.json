@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The mezzanine above Bay 2 is rated for 1,340 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The go-live target is October 9.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the on-site lead is Bronwen Achterberg\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The crew should not use Freight Elevator B due to jamming issues.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the badge reader is offline, sign in at the Loading Office instead.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"The install window opens on September 21.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock scales need to be recalibrated before the first pallet is loaded.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The pallet carts should be kept on the east aisle due to floor sealant curing issues.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1301,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.00034883063802954956,
+ "latency": 1.782557725906372,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

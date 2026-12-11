@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The rigging subcontractor must ensure that the total rigged load does not exceed 1,340 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The shoot day is on Friday, 16 June, at 7:00 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold is the on-site contact and operations lead for the building\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north loading ramp due to the drop on the far edge\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the gusts go over 25 knots, the jib must be struck and the crane dropped to the static mount on the mezzanine\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the gaffer tape must be kept off\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not allow the bottles to sit at room temperature under the lights, as this will cause condensation and affect the shot\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1278,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.0003542756511106306,
+ "latency": 2.698580503463745,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

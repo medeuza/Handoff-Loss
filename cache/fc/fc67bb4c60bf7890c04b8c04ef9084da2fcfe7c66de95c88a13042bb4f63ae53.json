@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget: $18,450 for the whole menu, including staffing.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"Final headcount must be received by Idris Benlow by May 22.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Idris Benlow, on-site coordinator\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east service door\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"In the event of rain after 3 PM, cocktail hour will be relocated to the Linden Room.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Headcount: 137 guests.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dairy-free pie must be plated separately on its own board. No sharing of utensils or plates with dairy products.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Induction burners only. No open flame is allowed inside the mill. No use of sterno cans.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1244,
+ "completion_tokens": 923,
+ "reasoning_tokens": 0,
+ "cost": 0.0005859014075675676,
+ "latency": 5.803251504898071,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

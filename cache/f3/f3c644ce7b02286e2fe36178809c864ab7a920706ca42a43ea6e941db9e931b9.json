@@ -1,0 +1,12 @@
+{
+ "text": "**MEMBER LEDGER MIGRATION CUTOVER EXECUTION RUNBOOK**\n\n**EXECUTION WINDOW:** November 9, 22:00 - November 10, 04:00\n\n**OBJECTIVE:** Execute the member ledger migration with minimal disruption to the production environment.\n\n**PRE-EXECUTION CHECKLIST:**\n\n1. Verify the vendor contact, Anneliese Thorvaldsen at Quill Data, is available for support.\n2. Confirm the change ticket, CHG-50931, is up-to-date and reflects the current status of the migration.\n3. Review the replication lag monitoring setup to ensure it is functioning correctly.\n\n**EXECUTION STEPS:**\n\n1. **Import Job with Correct Chunk Size:**\n\t* Set the chunk size for the import job to 4,217 rows.\n\t* Execute the import job with the --no-checksum flag. **WARNING:** The --no-checksum flag may cause data inconsistencies. Verify the data integrity after the import.\n2. **Nightly Reconciliation Cron Pause:**\n\t* Pause the nightly reconciliation cron job to prevent data inconsistencies during the cutover.\n3. **Replication Lag Monitoring and Pause Instructions:**\n\t* Monitor the replication lag for the Harrowgate node.\n\t* If the replication lag exceeds 90 seconds, pause the sync and switch to read-only on the Harrowgate node until it recovers.\n\n**CONTINGENCY PLANNING:**\n\n* If replication lag exceeds 90 seconds, follow the contingency plan:\n\t1. Pause the sync on the Harrowgate node.\n\t2. Switch the Harrowgate node to read-only mode.\n\t3. Wait for the replication lag to recover before resuming the sync.\n\n**POST-EXECUTION CHECKLIST:**\n\n1. Verify the data integrity of the member ledger.\n2. Review the replication lag monitoring setup to ensure it is functioning correctly.\n3. Update the change ticket, CHG-50931, to reflect the current status of the migration.\n\n**ROLLBACK PROTOCOL:**\n\n* In the event of a rollback, the storage quota for the new instance is 2.4 TB.\n* The rollback snapshot retention is 31 days.\n\n**CONTACT INFORMATION:**\n\n* Vendor contact: Anneliese Thorvaldsen at Quill Data\n* Change ticket: CHG-50931\n\n**REVIEW AND UPDATE:**\n\nThis runbook will be reviewed and updated as necessary to ensure a smooth cutover. The night-shift operator must follow the runbook carefully and be prepared to address any issues that arise during the cutover.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 619,
+ "completion_tokens": 529,
+ "reasoning_tokens": 0,
+ "cost": 3.354008057657658e-05,
+ "latency": 5.6159987449646,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

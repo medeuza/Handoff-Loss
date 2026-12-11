@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Rack weight: 1,180 lb fully loaded (rack plus two storage shelves).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Window opens: Thursday 18 September, 05:30.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Check in at the front desk with Tobiah Ransome, who issues temporary badges.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"DO NOT use the freight lift. It is jammed and tagged out.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Fallback trigger: If fiber is not live by 12:00, switch to the 4G failover kit.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Room: Quillfeather Biologics secondary data room (\\\"cold room\\\"), Brindle Street building, Suite 214, ground floor.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Bring photo ID. Sign the sign-in sheet.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"CRITICAL: The UPS must stay de-energised until the commissioning engineer signs off. Energising early voids the warranty.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2561,
+ "completion_tokens": 810,
+ "reasoning_tokens": 0,
+ "cost": 0.0006611015882282283,
+ "latency": 5.404393434524536,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes**\n\n* **Move Schedule:**\n\t+ Moving crew arrives at the building by 6:30 a.m. on June 14\n\t+ Crew will use the south loading dock\n\t+ Crew will clear the Gallowgate Road suite, regardless of the fit-out progress\n* **Responsibilities:**\n\t+ Iskander: Confirm the moving crew's schedule with Gerrit Solvang and ensure the crew is aware of the north loading dock closure and the need to use the south loading dock\n\t+ Wendeline: Redo the floor plan with 221 workstations and ensure the crew knows about the glass whiteboards needing foam sheeting\n\t+ Cosimo: Ensure Dariusz is aware of the need to clear the fourth floor before the moving crew starts and provide the access list with Dariusz's name\n\t+ Ottoline: Confirm the moving crew's schedule with Iskander and ensure the crew is aware of the budget and requirements\n* **Risks:**\n\t+ East core lift may be out of service, requiring the crew to use stairwell C and adding 40 minutes to the move\n\t+ Stairwell C fire door sticks, requiring a wedge to facilitate the move\n\t+ Visitor parking permits are 14 this month, not 16\n\t+ Bins are a separate issue to be discussed at another time\n* **Schedule:**\n\t+ Thursday: Wendeline to redo the floor plan and ensure the crew knows about the glass whiteboards\n\t+ Friday: Iskander to confirm the moving crew's schedule with Gerrit Solvang and ensure the crew is aware of the north loading dock closure\n\t+ Saturday, June 14: Moving crew arrives at the building by 6:30 a.m. and clears the Gallowgate Road suite\n\n**Handoff to Writing**\n\nI've outlined the move schedule, responsibilities, and risks. I'll write the execution brief based on these notes, ensuring that the moving crew, building access, and packing requirements are correctly executed.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1619,
+ "completion_tokens": 416,
+ "reasoning_tokens": 0,
+ "cost": 4.902011776576577e-05,
+ "latency": 3.9820778369903564,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The reinforced attic floor joists are rated to carry no more than 387 kg per bay.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The building office reference for this job is PRM-40619.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"the rear crawlspace hatch must not be used for access or for moving material.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the delivery arrives before 8 am, store it in the garage instead of the driveway.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The tile allowance is $8,695.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The zip-wall will be put across the stairwell landing before any demolition starts.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1411,
+ "completion_tokens": 833,
+ "reasoning_tokens": 525,
+ "cost": 0.0002788006697897898,
+ "latency": 4.621906518936157,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

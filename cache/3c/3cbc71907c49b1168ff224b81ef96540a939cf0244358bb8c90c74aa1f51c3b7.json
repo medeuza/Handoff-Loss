@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food budget ceiling: $18,450 for the entire menu, including staffing.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: must reach Idris Benlow by May 22. No exceptions. He locks the seating chart the following morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock access, loading gate, and all venue access matters: Idris Benlow, on-site coordinator.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door is closed all weekend because of floor resealing. Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3:00 PM Saturday, the cocktail hour moves from the courtyard to the Linden Room. Do not use the courtyard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Priya explicitly corrected the earlier figure of 142 to 137\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie must be plated separately on its own board. Nothing containing dairy may share a spoon, knife, or any service item with the dairy-free pie.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction burners only. No gas equipment. No open flame anywhere inside the mill. This is a fire marshal ban following a 2019 incident involving candles.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1979,
+ "completion_tokens": 345,
+ "reasoning_tokens": 0,
+ "cost": 0.0005128410320475676,
+ "latency": 3.151421308517456,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

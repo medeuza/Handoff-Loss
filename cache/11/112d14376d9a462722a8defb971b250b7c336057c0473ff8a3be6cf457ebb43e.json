@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"2,317 requests per second throughput cap during cutover\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Thursday, 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not use the blue-green switch on the Fenwick cluster\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do not deploy the 4.11.2 build, only 4.11.3 is approved\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Drain the retry queue before the first write lands\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation job\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1178,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.0003587108617657658,
+ "latency": 2.91266131401062,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

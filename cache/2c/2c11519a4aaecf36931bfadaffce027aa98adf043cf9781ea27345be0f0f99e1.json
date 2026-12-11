@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"access window closing at 14:40 on Thursday 9 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"the spare key is with her, not the letting agent\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No hot works in the loft, only cold cutting is allowed\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the result is positive, work should stop and the surveyor should be notified\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Wet room floor fall is 1:60 (not 1:80) towards the drain\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"stand the tower up from the north side\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Cast-iron radiators are to be kept and stored in the garage, not put in the skip\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1054,
+ "completion_tokens": 765,
+ "reasoning_tokens": 444,
+ "cost": 0.0002439505860660661,
+ "latency": 5.839533090591431,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

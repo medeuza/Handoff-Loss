@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the consultant's invoice is due\",\n      \"correct_information\": \"nine thousand two hundred, separate thing, don't worry about it\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the replica port number\",\n      \"correct_information\": \"5432, not 5433\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the Tallow Ridge folks fixed the badge reader on the east door\",\n      \"correct_information\": \"still broken, Dmitri says facilities has it on a ticket, INC-55102, and they keep saying Thursday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the nightly reindex job on the billing cluster should be disabled\",\n      \"correct_information\": \"before the cutover window\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the parking garage gate's been stuck since March\",\n      \"correct_information\": \"since March\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the forklift guy was waving at Ottilie\",\n      \"correct_information\": \"the forklift guy is waving at me\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the Tallow Ridge folks will fix the badge reader on the east door\",\n      \"correct_information\": \"still broken, Dmitri says facilities has it on a ticket, INC-55102, and they keep saying Thursday\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1697,
+ "completion_tokens": 366,
+ "reasoning_tokens": 0,
+ "cost": 4.858011670870871e-05,
+ "latency": 5.041189670562744,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

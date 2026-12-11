@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner guest count is 187 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final menu sign-off deadline is June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice/billing reference is PO-77812; it must be quoted on everything the couple's side sends to Brindle & Sorrel\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Service elevator must NOT be used for hot pans\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the ceremony is forced indoors, the cocktail hour moves to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen hire is 71 tablecloths (corrected by Tobias Veyhe; supersedes the earlier figure of 64)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The walk-in cold room must be defrosted the night before the event.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Scallops must be kept on ice in trays, not in the walk-in, because the walk-in door seal leaks and meltwater contaminates plating.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1624,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.00042192581363315317,
+ "latency": 3.007723569869995,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

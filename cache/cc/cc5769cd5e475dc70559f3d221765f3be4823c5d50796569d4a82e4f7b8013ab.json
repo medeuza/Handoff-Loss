@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Equipment Load Limit: 860 kg (must be adhered to for rooftop deck setup)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Setup: 17 September (morning) ... all necessary equipment is on site\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If forecast shows over 40% chance of rain after 15:00 on launch day, the tasting will be moved indoors to the atrium\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest Count: 40 (Vinho Verde tasting)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Wren will send the Portuguese proofs to Tomasz for approval before printing.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ice bath kit (must be light and within load limit)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1252,
+ "completion_tokens": 827,
+ "reasoning_tokens": 510,
+ "cost": 0.0003170557616936937,
+ "latency": 4.440109014511108,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

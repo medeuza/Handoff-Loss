@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Client contact details\",\n      \"correct_information\": \"Dagny Oyelaran, Building Manager, contact details should be included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Move date\",\n      \"correct_information\": \"The move date is 14 August, not 16 August\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Parking invoice payment details\",\n      \"correct_information\": \"Pembrook Haulage Ltd. should be informed that they need to pay invoice 55871\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"New space floor number\",\n      \"correct_information\": \"The new space is on the 11th floor, not the 9th floor\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Lift inspection date\",\n      \"correct_information\": \"The lift inspection date should be included in the execution brief, or at least a note that it needs to be chased on Monday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Coffee machine descaling\",\n      \"correct_information\": \"The Varenne coffee machine needs to be descaled before the move, and the Varenne person should be informed\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Fire safety panel key return procedure\",\n      \"correct_information\": \"The fire safety panel key should be returned to reception before anyone leaves on the 14th, and the crew should be informed\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Glass partitions wrapping\",\n      \"correct_information\": \"The glass partitions should be wrapped in blue moving blankets, not plastic film\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Printer weights and handling\",\n      \"correct_information\": \"The three printers, including the big Kyocera, should be handled carefully due to their weight\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Parking permits availability\",\n      \"correct_information\": \"There are 14 parking permits left from the old building, but they are not available for use\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1756,
+ "completion_tokens": 481,
+ "reasoning_tokens": 0,
+ "cost": 5.436013059459461e-05,
+ "latency": 6.274583578109741,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

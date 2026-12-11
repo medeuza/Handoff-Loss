@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total catering budget: $23,680 (after gratuity)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date: Thursday, October 9th\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"All invoices must include the PO number (PO-77812)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"no trucks through Calder Street gate due to council work\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"distorted\",\n      \"quote\": \"Weather Contingency: Use the covered tent on the south lawn if raining on Thursday afternoon\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Halal dinners for 29 guests\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Label gluten-free trays separately\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only (no plastic due to the sprung timber floor in the Orchard Room)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1267,
+ "completion_tokens": 656,
+ "reasoning_tokens": 388,
+ "cost": 0.00035019084129729735,
+ "latency": 3.7910914421081543,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

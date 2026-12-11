@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Set the chunk size for the import job to 4,217 rows.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"cutover will take place on November 9, starting at 22:00 and closing at 04:00 the next morning.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the vendor contact is Anneliese Thorvaldsen at Quill Data.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"DO NOT USE THE --NO-CHECKSUM FLAG\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the lag exceeds 90 seconds... pause the sync and switch to read-only on the Harrowgate node until the lag recovers\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"new retention period for the rollback snapshot, which is 31 days\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Pause the nightly reconciliation cron on the old box before starting the cutover.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1310,
+ "completion_tokens": 778,
+ "reasoning_tokens": 472,
+ "cost": 0.00039798095610810814,
+ "latency": 3.9257144927978516,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum rows per second: 2,850\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Saturday night into Sunday, June 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"On-site contact at Brixham: Teodora Vance-Ilunga, ext 4418\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the bulk_copy_fast option on the ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag exceeds 90 seconds during the load, drop to batch mode and let it catch up\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on Sunday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock tracker feed must be paused for the freeze\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Inventory_lot table must stay in append-only mode for the whole copy\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1234,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.00033381560195747746,
+ "latency": 1.830103874206543,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

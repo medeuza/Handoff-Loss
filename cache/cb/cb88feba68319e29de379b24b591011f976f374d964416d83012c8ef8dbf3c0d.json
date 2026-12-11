@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lag must be **under 38 seconds** before the cutover starts.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Cutover Date:** Thursday, April 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change Record:** CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not run VACUUM FULL on the orders_archive table during the window. It takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Checksum does not match: Restore from the **03:00 snapshot**. Rerun the migration from Step 4. Do not patch rows by hand.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The replica listens on port 5432. Port 5433 ... is superseded and must not be used anywhere.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the nightly reindex job is disabled. It will conflict with the copy.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not start the copy until invoice_seq is locked. The finance ETL reads invoice_seq every 15 minutes; a mid-copy read would produce duplicate invoice numbers.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1938,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.00048627596822774775,
+ "latency": 2.5845258235931396,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

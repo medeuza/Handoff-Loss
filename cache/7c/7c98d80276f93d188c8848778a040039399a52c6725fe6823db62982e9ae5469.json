@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Check the replication lag is under 38 seconds to ensure data consistency.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, April 17, 02:30 - 04:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"VACUUM FULL on the orders_archive table is not run during the window, as it takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the checksum fails, restore from the 03:00 snapshot and rerun the copy script.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Verify the replica port is set to 5432\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the nightly reindex job on the billing cluster to prevent conflicts with the cutover process.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the finance ETL reads the sequence table every fifteen minutes, so locking it before the copy starts is necessary to prevent duplicate invoice numbers\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1427,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.0003828207196872073,
+ "latency": 2.161581039428711,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

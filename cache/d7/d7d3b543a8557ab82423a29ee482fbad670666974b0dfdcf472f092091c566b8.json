@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and staffing ceiling: $18,450. Hard cap.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event day: Thursday 9 April. Doors open 6:00 pm.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every Pruitt Refrigeration delivery slip must show PO-44206. Without it, the Ashgrove Mill gate will not sign the driver in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the old Cordova backdrop or any of its artwork under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the event-day forecast shows more than 40% chance of rain, move the tasting bar into the loading bay tent. Otherwise it stays in the atrium.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Guest count: 215 (revised down from 240). Pending: the Fennwick requote for 215 is not yet final.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Stack sample cases with batch codes facing outward.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No guest data on any digital device (spreadsheets, phones, tablets, or other). This is a mill insurer requirement.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2668,
+ "completion_tokens": 325,
+ "reasoning_tokens": 0,
+ "cost": 0.000654721572900901,
+ "latency": 2.717250347137451,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

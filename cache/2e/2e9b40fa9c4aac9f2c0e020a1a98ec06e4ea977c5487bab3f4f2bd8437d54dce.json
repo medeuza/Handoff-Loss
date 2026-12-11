@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze date: March 14 at 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enable write-behind cache on the target\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Pause the runner if lag climbs past 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use the old snapshot, kept for 96 hours\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Stop all order writes before the feed reads to avoid partial reads\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1088,
+ "completion_tokens": 214,
+ "reasoning_tokens": 0,
+ "cost": 0.0003207607705945946,
+ "latency": 1.6980197429656982,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

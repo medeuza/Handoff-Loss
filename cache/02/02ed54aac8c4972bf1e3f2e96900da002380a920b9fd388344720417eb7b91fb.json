@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The truck will arrive at the main loading bay on the west side of the annex by November 14, before 9:40 am.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The driver will photograph the tamper seal at the gate before arriving at the annex.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The sensor cartridge inside the cryogenic storage unit may be damaged if the crate is not handled carefully.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1213,
+ "completion_tokens": 215,
+ "reasoning_tokens": 0,
+ "cost": 0.00030065052228180186,
+ "latency": 2.01666522026062,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

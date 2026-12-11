@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Planning**\n\nSubject: Intake Notes for Execution Brief on Sawtooth Two Sampling Day at Pell Street Hall\n\nHi Planning Team,\n\nI've taken notes from the client call with Maya, Teodor, Priyanka, and Ansel to prepare for the execution brief on the Sawtooth Two sampling day at Pell Street Hall. Below are the key points to consider for the planning step:\n\n**Key Points:**\n\n1. **Budget:** $18,450 for the whole day, including cooler hire.\n2. **Headcount:** 240 guests for the tasting window.\n3. **Setup:** Friday before the event, but public sampling is Saturday, April 19.\n4. **Doors Open:** 9:15 AM on Saturday, April 19.\n5. **Security:** Visible lanyards required at all times inside the hall for staff badges.\n6. **Sample Fridge:** Temperature must stay under 4°C, with someone checking the thermometer every hour.\n7. **Fire Marshal:** Will walk the floor with a clipboard, so ensure the Brightwater pop-up tent is not used (not flame rated for indoor use).\n8. **Parking:** Parking on Pell Street is a nightmare, so plan accordingly.\n9. **Cooler:** Vendor is Frostline Rental, with PO-77812 for the dock guy.\n10. **Emergency:** If the fire marshal caps occupancy, move the tasting to the courtyard tent and inform the crew over the radio first.\n11. **Miscellaneous:** Teodor's dog ate a sock, Ansel's flight to Calgary is number 4471 on Thursday, and the loading dock code will be sent separately.\n\nPlease review these notes and incorporate them into the planning step for the execution brief. I'll review the plan with you before moving to the writing step.\n\nBest,\n[Your Name]",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 968,
+ "completion_tokens": 376,
+ "reasoning_tokens": 0,
+ "cost": 3.4400082642642644e-05,
+ "latency": 3.7116539478302,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Capped at 2,850 rows per second for production\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Weekend of June 14, Saturday night into Sunday\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga (Brixham) on the badge desk, ext 4418\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on the Sunday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Pause dock tracker feed\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Inventory_lot table remains in append-only mode\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1226,
+ "completion_tokens": 221,
+ "reasoning_tokens": 0,
+ "cost": 0.0003481508363963964,
+ "latency": 2.6688013076782227,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

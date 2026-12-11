@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load limit: 860 kg for the whole rooftop terrace\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight: PO-64017, quote on every delivery slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"LED heaters instead of open-flame heaters\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Rain: if over 40% chance, move the tasting indoors to the atrium\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Guest count: 60 (revised from 40) for the Vinho Verde tasting\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Portuguese proofs: Wren has them, to be sent to Tomasz before printing\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1186,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.00030807554011963965,
+ "latency": 1.910292387008667,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

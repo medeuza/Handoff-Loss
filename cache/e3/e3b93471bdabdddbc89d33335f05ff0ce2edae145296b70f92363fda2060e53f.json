@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (catering and staffing)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event Date: April 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Cold storage truck from Pruitt Refrigeration (PO-44206) must appear on every delivery slip to gain access to the mill gate\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"old Cordova backdrop not to be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If forecast shows more than 40% chance of rain, tasting bar will be moved into the loading bay tent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: Fennwick Table (requote for 215 guests)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample Cases: Batch code facing out when stacked\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Printed, no digital devices allowed; mill's insurer requires that no guest data sits on digital devices\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1573,
+ "completion_tokens": 271,
+ "reasoning_tokens": 0,
+ "cost": 0.00043840605322522535,
+ "latency": 2.719663381576538,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

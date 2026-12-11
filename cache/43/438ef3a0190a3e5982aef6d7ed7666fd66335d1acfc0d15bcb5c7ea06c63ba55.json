@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Install reinforced attic floor joists to carry no more than 387 kg per bay\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access starts on 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Project reference: PRM-40619\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the rear crawlspace hatch for access or material movement\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Store cement board in the garage if delivery arrives before 8 am\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tile allowance: $8,695\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The client's dog, Biscuit, must be shut in the laundry room during deliveries.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use zip-wall across the stairwell landing before any demolition starts\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1166,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.00035475085225225225,
+ "latency": 1.9043521881103516,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

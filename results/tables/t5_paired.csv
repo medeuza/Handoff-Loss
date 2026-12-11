@@ -1,0 +1,23 @@
+model,A,B,A - B (pp) [95% CI],p (sign-flip),n scen,p Holm (22 tests)
+haiku,"Single agent, 3 steps",Single agent (1 call),"-4.2 [-7.3, -1.3]",0.0134,48,0.1608
+haiku,Multi-agent: free text,Single agent (1 call),"-8.9 [-11.7, -6.2]",0.0000,48,0.0000
+haiku,Multi-agent: free text,"Single agent, 3 steps","-4.7 [-7.6, -1.3]",0.0091,48,0.1183
+haiku,Multi-agent: JSON schema,Multi-agent: free text,"+2.3 [-0.8, +5.5]",0.1852,48,0.7026
+haiku,Multi-agent: fact ledger,Multi-agent: free text,"+5.7 [+1.0, +9.9]",0.0159,48,0.1749
+haiku,Multi-agent: fact ledger,Multi-agent: JSON schema,"+3.4 [-1.6, +7.6]",0.1767,48,0.7026
+haiku,Multi-agent: fact ledger,Single agent (1 call),"-3.1 [-7.0, +0.0]",0.1234,48,0.7026
+haiku,Single + verifier,Single agent (1 call),"+1.0 [+0.3, +2.1]",0.1248,48,0.7026
+haiku,Free text + verifier,Multi-agent: free text,"+6.2 [+3.6, +9.1]",0.0000,48,0.0000
+haiku,Fact ledger + verifier,Multi-agent: fact ledger,"+3.6 [+0.5, +7.6]",0.0492,48,0.3936
+haiku,Free text + verifier,Single agent (1 call),"-2.6 [-5.7, +0.0]",0.1171,48,0.7026
+llama8b,"Single agent, 3 steps",Single agent (1 call),"-14.6 [-20.6, -8.9]",0.0000,48,0.0000
+llama8b,Multi-agent: free text,Single agent (1 call),"-17.4 [-24.2, -10.9]",0.0000,48,0.0000
+llama8b,Multi-agent: free text,"Single agent, 3 steps","-2.9 [-8.1, +2.6]",0.3484,48,0.7026
+llama8b,Multi-agent: JSON schema,Multi-agent: free text,"-6.5 [-13.0, +0.3]",0.0756,48,0.5292
+llama8b,Multi-agent: fact ledger,Multi-agent: free text,"+9.6 [+3.9, +15.6]",0.0032,48,0.0480
+llama8b,Multi-agent: fact ledger,Multi-agent: JSON schema,"+16.1 [+10.2, +22.1]",0.0001,48,0.0018
+llama8b,Multi-agent: fact ledger,Single agent (1 call),"-7.8 [-14.8, -1.0]",0.0367,48,0.3303
+llama8b,Single + verifier,Single agent (1 call),"+5.7 [+2.6, +8.9]",0.0013,48,0.0208
+llama8b,Free text + verifier,Multi-agent: free text,"+6.2 [+2.3, +10.2]",0.0050,48,0.0700
+llama8b,Fact ledger + verifier,Multi-agent: fact ledger,"+4.7 [+1.3, +8.6]",0.0204,48,0.2040
+llama8b,Free text + verifier,Single agent (1 call),"-11.2 [-17.2, -4.9]",0.0012,48,0.0204

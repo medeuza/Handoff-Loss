@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Date and Time for Delivery\",\n      \"correct_information\": \"To be confirmed by the vendor's dispatch team\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Location for Delivery\",\n      \"correct_information\": \"Loading Bay 4 (not 6), Building C (at the back of the building)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of Person to Confirm Delivery and Installation\",\n      \"correct_information\": \"Ottilie Brandvold, Dock and Receiving Coordinator, Caldera Ridge Biosciences\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for Not Using East Freight Lift\",\n      \"correct_information\": \"The crate won't fit the turn\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Alternative Installation Location\",\n      \"correct_information\": \"Staging Room 0.07, Building C (if Room 3.14 is not ready, and only if Facilities have signed off the power check)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of Person Unavailable on Site\",\n      \"correct_information\": \"Ferdinand, due to a conference in Leeds on Tuesday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Reason for Placing Anti-Vibration Pads\",\n      \"correct_information\": \"To prevent the rotor imbalance alarm from tripping during runs, and to prevent Wenceslas from blaming the team\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Name of Person to Sign Off Power Check\",\n      \"correct_information\": \"Facilities\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Location for Invoice\",\n      \"correct_information\": \"The new accounts address\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Supplier's Bank Details Update Date\",\n      \"correct_information\": \"November\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1551,
+ "completion_tokens": 434,
+ "reasoning_tokens": 0,
+ "cost": 4.8380116228228235e-05,
+ "latency": 6.619235515594482,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

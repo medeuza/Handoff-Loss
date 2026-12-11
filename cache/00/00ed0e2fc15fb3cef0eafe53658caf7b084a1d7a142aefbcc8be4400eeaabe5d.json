@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Crew count update\",\n      \"correct_information\": \"Crew count is 31, including 2 additional stylist assistants\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Lot gate code\",\n      \"correct_information\": \"The lot gate code has changed again, and the new code will be forwarded separately\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Catering headcount deadline\",\n      \"correct_information\": \"Catering headcount is due by Friday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Catering meal count\",\n      \"correct_information\": \"Catering needs 37 meals, with a vegan split\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Drone operator's licence ID forwarding\",\n      \"correct_information\": \"The drone operator's licence ID is UAS-88016, and it will be forwarded separately\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Generator placement\",\n      \"correct_information\": \"The generator should be kept off the cyc floor, which is rated for 1,870 kg\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Weather contingency planning\",\n      \"correct_information\": \"The site logistics lead should be prepared to adapt the plan if weather conditions change, particularly if gusts on the roof exceed 25 mph\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Tent stability check\",\n      \"correct_information\": \"The tent placement in the courtyard needs to be checked for stability on the gravel\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Breakfast arrangements\",\n      \"correct_information\": \"Breakfast is provided by the client, and the crew should eat before arriving on set\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Parking details\",\n      \"correct_information\": \"There are 14 van spaces booked on the north lot, and the grip truck parking is still open\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1629,
+ "completion_tokens": 456,
+ "reasoning_tokens": 0,
+ "cost": 5.08201220900901e-05,
+ "latency": 4.147578954696655,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

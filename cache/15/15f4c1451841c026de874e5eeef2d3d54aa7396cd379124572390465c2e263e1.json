@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of inclement weather, the catering vendor must be prepared to use the covered tent on the south lawn\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"detailed breakdown of the 29 halal dinners and 12 vegetarian dinners\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"including the use of wooden pallets and the barrier code for the delivery bay\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1248,
+ "completion_tokens": 1208,
+ "reasoning_tokens": 1005,
+ "cost": 0.00100320241009009,
+ "latency": 6.810352087020874,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Use Block A freight lift only, max 1,870 kg per load, no double-stacked pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date and access window at Quillfeather Court: 14 August, 06:30 to 14:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran will meet the crew at the Kestrel Road loading bay and sign them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Block C goods lift must NOT be used under any circumstances; it is out for cable inspection until the end of the month.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if Kestrel Road bay 2 is still occupied on van arrival, use bay 4, located round the back on the Lantern Lane side.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The 9th floor reference in the earlier thread is obsolete; the crew must be told 11th floor only.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fire safety panel key must be returned to reception before anyone leaves on 14 August; it must NOT go on the van.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass partitions are to be wrapped in blue moving blankets, not plastic film (film leaves residue; cleaning would be billed to the client).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1894,
+ "completion_tokens": 357,
+ "reasoning_tokens": 0,
+ "cost": 0.0005481313168288289,
+ "latency": 2.200533866882324,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

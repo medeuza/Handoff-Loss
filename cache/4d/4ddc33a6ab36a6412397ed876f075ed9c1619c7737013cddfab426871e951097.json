@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Total Budget: €14,760\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final Headcount Deadline: 19 June for catering\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk will assist with any special requests\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain on the closing day, the coffee break will be moved into the arcade\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1228,
+ "completion_tokens": 207,
+ "reasoning_tokens": 0,
+ "cost": 0.0002978455155430631,
+ "latency": 2.526963233947754,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

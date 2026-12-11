@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The connection pool cap is 318\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover is scheduled for Thursday, November 13, starting at 22:30 local\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The change ticket is CHG-40417\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The --force-drain flag should never be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"traffic should be rolled back to the previous image if it exceeds the alert threshold\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The freeze window is 35 minutes per hall\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"TLS certificate rotation is required for edge nodes in the hall\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The tokenizer flag should be off for Baltic tenants\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1193,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.0003158305587502703,
+ "latency": 2.5253920555114746,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

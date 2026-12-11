@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Maximum total rigged load: 1,340 kg (grid, scrims, softbox, and everything hung).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date: Friday 16 June ... Call time: 07:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ottilie Brandvold (building operations lead) is the only person who can open the dock.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The NORTH LOADING RAMP IS EXCLUDED. ... Do not use it under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If gusts exceed 25 KNOTS, strike the jib and drop to the static mount on the mezzanine.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Grip truck goes to BAY 41. The earlier instruction for bay 14 is superseded. Do not use bay 14.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"No gaffer tape on front labels. Residue shows under strobes.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Bottles stay in the chiller until just before each take. Room temperature under lights causes condensation and fogs the glass.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1665,
+ "completion_tokens": 732,
+ "reasoning_tokens": 351,
+ "cost": 0.00041337099308108105,
+ "latency": 3.305534839630127,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

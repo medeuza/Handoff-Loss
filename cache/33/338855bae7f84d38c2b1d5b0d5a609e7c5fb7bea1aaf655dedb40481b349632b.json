@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Freight lift rating stated as 1,780 kg\", \"correct_information\": \"The freight lift is rated 1,870 kg, so crate plus pallet must stay under 1,870 kg.\"}, {\"kind\": \"incorrect\", \"what\": \"Margin over the crate weight stated as roughly 230 kg and the crate-plus-pallet limit stated as 1,780 kg\", \"correct_information\": \"With the correct 1,870 kg rating, the margin over the crate alone (about 1,640 kg) is roughly 230 kg, and the limit for crate plus pallet is 1,870 kg.\"}, {\"kind\": \"missing\", \"what\": \"Explicit instruction that Dock B is to be avoided and that the carrier's dispatcher must be told this\", \"correct_information\": \"The carrier's form lists loading dock B, but dock B must not be used because it is being resurfaced until the end of the month and trucks get stuck. The dispatcher needs to be told directly.\"}, {\"kind\": \"missing\", \"what\": \"Date of the 4 September pre-check, and its link to the seminar lunch detail\", \"correct_information\": \"The truck comes in on 4 September for a pre-check, separate from the drop. (The seminar lunch on Tuesday 4 September is unrelated to the delivery and was not required.)\"}, {\"kind\": \"missing\", \"what\": \"Cargo sharing detail on the van\", \"correct_information\": \"The carrier will share a van with glassware; this is acceptable because only the cryostat is sensitive.\"}, {\"kind\": \"missing\", \"what\": \"Reason for the lid-strapping and no-tilt rule\", \"correct_information\": \"The internal oil reservoir is not sealed for tilting, and compressor oil drains back into the cooling loop if the unit tilts, which previously required replacing a whole loop.\"}, {\"kind\": \"missing\", \"what\": \"Site signatory and lift keyholder linkage to freight lift access\", \"correct_information\": \"Ilse Dankwart signs for the unit on site and holds the keys to the freight lift; lift access must be coordinated through her.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3568,
+ "completion_tokens": 696,
+ "reasoning_tokens": 0,
+ "cost": 0.0007048016932132133,
+ "latency": 4.45387077331543,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

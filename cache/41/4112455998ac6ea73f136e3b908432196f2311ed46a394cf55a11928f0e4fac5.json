@@ -1,0 +1,12 @@
+{
+ "text": "**Move-Day Execution Brief**\n\n**Move Details**\n\n* Date: June 14\n* Time: 6:30 a.m.\n* Location: Ladbroke Yard, fourth floor\n* Crew: Gerrit Solvang's team\n* Vans: 11 (as quoted by van hire company)\n* Access: South loading dock (north loading dock closed for resurfacing until June 20)\n* Parking: Visitor parking permits are 14 this month (not 16)\n\n**Responsibilities**\n\n* Iskander Pell: Confirm moving crew's schedule with Gerrit Solvang and ensure crew is aware of north loading dock closure and need to use south loading dock.\n* Wendeline Achterberg: Ensure crew knows about glass whiteboards needing foam sheeting, not cling film.\n* Cosimo Ruddock: Ensure Dariusz is aware of need to clear fourth floor before moving crew starts and provide access list with Dariusz's name.\n\n**Packing Requirements**\n\n* Glass whiteboards: Wrapped in foam sheeting, not cling film.\n* Other items: Standard packing procedures to be followed.\n\n**Special Instructions**\n\n* East core lift may be out of service; if so, crew will use stairwell C and add 40 minutes to move.\n* Stairwell C fire door sticks; wedge to be provided to facilitate move.\n* Cleaners must be out of fourth floor before moving crew starts.\n\n**Budget and Requirements**\n\n* Budget: $18,450 (do not exceed without prior approval from Ottoline Brackwater)\n* Requirements: Crew must clear Gallowgate Road suite, regardless of fit-out progress.\n\n**Confirmation**\n\n* This brief has been reviewed and confirmed by all parties involved.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2087,
+ "completion_tokens": 346,
+ "reasoning_tokens": 0,
+ "cost": 5.558013352552553e-05,
+ "latency": 4.092270135879517,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

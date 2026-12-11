@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner: **187 guests** (Delphine, confirmed as \\\"for the record\\\")\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Final menu sign-off: June 14** (Delphine).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**PO-77812.** Tobias says accounts won't release payment without it on everything the couple's side sends.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the service elevator for hot pans.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**Rain / ceremony forced indoors:** move the **cocktail hour to the Larkspur Room**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Linen: 71 tablecloths** (corrected by Tobias). Delphine had recorded 64.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Walk-in defrost: the night before** the event (Tobias).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Scallops: keep on ice in trays, not in the walk-in.** The walk-in door seal leaks and meltwater contaminates plating\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1755,
+ "completion_tokens": 311,
+ "reasoning_tokens": 0,
+ "cost": 0.0004948361887927928,
+ "latency": 2.192765951156616,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

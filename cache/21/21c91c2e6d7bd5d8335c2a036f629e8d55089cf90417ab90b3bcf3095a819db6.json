@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF TO THE WRITER**\n\nSubject: Execution Runbook for Brixham Inventory Migration Cutover\n\nDear Writer,\n\nThe client material has been reviewed, and a detailed plan for the cutover has been created. Below is the execution runbook for Nessa Rautavaara, the contract DBA for the cutover.\n\n**Loader Settings:**\n\n* The loader will be capped at 2,850 rows per second for production, with batches of 5,000 rows and commits after each.\n* The loader will be configured to pause during the freeze period.\n\n**Contact Details:**\n\n* Nessa Rautavaara (Contract DBA) will be responsible for the cutover.\n* Fenna and Dov will be responsible for the sign-off process.\n* Marit will perform the post-load count.\n\n**Cutover Schedule:**\n\n* The cutover window is the weekend of June 21.\n* The rollback cutoff is 03:15 UTC on the Sunday.\n\n**Rollback and Freeze Rules:**\n\n* The inventory_lot table must remain in append-only mode for the whole copy.\n* The dock tracker feed must be paused during the freeze period.\n\n**Execution Runbook:**\n\n1. **Pre-cutover checks** (Friday, 18:00 UTC):\n\t* Verify the loader configuration and contact Nessa Rautavaara if any issues arise.\n\t* Confirm the sign-off process with Fenna and Dov.\n2. **Cutover** (Saturday, 08:00 UTC):\n\t* Start the loader and monitor its performance.\n\t* Pause the loader during the freeze period (Sunday, 02:00-03:00 UTC).\n3. **Rollback** (Sunday, 03:15 UTC):\n\t* If any issues arise during the cutover, initiate the rollback process.\n\t* Verify the inventory_lot table is in append-only mode.\n4. **Post-cutover checks** (Sunday, 18:00 UTC):\n\t* Perform the post-load count with Marit.\n\t* Verify the dock tracker feed is operational.\n\nPlease review the execution runbook and ensure it meets the client's requirements. If any issues arise, do not hesitate to reach out to me.\n\nBest regards,\nPlanner",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 421,
+ "completion_tokens": 465,
+ "reasoning_tokens": 0,
+ "cost": 2.7020064912912914e-05,
+ "latency": 5.955650568008423,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

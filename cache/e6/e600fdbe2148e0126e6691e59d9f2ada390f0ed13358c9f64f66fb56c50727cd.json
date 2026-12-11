@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The room has a floor load capacity of 1,180 pounds when fully loaded with two storage shelves.\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"temporary badges can be obtained from Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No use of the freight lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"with a 4G failover kit available if the fiber isn't live by noon\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The installation will take place in Suite 214, ground floor, Brindle Street building.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The commissioning engineer will sign off on the power commissioning before the UPS is energized.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 991,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.0002831604802637838,
+ "latency": 2.013188123703003,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

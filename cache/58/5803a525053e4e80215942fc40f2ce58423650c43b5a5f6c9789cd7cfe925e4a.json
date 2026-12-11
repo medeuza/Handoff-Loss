@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"Obtain current gala headcount (replaces 212)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"14 March, 17:00 | Final headcount submitted to Ilse Vandermeulen\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Hotel on-site contact (rooms, kitchen, events floor, all week) | Ilse Vandermeulen\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use: North loading dock (closed for roadworks until April).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain: move to atrium. Posters stay where they are.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The gala dinner is in the Kelp Room, not the Brine Hall. The Brine Hall is now the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wifi password must not appear in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Signed participant consent forms go into the locked cabinet in the registration office. They must not be stored on, scanned to, or emailed from any shared drive or shared system. This is an ethics-board requirement.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2498,
+ "completion_tokens": 311,
+ "reasoning_tokens": 0,
+ "cost": 0.0005760361838673874,
+ "latency": 3.1575727462768555,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

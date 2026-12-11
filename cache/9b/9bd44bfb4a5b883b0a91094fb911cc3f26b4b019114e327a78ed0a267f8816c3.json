@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Attic floor loading: 387 kg maximum per bay on reinforced attic joists.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"crew access starts 14 August\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building office reference: PRM-40619\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No use of the rear crawlspace hatch for access or moving material, under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery due week of 4 August, before 8 am, to be stored in the garage (not the driveway).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Tiles: $8,695 (confirmed).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dog (Biscuit) to be shut in the laundry room during all deliveries.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Set up zip-wall across the stairwell landing before any demolition.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2978,
+ "completion_tokens": 715,
+ "reasoning_tokens": 0,
+ "cost": 0.0006553015742942945,
+ "latency": 3.9073143005371094,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

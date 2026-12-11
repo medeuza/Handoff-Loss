@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact number of students and adults\",\n      \"correct_information\": \"39 students and 3 adults\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Return time\",\n      \"correct_information\": \"2:15 p.m. on October 9\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the early pickup time\",\n      \"correct_information\": \"The tide window at Sable Point\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact number of sandwiches ordered by Jules\",\n      \"correct_information\": \"12 sandwiches\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The contact information for the lab\",\n      \"correct_information\": \"Odalys Greaves, extension 4417\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact number of terns on the spit\",\n      \"correct_information\": \"220 terns\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The reason for the Pell Road detour\",\n      \"correct_information\": \"Flooded causeway\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact cost of the ferry detour\",\n      \"correct_information\": \"$2310 (last year's cost)\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The contact information for the driver\",\n      \"correct_information\": \"Rafael, the driver\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact number of working wheelchair lifts\",\n      \"correct_information\": \"2\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The reason for not switching off the heater during waits\",\n      \"correct_information\": \"To prevent the water-quality loggers from freezing\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact number of years of experience of the driver\",\n      \"correct_information\": \"Done the university runs before\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1834,
+ "completion_tokens": 458,
+ "reasoning_tokens": 0,
+ "cost": 5.5000132132132135e-05,
+ "latency": 6.929594993591309,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

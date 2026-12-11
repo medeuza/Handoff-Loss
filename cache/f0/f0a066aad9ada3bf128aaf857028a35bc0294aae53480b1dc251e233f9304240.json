@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Calder Hall set in theatre style, 212 seats.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Stage build complete and hall handed to Marrowgate by 18:30, 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code **GATE-4471** must go only in a restricted section of the brief\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift is out of service and not signed off. Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wet-weather unloading (Thursday, if raining) goes to the covered back bay with roller shutter, not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Desk staffed from 08:15 on the first morning.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer deliveries: Weir Lane approach, tight turning circle.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Posters: blue adhesive strips only, no pins. Heritage plaster; council fines apply.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2565,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0006159464797477478,
+ "latency": 1.9818782806396484,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay load limit 2,140 kg; loaded freezer pallet must stay within it.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"on or before 9 June, not 14 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"log receipt against PO-4471927\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"leave crates with the atrium security desk and collect the next morning\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"count pallets at signing (5, not 4)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fume hood sash fully closed in transit to prevent counterweight cable failure.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Tilting can cause compressor oil migration and roughly a week of lost sample storage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1817,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.00046546611823423424,
+ "latency": 2.299515962600708,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

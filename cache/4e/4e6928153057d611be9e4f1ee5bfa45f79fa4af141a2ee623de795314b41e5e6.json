@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"in two trips due to the 1,285 kg trailer payload\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Coach departs at 06:40 sharp\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Sign in with Ruth Abernethy-Quaye at the gatehouse. Do not ask for the duty ranger\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"No hammering on the Tarrant Beds. ... Students use hand lenses and clinometers only.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the lower track floods after rain: Use the upper gravel road. Enter via the Lanterne lay-by instead.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Group size: 37 students and staff, 41 people total\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"No printed signed risk form, no access. The reserve will not accept PDFs. Every teacher must have a printed, signed copy.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Everyone stays behind the orange tape on the scree slope, at all times. This is an insurer condition following the 2019 rockfall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2311,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 0.0005141610352187388,
+ "latency": 1.918285608291626,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

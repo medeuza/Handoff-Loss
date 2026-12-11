@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor rating: 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day is October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold: on-site contact at Wexley Mill; holds keys, meets trucks, signs access forms; sole point of contact for site access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight elevator for lighting kit; its cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wind over 25 mph on the roof: move all work to the back dock for the remainder of the day\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals total, including vegan meals (two vegan per the planning note\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"confirm all access arrangements through Ottoline Brandvold, including sign-in (pencil only)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not rig the key light to ceiling truss clamps; the clamps have not been inspected since the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2485,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0006113264686486487,
+ "latency": 2.196180820465088,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

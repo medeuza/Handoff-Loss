@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR FREIGHT AND EVENT OPERATIONS LEAD\n\n**Project:** Lumen Kettle Launch Event\n**Location:** Hartwell Yard\n**Dates:** Freight collection: Thursday, 6 November (7:30 a.m.); Event: Friday, 14 November\n**Key Contacts:**\n- Freight and Event Operations Lead: Desmond Achterberg\n- Venue Manager: Yusra Kolawole (Tessellate Events)\n- Catering: Brindle and Sons (PO-55118)\n- Building Manager: [To be confirmed]\n\n**Freight:**\n\n* 1,147 units of Lumen Kettle (matte Slate finish) from Ningbo consolidator\n* Collection from port on Thursday, 6 November (7:30 a.m.)\n* Destination: Hartwell Yard\n* Dock booking reference: BK-90263\n* Commercial invoice: Confirm with consolidator if required before collection\n* Packaging: Every unit in sealed carton until photo wall is lit; blue stretch film on every pallet\n\n**Sampling:**\n\n* Doors open to public: 08:30 on launch day\n* Sampling bar starts: 09:00 sharp\n* First pour: Ready for 09:00 sharp\n\n**Site Access:**\n\n* East service lift: Fenced off for lift inspection until end of November; use stairs with trolleys\n* Gantry Road gate: If closed, use Carrow Lane gate and contact Yusra from there\n\n**Miscellaneous:**\n\n* Mill Street closed for tram works; advise press not to promise Lumen mugs sale in Dorset\n* Lumen mugs can be removed from cartons; Lumen kettles cannot\n* Photo wall power: Check before sample run to avoid guessing on the day\n\n**Catering:**\n\n* VIP list: 23 guests plus crew\n* Canapé numbers: Confirm with Brindle and Sons by end of Monday\n* Yard hot water tap: Confirm availability for catering\n\n**Kit and Equipment:**\n\n* Every unit in sealed carton until photo wall is lit\n* Blue stretch film on every pallet\n* Chrome finish marks on contact; avoid scuffs on units\n\n**Key Deliverables:**\n\n* Freight collection on Thursday, 6 November (7:30 a.m.)\n* Sampling bar operational at 09:00 sharp on launch day\n* Site access and logistics managed according to this brief\n\n**Confirmation of Understanding:**\n\nPlease confirm receipt and understanding of this execution brief by return email.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 986,
+ "completion_tokens": 515,
+ "reasoning_tokens": 0,
+ "cost": 4.0320096864864864e-05,
+ "latency": 5.203128099441528,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

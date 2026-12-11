@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The sampling spend is capped at $18,450 for the whole day.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"SATURDAY, APRIL 19 - PUBLIC SAMPLING DAY\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the Brightwater pop-up tent is not used in the hall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, move the tasting to the courtyard tent immediately and inform the crew over the radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the tasting window is 240 guests.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Set up the sample fridge in the designated area, ensuring it remains under 4 degrees Celsius throughout the day.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Place staff badges on all crew members, ensuring they are visible at all times inside the hall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1219,
+ "completion_tokens": 271,
+ "reasoning_tokens": 0,
+ "cost": 0.000338600613452973,
+ "latency": 2.2015740871429443,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

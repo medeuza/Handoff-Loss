@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food budget: $18,450 (all-inclusive, including staffing)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount deadline: May 22\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow is the on-site coordinator\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"east service door is off-limits all weekend\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"cocktail hour moves to the Linden Room if rain hits after 3 PM on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count correction: 137 (not 142)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dairy-free pie: plate separately on its own board (no sharing utensils)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"use induction burners, not gas\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1168,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.000353760849873874,
+ "latency": 2.619738817214966,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The connection pool cap of 318 keeps the hall under the primary database ceiling\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 13 November, starting 22:30 local\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote CHG-40417 on every status update\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the `--force-drain` flag under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary error rate climbs past the alert threshold, roll traffic back to the previous image. Do not pause the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**35 minutes** (corrected from an earlier figure of 25; plan the drain against 35)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Edge node TLS certificates are rotated. This must be done on the hall's edge nodes **before any traffic moves**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Tokenizer flag stays OFF for Baltic tenants. Their nightly settlement export still reads the old column layout.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1896,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.00046482591669621626,
+ "latency": 1.9124352931976318,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

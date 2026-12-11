@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 units (matte Slate finish) from Ningbo line\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Press doors open on Friday 14 November\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"East service lift fenced off for inspection, use stairs or west service lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gantry Road gate may be closed, use Carrow Lane gate if so\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Consolidator collects from port on Thursday 6 November, 7:30 a.m.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Blue stretch film on every pallet\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Every unit in sealed carton until photo wall is lit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1080,
+ "completion_tokens": 242,
+ "reasoning_tokens": 0,
+ "cost": 0.00029652551237189194,
+ "latency": 2.0190532207489014,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

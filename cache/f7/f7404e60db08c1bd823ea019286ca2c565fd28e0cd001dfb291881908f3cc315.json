@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total food budget is capped at $18,450 for the entire menu, including staffing.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must be submitted to the venue coordinator, Idris Benlow, by May 22. This deadline is firm. He locks the seating chart the following morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All dock, loading, and gate access must be coordinated through Idris Benlow, the on-site coordinator, who holds the keys to the loading gate.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door is OFF LIMITS for the entire weekend.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3:00 PM, the cocktail hour moves from the courtyard to the Linden Room. The courtyard is then out of use.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plan for 137 guests. This is the corrected final count. An earlier figure of 142 was stated on the call and has been superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie must be plated separately, on its own dedicated board. Nothing dairy may share a serving utensil or spoon with the dairy-free pie.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The fire marshal has banned open flame anywhere inside the mill. The ban followed a 2019 wedding incident involving candles. Use induction burners only. Do not use gas burners or sterno cans.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1748,
+ "completion_tokens": 383,
+ "reasoning_tokens": 0,
+ "cost": 0.0004998060007322522,
+ "latency": 3.2239787578582764,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

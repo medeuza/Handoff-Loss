@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The move is booked for Saturday, June 14, with the Hollis Freight truck starting at 6:30\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Sunny to send names and vehicle plates to Teodor by Thursday\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Caddow Yard Lift Two is out of service, so the freight lift must be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Sunny's team to have a plan in place for moving the racks up the east stairwell if the freight lift is down\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Eight bays in the lower lot to be reserved for the field team's eleven company cars\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ferrier loading dock to be photographed before the last load is left\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Dev's team to ensure the drives are pulled out before anyone touches the racks\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1543,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0003960207513989189,
+ "latency": 2.242621898651123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

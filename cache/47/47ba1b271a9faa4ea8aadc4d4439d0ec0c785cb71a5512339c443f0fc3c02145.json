@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: €14,620 including VAT for venue and AV\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount: reach hotel by Friday 17 October, 16:00 (hard cutoff)\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift not to be used for AV cases\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Projector in Room 2.07 temperamental; use spare from AV store on floor 1 if fails\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary room: 41 guests (not 38)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Invoicing: Split by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lectern mic: plug through grey DI box to avoid hum\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1055,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.0003370958098378379,
+ "latency": 2.0318052768707275,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

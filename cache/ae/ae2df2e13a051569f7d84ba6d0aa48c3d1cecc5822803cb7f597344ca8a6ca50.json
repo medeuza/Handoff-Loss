@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap: Venue and AV combined must stay under €14,620 including VAT.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount deadline to hotel: Friday 17 October, 16:00. Hard cutoff.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On-site contact: Dagny Pelikánová, campus facilities office. First call for anything on the day.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the freight lift for AV cases.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Room 2.07 projector is unreliable. Spare is in the AV store on floor one.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Plenary room seating: 41 guests (Ilse's correction; the earlier 38 came from a 2023 draft and is superseded).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering invoicing: Caterer invoices must be split by session day.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Lectern mic must go through the grey DI box, because floor sockets in that building hum and ruin recordings.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1740,
+ "completion_tokens": 776,
+ "reasoning_tokens": 450,
+ "cost": 0.0004359610473513515,
+ "latency": 4.45556640625,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

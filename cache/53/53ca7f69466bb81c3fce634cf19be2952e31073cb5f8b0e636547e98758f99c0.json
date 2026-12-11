@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coastwise Event Kitchens will load-in at the barn on August 9, from 13:15.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Teague (venue coordinator) will be the point of contact on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame will be used inside the barn (propane fryer can be used in the yard).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains before 17:00, the drinks station will move into the lean-to by the stables.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"They will need to bring their own ice for the drinks station.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station will be fully separate with dedicated color-coded boards and knives.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1296,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.000347345634461982,
+ "latency": 2.0593864917755127,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (PO-58213)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew Arrival: 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"$18,450 (PO-58213)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use the south loading dock instead of the north loading dock (closed for resurfacing until June 20)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use stairwell C on dollies if the east core lift is out of service\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Revised floor plan: 221 workstations\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure the fourth floor is cleared before 6:30 a.m. on June 14\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards must be wrapped in foam sheeting to prevent adhesive residue damage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1138,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0003199555686601802,
+ "latency": 2.7306442260742188,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

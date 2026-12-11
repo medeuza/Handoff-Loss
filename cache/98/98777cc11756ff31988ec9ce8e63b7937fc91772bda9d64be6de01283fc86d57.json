@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load cannot exceed 1,340 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"DATE: Friday, 16 June ... Crew arrives at 7:00 am sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold, building manager (on-site contact)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Vehicles use the south dock, not the north loading ramp\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the gusts exceed 25 knots, the jib is struck and the static mount on the mezzanine is used\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The grip truck goes to bay 41 in the service yard\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gaffer tape is not used on the front labels of the bottles (residue shows up under strobes)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The bottles stay in the chiller until just before each take\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1383,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.00036896068638990996,
+ "latency": 1.8067455291748047,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

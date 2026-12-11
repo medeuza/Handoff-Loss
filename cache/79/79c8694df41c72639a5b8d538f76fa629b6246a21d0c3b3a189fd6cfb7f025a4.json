@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The stage needs to be set up for 212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The hall needs to be handed over to the client by 6:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code is GATE-4471, and this should be kept off the public sheet.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift is out of action, so trolleys need to be carried up the stairs\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it's raining on the Thursday, the vans need to unload in the covered bay at the back, not in the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"with staffing in place by 8:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The vendors' van turning circle is tight, so the caterer should approach from Weir Lane.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The posters need to be put up using blue adhesive strips, not pins\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1069,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.00033035059363315325,
+ "latency": 1.8482980728149414,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

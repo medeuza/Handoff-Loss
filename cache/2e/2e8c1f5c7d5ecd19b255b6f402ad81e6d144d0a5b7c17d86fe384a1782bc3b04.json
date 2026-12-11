@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The spend cap for the move is $18,450, including crates and blankets, and the contractor will not exceed this without a written change order.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The floor move is scheduled for August 14, Thursday.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya, the person on the ground, is responsible for booking the dock and will sort the bay.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it is still occupied at 9 AM, the Harbour Street bay will be used instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The goods lift has a maximum capacity of 1,650 kg.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The rack switches in the comms cupboard must be powered down by their own vendor, not by the movers, before the movers touch anything.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The toner drums in the plotter cabinets must be kept upright the entire time to prevent leakage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1449,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0004364260484684685,
+ "latency": 2.4398152828216553,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

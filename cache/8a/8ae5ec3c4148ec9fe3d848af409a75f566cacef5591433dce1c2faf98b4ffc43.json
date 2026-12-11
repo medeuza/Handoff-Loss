@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Step 1: 4.7% of checkout traffic.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window opens **Thursday 02:40 UTC.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-58203: Harrowgate card-authorisation canary rollout\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"NO CANARY TRAFFIC MAY BE ROUTED THROUGH eu-west-tmp.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"IF SETTLEMENT QUEUE DEPTH EXCEEDS 900 MESSAGES: DRAIN TO THE SECONDARY QUEUE. DO NOT ROLL BACK.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size: 18 hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Mute the flag-dashboard pager for the first hour\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"HOLD 20 MINUTES after EACH ramp step before advancing. Edge caches can take up to 20 minutes to pick up new routing weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1695,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.0004303408338493694,
+ "latency": 2.528763771057129,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

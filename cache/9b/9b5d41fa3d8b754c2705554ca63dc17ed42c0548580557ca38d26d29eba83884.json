@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total venue budget cap: $18,450 including the deposit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount must reach Reggie by Thursday 16 October, no exceptions\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Deposit is paid against purchase order PO-77812; the PO reference must appear on the invoice\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not book the Kestrel Annex for any session with a projector\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains, move dinner to the Orangery. The waiting staff must be told before the first course\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach departure: Paddington Yard, morning of 21 October ... 07:45 (corrected from 07:15)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"the shuttle firm's only free minibus with wheelchair lift ... must be told to contact Dagmar Ostrowski\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cheese boards ... must go out on the insulated trolley, not an open tray (terrace in direct sun from about noon)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2111,
+ "completion_tokens": 825,
+ "reasoning_tokens": 473,
+ "cost": 0.00048699116994594603,
+ "latency": 4.385572910308838,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

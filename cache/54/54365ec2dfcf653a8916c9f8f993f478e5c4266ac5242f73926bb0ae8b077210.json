@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The budget for the move is $18,450, and the client has requested that the quote not exceed this amount without prior approval.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The move is scheduled for June 14, with the moving crew arriving at the building by 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The crew will be using the south loading dock, as the north loading dock is closed for resurfacing until June 20.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The east core lift may be out of service on the day of the move, and if so, the crew will need to carry everything down stairwell C on dollies instead\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The desk count for the floor plan is 221 workstations.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cleaners need to be out of the fourth floor before the moving crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The glass whiteboards need to be wrapped in foam sheeting, not cling film, to avoid adhesive residue on the glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1061,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.00038428592320720724,
+ "latency": 3.0107340812683105,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

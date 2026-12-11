@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The crate plus pallet must stay under 1,870 kg\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery Date: Thursday, 11 September, morning slot\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"North ramp, not the lift (crane booked on drop day)\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the cryostat upright during transport; Do not tilt the cryostat, as the internal oil reservoir is not sealed for tilting\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Please have the driver pre-register with security to avoid delays at the annex barrier\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1156,
+ "completion_tokens": 750,
+ "reasoning_tokens": 0,
+ "cost": 0.0004906011786186186,
+ "latency": 3.8221802711486816,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

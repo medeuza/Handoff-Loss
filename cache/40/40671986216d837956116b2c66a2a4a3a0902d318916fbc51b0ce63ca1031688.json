@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget: $23,680 (capped, no extra service line)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"PO number: PO-77812 (to be included on every invoice)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"no trucks through Calder Street gate due to council work\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Weather contingency: Use the covered tent on the south lawn if raining on the morning\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Dietary: 29 halal dinners, 12 vegetarian dinners\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Label gluten-free trays separately\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only, no plastic, due to the sprung timber floor in the Orchard Room\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1033,
+ "completion_tokens": 524,
+ "reasoning_tokens": 213,
+ "cost": 0.0001826504387987988,
+ "latency": 2.758955240249634,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

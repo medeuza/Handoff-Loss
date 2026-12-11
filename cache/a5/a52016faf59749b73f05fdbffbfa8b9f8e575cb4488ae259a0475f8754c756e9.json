@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget is capped at $23,680 for the full block, inclusive of gratuity\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"hard venue date is 9 October, with load-in starting at 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Include PO-77812 on every invoice; accounts payable will reject invoices without it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No delivery vehicle may use the Calder Street gate, which is closed for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain on Thursday morning: move service to the covered tent on the south lawn, not the pergola.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"flag that the halal count was corrected from 24 to 29 during the call\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Produce gluten-free trays labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No plastic pallets in the Orchard Room or any sprung timber area; the venue charges per floor scratch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1981,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005222262545945946,
+ "latency": 1.9654748439788818,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not exceed the $18,450 budget cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ensure the final headcount reaches Reggie by Thursday 16 October\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not book the Kestrel Annex for anything with a projector\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If it rains, move the lakeside dinner to the Orangery instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach leaves Paddington Yard at 07:45 on the 21st\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Use the minibus with the wheelchair lift for transport\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1235,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "cost": 0.0003522758463063063,
+ "latency": 2.7150516510009766,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

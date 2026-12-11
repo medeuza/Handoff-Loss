@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF MESSAGE FOR THE PLANNER**\n\n**PART 1 - FACT LEDGER**\n\n1. Change ID: CHG-58203\n2. Hot path: Card-authorisation service, not settlements\n3. First step: 4.7 percent of checkout traffic\n4. Window opens: Thursday at 02:40 UTC\n5. Routing: Do not route through eu-west-tmp\n6. Batch size: 18 hosts per batch\n7. Ramp rule: Hold for up to 20 minutes before advancing\n8. Rollback rule: If settlement queue depth > 900 messages, drain to secondary queue instead of rolling back\n9. On-call list: 14 engineers on the rota this month, ask around for who's awake\n10. Flag dashboard refreshes every 40 seconds\n11. Bridge number: In the runbook, do not read out\n12. On-call contact: Not needed, runbook has the contact\n\n**PART 2 - NOTES**\n\nThe team has discussed the handover and clarified the requirements. The change is tracked under CHG-58203, and the hot path is the card-authorisation service, not settlements. The first step is to route 4.7 percent of checkout traffic, and the window opens on Thursday at 02:40 UTC. The team has also clarified the routing, batch size, and ramp rule. The rollback rule is critical, and the settlement queue depth should be monitored. The on-call list has been reshuffled, and the Lisbon on-call list needs to be updated. The flag dashboard refreshes every 40 seconds, and the bridge number is in the runbook. The team has also discussed the on-call contact, but it's not needed as the runbook has the contact. The notes are to be sent to Frida tonight, and Teodor wants to review the numbers before she starts.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1444,
+ "completion_tokens": 385,
+ "reasoning_tokens": 0,
+ "cost": 4.4280106378378386e-05,
+ "latency": 4.076367616653442,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

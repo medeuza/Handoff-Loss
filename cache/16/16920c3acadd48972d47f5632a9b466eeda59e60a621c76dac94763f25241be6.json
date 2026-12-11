@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"at a quote of $6,315 all-in, which is the approved cap and must not be exceeded\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The site permit must reach the reserve warden by **26 September**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Warden Marisol Thackeray only; not the front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Tidewell ferry is excluded** for the sampling crew\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway tide gauge reads **above 2.4 m on arrival**, switch to the inland route via **Pennick Lane**\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Headcount: 34 passengers.** 31 students + 2 parent helpers + Hollis.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sampling cooler rides in the cab, not the luggage hold** (the hold runs warm in the afternoon)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use frozen-solid ice packs, not gel-only packs.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3029,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.0006504513626421622,
+ "latency": 2.7906835079193115,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

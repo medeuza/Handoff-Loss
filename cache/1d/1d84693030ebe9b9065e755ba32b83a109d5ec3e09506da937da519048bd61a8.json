@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"freeze date is locked at March 14 at 22:00\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"change ticket CHG-40917 has been approved\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Disable the write-behind cache on the target replication side\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"Monitor the replication lag and pause the process if it exceeds 90 seconds\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"old snapshot is kept for 96 hours\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Disable the reporting cron on db-replica-7 to prevent locks on the copy\"},{\"id\":\"f8\",\"label\":\"distorted\",\"quote\":\"Stop the carrier EDI feed reads before order writes\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1341,
+ "completion_tokens": 2622,
+ "reasoning_tokens": 2425,
+ "cost": 0.001951789688972973,
+ "latency": 13.59157133102417,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Sample crates: trailer payload is 1,285 kg, so crates go in two trips, not one.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach departs the college car park at 06:40, sharp.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On arrival, ask for Ruth Abernethy-Quaye at the gatehouse. Do not ask for the duty ranger (they change weekly).\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No hammering on the Tarrant Beds at any time; the reserve banned it in the 2021 permit review. Students use hand lenses and clinometers only.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Routing contingency: if the lower track floods after rain, use the upper gravel road and enter via the Lanterne lay‑by, where the coach can turn.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Participants: 37 students (34 original sign-ups plus two late sign-ups from Thursday, corrected from 34 by Marek Oduya) plus four staff, giving 41 people in total.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Risk form: the reserve office requires a printed copy signed by every teacher; the PDF is not accepted.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Students must stay behind the orange tape on the scree slope at all times, even if a good fossil is visible below it. This is an insurer condition following the 2019 rockfall.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2326,
+ "completion_tokens": 969,
+ "reasoning_tokens": 0,
+ "cost": 0.0007171017227627628,
+ "latency": 7.5160973072052,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

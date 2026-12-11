@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Deadline: Thursday, 11 September, morning slot\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO number: PO-44671\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Carrier's form says loading dock B is not to be used (being resurfaced until the end of the month)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Crane will be used on the drop day, so the north ramp should be used instead of the lift\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room for the cryostat: Room 3.41 in the north wing\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Cryostat must be kept upright during transport and the lid must be strapped down before any lift\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Drivers need to be pre-registered with security and have a visitor pass\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1059,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.00030824054051603594,
+ "latency": 2.9351508617401123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"respect the 2,317 rps hard cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover at 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"ticket is CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"execute the in-place swap on Fenwick (not blue-green)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"apply the 900 ms / two-minute fail-back rule without waiting for approval\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"confirm build is 4.11.3\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"drain the retry queue with the single command before any write\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"pause the nightly reconciliation job\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2261,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "cost": 0.0004847909646601803,
+ "latency": 1.9603166580200195,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

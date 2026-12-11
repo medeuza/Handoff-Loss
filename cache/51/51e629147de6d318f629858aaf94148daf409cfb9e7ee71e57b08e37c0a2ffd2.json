@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The vendor contract specifies a hard cap of 2,317 requests per second, not a target.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"CUTOVER WINDOW: Thursday, 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not use the blue-green switch on the Fenwick cluster for this release.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure the build being shipped is ledger-svc v4.11.3.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Drain the retry queue before the first write lands.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation job: Use the command to pause the job before cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1198,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00033645560829981985,
+ "latency": 2.000431776046753,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

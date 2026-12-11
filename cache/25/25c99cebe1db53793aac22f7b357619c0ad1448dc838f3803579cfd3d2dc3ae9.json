@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The freight lift at the annex is rated 1,740 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The handover sign-off must be completed by 14 November 2023.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Brankovic is the site contact for all matters related to this project.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east loading ramp at the Riverside Annex is closed for warranty inspection and must not be used for equipment.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, the crew must split the frame and use the stair-climber to ascend stair B.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The crew must plan for 15 racks, not 12, as per the corrected packing list.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The crew must not use cardboard for the bushings and spacers past the airlock, as it sheds fibres and can cause particle count failures in the cleanroom.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1496,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0004008057628944145,
+ "latency": 2.0408403873443604,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loader chunk size | **4,217 rows**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Window:** 9 November, 22:00 to 04:00 (following morning)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor:** Quill Data. Support engineer: Anneliese Thorvaldsen, on the bridge line.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**NEVER use the `--no-checksum` flag** with the vendor `ledgerload` tool on this migration.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**If lag exceeds 90 seconds:** - Pause the sync immediately. - Switch the **Harrowgate node to read-only** until lag recovers. - Do NOT attempt to push through.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback snapshot retention | **31 days** (corrected from 21 days\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch customer address column is normalised to **NFC** before loading\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The nightly reconciliation cron writes to the same tables being migrated. It must be paused before anything else.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2659,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0006512565645765767,
+ "latency": 2.060239553451538,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

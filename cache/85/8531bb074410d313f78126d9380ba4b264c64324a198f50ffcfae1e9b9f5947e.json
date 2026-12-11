@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Replication lag gate | **Under 38 seconds**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window:** Thursday, April 17, opens 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change record:** CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT run `VACUUM FULL` on `orders_archive` at any point in this window.** Reason: it takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"NO-GO (mismatch): **Restore from the 03:00 snapshot and rerun the copy.** ... Do NOT hand-patch rows.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The correct value is **5432**, as confirmed on the call. Do NOT use 5433\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable billing nightly reindex job.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the finance ETL reads `invoice_seq` **every 15 minutes**. A read during the copy causes duplicate invoice numbers.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2073,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.0004986509979574775,
+ "latency": 1.9761841297149658,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

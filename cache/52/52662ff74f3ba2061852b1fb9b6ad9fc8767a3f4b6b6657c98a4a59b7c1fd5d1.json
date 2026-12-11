@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The event has a final headcount of 187 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final menu sign-off deadline is June 14.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The service elevator cannot be used for hot pans\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"move the cocktail hour to the Larkspur Room if the ceremony is forced indoors\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The linen requirement is 71 tablecloths.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The scallops must be kept on ice in trays, not in the walk-in due to the door seal leak.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1206,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.00035145084432432444,
+ "latency": 1.962956190109253,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final lunch count sent to Fenwick and Dole (46 pupils, 4 vegetarian)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"By 12 Oct: Coach booked (PO-44921)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coach on PO-44921, catering on PO-30118\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Lay-by at top of Brackley Lane only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"60% rain trigger; Hollin Quarry visitor centre fallback\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Staffing (6 adults)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers stay locked in the minibus at all times. Not in bags, not on benches.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pupils wear clear polycarbonate goggles for any chipping. Sunglasses are not acceptable.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2031,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.0005100162252612613,
+ "latency": 2.2010180950164795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

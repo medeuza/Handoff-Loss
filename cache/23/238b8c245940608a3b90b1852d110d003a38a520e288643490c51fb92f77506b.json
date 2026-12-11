@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"14,260 rows per batch\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"March 14 at 22:00\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Disable write-behind cache on the target\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"pause if it climbs past 90 seconds\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"old snapshot is kept for 96 hours\"},{\"id\":\"f7\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f8\",\"label\":\"distorted\",\"quote\":\"Stop EDI feed reads before order writes\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1197,
+ "completion_tokens": 1464,
+ "reasoning_tokens": 1300,
+ "cost": 0.001122352496335856,
+ "latency": 7.987803220748901,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

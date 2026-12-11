@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run the copy in batches of 14,260 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze start: Saturday, March 14, 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-40917 — Approvals are attached to this ticket.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT enable the write-behind cache on the target at any point.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag exceeds 90 seconds, pause the runner immediately and call Tobias. Do not wait for the lag to recover first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The old snapshot is retained for 96 hours after cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"It must be off before any row copy begins.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"If it reads while orders are still being written, the file is incomplete. The carrier then rejects the entire file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2882,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0006169562821736938,
+ "latency": 1.8686528205871582,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

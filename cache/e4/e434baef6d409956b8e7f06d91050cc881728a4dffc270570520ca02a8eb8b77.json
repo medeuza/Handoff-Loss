@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total food budget cap is $18,450 for the whole menu, staffing included.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Final headcount must reach Idris Benlow by May 22, no exceptions. He locks the seating chart the next morning.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"All venue dock access and loading gate matters go through Idris Benlow, on-site coordinator.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"The east service door is off limits all weekend. Do not use it.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if rain begins after 3:00 PM Saturday, the cocktail hour moves from the courtyard to the Linden Room. The courtyard is out.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Final guest count is 137 guests. This supersedes the earlier figure of 142\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Dairy-free pie must be plated separately on its own board. Nothing dairy may share a spoon or service item with it.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Cooking and warming must use induction burners only. No gas. No sterno cans permitted. No open flame anywhere inside the mill. Reason: fire marshal ban following a 2019 wedding incident involving candles.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2085,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0005387262942342342,
+ "latency": 2.5478711128234863,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

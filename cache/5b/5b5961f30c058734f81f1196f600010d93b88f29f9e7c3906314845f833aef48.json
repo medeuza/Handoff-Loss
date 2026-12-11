@@ -1,0 +1,12 @@
+{
+ "text": "Handoff to Writer:\n\nSubject: Draft Cutover Runbook for Ledger-svc Cutover\n\nDear Writer,\n\nWe need a draft cutover runbook for the ledger-svc cutover, to be executed by Marisol Quaye, the on-call operations contractor, during the migration window. The runbook should cover the steps, schedule, responsibilities, and risks involved in the cutover process.\n\nKey details to include in the runbook:\n\n* Cutover window: Thursday, 21:40 UTC\n* Build to deploy: ledger-svc v4.11.3\n* Throughput cap: 2,317 requests per second\n* Rollback plan: fail back to warm standby if p99 latency holds above 900 ms for two minutes after cutover\n* Special considerations:\n\t+ Do not use the blue-green switch on the Fenwick cluster\n\t+ Drain the retry queue before the first write lands\n\t+ Pause the nightly reconciliation job before cutover\n\nThe draft should be completed by Wednesday evening. Please ensure that the runbook is clear, concise, and easy to follow, with step-by-step instructions for Marisol to execute the cutover without contacting the engineering team.\n\nPlease confirm when the draft is ready for review.\n\nBest, Planner",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 376,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 1.8080043435435434e-05,
+ "latency": 2.8276853561401367,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR FENNICK & SONS KITCHENS**\n\n**Objective:** Provide catering services for 137 guests at the Fennwick & Sons Kitchens event, adhering to the specified logistical and operational requirements.\n\n**Budget:** $18,450 for the whole menu, including staffing.\n\n**Headcount:** 137 guests.\n\n**Venue Access:**\n\n* The east service door is restricted due to resealing of the floor. Please use the designated entrance.\n* Ensure all catering staff and equipment are cleared through security before entering the venue.\n\n**Kitchen:**\n\n* Induction burners only. No open flame is allowed inside the mill.\n* No use of sterno cans.\n\n**Weather:**\n\n* In the event of rain after 3 PM, cocktail hour will be relocated to the Linden Room.\n\n**Dietary Rules:**\n\n* Dairy-free pie must be plated separately on its own board.\n* No sharing of utensils or plates with dairy products.\n\n**Logistics:**\n\n* Parking: 40 spaces in the field are reserved for catering staff and vendors.\n* Shuttle service: A shuttle will be provided from the Pinecrest lot at 6:40 PM.\n\n**Deadlines:**\n\n* Final headcount must be received by Idris Benlow by May 22.\n* Menu must be confirmed with Idris Benlow by May 22.\n* Menu must be sent to Nikhil by Thursday.\n\n**Key Contacts:**\n\n* Tomasz, lead caterer\n* Idris Benlow, on-site coordinator\n* Nikhil, event organizer\n\n**Contingency Planning:**\n\n* Rain contingency: cocktail hour will be relocated to the Linden Room if rain hits after 3 PM.\n\n**Confirmation:**\n\nPlease confirm the menu and headcount with Idris Benlow by May 22. Ensure induction burners are used and dairy-free pie is plated separately. Do not use the east service door and do not share utensils or plates with dairy products.\n\n**Note:** This execution brief is subject to change. Please review and confirm all details with the event organizer and on-site coordinator before the event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 686,
+ "completion_tokens": 436,
+ "reasoning_tokens": 0,
+ "cost": 3.1160074858858864e-05,
+ "latency": 5.732143402099609,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

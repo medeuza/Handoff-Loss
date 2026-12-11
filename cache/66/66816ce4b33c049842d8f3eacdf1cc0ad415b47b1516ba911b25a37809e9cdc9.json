@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Deploy to 6.4% of traffic on eu-west ingress.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"GO-LIVE WINDOW: 21:40 UTC, October 17, 2023.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the deploy pipeline is pointed at CHG-30478.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not enable the ledger_v2 flag in eu-west for this release\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If 5xx rate on the canary exceeds 0.8%, fall back to the blue pool instead of reverting in place.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback in batches of 9 hosts at a time.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue before the flip\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not clean up the old certificate bundle until after the go-live window, as edge caches the old chain for a day, and clients that already have it will fail the handshake if we pull it.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1434,
+ "completion_tokens": 778,
+ "reasoning_tokens": 415,
+ "cost": 0.00032210077381381383,
+ "latency": 4.0483410358428955,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

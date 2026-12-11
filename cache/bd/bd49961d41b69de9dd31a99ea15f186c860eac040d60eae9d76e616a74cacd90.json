@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Stored material on the landing must stay under 412 kg total. This is a hard limit from the site lead.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out starts Monday 14 August, 07:30 start. The skip is only booked from 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tile (grey) is on PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Wet room extractor must not vent into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the reading is above 4.5 per cent, use epoxy primer; otherwise use standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit: 1,104 mm wall to wall. Tobiah first said 1,140 mm and then corrected it to 1,104 mm.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works. The skip lorry needs to come down the side\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect with ply sheets, not cardboard. Cardboard traps moisture against the boards; they have had damp before\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1499,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0004598561047567568,
+ "latency": 2.260897159576416,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

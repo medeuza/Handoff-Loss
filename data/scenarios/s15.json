@@ -1,0 +1,131 @@
+{
+  "title": "Harrowgate Ledger Cutover Handover",
+  "domain": "database migration project",
+  "format": "email thread",
+  "task": "Using the email thread, produce a complete cutover runbook that the night-shift operator can follow without access to the thread.",
+  "deliverable": "a cutover execution runbook for the member ledger migration",
+  "recipient": "night-shift on-call database operator, Brindlecombe Mutual Savings",
+  "source": "From: Dorota Wilczyńska\nTo: Felix Okonkwo-Brandt; Marek Szabo; Ines Carvalho\nDate: Tuesday 14 October\nSubject: Re: Ledger cutover, ops handover\n\nHi all,\n\nThanks for the kickoff notes on Monday, they were thorough, Felix, even if the photo of the whiteboard was sideways. Before the vendor call tomorrow I want us aligned on the bits that will matter when the night shift takes over. I'm copying Ines since she's taking the on-call rota for the run.\n\nMarek, on the import job: the loader reads the member table in chunks, and the chunk size has to be 4,217 rows. I know the vendor default is 5,000, but that caused lock timeouts during the pilot. The rollback snapshot retention is 21 days, which is what the plan currently says. Storage has the quota for that.\n\nInes, I've booked the window for November 9, starting at 22:00 and closing at 04:00 the next morning. The change ticket is CHG-50931, and the vendor support engineer will ask for it on the bridge, so keep it handy. Finance has asked again about the 412 open invoices left over from the pilot. I've told them those are out of scope and they can wait for the November close. Please don't let anyone pull them into the scope doc.\n\nFelix, can you confirm the rack space? I think we're using 3 units in cabinet B-7 at the Harrowgate site, but the facilities list still shows the old cabinet number, so please check.\n\nDorota\n\n---\n\nMarek replying:\n\nHi Dorota, all good on chunking, I'll set it to 4,217 in the config and rerun the dry load to be sure. Separate issue: the vendor's ledgerload tool has a flag, --no-checksum, which speeds things up noticeably. Please nobody use that flag on this migration. We learned the hard way in the pilot that it lets corrupt rows through without any warning. Can we make sure the runbook says that in plain words?\n\nFelix, B-7 is right, I'll double check with Ruairi's team tomorrow morning. I keep forgetting the coffee machine on the third floor is still broken, so if anyone asks, no, we're not hiding it from them. The kitchen kettle at Harrowgate has been dead since August, so bring your own tea on the 9th. Oh, and the Lisbon branch customer address column is normalised to NFC before loading, which I think Felix has in his notes already. Anyway, Pieter wanted the nightly reconciliation cron paused on the old box before anything else, since it writes to the same tables. I'll mention it to the vendor too.\n\nInes, happy to have you drive it. I'm on leave from the 27th though, so the timing works. Who's the vendor contact again? Has anyone set up the replication lag monitoring yet? I'm also wondering whether the bridge line can take fourteen callers, because the last call dropped at seven.\n\nMarek\n\n---\n\nDorota replying:\n\nInes, sorry, I've been reading the snapshot section again and I misread the retention. It's actually 31 days, not 21. The storage team needs that number for the quota, so please update the runbook and the plan. The vendor contact is Anneliese Thorvaldsen at Quill Data, and she'll be on the bridge line.\n\nOn lag: if replication lag goes above 90 seconds during the copy, pause the sync and switch to read-only on the Harrowgate node until it recovers. Don't try to push through it. We did that once in September and it was fine.\n\nMarek, the new instance has a 2.4 TB quota, and we're well inside it, so no need to chase storage again. Ines, for the record, the Glasgow branch move is next quarter with seventeen branches, so please keep your notes tidy.\n\nDorota",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The loader's chunk size must be set to 4,217 rows when reading the member table.",
+      "key": "4,217",
+      "alt_keys": [
+        "4217",
+        "4,217 rows"
+      ],
+      "stale": null,
+      "corrupt": "4,271",
+      "pos": 0.158,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The cutover window is on November 9, starting at 22:00 and closing at 04:00 the next morning.",
+      "key": "November 9",
+      "alt_keys": [
+        "9 November",
+        "Nov 9",
+        "the 9th"
+      ],
+      "stale": null,
+      "corrupt": "November 19",
+      "pos": 0.228,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The vendor contact who will be on the bridge line is Anneliese Thorvaldsen at Quill Data.",
+      "key": "Anneliese Thorvaldsen",
+      "alt_keys": [
+        "Thorvaldsen",
+        "Anneliese Thorvaldsen at Quill Data"
+      ],
+      "stale": null,
+      "corrupt": "Anneliese Thorvaldson",
+      "pos": 0.849,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The vendor's --no-checksum flag must never be used on this migration.",
+      "key": "--no-checksum",
+      "alt_keys": [
+        "no-checksum flag",
+        "no-checksum"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: using --no-checksum on the load to speed it up, since it is described as faster.",
+      "pos": 0.448,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If replication lag exceeds 90 seconds during the copy, pause the sync and set the Harrowgate node to read-only until lag recovers, without pushing through.",
+      "key": "goes above 90 seconds",
+      "alt_keys": [
+        "above 90 seconds",
+        "90 seconds"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: continuing the copy through high lag, or applying a different threshold such as 120 seconds.",
+      "pos": 0.877,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The rollback snapshot retention is 31 days.",
+      "key": "31 days",
+      "alt_keys": [
+        "31-day",
+        "thirty-one days",
+        "31 day"
+      ],
+      "stale": "21 days",
+      "corrupt": "41 days",
+      "pos": 0.81,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The Lisbon branch customer address column must be normalised to NFC before loading.",
+      "key": "normalised to NFC",
+      "alt_keys": [
+        "normalized to NFC",
+        "NFC normalisation",
+        "NFC"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: normalising to NFD, or skipping the conversion because Lisbon data looks fine.",
+      "pos": 0.619,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The nightly reconciliation cron on the old box must be paused before any other step, because it writes to the same tables as the migration.",
+      "key": "paused on the old box before anything else",
+      "alt_keys": [
+        "before anything else",
+        "since it writes to the same tables"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: pausing the cron after the cutover starts, or pausing it only on the new environment, which allows concurrent writes.",
+      "pos": 0.658,
+      "lexical": false
+    }
+  ],
+  "id": "s15",
+  "seed": 1098,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 618
+}

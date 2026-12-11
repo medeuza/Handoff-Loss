@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the AV quote and its relevance to the food budget\",\n      \"correct_information\": \"The AV quote is 4,200 euros and is not related to the food budget.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of attendees and facilitators\",\n      \"correct_information\": \"The headcount is 43 (41 attendees + 2 facilitators), not 41 + 2 facilitators.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the parking invoice issue from last spring\",\n      \"correct_information\": \"Marisol is still annoyed about the parking invoice from last spring, which is a separate issue.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the janitor's name and the keys to the boiler room\",\n      \"correct_information\": \"The janitor's name is Mr Ferrier, and he has the keys to the boiler room.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the payment terms\",\n      \"correct_information\": \"The payment terms are not specified in the brief, but the PO number is PO-77812.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of parking spaces and chairs moved on the terrace\",\n      \"correct_information\": \"There are 212 parking spaces, and only 14 chairs need to be moved on the terrace.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the pastry chef's sister's wedding in Lisbon in May\",\n      \"correct_information\": \"The pastry chef's sister is getting married in Lisbon in May, and the pastry chef is not attending.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1897,
+ "completion_tokens": 374,
+ "reasoning_tokens": 0,
+ "cost": 5.2900127087087095e-05,
+ "latency": 3.3565285205841064,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

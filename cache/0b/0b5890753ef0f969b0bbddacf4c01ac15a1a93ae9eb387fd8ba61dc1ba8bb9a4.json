@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 guests\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Catering deadline: August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"move boat excursion to Tuesday slot if rain exceeds 60% by Friday noon\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Manage budget to stay within the cap of $16,980\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"drop off at the north gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"with a nut-free station set up first\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1111,
+ "completion_tokens": 208,
+ "reasoning_tokens": 0,
+ "cost": 0.0002792004707502703,
+ "latency": 2.5384178161621094,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip load limit: 1,180 kg maximum per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Access window closes 14:40, Thursday 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Key collection: from Dorota Vellacott, not the letting agent\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft. Cold cutting only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If positive, stop work on that ceiling and contact the surveyor, Hamish\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the 1:60 gradient toward the drain is the correct figure\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Tower to be erected from the north side (one-way lane).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cast-iron radiators: do not skip. Bag, label, and store in the garage. Listed building consent requires them to be reinstated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1704,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.000420605810461982,
+ "latency": 2.0519702434539795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

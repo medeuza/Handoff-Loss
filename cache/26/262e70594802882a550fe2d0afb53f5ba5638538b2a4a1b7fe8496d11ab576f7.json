@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Food budget: $18,450 (all-inclusive, including staffing)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount deadline: May 22\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading gate access: Idris Benlow holds the keys\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Kitchen: east service door is off-limits all weekend (resealing floor)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Weather contingency: cocktail hour moves to the Linden Room if rain hits after 3 PM on Saturday\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest count: 137\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dairy-free pie: plate separately on its own board (no sharing utensils)\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cooking method: no open flame (fire marshal banned it after the 2019 wedding); use induction burners, not gas; no sterno cans\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1196,
+ "completion_tokens": 870,
+ "reasoning_tokens": 532,
+ "cost": 0.0003211707715795796,
+ "latency": 5.598946809768677,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

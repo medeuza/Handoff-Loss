@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the total volume of the data to be copied\",\n      \"correct_information\": \"about 2.3 terabytes, but most of that is the scan image archive and that can wait for phase two\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the rollback section\",\n      \"correct_information\": \"the old snapshot is kept for 96 hours, not 98\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for disabling the reporting cron on db-replica-7\",\n      \"correct_information\": \"or it'll hold locks on the copy and the runner just sits there\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct quantity of row copies per batch\",\n      \"correct_information\": \"14,260 rows per batch\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the use of the bastion host hollin-02\",\n      \"correct_information\": \"Dmitri's team still owns the old bastion host hollin-02, which goes away in June, so don't plan around it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for stopping EDI feed reads before order writes\",\n      \"correct_information\": \"because a partial read rejects the whole file\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the correct quantity of hours to keep the old snapshot\",\n      \"correct_information\": \"96 hours, not 98\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1456,
+ "completion_tokens": 346,
+ "reasoning_tokens": 0,
+ "cost": 4.296010320720722e-05,
+ "latency": 2.968554735183716,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

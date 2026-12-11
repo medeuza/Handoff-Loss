@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total catering budget: $23,680 for the full three-day block, inclusive of gratuity.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in: October 9, 6:30 a.m. Venue hard date.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Every invoice carries PO-77812. Invoices without it will be rejected by accounts payable.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Calder Street gate is prohibited for all delivery vehicles.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Trigger: rain on the morning service. Response: move service to the covered tent on the south lawn. Not the pergola.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Halal dinners: 29 (corrected from 24 on the call; use 29).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Gluten-free: count UNCONFIRMED. Hannah requested separate labelling. Vendor must confirm the count and label scheme.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Pallets: wooden only, no plastic feet, for the Orchard Room sprung floor.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2084,
+ "completion_tokens": 778,
+ "reasoning_tokens": 405,
+ "cost": 0.00029870071759759766,
+ "latency": 3.300830364227295,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

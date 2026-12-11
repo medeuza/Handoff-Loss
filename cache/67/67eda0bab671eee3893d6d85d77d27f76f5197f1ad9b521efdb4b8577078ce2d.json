@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"the weight limit of 1,340 kg per bay\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the go-live target on October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bronwen Achterberg, on-site lead and facilities manager\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the prohibition on using Freight Elevator B due to its jamming issue\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the contingency plan for the badge reader at Gate 4 being offline, including signing in at the Loading Office\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the install window opening on September 21\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"avoid loading pallets on the west side of the east aisle until the floor sealant is fully cured\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1379,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.0003905559382702703,
+ "latency": 1.741715908050537,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

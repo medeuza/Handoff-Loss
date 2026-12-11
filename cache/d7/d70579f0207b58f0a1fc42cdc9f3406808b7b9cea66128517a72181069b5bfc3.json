@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner is 187.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"until the final menu is signed off on or before June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"every communication and document from the couple's side to Brindle & Sorrel must quote PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"hot pans and the cake travel by the west stairs, not the service elevator\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If indoors, move the cocktail hour to the Larkspur Room (up to 120 capacity).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen is 71 tablecloths. Do not reconcile back to 64.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The walk-in must be defrosted the night before the event\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"scallops go on ice in trays, not in the walk-in (the door seal leaks)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1832,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0004430458643718919,
+ "latency": 1.9870445728302002,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

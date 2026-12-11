@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total rigged load hung from the ceiling bars (grid, scrims, softbox and everything else hung) must not exceed 1,340 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot date: Friday 16 June Call time: 07:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold, the building's operations lead, has opened the dock\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The north loading ramp must not be used under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed 25 knots, strike the crane jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The grip truck goes to bay 41 in the service yard.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not put gaffer tape on the front labels of any bottle. Client proof checks are done under strobes, and tape residue shows up\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bottles stay in the chiller until just before each take. Do not bring them to room temperature under the lights, as condensation fogs the glass\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2134,
+ "completion_tokens": 324,
+ "reasoning_tokens": 0,
+ "cost": 0.0005245560601917118,
+ "latency": 1.9102134704589844,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

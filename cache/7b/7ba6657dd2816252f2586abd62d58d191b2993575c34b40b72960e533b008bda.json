@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact quantity of 'other grip and lighting equipment' to be loaded on the freight lift\",\n      \"correct_information\": \"Anna mentioned 12 C-stands initially, but later corrected it to 14 C-stands, so it's likely 12-14 other grip and lighting equipment items\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date of the broken heater's fix\",\n      \"correct_information\": \"Anna mentioned 'next month', but the shoot is in May, so it's likely 'June' or 'July'\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact time of the ring road closure on Saturday, May 3\",\n      \"correct_information\": \"Anna mentioned 'from six', but the exact time is not specified\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact number of vegan lunches to be provided by the caterer\",\n      \"correct_information\": \"Obiageli mentioned 'two' vegan lunches, but the total number of lunches is 41\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact parking location for the sprinter\",\n      \"correct_information\": \"Tobias mentioned 'lot C, space nine', but the exact location is not specified\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact method of communication for the Northgate team to inform Hollin Ridge Grip & Rigging if they cannot release the carts by Wednesday\",\n      \"correct_information\": \"Obiageli mentioned 'usually they ring the same day', but the exact method is not specified\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1713,
+ "completion_tokens": 368,
+ "reasoning_tokens": 0,
+ "cost": 4.898011766966967e-05,
+ "latency": 6.741250514984131,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

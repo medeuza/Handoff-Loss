@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The catering team will provide a seated dinner for 187 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final menu sign-off due by June 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Service elevator not used for hot pans\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"move the cocktail hour to the Larkspur Room if the ceremony is forced indoors\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Walk-in door seal leaking (scallops on ice in trays to prevent meltwater)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1100,
+ "completion_tokens": 212,
+ "reasoning_tokens": 0,
+ "cost": 0.00028002547273225226,
+ "latency": 1.8120605945587158,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

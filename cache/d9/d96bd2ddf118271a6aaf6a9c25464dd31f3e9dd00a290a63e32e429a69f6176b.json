@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"All-in catering budget cap of $18,450, including service charge.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount to Dariusz Vangeest (on-site coordinator) by 14 March.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Reference: PO-77812 (must appear on every invoice and every email)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The Heron Room must not be used; its ceiling projector failed in January\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The headcount is 37; use this figure throughout. Use 37 guests in all communications. The previous figure of 34 is superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"One wheelchair-accessible ramp is required for an attendee. Confirm with the coach company by Friday 3 April.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"There is no mobile signal past the gate, so the app is not a reliable backup.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1885,
+ "completion_tokens": 795,
+ "reasoning_tokens": 497,
+ "cost": 0.0004558510951351353,
+ "latency": 3.877552032470703,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

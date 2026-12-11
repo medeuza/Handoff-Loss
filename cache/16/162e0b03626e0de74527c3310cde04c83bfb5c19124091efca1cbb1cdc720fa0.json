@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load must not exceed 1,340 kg including grid, scrims, softbox and all other hung items\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Marrowfield cold-press bottle shoot, Friday 16 June, Oldgrove cold store, Tanner Lane, Leeds. Crew call 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold (fact 6) is the only person who can open the dock\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"south dock only (fact 21). North loading ramp is prohibited under all circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wind gusts over 25 knots: strike the crane jib and drop to the static mount on the mezzanine\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"grip truck to service yard bay 41 only (fact 15; ignore bay 14)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"No gaffer tape on front bottle labels (fact 24; 200 reprints last time, so treat as critical).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"bottles remain in the chiller until just before each take, never at room temperature under lights\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2183,
+ "completion_tokens": 334,
+ "reasoning_tokens": 0,
+ "cost": 0.0005806363949189189,
+ "latency": 2.505155086517334,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

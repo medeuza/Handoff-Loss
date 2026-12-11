@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"maximum weight capacity of 1,180 kg\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO Number: PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate cannot release the carts by Wednesday, then pull from the Ferris Street yard instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-Stands: 14 required\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Grip Cases: Must be delivered through the north door of the warehouse, as the east door is prone to jamming\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Must be placed upright, not laid flat, to avoid damaging the sealed epoxy floor\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1221,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.0003138505539935135,
+ "latency": 1.951526165008545,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The landing joists are old. The MAXIMUM STORED LOAD on the upstairs landing is 412 kg.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out start: Monday 14 August, 07:30 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain order reference: PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Route the extractor duct THROUGH THE WALL. Do NOT vent the extractor into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the slab moisture reading is ABOVE 4.5 per cent, use EPOXY PRIMER instead of standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit width: 1,104 mm, wall to wall. Use this figure for the unit order\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The SIDE GATE must be kept UNLATCHED AND OPEN during daytime works.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect the hall pine boards with ply sheets before any foot traffic or material movement. Do NOT use cardboard. Cardboard traps moisture against the boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2102,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.000557371339027027,
+ "latency": 2.9412710666656494,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

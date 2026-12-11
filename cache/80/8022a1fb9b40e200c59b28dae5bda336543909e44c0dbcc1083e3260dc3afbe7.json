@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Deploy to 6.4% of traffic on eu-west ingress\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"distorted\",\n      \"quote\": \"October 17, 21:40 UTC: canary deployment\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the deploy pipeline is pointed at CHG-30478\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"if it exceeds 0.8%, fall back to blue pool\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Revert to blue pool in batches of 9 hosts per batch\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue before the flip\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ensure the old certificate bundle is still attached to the load balancer\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1264,
+ "completion_tokens": 881,
+ "reasoning_tokens": 573,
+ "cost": 0.00033046579390990993,
+ "latency": 6.5278143882751465,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

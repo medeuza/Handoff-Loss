@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sample run: 1,147 units from the Ningbo line. - Finish: all units are matte Slate.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Before Fri 14 Nov 2025 | Before press opening | All launch goods on site at Hartwell Yard\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock booking reference: BK-90263. Lodged by Yusra's team with the yard. Quote this reference at dock check-in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the east service lift under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the Gantry Road gate is shut when the driver arrives, the driver goes round to the Carrow Lane gate\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the pickup is Thursday 6 November 2025. An earlier value of Wednesday 5 November has been superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"wrap every pallet in BLUE stretch film. Do not use clear stretch film.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"keep every unit in its sealed carton until the photo wall is lit. Chrome finish marks on contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2461,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0006179264845045045,
+ "latency": 2.846142292022705,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

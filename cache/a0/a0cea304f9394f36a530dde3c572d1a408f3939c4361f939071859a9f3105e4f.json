@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"rain plan details\",\n      \"correct_information\": \"The rain plan is to move the cocktail hour to the Larkspur Room if the ceremony is moved indoors, and the marquee will remain in place for dinner regardless of the weather.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"generator power details\",\n      \"correct_information\": \"The generator power is quoted as 63-amp supply, but Delphine thinks it's overkill for a band and a few fairy lights, and the Pells have asked to cut the cake at 9:40, not after the speeches.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"florist delivery details\",\n      \"correct_information\": \"The florist will need the loading bay from 7 am, and they will be bringing 42 buckets of peonies that will not fit through the side door.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"lamb quantity\",\n      \"correct_information\": \"The lamb is confirmed for 30 portions as a separate course from the main count.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"service elevator details\",\n      \"correct_information\": \"The service elevator is not to be used for hot pans, and the passenger lift only covers passengers, not cargo.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"walk-in defrosting details\",\n      \"correct_information\": \"The walk-in needs to be defrosted the night before the event, and the scallops should be kept on ice in trays, not in the walk-in due to the door seal leak.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"invoice reference details\",\n      \"correct_information\": \"The invoice reference is PO-77812, and it should be quoted on all client communications to ensure payment.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"linen count\",\n      \"correct_information\": \"The linen count is actually 71 tablecloths, not 64.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"generator power details\",\n      \"correct_information\": \"The generator power is quoted as 63-amp supply, but Delphine thinks it's overkill for a band and a few fairy lights.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1810,
+ "completion_tokens": 518,
+ "reasoning_tokens": 0,
+ "cost": 5.692013674474475e-05,
+ "latency": 5.673900604248047,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

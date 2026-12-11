@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Schedule: March 14 at 22:00: Database freeze\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"partial\",\n      \"quote\": \"Potential issues with the write-behind cache on the target, but we've got a plan to avoid it.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"we need to stop all order writes before the carrier EDI feed reads to avoid partial reads\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1599,
+ "completion_tokens": 583,
+ "reasoning_tokens": 0,
+ "cost": 0.0004514010844444444,
+ "latency": 5.377153635025024,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

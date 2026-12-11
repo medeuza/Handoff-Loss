@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"which has a weight limit of 1,340 kg per bay\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The go-live target is October 9\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B is out of order and should not be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the crew should sign in at the Loading Office if it's offline\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the install window opens on September 21\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock scales need recalibrating before the first pallet goes on, to ensure accurate weights in the system.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The floor sealant on the west side is still curing, so the pallet carts should be kept on the east aisle.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1146,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.00035805086018018023,
+ "latency": 1.8542933464050293,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

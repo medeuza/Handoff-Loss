@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Thursday, 16 October: Final headcount must reach Reggie Okonkwo-Hale.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"avoid the Kestrel Annex for projector-based activities\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"dinner setup is ready for the lakeside terrace with a backup plan for the Orangery if it rains\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Coach firm to arrive at Paddington Yard at 07:45.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure that the cheese boards are served on the insulated trolley\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1296,
+ "completion_tokens": 228,
+ "reasoning_tokens": 0,
+ "cost": 0.0003643208752432433,
+ "latency": 2.2109792232513428,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

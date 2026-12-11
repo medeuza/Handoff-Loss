@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total catering budget is capped at $23,680 for the full three-day block.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hard date: October 9. Venue load-in starts at 06:30\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"distorted\",\n      \"quote\": \"Purchase order: PO-77182. It must appear on every caterer invoice\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Calder Street gate under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it is raining on the Thursday morning, switch service to the covered tent on the south lawn\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"29 halal dinners (corrected from an earlier figure of 24\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"gluten-free trays be labelled separately from regular trays\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only. Plastic-footed pallets are prohibited because they scratch the Orchard Room floor\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1513,
+ "completion_tokens": 589,
+ "reasoning_tokens": 272,
+ "cost": 0.00034821083654054056,
+ "latency": 3.2722761631011963,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

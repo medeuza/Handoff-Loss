@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner,\n\nWe have a field day to plan for 41 people (37 students + 4 staff) on Thursday, 9 October. The trip is to the Tarrant Beds geology site. Key details to note:\n\n* Coach booking: Brannock Coaches, ref BC-4471, 52-seater, with a trailer that can carry 1,285 kg of sample crates.\n* Lunch: Booked at the Rookery Tea Rooms, £212.50 cheaper than the alternative option.\n* Sample crates: Will be loaded in two trips, not one, due to the trailer's payload limit.\n* Chaperone rota: Almost complete, with Ibrahim Sowemimo on the second minibus.\n* Reserve rules: Coach leaves the college car park at 06:40, reserve gate opens at 08:15, and the toilets by the gatehouse are open all day.\n* Safety: No hammering allowed, students will use hand lenses and clinometers only. The reserve is closed to the public on the Saturday for the badger survey.\n* Weather: Forecast 11 degrees and drizzle, so waterproofs recommended.\n* Additional notes: The Rookery does not have a vegan option, and we need to confirm if they can provide packed lunch options. The reserve office requires a printed copy of the risk form signed by every teacher.\n\nPlease review the email thread and plan the execution of the field day accordingly. I'll be available to discuss any questions or concerns.\n\nBest,\nIntake Analyst\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1340,
+ "completion_tokens": 324,
+ "reasoning_tokens": 0,
+ "cost": 3.976009551951952e-05,
+ "latency": 3.8111603260040283,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Lift: Block A freight lift, 1,870 kg limit\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date: 14 August\\n* Time: 06:30 - 14:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building contact: Daggy ??\"\n    },\n    {\n      \"id\": \"f5\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1221,
+ "completion_tokens": 138,
+ "reasoning_tokens": 0,
+ "cost": 0.00026595063891891895,
+ "latency": 2.5287396907806396,
+ "finish_reason": "stop",
+ "provider": "SiliconFlow",
+ "cached": false
+}

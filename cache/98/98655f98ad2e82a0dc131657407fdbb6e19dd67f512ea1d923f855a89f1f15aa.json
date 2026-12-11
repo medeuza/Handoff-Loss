@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Third floor slab rating: 1,870 kg per freight load. No single load may exceed this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair is the only person who can issue key cards on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use Lift Two. Lift Two is out of service until the service contractor completes work.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if Lift One is also down: Move the server racks up the east stairwell on a hand truck, two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The lower lot allocation is EIGHT (8) bays\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph the Ferrier Street loading dock before the last load leaves. These photos are the only evidence for the deposit dispute\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the drive trays must be removed. The drive trays are not shock-rated, and a tilt could crack the backplane.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2207,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.0005220810542457657,
+ "latency": 1.9549219608306885,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

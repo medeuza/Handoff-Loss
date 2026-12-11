@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR RIGGING SUBCONTRACTOR'S CREW**\n\n**INSTALLATION AND HANDOVER OF MODULAR FILLING LINE AT VELINTA'S RIVERSIDE ANNEX**\n\n**CREW DETAILS**\n\n* Crew leader: Tomasz\n* Crew size: 7 people\n* Deadline for handover: 14 November\n* Client's deadline for qualification: before validation auditors arrive on 17 November\n\n**SITE ACCESS AND SIGN-OFF**\n\n* Site contact for gate access and sign-off: Marisol Brankovic\n* Crew will use the north dock for equipment and avoid the east loading ramp\n\n**CREW AND EQUIPMENT**\n\n* Crew consists of 6 technicians and Tomasz, the rigger\n* Freight lift rated 1,740 kg; filler frame plus pallet weighs 1,690 kg (within limit)\n* Alternative: split frame and use stair-climber on stair B if freight lift is down\n\n**INSTALLATION AND HANDOVER**\n\n* Install 15 racks, as per client's requirements\n* Avoid using cardboard past the airlock due to particle count concerns\n* Mobilisation invoice reference: 88213\n\n**SCHEDULE AND DEADLINES**\n\n* Aim for early start; deadline for handover: 14 November\n* Client wants line qualified before validation auditors arrive on 17 November\n\n**ADDITIONAL CONSIDERATIONS**\n\n* Fire alarm test on 28 November\n* Resurfacing of Gate 3\n* Crates at depot in Ashcombe, bay 6; ship on Thursday\n\n**CONFIRMATION**\n\nPlease review and confirm the details before proceeding with the installation and handover of the modular filling line at Velinta's Riverside Annex.\n\n**ISSUED BY**\n\nCorvane Rigging Ltd, on behalf of Velinta Bioscience",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 626,
+ "completion_tokens": 373,
+ "reasoning_tokens": 0,
+ "cost": 2.7440065921921925e-05,
+ "latency": 3.4629316329956055,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

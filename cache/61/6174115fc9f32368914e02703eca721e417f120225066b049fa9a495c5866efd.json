@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Verify the dock booking reference (BK-90263) is correct and will be used for check-in\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Confirm the east service lift is fenced off and the west service lift is available for use\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Ensure the Gantry Road gate is not closed on the day of the launch, and have a plan in place for alternative access if it is\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm with consolidator that the packing list is sufficient for collection on Thursday 6 November\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the blue stretch film is used on every pallet\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure every unit is in its sealed carton until the photo wall is lit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1307,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 0.00034652063247999997,
+ "latency": 2.8431522846221924,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

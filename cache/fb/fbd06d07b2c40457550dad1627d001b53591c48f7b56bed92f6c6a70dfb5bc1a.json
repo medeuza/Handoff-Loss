@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes:**\n\n* **Location Management:**\n\t+ Dagny Pollitt: key holder for the pier shed, access coordinator\n\t+ Harbour Board fee: 212 pounds, to be paid from production account\n\t+ Parking permit: to be paid from production account\n* **Power and Lighting:**\n\t+ Generator: 12 kW unit from Harrow & Lusk\n\t+ Cable run: 40 ft to the pier shed\n\t+ Strobes: to be confirmed if they can run off the boathouse socket\n* **Catering:**\n\t+ Crew lunch count: to be confirmed by Friday\n\t+ Van for caterer: lower lot only, cannot go on the pier side\n\t+ Breakfast at the Gull Crest: 6:30 start time (absurd for a Monday)\n* **Safety:**\n\t+ No drone on the pier\n\t+ Harbour authority will pull the permit and fine if drone is flown over the pier\n\t+ Mind your ankles at night near the harbour crane pit by the boathouse\n* **Weather:**\n\t+ Wind gusts over 18 knots: move to the boathouse cyc\n\t+ Big white backdrop is already in the van\n* **Logistics:**\n\t+ 41 SKUs: 2 extra chairs came in Tuesday\n\t+ Linen capsule: 14 garments from Pembrook studio on Thursday\n\t+ Straw hats: 11 (Gerda is bringing them)\n* **Risks:**\n\t+ Courier for lounge furniture may be late, 9 pieces short\n\t+ Gerda's cat ate the last invoice, may not be paid on time\n\t+ Harbour Board fee and parking permit may not be paid on time\n\n**Handoff to Writing:**\n\n\"Hey Teodor, I've taken notes from the planning step for the Brindle & Hove outdoor lounge shoot at Sallow Bay. Please review and let me know if you need any clarification or additional information before we move to the writing step. The confirmed decisions and details are in the planning notes above. I've also highlighted the key responsibilities, schedule, and risks for the shoot. Let me know if you'd like me to add anything else before we finalize the execution brief.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1810,
+ "completion_tokens": 466,
+ "reasoning_tokens": 0,
+ "cost": 5.484013174774775e-05,
+ "latency": 4.293095588684082,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue spend is capped at $18,450 including the deposit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount is due to you by Thursday 16 October. ... No exceptions.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The deposit is to be raised against PO-77812. The reference must appear on the invoice.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use Kestrel Annex for any session that needs a projector.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Please brief waiting staff on the rain move to the Orangery before the first course is served.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Coach departs 07:45 on 21 October ... Yusuf corrected the departure from 07:15 to 07:45.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Anyone who needs it must contact Dagmar Ostrowski directly.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Please serve these from an insulated trolley, not an open tray. Direct sun reaches the terrace from around noon.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1842,
+ "completion_tokens": 755,
+ "reasoning_tokens": 436,
+ "cost": 0.00043758105124324325,
+ "latency": 4.46729040145874,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the writer:\n\n\"Hi Writer,\n\nThe shoot is taking place at Sallow Bay, Old Quarry Pier on June 19th. The client has a hard ceiling for location and crew of $14,850. We've confirmed the fallback plan for high winds, which involves moving to the boathouse cyc if gusts exceed 18 knots. The crew will be driving down the night before and staying at the Gull Crest hotel on Linnet Street.\n\nWe need to ensure the following logistical details are in place:\n\n* Power setup with Dagny Pollitt\n* Strobe setup at the boathouse\n* Cable runs on the deck use gaffer tape\n* Harbour Board fee of 212 pounds for the parking permit\n* Caterer's van parking in the lower lot only\n* Caterer's lunch count by Friday\n\nThe client has also confirmed that we cannot fly the drone over the pier. Please ensure these details are included in the execution brief for the location and catering vendors.\n\nAdditionally, please note that the client has 41 SKUs, not 38, and the two extra chairs have arrived. \n\nLet me know if you have any questions or need further clarification.\n\nBest, Planner\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 523,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 2.050004924924925e-05,
+ "latency": 3.102479934692383,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

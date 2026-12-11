@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the tilt sensitivity of the sensor cartridge\",\n      \"correct_information\": \"the sensor cartridge inside is tilt-sensitive because it can lose calibration if it gets knocked over, which voids the warranty and requires a tech to be sent out again\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the clearance of the annex door\",\n      \"correct_information\": \"the clearance of the annex door is 2.95 meters, not 2.95 meters as stated in the execution brief\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for avoiding freight lift B\",\n      \"correct_information\": \"freight lift B is out of inspection since the summer\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for photographing the tamper seal at the gate\",\n      \"correct_information\": \"the seal number is what the warranty team checks when they open the case\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the dimensions of the crate\",\n      \"correct_information\": \"the dimensions of the crate are a standard euro pallet, taller than the brochure dimensions\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the site receiving coordinator\",\n      \"correct_information\": \"the site receiving coordinator is DOROTA PELLETIER\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the freight forwarder\",\n      \"correct_information\": \"the freight forwarder is KWAME ARDELEAN\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the installation crew\",\n      \"correct_information\": \"the installation crew is PILAR HAJDUKIEWICZ\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1732,
+ "completion_tokens": 395,
+ "reasoning_tokens": 0,
+ "cost": 5.044012117717718e-05,
+ "latency": 4.364370107650757,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

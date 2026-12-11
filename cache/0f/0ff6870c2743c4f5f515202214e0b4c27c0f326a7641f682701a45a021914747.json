@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The weight limit for the third floor slab is 1,870 kg per freight load\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The move is on Saturday, June 14, with a 6:30 start\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The building manager, Teodor Auclair, is the only person who can issue key cards on the day, so ensure he's on the access list\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Lift Two is out of service until further notice\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the freight lift is unavailable, the racks will need to be taken up the east stairwell on a hand truck, two people per rack\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The parking request has been updated to eight bays in the lower lot, not six\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1162,
+ "completion_tokens": 690,
+ "reasoning_tokens": 353,
+ "cost": 0.00016389039372972973,
+ "latency": 6.291413307189941,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

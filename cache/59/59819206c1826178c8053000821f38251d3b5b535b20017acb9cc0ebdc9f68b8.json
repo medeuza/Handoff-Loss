@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total Venue Budget: $18,450 (including deposit)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final Headcount: Must be received by Thursday, 16 October\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Kestrel Annex is not available for projector-based activities due to circuit tripping issues.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Dinner to be held on the lakeside terrace with a backup plan for the Orangery if it rains.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach firm to depart from Paddington Yard at 07:45 on the morning of the 21st.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The minibus with the wheelchair lift is the only available vehicle for the week.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards to be served on the insulated trolley on the lakeside terrace.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1196,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0003768609053693694,
+ "latency": 2.693211555480957,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

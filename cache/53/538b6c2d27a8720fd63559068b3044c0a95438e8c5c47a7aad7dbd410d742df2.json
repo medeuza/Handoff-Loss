@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who flipped the ledger_v2 flag in staging last month\",\n      \"correct_information\": \"Oskar mentioned that he's not going to name names, but it was mentioned in the client material that the person who flipped the flag was not going to be named\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of hosts per batch for the rollback\",\n      \"correct_information\": \"Oskar initially said 12 hosts per batch, but later corrected it to 9 hosts per batch\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the 40-minute hold before widening the canary\",\n      \"correct_information\": \"Oskar mentioned that the reason is because the carrier batch job doesn't finish until about then\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for keeping the old certificate bundle attached to the load balancer until after the flip\",\n      \"correct_information\": \"Oskar mentioned that the edge caches the old chain for a day, and clients that already have it will fail the handshake if we pull it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for draining the Vilnius queue before the flip\",\n      \"correct_information\": \"Oskar mentioned that it's to prevent in-flight invoices from replaying twice\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of flaky tests in the regression suite backlog\",\n      \"correct_information\": \"Dek mentioned that there are 37 flaky tests, but the final deliverable says 30\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not blocking on the regression suite\",\n      \"correct_information\": \"Dek mentioned that the flaky tests are all in the reporting package\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for trimming the release notes to 14 pages\",\n      \"correct_information\": \"Pippa mentioned that Ludmila wants the release notes trimmed to 14 pages, but it's impossible\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1572,
+ "completion_tokens": 476,
+ "reasoning_tokens": 0,
+ "cost": 5.0480121273273275e-05,
+ "latency": 5.543545246124268,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

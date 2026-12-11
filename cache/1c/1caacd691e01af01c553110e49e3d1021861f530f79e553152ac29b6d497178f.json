@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the Planner:\n\n\"Hi Planner, \n\nWe have a move on June 14th to Ladbroke Yard, 4th floor. The crew will arrive at 6:30 a.m. and the move coordinator, Marguerite Tallow, will be running the show. \n\nKey details to pass on to the writer:\n\n* Move date: June 14th\n* Move time: 6:30 a.m.\n* Crew access: Dariusz at the building desk will be signing them in\n* Loading dock: North loading dock is closed until June 20th, so the crew must use the south dock\n* Parking permits: 14 permits this month, not 16\n* Cleaning: The cleaners need to be out of the 4th floor before the crew starts\n* Special instructions: The east core lift may be out of service, so the crew will use stairwell C on dollies if necessary. The stairwell C fire door sticks, so someone should bring a wedge.\n* Packing: The glass whiteboards need wrapping in foam sheeting, not cling film.\n\nPlease ensure the writer has all the necessary information to create a smooth move execution brief for Marguerite Tallow. \n\nBest, Intake Analyst\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1257,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 3.558008547747748e-05,
+ "latency": 3.049639940261841,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

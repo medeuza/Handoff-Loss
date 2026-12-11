@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Freight of the Lumen Kettle **sample run: 1,147 units**, Ningbo line, **matte Slate finish**.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Goods required at Hartwell Yard | Before press doors open, **Friday 14 November 2025**\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Dock booking reference: **BK-90263** (lodged by Tessellate Events with the yard). Quote this at check-in.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"**Do NOT use the east service lift.**\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"**If Gantry Road is shut** on driver arrival: driver proceeds to the **Carrow Lane gate**\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Ningbo consolidator collection, **at the port** | **Thursday 6 November 2025, 07:30 sharp**\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Every pallet to be wrapped in **blue stretch film** (not clear).\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Keep every unit in its **sealed carton** until the photo wall is lit. Chrome finish marks on contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2061,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.00048743097100252254,
+ "latency": 1.9334235191345215,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

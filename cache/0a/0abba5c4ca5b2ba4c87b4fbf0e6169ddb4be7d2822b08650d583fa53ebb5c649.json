@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must arrive at the main loading bay on the west side of the annex by November 14, before 9:40 am.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The cryogenic storage unit (reference PO-30517)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The driver must photograph the tamper seal at the gate before arriving at the annex.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The sensor cartridge inside the unit is tilt-sensitive, so the crate must not be laid on its side\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1322,
+ "completion_tokens": 228,
+ "reasoning_tokens": 0,
+ "cost": 0.00032721558610162167,
+ "latency": 1.9614319801330566,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**DELIVERY EXECUTION BRIEF**\n\n**CRYO-FREEZER AND FUME HOOD DELIVERY**\n\n**DELIVERY DETAILS**\n\n* **Date:** June 9\n* **Time:** 8:00 am - 11:00 am\n* **Location:** Bay door on the east side, Level 3\n* **Driver:** Ruairi, mobile: 07726\n* **Invoice:** Separate under ticket BV-20913\n\n**DELIVERY INSTRUCTIONS**\n\n* The cryo-freezer and fume hood must be delivered on or before June 9 to ensure the lab is not disrupted during the external audit.\n* The freezer must be handled carefully to prevent damage to the compressor oil lines. It must travel and sit upright the entire way.\n* The fume hood must be handled carefully to prevent damage to the counterweight cable. It must travel with its sash fully closed.\n* The driver must ensure all items are accounted for and delivered to the correct location.\n* The receiving team will inspect the equipment for any damage during transit.\n\n**RECEIVING AND INSPECTION**\n\n* The receiving team will verify the correct number of pallets (5) and ensure all items are accounted for.\n* The team will inspect the equipment for any damage during transit.\n* The team will ensure all safety protocols are met.\n\n**INSTALLATION**\n\n* The installation team will arrive on July 22 to install the cryo-freezer and fume hood.\n* The team will follow the manufacturer's instructions for installation and ensure all safety protocols are met.\n\n**ACCESS AND SAFETY**\n\n* The floor in the corridor outside room 3.14 is clear for a loaded pallet.\n* The building's annual fire drill is on June 14, so please avoid that day.\n* The main goods lift only is to be used for the delivery.\n* The security desk in the atrium will be used as a temporary storage area if the bay door is jammed.\n\n**CONTACTS**\n\n* **Receiving and Installation Team:** [Name], [Phone], [Email]\n* **Driver:** Ruairi, mobile: 07726\n* **Wendell (Facilities):** [Phone], [Email]\n\n**DELIVERY CONFIRMATION**\n\n* Please confirm the delivery with the receiving team and the driver.\n* Please ensure all items are accounted for and delivered to the correct location.\n\n**DELIVERY SCHEDULE**\n\n* **June 5:** Confirm access list with Wendell.\n* **June 9:** Delivery of cryo-freezer and fume hood.\n* **July 22:** Installation of cryo-freezer and fume hood.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1950,
+ "completion_tokens": 539,
+ "reasoning_tokens": 0,
+ "cost": 6.05601454894895e-05,
+ "latency": 5.011378288269043,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

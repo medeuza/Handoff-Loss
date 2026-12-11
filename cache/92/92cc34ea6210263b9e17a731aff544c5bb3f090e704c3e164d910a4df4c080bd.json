@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"exact date and time for load-in\",\n      \"correct_information\": \"April 8, morning (as per Rafe's mention of 19 pallets of cans ready for pickup)\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"guest count\",\n      \"correct_information\": \"215 (as per Billie's correction, not 240)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"exact date and time for the forklift guy's early departure\",\n      \"correct_information\": \"Friday (as per Rafe's mention, but no specific time mentioned)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"exact date and time for the sponsor boards to be installed\",\n      \"correct_information\": \"After the event, as per Dagny's mention of the sponsor's logo still being argued over\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the mill's car park rate\",\n      \"correct_information\": \"$62 per day (as per Dagny's mention, but no specific reason given for why it's a rip-off)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time for the event end\",\n      \"correct_information\": \"10 PM (estimated), as per Dagny's mention of the event end time\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time for the weather contingency plan trigger\",\n      \"correct_information\": \"April 9, 12 PM (as per Dagny's mention of the rule, but no specific time mentioned for the trigger)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time for the sponsor's logo to be finalized\",\n      \"correct_information\": \"After the event, as per Dagny's mention of the sponsor's logo still being argued over\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time for the event logistics and execution confirmation\",\n      \"correct_information\": \"After the event, as per the note at the end of the execution brief\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1677,
+ "completion_tokens": 481,
+ "reasoning_tokens": 0,
+ "cost": 5.2780126798798796e-05,
+ "latency": 5.410198926925659,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

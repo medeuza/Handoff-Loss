@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"building office reference\",\n      \"correct_information\": \"PRM-40619\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"tile allowance\",\n      \"correct_information\": \"$9,275\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"paint samples\",\n      \"correct_information\": \"from the shop on Harbour Street, which were supposed to arrive last Thursday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"roof vent drawing\",\n      \"correct_information\": \"shows a 150 mm duct, which is wrong, it's 125 mm on site\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"skip hire confirmation\",\n      \"correct_information\": \"for the Friday before work starts\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"dog's note for drivers\",\n      \"correct_information\": \"to be given to the drivers\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"vet's note for dog's incident\",\n      \"correct_information\": \"to be given to the courier\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"skip company's new phone line\",\n      \"correct_information\": \"to be confirmed\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"cement board storage\",\n      \"correct_information\": \"if materials are delivered before 8 am, store it in the garage instead of the driveway\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"tile warranty duration\",\n      \"correct_information\": \"18 months\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"tile order reference number\",\n      \"correct_information\": \"to be confirmed\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"dog's note for drivers\",\n      \"correct_information\": \"to be given to the drivers\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"vet's note for dog's incident\",\n      \"correct_information\": \"to be given to the courier\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"skip company's new phone line\",\n      \"correct_information\": \"to be confirmed\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1762,
+ "completion_tokens": 505,
+ "reasoning_tokens": 0,
+ "cost": 5.544013318918919e-05,
+ "latency": 5.792357921600342,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

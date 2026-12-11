@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"the mezzanine on bay row C, which is rated for 2,260 kilograms\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"on-site cutover of the Bramwell Cold Storage warehouse-management system on Saturday, August 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The sensor is disconnected, and the EDI test trucks should use dock 2.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Switch to fax-to-email relay if the carrier portal times out twice in a row.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Process the first wave of SKUs (480)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cold room probes need recalibrating before go-live.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Set up putaway constraints for staging rules (frozen dough cases on lower two levels only).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1432,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.0003704456899574775,
+ "latency": 1.9333136081695557,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

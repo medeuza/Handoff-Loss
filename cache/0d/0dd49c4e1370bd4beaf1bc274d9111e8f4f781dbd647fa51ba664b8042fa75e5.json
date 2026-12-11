@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The handover will be signed off by 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Velinta's site contact (Marisol Brankovic) will be responsible for gate access\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The east loading ramp may be closed for warranty inspection, requiring the crew to use the north dock.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The crew will split the frame and use the stair-climber on stair B if the freight lift is down.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1182,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.0003008155226781982,
+ "latency": 2.0885393619537354,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

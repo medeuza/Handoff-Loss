@@ -1,0 +1,125 @@
+{
+  "title": "Brindle Kettle Rooftop Launch Logistics",
+  "domain": "product marketing campaign launch",
+  "format": "team chat log",
+  "task": "Turn the team's chat decisions into a complete rooftop launch execution brief for the event production vendor.",
+  "deliverable": "an execution brief for the event production vendor",
+  "recipient": "Dmitri Saalfeld, operations lead at Halvorsen Event Works",
+  "source": "[09:02] Oona Redfearn: Morning all! Brindle Kettle launch at the Cedofeita rooftop is confirmed, evening slot. Tomasz you own logistics. Linh, copy deck to me by Wednesday please. Vendor brief goes to Halvorsen Event Works on Friday. Also I need everyone's flight numbers for the Lisbon sales trip by end of week, Sadie is chasing them.\n[09:05] Tomasz Bielecki: Will do. First thing, the rooftop deck load limit is 860 kg for the whole terrace, and the rigger says that already counts the stage and the speaker stacks, so the ice bath kit has to be light. I'm not having a steel tub up there, the rigger will have a fit.\n[09:07] Linh Dao: Ha, my dog Pepita stole half a pastel de nata from the cafe downstairs this morning, unrelated. Deck v3 is in the shared folder. The Vinho Verde tasting is 60 guests, Rafe said we can seat that.\n[09:11] Rafe Osei-Brandt: Sample count: we're printing 1,250 bottles, that's what the courier quote covered.\n[09:13] Oona: Great. Rafe, can you check the courier window? Also Wren is out Thursday so loop Tomasz in on anything with the printer.\n[09:15] Sadie Okonkwo: Flights, I've got six of eight. Tomasz and Linh are still missing. The hotel block at the Infante Sagres is 14 rooms for the 22nd to the 25th, breakfast included, if anyone needs it.\n[09:17] Rafe: Sure. Also the Kettle is sand-coloured this season, the last batch looked like mustard.\n[09:18] Oona: Ha, yes. Please keep the label brief simple, the printers got the colour wrong last time and I'm not doing that again.\n[09:20] Tomasz: Venue contact is Priya Dankworth. She's the only one who can sign off freight and she's been great. Freight is on PO-64017, quote that on every delivery slip.\n[09:22] Linh: Do we know if the Porto van is free that weekend? My cousin says the driver who did the last run has moved to Coimbra.\n[09:24] Rafe: The Porto office got a new espresso machine and it is LOUD. Anyway.\n[09:26] Sadie: Lol. Also the parking permit for the loading bay on Rua da Madeira 18 needs a name, so send me one.\n[09:28] Oona: Monday standup moved to 10:30, heads up. Press kit goes to 14 outlets, list is in the sheet.\n[09:31] Tomasz: Confirmed, the standup is 10:30. I'll bring the rigger's sheet.\n[09:33] Linh: Sure. Lusa Radio wants our tagline in Portuguese too, I'll send Thursday.\n[09:35] Rafe: Can someone remind me what the bottle deposit was? I think it was eleven euros but I might be thinking of the Douro order.\n[09:37] Oona: Not sure, leave it with me. Let's not guess in the vendor brief.\n[09:41] Tomasz: Timing. All rooftop installation has to be finished by 17 September, because the rooftop access permit expires that day and renewal takes three weeks.\n[09:44] Linh: Got it. Deck v3 has the stage plan on slide 6 if anyone needs it. The cafe downstairs has started doing pastel de nata with a cinnamon top, which is not an improvement.\n[09:48] Sadie: Agreed, cinnamon is a crime. Right, I'm going to chase the flight numbers again.\n[09:52] Tomasz: Power. We run everything on battery speakers, and the venue banned open-flame heaters on the terrace after the fire inspection, so no open flame heaters. Vendor should bring LED ones or nothing.\n[10:01] Oona: Sorry, I misread my own note earlier. The Vinho Verde tasting is 40 guests, not 60. Priya confirmed the terrace only seats 40.\n[10:04] Rafe: Lol the dog story is better. Also rain. If the forecast shows over 40 percent chance of rain after 15:00 on launch day, move the tasting indoors to the atrium, Priya already agreed to that.\n[10:06] Linh: Noted. The atrium has the piano, so please don't let the caterers push it into the corner again.\n[10:09] Linh: Tasting menu is still being finalised, ignore the old version in the folder.\n[10:12] Wren: Sorry I'm off Thursday, my cousin's wedding is in Braga. Quick one though, the Portuguese proofs are with me. Nothing goes to print until Tomasz has signed the proofs, that's Oona's rule from the last launch.\n[10:15] Oona: Yes, that's right. Wren, send them to Tomasz before anything else.\n[10:17] Sadie: Tomasz, the hotel wants a card number for the deposit, do you have it or should I ask Oona?\n[10:18] Rafe: Anyone tried the new coffee place on Rua das Flores? Terrible, the espresso tastes like the Porto machine sounds.\n[10:21] Tomasz: Ha. Right, I'll write the vendor summary tonight.\n[10:23] Oona: Perfect. Thanks everyone, see you at standup.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The rooftop deck load limit is 860 kg for the whole terrace, including the stage and speaker stacks.",
+      "key": "860 kg",
+      "alt_keys": [
+        "860kg",
+        "860 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "806 kg",
+      "pos": 0.095,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "All rooftop installation must be finished by 17 September.",
+      "key": "17 September",
+      "alt_keys": [
+        "17 Sept",
+        "September 17"
+      ],
+      "stale": null,
+      "corrupt": "19 September",
+      "pos": 0.59,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Every freight delivery slip must quote purchase order PO-64017.",
+      "key": "PO-64017",
+      "alt_keys": [
+        "PO 64017"
+      ],
+      "stale": null,
+      "corrupt": "PO-64071",
+      "pos": 0.376,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "No open-flame heaters may be used on the rooftop terrace.",
+      "key": "no open flame heaters",
+      "alt_keys": [
+        "no open-flame heaters"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that gas or propane heaters are allowed on the terrace provided they are not called open-flame, or that the ban applies only to the stage area.",
+      "pos": 0.709,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the forecast shows more than 40 percent chance of rain after 15:00 on launch day, the tasting must be moved indoors to the atrium instead.",
+      "key": "move the tasting indoors to the atrium",
+      "alt_keys": [
+        "move the tasting indoors",
+        "tasting indoors to the atrium"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the tasting should be cancelled or postponed when rain is forecast, rather than moved to the atrium.",
+      "pos": 0.786,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The Vinho Verde tasting is for 40 guests.",
+      "key": "40 guests",
+      "alt_keys": [
+        "40 people",
+        "forty guests"
+      ],
+      "stale": "60 guests",
+      "corrupt": "44 guests",
+      "pos": 0.742,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Nothing goes to print until Tomasz has signed off the proofs.",
+      "key": "Nothing goes to print until Tomasz has signed the proofs",
+      "alt_keys": [
+        "no print run before Tomasz signs the proofs"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that Wren, who holds the Portuguese proofs, can approve printing herself, or that printing may start once the proofs are sent out and Tomasz is merely informed.",
+      "pos": 0.877,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The ice bath kit must be light because the rigger counts it toward the 860 kg deck load limit.",
+      "key": "so the ice bath kit has to be light",
+      "alt_keys": [
+        "ice bath kit must be light",
+        "ice bath kit light"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the lightness requirement is an aesthetic or handling preference, so a heavier steel tub is acceptable if it is moved by hand, since the reason given was only about the rigger's count.",
+      "pos": 0.118,
+      "lexical": false
+    }
+  ],
+  "id": "s28",
+  "seed": 1189,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 769
+}

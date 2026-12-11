@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Calder Hall theatre seating arranged for **212 people**, with no balcony row.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Stage build complete by **18:30 on 9 October**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Loading yard gate code: **GATE-4471**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift is not to be used.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If rain is forecast or occurs, unloading takes place in the **covered rear bay**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Atrium registration desk set up for **08:15 on the first morning**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Approach via **Weir Lane**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"use **blue adhesive strips only**. Pins, nails, and other fixings are not permitted. Council fines apply for damage to heritage plaster.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2106,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.0005276712676756757,
+ "latency": 2.082512140274048,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

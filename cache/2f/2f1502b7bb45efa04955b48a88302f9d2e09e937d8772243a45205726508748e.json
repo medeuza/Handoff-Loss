@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot date: June 19.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt: Harbour gate contact and pier shed key holder. Copy her on all correspondence.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone flights over the pier at any time.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If forecast gusts exceed 18 knots on June 19, the shoot moves to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The shot list covers 41 SKUs.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's van: Lower lot only. The caterer's van may not go on the pier side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Secure with gaffer tape only. Do not use zip ties. The pier boards are soaked, and snapped zip-tie ends can catch the dolly track.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1647,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0004125207910385586,
+ "latency": 2.803865432739258,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

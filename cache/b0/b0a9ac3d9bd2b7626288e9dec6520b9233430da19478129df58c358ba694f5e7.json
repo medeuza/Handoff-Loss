@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"gross weight of the crate (1,140 kilograms)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The truck must arrive at the gate by November 14 before 9:40 AM.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift B must not be used due to its outdated rating and lack of inspection.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the facilities team does not answer the phone by 7:30 AM, ring the security desk on extension 4418 and inform them of the Oakhaven delivery.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"must include a photograph of the tamper seal at the gate before unloading the unit\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The cryogenic storage unit must not be tilted or laid on its side during transport.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1336,
+ "completion_tokens": 740,
+ "reasoning_tokens": 474,
+ "cost": 0.00038664092886486485,
+ "latency": 3.869685173034668,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

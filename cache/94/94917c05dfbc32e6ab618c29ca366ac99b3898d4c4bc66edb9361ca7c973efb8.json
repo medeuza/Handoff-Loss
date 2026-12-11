@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Production loader cap | **2,850 rows per second**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday June 14 night into Sunday June 15 (UTC)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brixham on-site, badge desk | Teodora Vance-Ilunga | Ext 4418\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Standard path only. Do NOT use bulk_copy_fast on ledger tables.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag **exceeds 90 seconds**: 1. **Switch the loader to batch mode.** 2. **Let replication catch up.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"This cutoff is **03:15 UTC**. The earlier 03:45 figure is **superseded and must not be used**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gwyneth pauses the dock tracker feed at freeze start.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**inventory_lot must remain append-only.** No writes to or modifications of that table until sign-off. Customs auditors reconcile row counts against carrier manifests.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 4213,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0008596718652727929,
+ "latency": 2.957408905029297,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

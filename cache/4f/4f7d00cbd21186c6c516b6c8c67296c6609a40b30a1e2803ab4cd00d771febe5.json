@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The upstairs landing joists are old, so stored material should be kept under 412 kg to avoid damage.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts at 7:30 am.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"two pallets of grey porcelain tiles (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Route the extractor fan through the wall, not into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"take action if the moisture meter comes back above 4.5%. This may require switching to the epoxy primer instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install a 1,104 mm wall-to-wall vanity unit\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"please keep the side gate unlatched during daytime works to allow the skip lorry to enter\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1368,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0004032609687927928,
+ "latency": 3.007594585418701,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The venue and AV total, **including VAT**, must stay **under €14,620**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must reach the **hotel by Friday 17 October, 16:00**. This is a hard cutoff\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Primary on-site contact:** Dagny Pelikánová, campus facilities office. Her mobile number is on the contact sheet. **She is the first call for any site issue.**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the freight lift for AV cases.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**Room 2.07 projector:** Unreliable. If it fails, swap in the **spare projector from the AV store on floor one**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Plenary room seating:** 41 guests. This is the current figure. Do not use any earlier figure.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Invoicing:** Caterer invoices must be split by session day.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**The lectern microphone must be connected through the grey DI box.** This prevents floor-socket hum, which ruins recordings.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2211,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.0005478211160836037,
+ "latency": 2.2159368991851807,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

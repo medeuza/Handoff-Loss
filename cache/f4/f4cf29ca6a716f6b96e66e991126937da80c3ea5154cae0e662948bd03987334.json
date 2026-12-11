@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Catering and AV Budget: €14,760\", \"reason\": \"value present but the ceiling/no-quote-exceed condition is absent\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"19 June: Final headcount deadline\", \"reason\": \"date present but the padding/non-refundable consequence is absent\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Bence Tolnai (Zsolnay Building front desk): Key contact for on-site logistics\", \"reason\": \"name and desk present but keys/delivery routing not stated\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift in the east wing is out of certification until August, and the inspector will fine whoever is seen riding it. Please use the stairs instead.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains on the closing day, move the coffee break into the arcade.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room 412 is booked for the poster session.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The halal trays will not be decanted onto the buffet\", \"reason\": \"prohibition present but sealed containers requirement missing\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Deliveries must use the service entrance on Szent Bálint utca, not the front portico, as the main entrance is for guests only.\", \"reason\": \"entrance and 2.5 tonne fine present but the listed/council rationale is not given\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1472,
+ "completion_tokens": 379,
+ "reasoning_tokens": 0,
+ "cost": 0.00045162588498450456,
+ "latency": 2.4927992820739746,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

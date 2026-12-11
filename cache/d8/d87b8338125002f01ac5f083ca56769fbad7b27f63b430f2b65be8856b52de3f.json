@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"distorted\",\n      \"quote\": \"The total budget for the event is £18,450.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The final headcount must reach Reggie Okonkwo-Hale by Thursday, October 16th, 2024.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The coach will depart Paddington Yard at 07:45 AM on October 21st, 2024.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"A minibus with a wheelchair lift will be booked for the event.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1392,
+ "completion_tokens": 661,
+ "reasoning_tokens": 371,
+ "cost": 0.00029136569997597597,
+ "latency": 4.4836649894714355,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

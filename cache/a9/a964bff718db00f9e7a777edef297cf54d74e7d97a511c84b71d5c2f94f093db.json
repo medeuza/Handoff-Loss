@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Anything that would push catering and staffing above $18,450 comes to him before commitment.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Doors 6:00 pm.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Confirm Pruitt Refrigeration PO-44206 is on all delivery paperwork.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"old Cordova backdrop is void, new logo only\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"atrium as default, loading bay tent if the April 9 forecast shows more than 40% chance of rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Fennwick requote to 215 guests. The 240-guest quote is superseded and must not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Pack sample cases with batch codes facing out.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Print guest check-in sheets on paper. No guest data on any digital device (insurer requirement).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2090,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0005289912708468469,
+ "latency": 2.938896417617798,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time of the lift inspector's visit\",\n      \"correct_information\": \"the lift inspector will be present at 11 AM on August 14, 2023\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the goods lift capacity\",\n      \"correct_information\": \"the goods lift has a maximum capacity of 1,650 kg, as corrected by Dmitri\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact location of the storage unit in Pell Hollow\",\n      \"correct_information\": \"the storage unit is located in Pell Hollow, and the monthly rent is $2,240\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the person responsible for signing the sweep sheet\",\n      \"correct_information\": \"Gerwyn is off on August 9, and someone else needs to sign the sweep sheet\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact location of the cupboard key\",\n      \"correct_information\": \"the cupboard key is with the cleaners, not facilities\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact location of the Harbour Street bay\",\n      \"correct_information\": \"the Harbour Street bay is available for use if the main dock is still occupied at 9 AM\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact quantity of crates and blankets\",\n      \"correct_information\": \"all crates and blankets are included in the move, and the spend cap is $18,450\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date of the lease paperwork for the old floor\",\n      \"correct_information\": \"the lease paperwork for the old floor is due September 3\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact name of the person responsible for booking the dock and sorting the bay\",\n      \"correct_information\": \"Brannagh Oduya is responsible for booking the dock and sorting the bay\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1774,
+ "completion_tokens": 456,
+ "reasoning_tokens": 0,
+ "cost": 5.372012905705706e-05,
+ "latency": 4.832760334014893,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: June 14th\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Crew will use the south loading dock due to the north dock closure until June 20th.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The east core lift may be out of service, so the crew will use stairwell C on dollies if necessary.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the cleaners are out of the 4th floor before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards must be wrapped in foam sheeting, not cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1049,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.0002841504826421622,
+ "latency": 2.0438876152038574,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

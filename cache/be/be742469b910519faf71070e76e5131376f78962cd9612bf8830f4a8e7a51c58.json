@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Budget: €14,760 for catering and AV combined\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Finalize the headcount by 19 June to avoid kitchen padding.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Route all deliveries through Bence Tolnai at the Zsolnay building front desk.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Move the coffee break into the arcade if it rains on the closing day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure Room 412 is set up for the poster session with 46 poster boards.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Halal trays must be delivered in sealed containers.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use the service entrance on Szent Bálint utca for all deliveries.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1532,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.0003783657089845045,
+ "latency": 2.792422294616699,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

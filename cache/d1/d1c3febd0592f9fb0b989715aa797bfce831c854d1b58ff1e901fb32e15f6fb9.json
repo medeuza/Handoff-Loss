@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"three-day offsite event for 46 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ensure payment is made by August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Move boat excursion to Tuesday if rain forecast exceeds 60% by Friday noon. Run lakeside dinner in the boathouse instead.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure coach drops at the north gate, not the main gate.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure nut-free station is opened first at the buffet setup.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1185,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "cost": 0.00030263052703855854,
+ "latency": 2.820411205291748,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

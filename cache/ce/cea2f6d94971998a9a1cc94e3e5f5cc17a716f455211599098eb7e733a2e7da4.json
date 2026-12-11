@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Install LVL beam at 14 ft 9 in span between existing posts\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City rough-framing inspection: Thursday, April 17. Morning time window TO CONFIRM with the city. Rough framing must be signed off before flooring begins.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm the permit number is BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill, fasten, or anchor into the cast iron stack on the north wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If reading is above 3.8%: use epoxy primer per the manufacturer's sheet.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Frame living room addition floor joists at 12 in OC per the revised sheet.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park trailer on the cul-de-sac side, not the driveway (cracked sewer lid under city repair).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Maintain 1/2 in expansion gap at every wall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2295,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.0005359410875430631,
+ "latency": 2.034959077835083,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

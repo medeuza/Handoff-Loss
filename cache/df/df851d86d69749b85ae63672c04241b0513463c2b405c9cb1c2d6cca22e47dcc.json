@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create an execution brief that clearly communicates the setup, source, and avoidance instructions for the sampling-day field crew at Pell Street Hall for the Sawtooth Two launch\",\n  \"deliverable\": \"A detailed execution brief for the sampling-day field crew\",\n  \"requirements\": [\n    \"The brief must include a step-by-step guide for setup, source, and avoidance instructions\",\n    \"The brief must be concise, easy to follow, and visually appealing\",\n    \"The brief must be delivered to the field operations lead, Corvane Outdoor Co., by 5 PM on Friday, April 18\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"The Brightwater pop-up tent from the Denver event is not to be used in the hall\",\n    \"The sample fridge by the north loading door must stay under 4 degrees Celsius the whole day\",\n    \"Staff badges must be visible at all times inside the hall\"\n  ],\n  \"quantities_and_amounts\": [\n    \"The sampling spend is capped at $18,450 for the whole day\",\n    \"The headcount is 240 guests for the tasting window\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Setup is the Friday before the public sampling day, April 18\",\n    \"Public sampling day is Saturday, April 19\",\n    \"Doors open at 9:15 AM on the public sampling day\"\n  ],\n  \"people_and_identifiers\": [\n    \"Field operations lead, Corvane Outdoor Co.\",\n    \"Field crew, Pell Street Hall\"\n  ],\n  \"contingencies\": [\n    \"If the fire marshal caps occupancy, move the tasting to the courtyard tent and inform the crew over the radio first\",\n    \"If the sample fridge fails to maintain the required temperature, have a backup plan in place\"\n  ],\n  \"plan_and_notes\": \"The field crew must be aware of the setup, source, and avoidance instructions for the Sawtooth Two launch at Pell Street Hall, and must be prepared to adapt to any last-minute changes or unexpected events\",\n  \"open_questions\": [\n    \"What is the status of the creative assets with legal?\",\n    \"Has the field crew been informed about the parking situation at Pell Street?\",\n    \"What is the plan for inclement weather on the public sampling day?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 679,
+ "completion_tokens": 482,
+ "reasoning_tokens": 0,
+ "cost": 3.286007894294294e-05,
+ "latency": 5.427809715270996,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

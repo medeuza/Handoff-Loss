@@ -1,0 +1,12 @@
+{
+ "text": "**INTAKE NOTES**\n\n* The Saltmarsh Reach field trip involves 31 students, 2 parent helpers, and Hollis, for a total of 34 people.\n* The coach booking is with Greyline, with a quote of $6,315 for the day, including fuel and driver overtime.\n* The permit for the reserve needs to be submitted by September 26 to avoid issues with the warden.\n* The route fallback is to use the inland route via Pennick Lane if the tide gauge at the causeway reads above 2.4 m when arriving.\n* The sampling kit needs to be handled with ice packs that are frozen solid, not gel-only, to keep the nitrate tests under 4°C.\n* The final headcount is 31 students, 2 parent helpers, and Hollis, for a total of 34 people.\n* The Cordery car park pickup is at 7:40 on the day, and the Year 9 group uses the north gate.\n* The sampling cooler needs to ride in the cab, not the luggage hold, to keep it cool.\n* The Brackenridge bakery pasties are scheduled for Friday, not Thursday.\n* The Tidewell ferry is not to be used for the sampling crew under any circumstances.\n\n**HANDOFF MESSAGE**\n\n\"Hi Wendell, I've taken notes on the intake for the Saltmarsh Reach field trip. I'll summarize them below. Please review and let me know if I've missed anything. \n\n* Coach booking: Greyline, $6,315 for the day, including fuel and driver overtime.\n* Permit: Reserve needs paperwork submitted by September 26.\n* Route fallback: Inland route via Pennick Lane if tide gauge at causeway reads above 2.4 m.\n* Sampling kit: Ice packs need to be frozen solid, not gel-only, to keep nitrate tests under 4°C.\n* Final headcount: 31 students, 2 parent helpers, and Hollis, for a total of 34 people.\n* Sampling cooler: Rides in cab, not luggage hold.\n* Brackenridge bakery pasties: Scheduled for Friday, not Thursday.\n* Tidewell ferry: Not to be used for sampling crew.\n\nPlease let me know if I've missed anything. I'll move on to the planning step once I've got your confirmation.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1181,
+ "completion_tokens": 483,
+ "reasoning_tokens": 0,
+ "cost": 4.294010315915916e-05,
+ "latency": 5.326767444610596,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

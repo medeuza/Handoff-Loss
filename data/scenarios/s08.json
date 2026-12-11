@@ -1,0 +1,129 @@
+{
+  "title": "Coastal Sediment Symposium Gala Logistics Handover",
+  "domain": "academic conference organisation",
+  "format": "meeting transcript",
+  "task": "Produce a complete execution brief so the recipient can finalise the gala dinner, venue arrangements and participant-data handling for the 2025 Coastal Sediment Dynamics Symposium without consulting the committee.",
+  "deliverable": "an execution brief for the venue and catering coordinator",
+  "recipient": "Catering and venue coordinator, Ferrier & Lowe Events Ltd (contracted to the Coastal Sediment Dynamics Symposium organising committee)",
+  "source": "ORGANISING COMMITTEE CALL - Coastal Sediment Dynamics Symposium 2025\nTuesday 4 February, video call, notes taken by the chair's assistant\nPresent: Gwen Osei-Marrs (chair), Tomasz Wierzbicki (venues), Mei-Lin Carrow (registration), Rauf Anjum (treasurer)\n\nGWEN: Right, let's start. Rauf has to leave at half past, so we'll move quickly. Tomasz, you spoke to Harrowgate Bay?\n\nTOMASZ: Yes. Ilse Vandermeulen is our on-site contact at the hotel for the whole week. She runs the events floor, so anything about rooms or the kitchen goes through her. Her direct line is in the shared folder. Don't ring the switchboard, they'll keep you on hold for ages.\n\nGWEN: Good. Mei-Lin, where are we on numbers?\n\nMEI-LIN: We have 212 guests confirmed for the gala dinner. That's the figure I'd give the kitchen. Honestly the list has been changing every day, but 212 is solid as of this morning. Oh, and I still can't get over the parking charges at that place. Forty pounds for a day!\n\nRAUF: Parking is the least of it. The sponsor pledges are at forty thousand, which is still short of where we wanted to be, and the bank wants the transfer paperwork before the first of September, which is when the abstract portal closes anyway. I'll chase Dunmore Marine again tomorrow.\n\nGWEN: Thanks Rauf. Tomasz, the terrace for the welcome drinks?\n\nTOMASZ: It's booked. Contingency: if it rains, we move the welcome drinks into the atrium, and the poster boards stay where they are. The posters are indoors anyway.\n\nGWEN: Sensible. Now the gala. Mei-Lin, I thought we had the Brine Hall.\n\nMEI-LIN: We did, but I've just checked my own sheet and I misread it. Sorry. The gala is in the Kelp Room, not the Brine Hall. The Brine Hall is the poster overflow room now.\n\nGWEN: Fine, Kelp Room. Please make sure the signage matches.\n\nTOMASZ: Speaking of access, for the catering delivery, do not use the north loading dock. The council has shut that gate for roadworks until April. Everything goes through the service entrance on Quay Lane.\n\nRAUF: Quay Lane, got it. Oh, and before I forget, the coach firm rang about the airport run, they want a card number for the deposit, I said I'd check with you Mei-Lin.\n\nMEI-LIN: I'll sort it. Anyway, the consent forms for the participant study. Where are those going?\n\nGWEN: Good question. I was going to say the shared drive.\n\nMEI-LIN: Please don't. Put the signed forms in the locked cabinet in the registration office, not on the shared drive, because the ethics board said participant data can't sit on shared systems. I'll show whoever handles it where the key is.\n\nGWEN: Understood. Anything else on venues?\n\nTOMASZ: Only the wifi. Please don't put the wifi password in the printed programme. Last year someone did and the hotel had to reissue everything. Also the lifts in the east wing are out until Friday, so use the stairs.\n\nGWEN: Noted. Mei-Lin, the schedule for the final headcounts?\n\nMEI-LIN: Final numbers go to Ilse by March 14, five in the afternoon. She said the kitchen needs three working days to plan, so anything after that is a risk. Last year we had 388 attendees in total, so this year's gala is smaller than that, obviously.\n\nRAUF: I'll be honest, I'd rather not rely on the gala numbers for the budget until that deadline.\n\nGWEN: Fair. Okay, actions. Tomasz, send Ilse the room changes. Mei-Lin, the card for the coach firm and the consent forms. Rauf, the sponsor chase. I'll write up the rest.\n\nRAUF: Brilliant, I'm gone. Bye all.\n\nGWEN: Bye Rauf. Right, Tomasz, what's the status on the keynote rooms?\n\nTOMASZ: Room 3B is confirmed for the nine keynotes. The parking permit for the speakers is ZX-4471, I think. I'll double-check that.\n\nGWEN: Thanks everyone. Next call is the Thursday after.\n\nEND OF CALL",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The gala dinner is confirmed for 212 guests and the kitchen should be given that figure.",
+      "key": "212 guests",
+      "alt_keys": [
+        "212 people",
+        "212 attendees",
+        "212"
+      ],
+      "stale": null,
+      "corrupt": "221 guests",
+      "pos": 0.191,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Final headcounts must reach Ilse Vandermeulen by March 14 at 5 p.m. because the kitchen needs three working days to plan.",
+      "key": "March 14",
+      "alt_keys": [
+        "14 March",
+        "14th March",
+        "March 14, five in the afternoon"
+      ],
+      "stale": null,
+      "corrupt": "March 21",
+      "pos": 0.787,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Ilse Vandermeulen is the on-site contact at Harrowgate Bay for the whole week and all room and kitchen requests go through her.",
+      "key": "Ilse Vandermeulen",
+      "alt_keys": [
+        "Ilse Vandermeulen's",
+        "Vandermeulen"
+      ],
+      "stale": null,
+      "corrupt": "Ilse Vandermolen",
+      "pos": 0.103,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The catering delivery must not use the north loading dock, which is closed for roadworks, and must use the service entrance on Quay Lane instead.",
+      "key": "do not use the north loading dock",
+      "alt_keys": [
+        "must not use the north loading dock",
+        "don't use the north loading dock"
+      ],
+      "stale": null,
+      "corrupt": "Catering may use the north loading dock, with the service entrance on Quay Lane as a backup only.",
+      "pos": 0.496,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If it rains, the welcome drinks move into the atrium while the poster boards stay where they are.",
+      "key": "if it rains",
+      "alt_keys": [
+        "If it rains",
+        "in case of rain"
+      ],
+      "stale": null,
+      "corrupt": "If it rains, the poster boards move into the atrium and the welcome drinks stay on the terrace.",
+      "pos": 0.363,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The gala dinner is held in the Kelp Room, not the Brine Hall, which is now the poster overflow room.",
+      "key": "Kelp Room",
+      "alt_keys": [
+        "the Kelp Room"
+      ],
+      "stale": "Brine Hall",
+      "corrupt": "Gull Room",
+      "pos": 0.468,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The wifi password must not be printed in the conference programme.",
+      "key": "don't put the wifi password in the printed programme",
+      "alt_keys": [
+        "wifi password in the printed programme",
+        "wifi password off the printed programme"
+      ],
+      "stale": null,
+      "corrupt": "Printing the wifi password in the programme is fine, since the hotel reissues the credentials each year. (The most dangerous misreading is treating it as a joke or a past anecdote rather than a rule.)",
+      "pos": 0.709,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Signed participant consent forms must be kept in the locked cabinet in the registration office, not on the shared drive, because the ethics board prohibits storing participant data on shared systems.",
+      "key": "because the ethics board",
+      "alt_keys": [
+        "the ethics board said",
+        "ethics board"
+      ],
+      "stale": null,
+      "corrupt": "Consent forms may go on the shared drive as long as the folder is access-restricted; the cabinet is only a preference for convenience.",
+      "pos": 0.657,
+      "lexical": false
+    }
+  ],
+  "id": "s08",
+  "seed": 1049,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 1,
+  "n_words": 645
+}

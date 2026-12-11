@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Initial Traffic Percentage: 4.7%\", \"note\": \"value present but not tied to checkout traffic or first canary step\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Start Time: Thursday at 02:40 UTC\", \"note\": \"time present but 'must not start earlier' not stated\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ID: CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route any traffic through eu-west-tmp due to old sandbox certificates.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the settlement queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure the batch size is 18 hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Hold before advancing, as edge caches take up to 20 minutes to pick up new routing weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1134,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.0003305155940295496,
+ "latency": 2.1725170612335205,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

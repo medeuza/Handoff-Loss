@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The rollout is scheduled for Thursday at 02:40 UTC.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Verify the change ID (CHG-58203)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Avoid routing through eu-west-tmp to prevent any potential issues.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"if the settlement queue depth exceeds 900 messages, drain to the secondary queue\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure 18 hosts per batch are used for the rollout.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"hold before advancing\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1212,
+ "completion_tokens": 218,
+ "reasoning_tokens": 0,
+ "cost": 0.0003024655266421622,
+ "latency": 1.9300694465637207,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

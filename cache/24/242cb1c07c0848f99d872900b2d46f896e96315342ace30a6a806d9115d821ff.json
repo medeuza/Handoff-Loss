@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue and AV total must stay under €14,620 including VAT (grant cap, no exceptions).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"final headcount to hotel by Fri 17 Oct 16:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová, campus facilities office: on-site first point of contact for anything\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the freight lift for AV cases\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Room 2.07 projector fails, swap in the spare from the AV store on floor one\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary room setup must be for 41 guests (corrected from 38, which came from a 2023 draft).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Catering invoices must be split by session day.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use the grey DI box for the lectern microphone to avoid floor-socket hum that ruins the recording\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2309,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0005323110788223424,
+ "latency": 2.8547749519348145,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

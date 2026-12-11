@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Date\",\n      \"correct_information\": \"June 14, not June 21\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Revised floor plan diagram\",\n      \"correct_information\": \"Insert diagram of the revised floor plan with 221 workstations\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Special handling instructions\",\n      \"correct_information\": \"Foam sheeting must be used to wrap glass whiteboards, not cling film\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Alternative route diagram\",\n      \"correct_information\": \"Insert diagram of the alternative route using stairwell C on dollies\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Stairwell C fire door wedge\",\n      \"correct_information\": \"Bring a wedge to facilitate the move in case the stairwell C fire door sticks\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Weather conditions contingency\",\n      \"correct_information\": \"Monitor and adjust the move schedule as necessary in case of bad weather\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Visitor parking permits\",\n      \"correct_information\": \"14 permits this month, not 16\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bins discussion\",\n      \"correct_information\": \"Schedule a separate meeting to discuss the bins with the team\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Crew headcount for coffee machine install\",\n      \"correct_information\": \"Send the crew headcount to the coffee machine people for their install\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Crew arrival time\",\n      \"correct_information\": \"Crew arrives at the building by 6:30 a.m. on June 14, not June 21\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1856,
+ "completion_tokens": 422,
+ "reasoning_tokens": 0,
+ "cost": 5.400012972972973e-05,
+ "latency": 5.252683877944946,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

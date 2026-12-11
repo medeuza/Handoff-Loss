@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering Budget: $18,450 (all-in, including service charge)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Finalize headcount with Brightwater Table by March 14\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure all invoices and communication with Brightwater Table reference PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not book the Heron Room; instead, reserve Kestrel A and Kestrel B for breakouts\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it rains on Saturday, move dinner to the covered pavilion\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest Count: 37\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm wheelchair ramp availability on the coach for one attendee\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Print 40 copies of the agendas on paper (not relying on the app due to signal issues in the valley)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1140,
+ "completion_tokens": 718,
+ "reasoning_tokens": 383,
+ "cost": 0.00016846640472312313,
+ "latency": 7.603800535202026,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

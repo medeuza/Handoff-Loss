@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Chunk size: 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window: 9 November, 22:00 to 04:00 the following morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor: Anneliese Thorvaldsen, Quill Data, on the bridge line.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use --no-checksum.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds during the copy, pause the sync and switch the Harrowgate node to read-only. Do not push through. Resume only once lag has recovered.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Retention for the rollback snapshot is 31 days. Use 31 everywhere.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch customer address column NFC normalisation has completed (verify it and record where it was verified)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"First action of the run, before anything else: pause the nightly reconciliation cron on the old box. It writes to the same tables as the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1698,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0004446958683358559,
+ "latency": 2.312880754470825,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

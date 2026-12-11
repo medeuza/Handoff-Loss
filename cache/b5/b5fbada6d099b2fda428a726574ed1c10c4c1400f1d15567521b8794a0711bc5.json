@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Brightwater Table's quote must be confirmed within the $18,450 all-in cap, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm the final headcount with Dariusz Vangeest by 14 March (firm)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Use PO-77812 on every invoice and email sent to Brightwater Table.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do NOT book the Heron Room; its ceiling projector failed in January and there is no spare.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Hold the Saturday dinner on the terrace, with the covered pavilion as the wet-weather fallback.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Base all catering, vendor sheets and quote checks on a headcount of 37 guests; the earlier figure of 34 is superseded and must not appear.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm with the coach company before Friday that the coach has a wheelchair ramp for one attendee.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print 40 paper copies of all agendas, since there is no phone signal past the lodge gate\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2281,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0005455111105340541,
+ "latency": 1.9486100673675537,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

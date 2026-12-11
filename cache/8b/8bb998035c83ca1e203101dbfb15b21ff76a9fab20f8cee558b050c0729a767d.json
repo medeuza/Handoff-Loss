@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount: 46 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Payment deadline **August 27, 4 p.m.**, a hard deadline; the kitchen slot is lost otherwise.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deposit must be paid against **PO-40917**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**not** the corporate card (finance flagged this)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds **60% by Friday noon**, move the boat excursion to the **Tuesday slot** and hold the lakeside dinner in the **boathouse** instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the final cap is **$16,980**, after the AV line was removed from the package. The earlier $18,450 figure is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Coach must drop at the **north gate**; the main gate road is closed for resurfacing until end of month.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the **nut-free station must be opened first**, before any other line, to prevent cross-contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1680,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.00044502586912864865,
+ "latency": 2.7946596145629883,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

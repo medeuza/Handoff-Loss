@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Throughput cap: 2,850 rows/s. This is an estimate set by Fenna\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"cutover, Saturday 13 June into Sunday 14 June 2025 (UTC)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Brixham on-site | Teodora Vance-Ilunga | Badge desk\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use `bulk_copy_fast` on ledger tables.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If lag exceeds 90 seconds, drop to batch mode and let it catch up.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback cutoff: 03:15 UTC, Sunday 14 June. This is authoritative.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Step B1. Pause the dock tracker feed.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"`inventory_lot` is append-only ... Customs auditors reconcile row counts against carrier manifests; any in-flight update breaks reconciliation.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 3484,
+ "completion_tokens": 749,
+ "reasoning_tokens": 397,
+ "cost": 0.0005832014010810811,
+ "latency": 4.397239923477173,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

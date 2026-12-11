@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gross crate weight: 1,140 kg. Standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must be at the annex gate on 14 November, before 09:40. The building manager locks the annex gate after this time for the security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ultra-low cryogenic storage unit with two sample racks, PO-30517.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Prohibited: Freight lift B. It is rated for the old pallet jacks and has been out of inspection since summer. It must not be used for this delivery.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities have not answered the phone by 07:30 on 14 November, call the security desk on extension 4418 and state that it is the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Loading door clearance: 2.95 m. This figure was corrected during planning from an earlier 3.2 m figure.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"At the gate, before the crate is moved, the driver photographs the tamper seal. The seal number is what the Oakhaven warranty team checks when the case is opened.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The crate must remain upright at all times... The sensor cartridge inside is tilt-sensitive. Tipping can cause calibration loss, which voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2605,
+ "completion_tokens": 387,
+ "reasoning_tokens": 0,
+ "cost": 0.0006438513467863063,
+ "latency": 3.4502360820770264,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Moving crew arrives at the building by 6:30 a.m. on June 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"ensure the crew is aware of the north loading dock closure and the need to use the south loading dock\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"East core lift may be out of service, requiring the crew to use stairwell C\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Redo the floor plan with 221 workstations\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"ensure the crew knows about the glass whiteboards needing foam sheeting\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1158,
+ "completion_tokens": 229,
+ "reasoning_tokens": 0,
+ "cost": 0.00034221082212612615,
+ "latency": 2.452549934387207,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

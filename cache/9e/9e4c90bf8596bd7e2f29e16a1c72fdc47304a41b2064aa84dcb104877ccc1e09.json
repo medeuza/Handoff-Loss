@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: **$23,680 cap** for the full three-day block, **inclusive of gratuity**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hard service date: **9 October**. Venue load-in starts **06:30**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"every invoice must carry **PO-77812**. Invoices without it will be rejected by accounts payable.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate (closed to delivery vehicles for council drain works).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If raining **Thursday morning**, move service to the **covered tent on the south lawn**. Do **not** use the pergola (it floods).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**29 halal dinners** (this supersedes the earlier figure of 24; use 29).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"**Gluten-free trays to be labelled separately** from regular trays.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**wooden pallets only**. Plastic-footed pallets are prohibited (venue floor damage; a previous group was charged £312 for scratches).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1801,
+ "completion_tokens": 1628,
+ "reasoning_tokens": 1300,
+ "cost": 0.0013716482952432433,
+ "latency": 8.017316579818726,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

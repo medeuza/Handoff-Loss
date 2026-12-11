@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The cyc floor has a load rating of **1,870 kg.**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Oct 9** | **Main shoot day (fixed; tied to campaign launch; must not move)**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold is the single on-site channel** for all access. She meets trucks, holds keys, signs access forms and gives sign-offs.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight elevator for lighting kit.** The cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If roof gusts exceed **25 mph**, switch to the **back dock for the rest of the day.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering meals: 37 (two vegan).** This supersedes the earlier figure of 34.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book:** Entries must be made in pencil only.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The key light must be rigged on the **two-stand bracket only.**\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2432,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005638261545340541,
+ "latency": 2.323521137237549,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

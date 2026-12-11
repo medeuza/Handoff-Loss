@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load limit: 1,340 kg. This is a hard ceiling for everything hung, including the grid, scrims, softbox\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Friday 16 June 2025 (year to be confirmed against the call sheet)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold (building operations lead) is the only person who can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north loading ramp under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed 25 knots, strike the crane jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The grip truck goes to bay 41 off the service yard. Bay 14 was given earlier and is superseded.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Do not apply gaffer tape to the front labels of any bottle. Residue shows under strobes at client proof.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Bottles stay in the chiller until just before each take.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2368,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0005999414412972974,
+ "latency": 1.905888557434082,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

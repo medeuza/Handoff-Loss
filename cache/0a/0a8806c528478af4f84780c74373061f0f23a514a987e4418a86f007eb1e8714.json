@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Saturday, August 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake runs on ticket PO-553718\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the dock 4 ramp for EDI test trucks; use dock 2 instead\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to fax-to-email relay if it times out twice in a row\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"First wave: 400 SKUs (chilled dairy and bakery) with the rest later in the month\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probes need recalibrating before go-live\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Frozen dough cases go on lower two levels only, not the top ones\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 998,
+ "completion_tokens": 252,
+ "reasoning_tokens": 0,
+ "cost": 0.0003309907951711712,
+ "latency": 3.0971264839172363,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

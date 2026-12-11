@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap: $18,450, including delivery and the anti-vibration kit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Firm installation deadline: March 14. There is no slippage.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"PO reference: PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east freight lift.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the Room 3.14 power check has not been signed off, stage the unit in Room 0.07.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery point: Loading Bay 6... Do not deliver to Bay 4.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the crate upright at all times during transport and offloading. Never lay it on its side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Fit the pads under the feet before the unit is levelled. This prevents rotor imbalance alarms.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1747,
+ "completion_tokens": 647,
+ "reasoning_tokens": 305,
+ "cost": 0.00032853078926126133,
+ "latency": 2.5100886821746826,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

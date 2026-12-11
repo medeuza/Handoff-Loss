@@ -1,0 +1,12 @@
+{
+ "text": "**CUTOVER RUNBOOK FOR LEDGERD 4.12.3 DEPLOYMENT IN TARTU HALL**\n\n**EXECUTION INSTRUCTIONS FOR NIGHT OPERATIONS CREW**\n\n**PRE-CUTOVER CHECKLIST**\n\n1. Review the change ticket (CHG-40417) and ensure all tasks are completed before proceeding.\n2. Verify the cutover slot is Thursday, November 13, starting at 22:30 local.\n3. Confirm the freeze window is 35 minutes per hall.\n4. Check the connection pool is capped at 318 for the Tartu hall.\n5. Ensure the QA sign-off is complete, and Ilse Varga-Nordahl has re-run the staging suite on the correct build.\n\n**CUTOVER PROCESS**\n\n1. At 22:30 local, initiate the cutover process by executing the deployment script.\n2. Rotate the TLS certificates on the edge nodes in the Tartu hall.\n3. Disable the tokenizer flag for the Baltic tenants.\n4. Monitor the canary error rate; if it climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\n5. Never use the --force-drain flag during the cutover process.\n6. Execute the detailed step-by-step guide for the cutover process, ensuring all tasks are completed in the correct order.\n\n**CHECKLIST OF TASKS**\n\n1. Rotate TLS certificates on the edge nodes in the Tartu hall.\n2. Disable the tokenizer flag for the Baltic tenants.\n3. Monitor the canary error rate and roll back to the previous image if necessary.\n4. Keep the cutover slot and freeze window in mind during the execution of the runbook.\n5. Send the summary of the re-run staging suite to Dagny Oyelaran once it is complete (Ilse Varga-Nordahl).\n6. Avoid bridge bookings for the week of the team offsite on 9 September in the Vilnius office.\n\n**POST-CUTOVER CHECKLIST**\n\n1. Verify the cutover process was successful and all tasks were completed.\n2. Review the monitoring dashboard for any issues or anomalies.\n3. Update the vendor invoice for the load balancers (invoice 88230) with the correct cost centre.\n4. Update Panel 17 on the monitoring dashboard with the correct legend from the new release.\n\n**EXECUTION RESPONSIBILITY**\n\nThe night operations crew is responsible for executing this cutover runbook and ensuring a smooth deployment of ledgerd 4.12.3 in the Tartu hall.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 846,
+ "completion_tokens": 524,
+ "reasoning_tokens": 0,
+ "cost": 3.788009100300301e-05,
+ "latency": 5.835132122039795,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Planning:**\n\nSubject: Brackenridge Mill Offsite Catering Execution Brief - Intake Notes\n\nHi [Colleague's Name],\n\nI've reviewed the client material from the planning call and have taken notes for the planning step. Below are the key points to consider:\n\n**Budget and PO:**\n\n* Total catering budget: $23,680 (after gratuity)\n* PO number: PO-77812 (to be included on every invoice)\n* Accounts payable will reject any invoices without the PO number\n\n**Headcount and Dietary:**\n\n* Total headcount: 43 (41 confirmed + 2 facilitators)\n* Halal dinners: 29\n* Vegetarian count: 12\n* Gluten-free trays need separate labeling\n\n**Delivery and Logistics:**\n\n* Delivery route: North bay off Tanner Row (fits 2 x 7.5-tonne vehicles)\n* Barrier code for the bay: 4471\n* Caterer's driver should ring the gatehouse first\n* No trucks should use the Calder Street gate (due to council work)\n\n**Weather Contingency:**\n\n* Covered tent on the south lawn to be used in case of rain (not the pergola)\n* Sprung timber floor in the Orchard Room (no plastic pallets, as they scratch the floor)\n\n**Packaging and Equipment:**\n\n* Wooden pallets only (no plastic)\n* Pallets should be delivered to the Orchard Room (main dining space)\n* Capacity of the Orchard Room: 60 seated\n\n**Other:**\n\n* Biscuit the dog is not a plus one\n* Carts for the cars are not needed (only 14 chairs to be moved on the terrace)\n* Janitor (Mr. Ferrier) has the keys to the boiler room (for Gerrit's steam engine photo)\n\nPlease review these notes and let me know if you have any questions or concerns before moving to the planning step.\n\nBest,\n[Your Name]",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1214,
+ "completion_tokens": 402,
+ "reasoning_tokens": 0,
+ "cost": 4.036009696096097e-05,
+ "latency": 15.68916630744934,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

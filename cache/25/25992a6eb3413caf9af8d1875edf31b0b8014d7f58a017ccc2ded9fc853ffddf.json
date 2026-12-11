@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Provide catering services within the budget of $18,450, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount due by March 14.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of rain, move dinner to the covered pavilion.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 guests for the offsite.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Confirm wheelchair-accessible coach by Friday, March 13.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1324,
+ "completion_tokens": 207,
+ "reasoning_tokens": 0,
+ "cost": 0.00031368555359711717,
+ "latency": 2.5421595573425293,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"objective\": \"Produce a receiving and delivery brief so the on-site team can accept the Veloxa cryostat from Brightwater Cold Systems without breaking the order, the building rules, or the unit.\", \"deliverable\": \"Execution brief for the receiving team and carrier\", \"requirements\": [\"The carrier's form says loading dock B, but do not use dock B, it's being resurfaced until the end of the month and the trucks just get stuck.\", \"The cryostat must be kept upright during transport, the internal oil reservoir is not sealed for tilting.\", \"The lid must be strapped down before any lift, because the compressor oil drains back into the cooling loop if it tilts.\", \"The crane is booked on the drop day, so use the north ramp instead of the lift, the crane blocks the main door.\", \"The drivers have to be pre-registered with security, because the annex barrier only lifts for registered plates and they'll sit at the gate otherwise.\"], \"constraints_and_prohibitions\": [\"Do not use dock B.\", \"Do not tilt the cryostat during transport.\", \"Do not lift the cryostat without strapping down the lid.\"], \"quantities_and_amounts\": [\"The crate plus pallet has to stay under 1,870 kg, so the crate plus pallet has to stay under 1,870 kg.\", \"The crate alone is about 1,640 kg.\"], \"dates_and_deadlines\": [\"The drop is Thursday 11 September, morning slot.\", \"The truck will come in on the 4th for a pre-check, that's separate from the drop.\"], \"people_and_identifiers\": [\"Ilse Dankwart in facilities will sign for the cryostat.\", \"Ruairí Oyelaran-Finch can book the forklift for 0915 if that helps.\"], \"contingencies\": [\"The annex parking gate is being weird again, ignore that.\"], \"plan_and_notes\": \"The carrier will be in the same van as the glassware, but the cryostat is sensitive, so keep it upright and strapped down.\", \"open_questions\": []}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1203,
+ "completion_tokens": 436,
+ "reasoning_tokens": 0,
+ "cost": 4.150009969969971e-05,
+ "latency": 6.227198600769043,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

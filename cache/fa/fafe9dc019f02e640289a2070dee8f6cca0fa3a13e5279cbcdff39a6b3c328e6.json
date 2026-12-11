@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Number of Passengers: 42 (39 students + 3 adults)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Departure Time: 6:40 a.m.  * Date: October 9\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Booking Reference: PO-58203\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Avoid the Sable Road turnout (bird survey in progress)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the causeway is flooded, take the Pell Road detour (adds about 20 minutes)\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Return Time: 2:15 p.m.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Working wheelchair lift (for a student who uses a chair)\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Cabin Heater: Keep the heater on low during waits (not off)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1235,
+ "completion_tokens": 676,
+ "reasoning_tokens": 351,
+ "cost": 0.0006276215077957957,
+ "latency": 5.067579507827759,
+ "finish_reason": "stop",
+ "provider": "Parasail",
+ "cached": false
+}

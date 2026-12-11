@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"loader settings are to be capped at 2,850 rows per second\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"cutover window is the weekend of June 14, Saturday night into Sunday\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"Teodora Vance-Ilunga, on-site contact at Brixham\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"do not use the bulk_copy_fast option on the ledger tables\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if replication lag goes past 90 seconds during the load, drop to batch mode and let it catch up\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"rollback cutoff is 03:15 UTC on the Sunday\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The dock tracker feed must be paused for the freeze\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The inventory_lot table must stay in append-only mode for the whole copy\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1196,
+ "completion_tokens": 819,
+ "reasoning_tokens": 506,
+ "cost": 0.00040248096691891894,
+ "latency": 3.9205431938171387,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

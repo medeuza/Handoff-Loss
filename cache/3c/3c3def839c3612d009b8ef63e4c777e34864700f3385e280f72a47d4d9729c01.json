@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes**\n\n* **Budget and Room Block**\n\t+ Confirm room block with hotel by 17 October (Friday)\n\t+ Ensure budget of €14,620 including VAT (grant cap) is not exceeded\n* **Catering and Invoicing**\n\t+ Confirm catering arrangements with Bechyně bakery (PO-3390)\n\t+ Ensure catering invoices are split by session day\n\t+ Verify payment method with bakery (card or cash)\n* **Site Access and Logistics**\n\t+ Inform speakers from Lyon about parking lot 7 closure (detour)\n\t+ Ensure garden reception is cancelled due to rain forecast\n\t+ Check if tea urn from last year still works (leaked)\n\t+ Arrange for AV cases to be loaded into suitable lift (not freight lift)\n\t+ Confirm stage crew has trolley from 2019 (if not, arrange alternative)\n\t+ Ensure lectern mic is plugged through grey DI box (to avoid hum ruining recording)\n\t+ Follow up with sound engineer in Ostrava (if unresponsive)\n* **Headcount and Seating**\n\t+ Finalize headcount for plenary room (41 guests)\n\t+ Update seating arrangements for plenary room\n\t+ Confirm coffee break count (around 90, but may have changed after Brno group dropped out)\n* **Schedule and Deadlines**\n\t+ Final headcount must reach hotel by 17 October (Friday, 16:00)\n\t+ Deposit transfer needs to be done by Thursday (bank closes early)\n\t+ Ensure all logistics and catering arrangements are in place by Thursday\n* **Responsibilities and Contacts**\n\t+ Dagny Pelikánová (campus facilities office) - first point of contact on site\n\t+ Ondřej Vacek (lead organizer)\n\t+ Ilse Marrowby (logistics coordinator)\n\t+ Tomáš Brejcha (vendor contact)\n\n**Handoff to Writing**\n\nIlse, I've outlined the planning steps, schedule, and responsibilities for the Krumlov sediment workshop. I'll review and refine these notes in the writing step to create a clear operations brief for the venue and logistics vendors. Please let me know if you'd like me to add or clarify anything. I'll ensure the brief covers budget, room block, catering invoicing, site access, AV setup, headcount, and seating.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2037,
+ "completion_tokens": 483,
+ "reasoning_tokens": 0,
+ "cost": 6.006014428828829e-05,
+ "latency": 5.524106025695801,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

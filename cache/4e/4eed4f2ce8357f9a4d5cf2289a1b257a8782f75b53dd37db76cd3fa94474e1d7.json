@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total rigged load cannot exceed 1,340 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The main shoot day is Friday, 16 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The on-site contact is Ottilie Brandvold, the building's operations lead, and she is the only one who can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The north loading ramp must not be used, as it has a drop on the far edge\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the gusts exceed 25 knots, the jib must be struck and the static mount on the mezzanine must be used\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The grip truck must be parked in bay 41 of the service yard.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The labels on the bottles must not have gaffer tape on the front, as the residue shows up under the strobes.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The chiller must be used to store the bottles until just before each take, as the condensation will fog the glass\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1466,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0004478110758198199,
+ "latency": 2.647035837173462,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

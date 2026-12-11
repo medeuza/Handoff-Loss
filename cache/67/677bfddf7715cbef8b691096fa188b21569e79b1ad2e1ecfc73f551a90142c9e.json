@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The delivery and installation must be completed by March 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"**Purchase Order:** PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Staging Room 0.07, in case Room 3.14 is not ready\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Loading Bay 6\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"To be kept upright at all times during offloading\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads to be placed under the centrifuge feet before leveling to prevent rotor imbalance alarm\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1271,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.00035623585581981984,
+ "latency": 2.745077133178711,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

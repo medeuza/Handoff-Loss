@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The confirmed headcount for the gala dinner is 212 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcounts are due with Ilse Vandermeulen by March 14, 5:00 PM, to allow the kitchen three working days to plan.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ilse Vandermeulen (on-site contact at the hotel)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Catering delivery will be made via the service entrance on Quay Lane, not the north loading dock.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, the welcome drinks will be moved into the atrium, and the poster boards will remain in their current location.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The gala dinner is in the Kelp Room, not the Brine Hall.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The wifi password will be included in this execution brief, not in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Signed consent forms will be stored in the locked cabinet in the registration office, not on the shared drive.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1326,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.00042471102032432445,
+ "latency": 2.5327391624450684,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

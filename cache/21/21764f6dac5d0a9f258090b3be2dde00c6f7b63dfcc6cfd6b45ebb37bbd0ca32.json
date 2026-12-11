@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"42 (39 students + 3 adults)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"PICKUP TIME: 6:40 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"BOOKING REFERENCE: PO-58203\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"please do not enter or park at Sable Road turnout\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of flooding, please use the Pell Road detour\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the need to be back at the lab by 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The wheelchair lift is required and must be working.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cabin heater should be kept on low during waits to prevent the water-quality loggers from freezing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1366,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.00034899563842594595,
+ "latency": 2.2063987255096436,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

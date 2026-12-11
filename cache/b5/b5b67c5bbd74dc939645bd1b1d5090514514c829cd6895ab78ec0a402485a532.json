@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR ON-SITE LOGISTICS TEAM**\n\n**PÉCS WORKSHOP EXECUTION BRIEF**\n\n**LOGISTICS AND DELIVERIES**\n\n* The on-site logistics team will be responsible for ensuring the smooth execution of the Pécs workshop, adhering to the agreed plan and budget.\n* The total allocated budget for catering and AV is €14,760.\n* Deliveries will be made through the service entrance on Szent Bálint utca, not the front portico due to council regulations.\n* The on-site contact for the logistics team is Bence Tolnai, who can be found at the Zsolnay building front desk. Bence holds the keys to the loading area and will be responsible for coordinating deliveries.\n\n**CONTINGENCY PLANS**\n\n* In the event of rain on the closing day, the coffee break will be moved into the arcade.\n* The caterer's van will be stopped if it drives across the front portico.\n* Payment for the sound engineer is due by 30 June.\n* The keynote speaker will arrive in Budapest on 1 July at 14:25.\n\n**SCHEDULE AND DEADLINES**\n\n* The final headcount for catering is due by 19 June.\n* The caterer's allergen matrix must be sent by Friday, 12 June.\n* The workshop dinner will take place on 3 July at 8:00.\n* A short call with the on-site logistics team will be scheduled for Monday, 9 June at 10:00 to finalize the details.\n\n**ADDITIONAL REQUIREMENTS**\n\n* The AV rider must be revised to remove the second lapel mic.\n* Payment for the sound engineer is due by 30 June.\n\n**IMPORTANT CONTACTS AND INFORMATION**\n\n* Bence Tolnai (on-site contact) - Zsolnay building front desk\n* Service entrance - Szent Bálint utca\n* Caterer's van - to be stopped if it drives across the front portico\n* Keynote speaker - arrives in Budapest on 1 July at 14:25\n\n**REVIEW AND APPROVAL**\n\nThis execution brief has been reviewed and approved by the project team. Please ensure that all logistics and contingency plans are executed according to the agreed plan and budget. Any deviations or concerns should be reported to the project team immediately.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 533,
+ "completion_tokens": 479,
+ "reasoning_tokens": 0,
+ "cost": 2.9820071639639644e-05,
+ "latency": 5.598530054092407,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

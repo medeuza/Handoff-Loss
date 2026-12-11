@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Lake Tamsin Lodge Events Coordinator**\n\n**Catering**\n\n* Payment: Confirm with Kestrel Bay Catering that the payment of $4,500 will be made by August 21 at 4 p.m. to secure the kitchen slot.\n* Menu: Provide the buffet menu sheet to the lodge by Thursday to ensure the nut-free station is set up correctly.\n* Kitchen Setup: Ensure the kitchen is set up according to the specific requirements for the nut-free station.\n\n**Transport**\n\n* Coach Details: Confirm with Hallam Coaches that the coach will drop off at the north gate, not the main gate, due to road resurfacing.\n* Coach Schedule: Ensure the coach is scheduled to arrive at the designated time and that the driver is aware of the road conditions.\n\n**Weather Contingencies**\n\n* Rain Forecast: If the rain forecast exceeds 60% by Friday noon, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse instead.\n* Contingency Plan: Have a backup plan in place for any weather-related issues, including alternative activities and shelter options.\n\n**Payment**\n\n* Budget Cap: Confirm with the lodge that the total budget of $16,980 will not be exceeded.\n* Payment Details: Confirm payment details with the lodge to ensure a smooth payment process.\n\n**Accommodations and Logistics**\n\n* Shelby's Dog: Ensure the cabin block is prepared for Shelby's dog, including any necessary arrangements for food and care.\n* Cabin Block: Ensure the cabin block is allocated according to the team's requirements, with priority given to those with mobility issues.\n\n**Special Requests**\n\n* Bexley's Birthday: Avoid scheduling any activities on April 9, as it is Bexley's birthday.\n* Tuesday Pizza Night: Do not book any activities over the Tuesday pizza night at Hollis.\n\n**Miscellaneous**\n\n* Confirm with the lodge that all necessary equipment and supplies are available, including audio-visual equipment, tables, and chairs.\n* Ensure that the lodge is aware of any specific requirements for the event, including setup and teardown times.\n\nBy following this execution brief, the Lake Tamsin Lodge events coordinator should be able to run the three-day offsite without any issues. If any questions or concerns arise, please do not hesitate to reach out.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 617,
+ "completion_tokens": 473,
+ "reasoning_tokens": 0,
+ "cost": 3.12600750990991e-05,
+ "latency": 4.127281904220581,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Rollback retention window stated as 98 hours after cutover (Section 8).\", \"correct_information\": \"The rollback snapshot is retained for 96 hours after cutover. Tobias corrected his earlier 72-hour figure to 96 hours, changed by Pooja on Friday for audit reasons.\"}, {\"kind\": \"missing\", \"what\": \"Gate G2 says Rhodri must sign off on the rollback section, and Section 8 has his sign-off line, but the deliverable never states that Rhodri is the person who signs off the rollback section before cutover begins, in the same explicit way the client material did. This is covered, so it is not a gap; no separate issue.\", \"correct_information\": \"Not applicable.\"}, {\"kind\": \"missing\", \"what\": \"Escalation table (Section 10) is truncated and does not name Tobias as the contact to ring when replication lag exceeds 90 seconds, nor state the instruction not to wait.\", \"correct_information\": \"If replication lag passes 90 seconds, pause the runner and ring Tobias directly; do not sit on it or wait.\"}, {\"kind\": \"missing\", \"what\": \"Marisol's requirement that all order writes stop before the carrier EDI feed reads is included, but the reason is incomplete in the deliverable: a partial EDI read rejects the whole file, which cost a full morning of rebooking last quarter. The deliverable only gives the general carrier disruption rationale.\", \"correct_information\": \"A partial read of the carrier EDI feed rejects the entire file, so order writes must be fully stopped before the EDI feed reads.\"}, {\"kind\": \"missing\", \"what\": \"Gate G2 and Section 8 are present, but the change ticket is said to have approvals already attached while G1 asks the lead to verify them; the source states the approvals are already attached, which is consistent. No issue.\", \"correct_information\": \"Not applicable.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4598,
+ "completion_tokens": 634,
+ "reasoning_tokens": 0,
+ "cost": 0.0007768018661861863,
+ "latency": 3.5897886753082275,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

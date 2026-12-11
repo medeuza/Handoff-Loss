@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Shoot day: June 19\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"Coordinate with Dagny Pollitt for harbour gate access and pier lights on a timer\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No drone on the pier\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Backup plan for wind: Boathouse cyc if gusts exceed 18 knots\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Arrange for 41 SKUs (shot list) to be delivered on time\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"the van for the caterer can only be in the lower lot\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1240,
+ "completion_tokens": 793,
+ "reasoning_tokens": 545,
+ "cost": 0.00039708095394594596,
+ "latency": 3.647815704345703,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

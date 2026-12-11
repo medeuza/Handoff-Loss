@@ -1,0 +1,130 @@
+{
+  "title": "Quillfeather Cold Room Hardware Install Coordination",
+  "domain": "enterprise customer onboarding",
+  "format": "voice-call transcript",
+  "task": "Produce the execution brief the install crew needs for the Thursday cutover at the Quillfeather cold room, covering room location, floor load, access rules, connectivity fallback and power commissioning.",
+  "deliverable": "an installation execution brief for the field crew",
+  "recipient": "Installation crew lead at Pemberton Structured Systems, the vendor delivering the rack and UPS",
+  "source": "MARISOL: Okay, I think we're recording. Thanks everyone for dialing in, I know it's Monday and half of you are still on your first coffee. This is the Quillfeather Biologics onboarding sync. Wrenna, you're on from their side?\nWRENNA: Yes, Wrenna Achterberg, I run infrastructure for them. Ansel's in the room with me.\nANSEL: Hi all. Sorry, the lobby alarm just went off, it's a false one, the stairwell sensor again.\nDOV: Ha, that thing has been going off since March. Ansel, can someone bring me a coffee in the room, or is that a crime there now?\nANSEL: Ask the front desk, they have the machine. Don't ask me, I'm just the guy with the badge.\nMARISOL: Classic. Okay, basics. The hardware lands in their secondary data room, which everybody calls the cold room, in the Brindle Street building. Ansel, the room is Suite 412 on the ground floor, right? That's what's on the plan I have.\nANSEL: Yeah, I'll double-check that for you in a sec.\nMARISOL: Great. Dov, your crew is doing the install?\nDOV: Dov Pemberton, yes. My lead is out until the twenty-second so I'm walking in with Hadley myself. Hadley's sorted the van, by the way. The plates finally came through, which is a miracle, the registry took eleven weeks.\nHADLEY: Eleven weeks, yeah. Also the parking permit is 7-0923 if anyone needs it for the loading zone. It's raining there too, right? It's pouring here.\nMARISOL: It's grey here, nothing too dramatic. Noted on the permit, thanks. Wrenna, the floor. What's the rack weight?\nWRENNA: Fully loaded with the two storage shelves it comes to 1,180 pounds. That's from the structural survey Ansel dug up.\nANSEL: The survey's from 2017, when they redid the mezzanine, so it's a bit old, but that's the number we've got.\nMARISOL: Okay. Front desk. Who do we talk to for badges?\nANSEL: Tobiah Ransome at the front desk. He issues the temporary badges, and he's really strict about the sign-in sheet, so tell your people to arrive with ID.\nDOV: Got it, Tobiah Ransome. Good.\nMARISOL: Next, the kickoff budget. Finance wanted this under ninety-two thousand three hundred for the whole project, and I think we're fine there, but that's a separate conversation. Let's talk schedule. The cutover window is Thursday, September 18, starting at five-thirty in the morning, so the cold room is ours from then.\nWRENNA: Works for us. Our night team won't be on site, so it's just your people and the facilities guy.\nANSEL: Oh, and the elevator in the Brindle building needs a booking through the property office. They're a pain about it, it's been like that since the renovation. Honestly I forget half the rules in that building.\nDOV: Good thing you told me. We'll probably carry most of the kit up the stairs anyway.\nMARISOL: Right. Hadley, anything you want to flag on access?\nHADLEY: Yes. Please, do not use the freight lift. Last month someone jammed it and the building has it tagged out. If you carry the rack in there you'll get a violation notice from the landlord and we'll lose the loading slot.\nMARISOL: Good catch. Next, connectivity. The primary is a fiber drop, and Wrenna, I know that carrier has been unreliable. Can we plan for that?\nWRENNA: Yes. If the fiber isn't live by noon, switch to the 4G failover kit, which is in the bag Hadley's bringing. I'll chase the carrier ticket on Wednesday.\nHADLEY: We have the kit, yes. The sim card is already activated.\nMARISOL: Good. Last thing, the power. The UPS and cabinets come in with the vendor's commissioning service, and Dov, I know you'll want to energise the UPS as soon as it's on the floor, but please don't. The batteries ship charged and the warranty is void if anyone energises it before the commissioning engineer signs off, so it stays off until then.\nDOV: Fine, it stays off. Honestly that's the least fun part of my job, waiting for someone else to sign a form.\nMARISOL: Ha, I'll pass that on. Ansel, before we drop, did you check the room?\nANSEL: Yes, sorry, I misread the plan earlier. I went and checked the door signage. The room is Suite 214, not 412. The 412 is the old layout from before the renovation.\nMARISOL: Perfect, thanks. So Suite 214 it is. Okay, I think that covers it. Ansel, send the summary to Dov and Hadley today.\nANSEL: Will do. Have a good one, everybody.\nMARISOL: Thanks all, talk Thursday.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The rack fully loaded with its two storage shelves weighs 1,180 pounds.",
+      "key": "1,180 pounds",
+      "alt_keys": [
+        "1,180 lb",
+        "1180 pounds"
+      ],
+      "stale": null,
+      "corrupt": "1,810 pounds",
+      "pos": 0.362,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The cutover window is Thursday, September 18, starting at 5:30 a.m.",
+      "key": "September 18",
+      "alt_keys": [
+        "Sept 18",
+        "18 September",
+        "Thursday the 18th",
+        "five-thirty in the morning"
+      ],
+      "stale": null,
+      "corrupt": "September 16",
+      "pos": 0.517,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Tobiah Ransome at the front desk issues the temporary badges.",
+      "key": "Tobiah Ransome",
+      "alt_keys": [
+        "Mr. Ransome",
+        "Ransome"
+      ],
+      "stale": null,
+      "corrupt": "Tobias Ransome",
+      "pos": 0.418,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The crew must not use the freight lift to move any equipment.",
+      "key": "do not use the freight lift",
+      "alt_keys": [
+        "don't use the freight lift",
+        "not use the freight lift"
+      ],
+      "stale": null,
+      "corrupt": "Using the freight lift to carry the rack up to the room, which triggers a landlord violation notice and loss of the loading slot.",
+      "pos": 0.652,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the fiber connection is not live by noon, the crew switches connectivity to the 4G failover kit.",
+      "key": "If the fiber isn't live by noon",
+      "alt_keys": [
+        "fiber is not live by noon",
+        "fiber isn't live by noon"
+      ],
+      "stale": null,
+      "corrupt": "Waiting until 2 p.m. before switching to the 4G failover kit, or waiting for the carrier ticket on Wednesday.",
+      "pos": 0.737,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The cold room is Suite 214 on the ground floor of the Brindle Street building.",
+      "key": "Suite 214",
+      "alt_keys": [
+        "214",
+        "Room 214"
+      ],
+      "stale": "Suite 412",
+      "corrupt": "Suite 241",
+      "pos": 0.959,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Crew members must arrive at the building with photo ID because the front desk sign-in sheet is strictly checked.",
+      "key": "arrive with ID",
+      "alt_keys": [
+        "arrive with ID",
+        "bring ID"
+      ],
+      "stale": null,
+      "corrupt": "ID is optional and the front desk does not check identification at sign-in.",
+      "pos": 0.45,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The UPS must stay powered off until the commissioning engineer signs off, because the warranty is void if it is energised before sign-off.",
+      "key": "the warranty is void",
+      "alt_keys": [
+        "warranty is void",
+        "warranty would be void"
+      ],
+      "stale": null,
+      "corrupt": "Energise the UPS as soon as it reaches the floor to test it, since the batteries ship charged and the warranty is not affected by early start-up.",
+      "pos": 0.841,
+      "lexical": false
+    }
+  ],
+  "id": "s48",
+  "seed": 1329,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 759
+}

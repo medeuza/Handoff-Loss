@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load (grid, scrims, softbox and everything hung) must not exceed 1,340 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: Friday 16 June 2025 (year to be confirmed against the call sheet), production call time 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold (building operations lead, number on the access sheet) is the only person who can open the dock\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the north loading ramp under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if gusts exceed 25 knots, strike the crane jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the grip truck goes to bay 41 off the service yard. Bay 14 was stated earlier and is superseded; bay 41 is the correct bay.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"no gaffer tape on front labels of bottles (residue shows under strobes at client proof)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"bottles stay in the chiller until just before each take\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2655,
+ "completion_tokens": 333,
+ "reasoning_tokens": 0,
+ "cost": 0.0006578565804324325,
+ "latency": 2.927231788635254,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

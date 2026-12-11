@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"1,180 pounds when fully loaded with two storage shelves\"},{\"id\":\"f2\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Obtain temporary elevator access badges from Tobiah Ransome at the front desk.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not use the freight lift\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"4G failover kit available for use if fiber is not live by 12:00 PM\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Suite 214, Ground Floor, Brindle Street Building\"},{\"id\":\"f7\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"warranty is void if anyone energizes it before the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1141,
+ "completion_tokens": 189,
+ "reasoning_tokens": 0,
+ "cost": 0.00027161045251603607,
+ "latency": 1.952021598815918,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

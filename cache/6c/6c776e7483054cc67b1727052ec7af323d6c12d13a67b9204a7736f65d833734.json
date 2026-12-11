@@ -1,0 +1,12 @@
+{
+ "text": "**Catering Execution Brief**\n\n**Event Details**\n\n* Event Name: Brackenridge Mill Offsite\n* Date: Thursday, October 9th\n* Time: Load-in starts at 6:30 AM\n* Location: Brackenridge Mill (north bay off Tanner Row, gatehouse code to be confirmed with Tobias the porter)\n* Number of Guests: 43 (41 confirmed + 2 facilitators)\n\n**Catering Requirements**\n\n* Menu: Halal dinners for 29 guests, vegetarian dinners for 12 guests, and 2 facilitators (dietary requirements to be confirmed)\n* Special Requests:\n\t+ Label gluten-free trays separately\n\t+ No golf carts for the far car park\n\t+ Biscuit the dog is not a plus one\n* Weather Contingency: Use the covered tent on the south lawn if raining on Thursday afternoon\n\n**Logistics**\n\n* Delivery: Use the north bay off Tanner Row, gatehouse code to be confirmed with Tobias the porter (no trucks through Calder Street gate due to council work)\n* Packaging: Wooden pallets only (no plastic due to the sprung timber floor in the Orchard Room)\n* PO Number: PO-77812 (to be included on every invoice)\n* Total catering budget: $23,680 (after gratuity)\n\n**Special Notes**\n\n* All invoices must include the PO number (PO-77812)\n* Please ensure all catering staff are aware of the gatehouse code for delivery access\n* The venue contract was signed on September 2nd\n* The capacity of the Orchard Room is 60 seated\n* The venue's events manager is Ottilie Brandt\n* The parking invoice from last spring is a separate conversation\n* The last group was charged £312 for scratches\n* The janitor is Mr Ferrier, and he has the keys to the boiler room (not relevant to catering operations)\n\n**Confirmation of Details**\n\nPlease confirm that you have received and understood the above details. If any changes or updates are required, please notify us immediately.\n\n**Contact Information**\n\nFor any questions or concerns, please contact:\n\nTollgate Event Partners\nCatering Operations Coordinator\n Phone: [Insert Phone Number]\n Email: [Insert Email]\n\n**Confirmation of Receipt**\n\nPlease sign and return a copy of this execution brief to confirm receipt and understanding of the details.\n\nSignature: _____________________________\nDate: __________________________________",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1052,
+ "completion_tokens": 491,
+ "reasoning_tokens": 0,
+ "cost": 4.068009772972973e-05,
+ "latency": 3.4649033546447754,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

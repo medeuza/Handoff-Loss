@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rooftop deck load limit: 860 kg total for the whole terrace, including stage, speaker stacks\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Rooftop installation must be fully completed by this date\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote PO-64017 on every freight delivery slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open-flame heaters on the terrace.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast shows over 40% chance of rain after 15:00 on launch day, the tasting moves to the atrium\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vinho Verde tasting for 40 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Nothing goes to print until that sign-off is received.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No steel tub for the ice bath. The kit must be lightweight.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1907,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.00044684087348900904,
+ "latency": 1.9615478515625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

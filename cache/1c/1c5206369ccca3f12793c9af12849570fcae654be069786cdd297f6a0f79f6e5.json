@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Total rigged load must not exceed 1,340 kg.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"**DATE:** Friday, 16 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Only Ottilie Brandvold can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Avoid the north loading ramp due to a safety concern (drop on the far edge).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In case of high winds (above 25 knots), strike the jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip truck: Bay 41, Service Yard\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Do not use gaffer tape on the front labels of the bottles.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Bottles must stay in the chiller until just before each take to prevent condensation.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1437,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.00041464599614414417,
+ "latency": 2.1795663833618164,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

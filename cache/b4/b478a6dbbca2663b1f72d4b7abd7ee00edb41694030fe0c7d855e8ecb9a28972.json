@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner for 187 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final menu sign-off due by June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Please quote invoice reference PO-77812 on all client communications\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the service elevator for hot pans.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the ceremony is forced indoors, move the cocktail hour to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tablecloths: 71\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Defrost the walk-in the night before the event\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Scallops to be kept on ice in trays, not in the walk-in\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1280,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.00032688558530882887,
+ "latency": 2.424431085586548,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

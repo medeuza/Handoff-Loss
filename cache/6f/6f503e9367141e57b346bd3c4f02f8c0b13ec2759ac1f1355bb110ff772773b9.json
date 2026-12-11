@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"budget $18,450 incl. deposit\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 16 Oct (hard): Final headcount to Reggie.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice raised with PO-77812 on it\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"brief states it as a hard \\\"do not book for AV\\\" rule\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"brief says Orangery switch is to be briefed to staff before the first course\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Run sheet must use 07:45 (the 07:15 figure is superseded)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Dagmar has to confirm who the passenger is, so the shuttle firm can be rung\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"brief specifies insulated trolley, not open tray\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2103,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.00047720094642594597,
+ "latency": 2.094655752182007,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

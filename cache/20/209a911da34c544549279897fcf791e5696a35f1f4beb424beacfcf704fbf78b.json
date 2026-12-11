@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Hard ceiling for catering and staffing: $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event date: April 9. Doors open: 6:00 PM.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Pruitt Refrigeration reference: PO-44206. Must appear on every delivery slip, or the mill gate will not sign the vendor in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do NOT use the old Cordova backdrop\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast for event day shows more than 40% chance of rain, move the tasting bar into the loading bay tent. Otherwise, the tasting bar stays in the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final guest count: 215 (corrected from 240). Fennwick must requote for 215 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"batch code must face outward when stacked\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Guest list: paper only. No spreadsheets or guest data on any digital device (mill insurer requirement).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1751,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.0004895561761081082,
+ "latency": 2.964249610900879,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

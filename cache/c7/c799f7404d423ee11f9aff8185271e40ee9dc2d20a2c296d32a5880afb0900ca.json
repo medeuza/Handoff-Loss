@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The gross weight of the crate is 1,140 kilograms.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must arrive at the gate by November 14 before 9:40 AM.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift B must not be used due to its outdated rating and lack of inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the facilities team does not answer the phone by 7:30 AM, ring the security desk on extension 4418 and inform them of the Oakhaven delivery.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The execution brief must include a photograph of the tamper seal at the gate before unloading the unit.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cryogenic storage unit must not be tilted or laid on its side during transport.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1303,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.00035180064516468474,
+ "latency": 1.9455797672271729,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR FREIGHT AND EVENT OPERATIONS LEAD**\n\n**LAUNCH EVENT DETAILS**\n\n* Event Location: Hartwell Yard\n* Event Date: Friday, 14 November\n* Event Time: Doors open to the public at 08:30, sampling bar starts at 09:00 sharp\n* Freight Delivery: Must be sitting at Hartwell Yard before the press doors open on Friday, 14 November\n* Dock Booking Reference: BK-90263\n\n**FREIGHT DETAILS**\n\n* Number of Units: 1,147 (Ningbo line, matte Slate finish)\n* Packaging: Every pallet wrapped in blue stretch film\n* Units in Sealed Cartons: Must be kept in sealed cartons until the photo wall is lit\n* Units in Unsealed Cartons: Mugs can be removed from their cartons, but kettles cannot\n\n**SAMPLING BAR**\n\n* Start Time: 09:00 sharp\n* First Pour: Ready at 09:00 sharp\n* Catering: PO-55118 with Brindle and Sons, 23 guests for the VIP list plus crew\n\n**CONTINGENCY PLANNING**\n\n* East Service Lift: Out of commission until the end of November, all deliveries to go up the stairs with trolleys\n* Gantry Road Gate: If closed, driver to go to Carrow Lane gate instead\n* Mill Street: Closed for tram works\n* Photo Wall Power: Check before the sample run to avoid issues on the day\n\n**CATERING AND VIPS**\n\n* Catering: PO-55118 with Brindle and Sons, delivered to the VIP area by 08:30 on the launch day\n* VIP List: 23 guests plus crew\n\n**FREIGHT AND EVENT OPERATIONS LEAD RESPONSIBILITIES**\n\n* Ensure freight is delivered and set up before the press doors open on Friday, 14 November\n* Arrange for catering to be delivered to the VIP area by 08:30 on the launch day\n* Ensure sampling bar is set up and ready for the first pour at 09:00 sharp\n\n**CONTACTS AND REFERENCES**\n\n* Consolidator: Collects from the port on Thursday, 6 November, at 7:30 a.m. sharp, requires packing list, not commercial invoice\n* Dock Booking Reference: BK-90263\n* Catering PO: PO-55118 with Brindle and Sons",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 972,
+ "completion_tokens": 498,
+ "reasoning_tokens": 0,
+ "cost": 3.936009455855856e-05,
+ "latency": 4.883147716522217,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

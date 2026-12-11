@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start the copy in chunks of 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window: 9 November, 22:00 to 04:00 the following morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor: Anneliese Thorvaldsen, Quill Data, on the bridge line\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use --no-checksum.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag goes above 90 seconds during the copy: a. PAUSE the sync immediately. b. Switch the Harrowgate node to READ-ONLY.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback snapshot retention is 31 days. Use 31.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Lisbon branch customer address column is normalised to NFC before loading.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"FIRST ACTION OF THE RUN. Pause the nightly reconciliation cron on the old box. It writes to the same tables as the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2141,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005072310185700903,
+ "latency": 2.925084352493286,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

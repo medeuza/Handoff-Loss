@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Length: **14 ft 9 in clear span** between the posts. Use this exact length, not the nominal length.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Rough framing inspection:** Thursday, April 17. Rough framing must be complete and ready for sign-off before this date.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The inspection is booked under permit BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall. ... If any anchoring is needed near the cast iron stack, stop work and call Renata before proceeding.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the reading is **above 3.8%**, use **epoxy primer.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Spacing: **12 inches on center.** This supersedes the earlier 16-inch spacing shown on the framing sheet. The architect revised the drawings on Monday.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not park in the driveway. The driveway sewer lid is cracked and under city repair. Park the trailer on the cul-de-sac side.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a **½-inch expansion gap at every wall.**\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1872,
+ "completion_tokens": 337,
+ "reasoning_tokens": 0,
+ "cost": 0.0004899059769484685,
+ "latency": 2.1766867637634277,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

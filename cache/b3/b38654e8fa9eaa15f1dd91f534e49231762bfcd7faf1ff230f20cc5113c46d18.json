@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Keep stored material under 412 kg on the landing joists.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out starts on Monday, August 14, at 7:30 AM; the skip's only booked from 8 AM.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not vent the extractor fan into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter comes back above 4.5 per cent, switch to the epoxy primer instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"1,104 millimetres for the vanity unit, wall to wall.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Protect the pine boards in the hall floor with ply sheets, not cardboard.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1465,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "cost": 0.0003706106903538739,
+ "latency": 2.541914463043213,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

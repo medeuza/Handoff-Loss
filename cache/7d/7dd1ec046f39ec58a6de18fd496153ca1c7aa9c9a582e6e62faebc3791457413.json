@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load Limit: 860 kg (including the ice bath kit, which requires specific handling and setup)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete the event by 17 September, as the rooftop access permit expires that day\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Utilize LED heaters only, as per the venue's ban on open-flame heaters\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain, move the tasting indoors to the atrium if the forecast shows over 40% chance of rain after 15:00 on launch day\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest Count: 40\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Review and obtain Tomasz's signature by [Insert Date] before printing\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Confirm the event production vendor's understanding of the load limit and specific requirements for the ice bath kit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1249,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.0003455306301016217,
+ "latency": 2.3084475994110107,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

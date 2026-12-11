@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final headcount: 137 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Arrival time: 6:30 a.m. at the courtyard gate.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu will meet the crew at the courtyard gate on arrival.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift under any circumstances. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it has rained before 4:00 p.m., move the cocktail hour to the conservatory.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14. Do not use the figure of 11 seen in earlier notes\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The lemon curd tart must be kept on ice from delivery until plating. It slumps and loses its set if it warms.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"All cooking must be done by induction\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2041,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.00048743097100252254,
+ "latency": 2.034616470336914,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

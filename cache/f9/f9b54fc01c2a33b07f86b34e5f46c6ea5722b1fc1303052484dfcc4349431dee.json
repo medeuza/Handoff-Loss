@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The crate plus pallet must stay under the freight lift's weight limit of 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The drop date is Thursday, September 11th, morning slot.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"If dock B is being resurfaced, use alternative dock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the crane is not available on the drop day, use the north ramp instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The drop location is Room 3.41 in the north wing.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Veloxa cryostat must be kept upright during transport, and the lid must be strapped down before any lift.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pre-registered with security: Yes, for parking permit and to avoid sitting at the gate\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1206,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00033777561147099104,
+ "latency": 2.8595616817474365,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

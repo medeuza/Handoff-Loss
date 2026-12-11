@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The carrier will arrive on Thursday, 11 September, morning slot\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the carrier will use the correct dock (not dock B)\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The crane will be used to lift the cryostat, so the north ramp should be used instead of the lift\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"ensure it is stored in Room 3.41\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The internal oil reservoir is not sealed for tilting, so the cryostat must not be tilted during transport\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the drivers are pre-registered with security and have a visitor pass\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1192,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.00031566555835387385,
+ "latency": 1.7179949283599854,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

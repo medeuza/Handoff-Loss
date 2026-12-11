@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Length: **14 ft 9 in clear span** between the posts. Use this exact length, not the nominal length.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Rough framing inspection: Thursday, April 17. Rough framing must be complete and signed off before the inspector's visit that morning.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Permit: BR-2291-K\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not drill into the cast iron stack on the north wall. If any anchoring is needed near the cast iron stack, stop work and call Renata before proceeding.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the reading is **above 3.8%**, use **epoxy primer.**\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Spacing: **12 inches on center.** This supersedes the 16-inch spacing on the framing sheet. Do not frame at 16 inches.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not park in the driveway. Park the trailer on the cul-de-sac side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Leave a **½-inch expansion gap at every wall.** Gaps will be concealed by shoe molding.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1996,
+ "completion_tokens": 719,
+ "reasoning_tokens": 322,
+ "cost": 0.0002795506715915916,
+ "latency": 2.833763360977173,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rated 1,740 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"deadline for handover: 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site contact for gate access and sign-off: Marisol Brankovic\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid the east loading ramp due to ongoing warranty inspection\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"split frame and use stair-climber on stair B if freight lift is down\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install 15 racks\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gate 3 is currently under resurfacing and should be avoided by Corvane's crew\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Avoid using cardboard past the airlock due to particle count concerns\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1219,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.00032078057064216216,
+ "latency": 2.0466413497924805,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

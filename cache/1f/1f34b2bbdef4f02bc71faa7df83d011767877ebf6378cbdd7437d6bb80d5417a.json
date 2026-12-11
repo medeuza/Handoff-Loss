@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Calder Hall, plenary in theatre style for **212 seats**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hall handed to Marrowgate, stage build complete, by **18:30 on 9 October**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Priya asked for the gate code (**GATE-4471**) to go into the brief, but **kept off the public sheet**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift: Out of service since August; engineers have not signed it off. **Do not use.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wet weather (Thursday, if rain): Vans unload in the **covered bay at the back** with the roller shutter, not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Registration desk time: first said 08:30, corrected by Priya to **08:15**. Use 08:15.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer access: Approach from **Weir Lane** because the van turning circle is tight.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Posters: Blue adhesive strips only, **no pins**. Corridor walls are listed heritage plaster; the council will fine for damage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1786,
+ "completion_tokens": 341,
+ "reasoning_tokens": 0,
+ "cost": 0.00047835594920072076,
+ "latency": 2.046478271484375,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

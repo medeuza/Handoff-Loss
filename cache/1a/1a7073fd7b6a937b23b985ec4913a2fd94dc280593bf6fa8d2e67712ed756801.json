@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget: $23,680 for the full three-day block, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: October 9, 6:30 a.m. Venue hard date.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every invoice carries PO-77812. Invoices without it will be rejected by accounts payable.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Calder Street gate is prohibited for all delivery vehicles.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: rain on the morning service. Response: move service to the covered tent on the south lawn. Not the pergola.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29 (corrected from 24 on the call; use 29).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free: count UNCONFIRMED. Hannah requested separate labelling.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pallets: wooden only, no plastic feet, for the Orchard Room sprung floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2070,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0005388912946306307,
+ "latency": 1.9457924365997314,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

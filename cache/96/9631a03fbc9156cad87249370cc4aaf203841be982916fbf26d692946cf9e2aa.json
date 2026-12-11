@@ -1,0 +1,12 @@
+{
+ "text": "<<<\nEXECUTION BRIEF FOR REMOVAL CONTRACTOR'S OPERATIONS CREW\n\n**Move Details**\n\n* Date: 14 August\n* Time: 06:30 to 14:00\n* Location: Quillfeather Court, 11th floor\n* Access: Service entrance (locks at 14:00 sharp)\n* Contact: Dagny Oyelaran, Building Manager, will meet the crew at the Kestrel Road loading bay and sign them in\n\n**Lift Information**\n\n* Freight lift: Block A (not Block C)\n* Lift limit: 1,870 kg per load (no double-stacking pallet jacks)\n* No use of the Block C goods lift, as it is out for cable inspection until the end of the month\n\n**Parking and Loading**\n\n* Van parking: Bay 2 at Kestrel Road (if occupied, use Bay 4 instead, located on the Lantern Lane side)\n* Parking permits: 14 remaining from the old building (to be used or returned)\n* Parking invoice 55871 has been forwarded to AP for processing\n\n**Special Items**\n\n* Varenne coffee machine: to be descaled before the move; it is coming with us, as per the client's instructions\n* Three printers, including the large Kyocera, weighing a ton\n* Glass partitions: to be wrapped in blue moving blankets (not plastic film) as per the client's instructions\n\n**Induction and Safety**\n\n* Crew to be briefed on the assembly point and emergency procedures\n* Fire safety panel key to be returned to reception before leaving the old building\n* The fire safety panel key must not be taken on the van with the rest of the items\n\n**Budget and Equipment**\n\n* Budget: £12,400 all-in, approved by Wilhelmina\n* Equipment: to be used in accordance with the client's instructions (e.g. no double-stacking pallet jacks)\n\n**Confirmation**\n\nThis execution brief has been prepared in accordance with the client's instructions and is to be used by the removal contractor's operations crew for the move from Harrowgate Mews to Quillfeather Court on 14 August.\n\nNote: The Varenne coffee machine is coming with us, and the budget for the move is £12,400 all-in, approved by Wilhelmina.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 974,
+ "completion_tokens": 480,
+ "reasoning_tokens": 0,
+ "cost": 3.868009292492493e-05,
+ "latency": 4.778899192810059,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

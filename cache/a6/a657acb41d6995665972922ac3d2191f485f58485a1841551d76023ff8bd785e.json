@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Throughput cap | 2,317 requests per second. This is a HARD CAP ... Never exceed it.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover window start **Thursday, 21:40 UTC**\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**Change ticket:** CHG-58213\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use the blue-green switch on the Fenwick cluster. It is disabled ...\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If p99 latency remains ABOVE 900 ms for the full two minutes, you MUST fail back to the warm standby. Do not wait for approval or engineering.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Release build | ledger-svc **4.11.3** ... Do NOT deploy ledger-svc **4.11.2**. It failed soak testing ...\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Step 2: Drain the retry queue (before the first write lands)\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Pause the nightly reconciliation job ... It MUST be paused before cutover. If it runs mid-migration it will double-post the batch.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 3224,
+ "completion_tokens": 729,
+ "reasoning_tokens": 345,
+ "cost": 0.0003434508251051052,
+ "latency": 4.561035394668579,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

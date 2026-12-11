@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the field team's actual number of company cars\",\n      \"correct_information\": \"11 company cars\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of bays in the lower lot\",\n      \"correct_information\": \"8 bays\",\n      \"reason\": \"the landlord confirmed 8 bays by email on June 11\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the deadline for confirming the catering for the open house with Ruth\",\n      \"correct_information\": \"Thursday, June 11\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the plan for moving the racks up the east stairwell if the freight lift is unavailable\",\n      \"correct_information\": \"two people per rack, with extra porters booked\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of Dell monitors\",\n      \"correct_information\": \"28 units\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the deadline for sending the rack list to Teodor Auclair\",\n      \"correct_information\": \"tonight\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not doing the Friday lunch during the move\",\n      \"correct_information\": \"Dev already told Ben no\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the deadline for photographing the Ferrier loading dock\",\n      \"correct_information\": \"before leaving\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using Lift Two\",\n      \"correct_information\": \"out of service\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1779,
+ "completion_tokens": 372,
+ "reasoning_tokens": 0,
+ "cost": 5.046012122522523e-05,
+ "latency": 5.781602382659912,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

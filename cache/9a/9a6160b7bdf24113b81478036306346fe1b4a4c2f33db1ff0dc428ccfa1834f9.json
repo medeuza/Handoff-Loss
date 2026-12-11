@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure catering services meet the budget cap of $18,450 (including service charge)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm final headcount with Dariusz Vangeest at Ossery Ridge Lodge by March 14\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Be prepared to move dinner to the covered pavilion if it rains on Saturday\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Provide catering services for 37 guests\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Ensure wheelchair ramp is available for the coach from the station\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"as the app will not be reliable due to the valley's poor signal\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1343,
+ "completion_tokens": 798,
+ "reasoning_tokens": 583,
+ "cost": 0.0004081509805405406,
+ "latency": 4.153169870376587,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The weight limit for each freight load is 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move Date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"Teodor Auclair's key card is required for access to Caddow Yard building.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If Lift One is unavailable, please use the alternative lift or stairwell access.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Please park the truck in the designated area in the lower lot, which has been corrected to 8 bays.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Please photograph the Ferrier loading dock before leaving for deposit dispute resolution.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1314,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.00033579560671423425,
+ "latency": 2.5665926933288574,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

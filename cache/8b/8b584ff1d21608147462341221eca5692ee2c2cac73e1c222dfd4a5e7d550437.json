@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap: $18,450 including delivery and the anti-vibration kit\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"Installation must be completed by March 14, with no slipping on this deadline\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east freight lift for delivery\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Power check: To be done by Facilities on Thursday, with a fallback to staging room 0.07 if not ready\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery location: Loading Bay 6 at the back of Building C\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Crate handling: To be kept upright at all times\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Anti-vibration pads: To be placed under the feet before levelling\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1097,
+ "completion_tokens": 705,
+ "reasoning_tokens": 382,
+ "cost": 0.0002311005551951952,
+ "latency": 3.4414174556732178,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

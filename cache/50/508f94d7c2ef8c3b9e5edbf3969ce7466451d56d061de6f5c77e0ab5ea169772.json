@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The event is a three-day offsite at Lake Tamsin Lodge for 46 guests.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"ensure that the payment is made against PO-40917 by August 27 at 4 p.m.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The catering deposit must be paid against PO-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"not on the corporate card\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The budget cap is $16,980.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Hallam Coaches, which will drop at the north gate, not the main gate... The main gate road is closed for resurfacing until the end of the month.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The buffet setup requires the nut-free station to be opened first, before any other line, due to cross-contact concerns.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1290,
+ "completion_tokens": 769,
+ "reasoning_tokens": 396,
+ "cost": 0.00030799573992792794,
+ "latency": 4.158926725387573,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

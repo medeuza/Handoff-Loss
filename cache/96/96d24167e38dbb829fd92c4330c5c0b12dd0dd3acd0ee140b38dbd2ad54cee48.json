@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Plan to 137 guests and 14 vegetarian plates.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"LOAD-IN (August 9, 6:30am)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu, venue site manager, will meet the crew there.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT USE THE EAST SERVICE LIFT. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains before 4pm, move cocktail hour to the conservatory.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Earlier figures of 11 vegetarian plates and the superseded guest list are void.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"DESSERT STAYS ON ICE from delivery until the moment of plating. It slumps otherwise.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No gas, no open flame, no camping stoves. This is a condition of the venue's insurance\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1765,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.00043991085684036034,
+ "latency": 2.252089023590088,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

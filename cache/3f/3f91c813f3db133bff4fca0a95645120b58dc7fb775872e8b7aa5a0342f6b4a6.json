@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm replication lag is under 38s. If at or above 38s, do not start\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Thursday, April 17, opens 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change record: CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do **not** run `VACUUM FULL` on `orders_archive` at any point in the window. State this as an explicit prohibition with the reason (exclusive lock, will blow the window).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Mismatch: restore from the **03:00 snapshot** and rerun. **Do not hand-patch rows.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Target replica port: **5432**. Add a bold warning that an earlier email said 5433; it is wrong\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable the billing nightly reindex job.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Lock `invoice_seq` before the copy starts. This is a hard lock and must precede the copy. Explain in one line why (finance ETL reads it every 15 min; a mid-copy read causes duplicate invoice numbers).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1790,
+ "completion_tokens": 343,
+ "reasoning_tokens": 0,
+ "cost": 0.0004803359539574775,
+ "latency": 2.218257188796997,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

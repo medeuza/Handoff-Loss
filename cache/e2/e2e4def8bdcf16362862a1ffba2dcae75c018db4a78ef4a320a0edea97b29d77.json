@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Location and crew budget: $18,450 (hard ceiling)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot Date: June 19\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dagny Pollitt (gate attendant and pier shed key holder)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone usage over the pier\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If gusts exceed 18 knots, the shoot will move to the boathouse cyc\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Van Parking: Lower lot only (cannot park on pier side)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Gaffer tape to be used on all deck cable runs (to prevent damage to pier boards)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1301,
+ "completion_tokens": 240,
+ "reasoning_tokens": 0,
+ "cost": 0.0003730658962522523,
+ "latency": 1.7601442337036133,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

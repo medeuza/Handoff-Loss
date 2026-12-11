@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 all-in, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount is confirmed with Dariusz Vangeest by 14 March (firm)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference: PO-77812 (use on every invoice and every email)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT book the Heron Room. Its ceiling projector failed in January and there is no spare.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wet Saturday: move the dinner from the terrace to the covered pavilion.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: 37 guests. Plan all catering, vendor sheets and quote checks on 37. Any reference to 34 is superseded and must not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm a wheelchair ramp for one attendee. This must be confirmed with the coach company before Friday.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print 40 paper copies of all agendas. There is no phone signal past the lodge gate, so paper is the only reliable source.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2467,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.0006149564773693695,
+ "latency": 2.0006608963012695,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Throughput cap during cutover: 2,317 requests per second. ... It must not be exceeded.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover window: Thursday, starting at 21:40 UTC.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: CHG-58213.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"do not use the blue-green switch on the Fenwick cluster ... Use a straight in-place swap.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback trigger: if p99 latency remains above 900 ms for two minutes after cutover, fail back to the warm standby ... without waiting for approval.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Release build: ledger-svc v4.11.3. ... ledger-svc v4.11.2 is dead ... must not be deployed by anyone.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Before the first write lands, the retry queue must be drained. Marisol owns this step ...\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Before cutover, the nightly reconciliation job must be paused. Reason: it writes to ledger_entries and would double-post the batch ...\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2060,
+ "completion_tokens": 647,
+ "reasoning_tokens": 0,
+ "cost": 0.0005295012720720722,
+ "latency": 3.879176378250122,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

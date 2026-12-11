@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Check the connection pool is capped at 318 for the Tartu hall.\"}, {\"id\": \"f2\", \"label\": \"distorted\", \"quote\": \"Verify the cutover slot is Thursday, November 13, starting at 22:00 local.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Review the change ticket (CHG-40417)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the --force-drain flag during the cutover process.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the freeze window is 35 minutes per hall.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Rotate the TLS certificates on the edge nodes in the Tartu hall\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Disable the tokenizer flag for the Baltic tenants to prevent issues with their nightly settlement export.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1419,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.00037556070224576576,
+ "latency": 2.1940579414367676,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

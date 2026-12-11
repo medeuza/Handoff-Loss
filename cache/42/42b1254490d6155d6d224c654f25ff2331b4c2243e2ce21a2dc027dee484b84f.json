@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Confirmation of Hollis Freight rebooking the move twice already\",\n      \"correct_information\": \"Include a note to confirm with Hollis Freight about the rebooking and potential changes to the truck schedule\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Weight limit\",\n      \"correct_information\": \"The correct weight limit is 1,870 kg per freight load, not 1,780 kg\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Photograph of the Ferrier loading dock before leaving\",\n      \"correct_information\": \"Include a note to photograph the Ferrier loading dock before leaving to settle the deposit dispute\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Drive trays not shock-rated\",\n      \"correct_information\": \"Include a note to remove drive trays before handling the racks, as they are not shock-rated and could damage the backplane\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Hand truck and extra porters for rack transport\",\n      \"correct_information\": \"Include a note to arrange for hand trucks and extra porters for transporting the racks up the east stairwell, if the freight lift is unavailable\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Teodor Auclair's full name and vehicle plate\",\n      \"correct_information\": \"Include a note to send Teodor Auclair's full name and vehicle plate to him by Thursday, as per his request\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Rack list and drive labels to Teodor Auclair\",\n      \"correct_information\": \"Include a note to send the rack list and drive labels to Teodor Auclair by Thursday, as per Dev's plan\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Confirmation of Pelham's catering\",\n      \"correct_information\": \"Include a note to confirm with Pelham's about the catering for the open house\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Contact information for Operations lead and Facilities coordinator\",\n      \"correct_information\": \"Include contact information for the Operations lead and Facilities coordinator in the execution brief\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1877,
+ "completion_tokens": 485,
+ "reasoning_tokens": 0,
+ "cost": 5.69401367927928e-05,
+ "latency": 6.3478522300720215,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

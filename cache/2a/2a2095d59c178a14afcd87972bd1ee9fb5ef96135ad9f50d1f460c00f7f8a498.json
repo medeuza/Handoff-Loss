@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Seated dinner guest count: 187 guests.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final menu sign-off: June 14.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"PO-77812 must be quoted on every communication and document sent from the couple's side to Brindle & Sorrel Kitchens\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use the service elevator for hot pans.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the ceremony is forced indoors: the cocktail hour moves to the Larkspur Room (capacity up to 120).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Linen hire: 71 tablecloths. This figure was corrected by Tobias Veyhe and supersedes the earlier figure of 64.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Walk-in cold room: must be defrosted the night before the event.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Scallops: keep on ice in trays. Do NOT store in the walk-in cold room, because the walk-in door seal leaks and meltwater contaminates plating.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1600,
+ "completion_tokens": 721,
+ "reasoning_tokens": 347,
+ "cost": 0.00026025062522522523,
+ "latency": 3.128572463989258,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

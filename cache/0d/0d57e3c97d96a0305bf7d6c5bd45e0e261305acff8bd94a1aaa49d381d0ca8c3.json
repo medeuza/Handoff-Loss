@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Meet Ingrid Thackeray-Ossu for confirmation of induction sockets\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the cocktail hour is moved to the conservatory due to rain, please set up the bar in the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"There are 14 vegetarian guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The dessert, lemon curd tart, must be kept on ice until plating.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cooking must be done using induction due to the orangery's insurance no-open-flame clause.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1099,
+ "completion_tokens": 234,
+ "reasoning_tokens": 0,
+ "cost": 0.0003357758066666667,
+ "latency": 4.044792175292969,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

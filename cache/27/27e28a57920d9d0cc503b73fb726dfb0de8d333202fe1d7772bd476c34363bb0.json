@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"distorted\",\n      \"quote\": \"Start canary at 6.8 percent of eu-west ingress traffic.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Canary window opens: October 17, 21:40 UTC (do not start earlier)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The pipeline must reference CHG-30478. If it references any other change record, stop.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not enable feature flag `ledger_v2` in eu-west.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the canary 5xx rate exceeds 0.8 percent: execute blue-pool failover (Section 4).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Move hosts in batches of **9 hosts per batch**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue before the flip. If it is not drained, in-flight invoices will replay twice.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the old certificate bundle attached until after the flip. The edge caches the old chain for about a day, and clients holding it will fail the handshake if it is removed.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1992,
+ "completion_tokens": 739,
+ "reasoning_tokens": 358,
+ "cost": 0.0002843506831231231,
+ "latency": 2.6466517448425293,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

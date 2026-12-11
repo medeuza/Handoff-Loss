@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Main shoot day\",\n      \"correct_information\": \"October 9, not October 19\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Crew count increase notification to the front office\",\n      \"correct_information\": \"Notify the front office about the crew count increase to 31 people\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Lot gate code\",\n      \"correct_information\": \"Forward the new lot gate code to the crew by Dragan\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Gravel condition check for the tent location\",\n      \"correct_information\": \"Check the gravel condition before setting up the tent in the courtyard\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Generator power requirements\",\n      \"correct_information\": \"The client is responsible for meeting the generator power requirements of 120V, 20A\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Drone operator's licence ID forwarding\",\n      \"correct_information\": \"Forward the drone operator's licence ID (UAS-88016) to the relevant parties\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Weather contingency\",\n      \"correct_information\": \"Switch to the back dock if gusts on the roof exceed 25 mph, not just rain on October 10\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Crew parking confirmation\",\n      \"correct_information\": \"Confirm that parking for the grip truck is still open\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Van spaces\",\n      \"correct_information\": \"Book 37 van spaces on the north lot, not 14\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Client's campaign launch impact\",\n      \"correct_information\": \"Any delays will impact the client's campaign launch on October 9\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1677,
+ "completion_tokens": 436,
+ "reasoning_tokens": 0,
+ "cost": 5.0980122474474474e-05,
+ "latency": 3.877572774887085,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

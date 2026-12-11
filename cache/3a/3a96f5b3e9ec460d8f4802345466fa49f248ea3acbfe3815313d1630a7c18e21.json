@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The payload limit is 1,285 kg, so the crates travel in **two trips**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**06:40:** Coach departs college car park.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Sign in at the gatehouse with Ruth Abernethy-Quaye. Do not rely on the duty ranger\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds. Students use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The lower track floods. Use the **upper gravel road** and enter via the **Lanterne lay-by**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 total: 37 students and 4 staff** (Marek's later correction). Oriana's earlier figure of 34 students is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Printed risk forms, signed by every teacher, must be presented at the reserve office.** The office will not accept the PDF.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stay behind the orange tape on the scree slope. No exceptions.** This is a condition of the quarry insurer following the 2019 rockfall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2486,
+ "completion_tokens": 334,
+ "reasoning_tokens": 0,
+ "cost": 0.0006306315150270271,
+ "latency": 2.54335355758667,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

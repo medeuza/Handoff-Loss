@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The movers' budget cap is $18,450 total.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"6:30 a.m.: Crew arrives.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase order PO-58213 was raised by Finance.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"North loading dock is closed for resurfacing until 20 June. Movers must not use it under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the east core lift is out of service on the day, carry all loads down stairwell C on dollies.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Scope: 221 workstations (use 221 throughout; the floor plan is being reissued by Wendeline before Thursday).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"All cleaners must be fully out of the fourth floor before the crew starts.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wrap glass whiteboards in foam sheeting. Do not use cling film. The landlord charges for adhesive residue left on glass.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1541,
+ "completion_tokens": 778,
+ "reasoning_tokens": 0,
+ "cost": 0.0005431013047447449,
+ "latency": 5.303768157958984,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

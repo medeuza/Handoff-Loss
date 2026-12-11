@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The budget cap for the full block is $23,680, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in is Thursday, October 9 at 6:30 AM.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every invoice must carry PO-77812; accounts payable will reject any invoice without it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate. It is closed for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on the morning of service, move service to the covered tent on the south lawn. Do not use the pergola.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal: 29 (corrected figure, confirmed by Tobias; this supersedes the earlier figure of 24).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays must be labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wooden pallets only. Plastic-footed pallets are prohibited. Reason: Plastic feet scratch the sprung timber floor in the Orchard Room. Charges: The mill charges per scratch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1955,
+ "completion_tokens": 1347,
+ "reasoning_tokens": 1027,
+ "cost": 0.0012115979107387388,
+ "latency": 6.392127752304077,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

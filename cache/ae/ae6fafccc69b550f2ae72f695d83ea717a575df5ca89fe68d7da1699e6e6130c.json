@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, November 13, starting at 22:30 local\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the error rate climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Rotate the TLS certificates on the edge nodes in the Tartu hall.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the tokenizer flag is kept off for the Baltic tenants.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1299,
+ "completion_tokens": 215,
+ "reasoning_tokens": 0,
+ "cost": 0.0003148405563718919,
+ "latency": 1.954200029373169,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Execute the row copy in batches of 14,260 rows per batch.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Inventory Database Freeze (22:00, March 14)\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Review the change ticket CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Confirm the write-behind cache on the target replication side is disabled.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If replication lag exceeds ninety seconds, pause the runner and notify Tobias.\"},{\"id\":\"f6\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Verify the reporting cron on db-replica-7 is disabled.\"},{\"id\":\"f8\",\"label\":\"distorted\",\"quote\":\"Stop the carrier EDI feed read before order writes.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1188,
+ "completion_tokens": 2372,
+ "reasoning_tokens": 2177,
+ "cost": 0.00172014893248,
+ "latency": 11.766371488571167,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

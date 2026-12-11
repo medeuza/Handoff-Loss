@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the first step of the rollout, which is 4.7 percent of checkout traffic\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday at 02:40 UTC: The overnight SRE shift will initiate the rollout\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHANGE ID: CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm that the rollout is not routed through eu-west-tmp.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the settlement queue depth exceeds 900 messages, the system will drain to the secondary queue instead of rolling back\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the batch size is 18 hosts per batch\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"holding for up to 20 minutes before advancing\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1209,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.0003625058708828829,
+ "latency": 2.018017530441284,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

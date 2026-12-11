@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Planner**\n\n**PART 1 - FACT LEDGER**\n\n1. The chunk size for the import job is 4,217 rows.\n2. The rollback snapshot retention is 31 days.\n3. The storage team has a quota for the 2.4 TB storage space.\n4. The vendor's ledgerload tool has a flag, --no-checksum, which speeds up the load but allows corrupt rows to pass through without warning.\n5. The replication lag monitoring should be set up to pause the sync and switch to read-only on the Harrowgate node if lag exceeds 90 seconds.\n6. The vendor contact is Anneliese Thorvaldsen at Quill Data.\n7. The change ticket for the migration is CHG-50931.\n8. The window for the migration is November 9, starting at 22:00 and closing at 04:00 the next morning.\n9. The rack space used is 3 units in cabinet B-7 at the Harrowgate site.\n10. The Lisbon branch customer address column is normalized to NFC before loading.\n11. The nightly reconciliation cron should be paused on the old box before the migration.\n12. The Glasgow branch move is scheduled for next quarter with seventeen branches.\n\n**PART 2 - NOTES**\n\nPlease ensure that the runbook reflects the correct chunk size, rollback snapshot retention, and replication lag monitoring settings. Also, confirm the rack space and storage quota with the facilities team. The vendor contact and change ticket should be verified with the vendor support engineer. The Glasgow branch move should be noted in the plan and the scope document. Additionally, please keep the scope document up-to-date and ensure that the finance team is aware of the out-of-scope items.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1136,
+ "completion_tokens": 355,
+ "reasoning_tokens": 0,
+ "cost": 3.6920088696696694e-05,
+ "latency": 4.001943349838257,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

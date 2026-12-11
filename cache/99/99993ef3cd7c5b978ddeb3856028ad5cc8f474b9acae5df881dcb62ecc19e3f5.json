@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The third-floor slab is rated at 1,870 kg per freight load. No load may exceed this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair, Building Manager, Caddow Yard. Sole authority for key cards and lobby access on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Caddow Lift Two is OUT OF SERVICE until the service contractor finishes. Do NOT use Lift Two for the racks\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Route racks up the east stairwell on a hand truck, two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The lower lot has eight bays. This figure was corrected from six\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Last-load crew photographs the loading dock before leaving. Keep these photos; they are needed for the disputed deposit with the Ferrier landlord.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Drive trays are NOT shock-rated. Handle drives flat and carefully; a tilt could crack the backplane.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2675,
+ "completion_tokens": 307,
+ "reasoning_tokens": 0,
+ "cost": 0.0006026012476872074,
+ "latency": 2.06109356880188,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

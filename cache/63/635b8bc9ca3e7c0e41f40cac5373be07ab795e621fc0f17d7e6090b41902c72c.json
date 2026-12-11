@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guests: 137 (confirmed the previous night by the bride's aunt; the older list is superseded).\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the intake notes say delivery is Friday 9 August at 6:30am. This is three weeks before the event\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Site contact: Ingrid Thackeray-Ossu, who meets the crew at the courtyard gate.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Lift: do not use the east service lift. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain before 4pm, move to the conservatory (about 40 seats, bar by the palms).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14 (use this figure, not the earlier 11).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dessert: lemon curd tart, kept on ice until plating (it slumps otherwise, per Pim's test).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Induction only. No gas or open flame (venue insurer's clause).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1518,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0004215958128403605,
+ "latency": 2.1660921573638916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

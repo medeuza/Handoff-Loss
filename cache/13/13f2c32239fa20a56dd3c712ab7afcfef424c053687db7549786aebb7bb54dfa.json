@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total cost of the delivery\",\n      \"correct_information\": \"Total ex-VAT comes to 38,900 euros\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Delivery date and time\",\n      \"correct_information\": \"The delivery is scheduled for Thursday, between 8 and 11 am, but the client material states that the driver can do Thursday, between 8 and 11 am, which implies that the delivery is on Thursday, but the exact date is not specified. However, it is mentioned that the delivery needs to land on or before June 9.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The names and identifiers of the team members for the receiving and installation teams\",\n      \"correct_information\": \"Tadeusz Okonkwo-Lind (Lab Manager) and Priya Ranganathan-Bell (Brisk Vacuum Systems) are mentioned, but their team members are not specified.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The contact information for Tadeusz Okonkwo-Lind (Lab Manager) and Priya Ranganathan-Bell (Brisk Vacuum Systems)\",\n      \"correct_information\": \"Their contact information is not specified in the final deliverable.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the prohibition on using the north service lift\",\n      \"correct_information\": \"The lift is rated for 450 kg and the team there will be upset if it breaks again, that's the third time since January.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The quantity of pallets for the racks and other equipment\",\n      \"correct_information\": \"The client material states that there are 5 pallets in total, but the final deliverable states that there are 3 pallets for the racks and other equipment.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1612,
+ "completion_tokens": 417,
+ "reasoning_tokens": 0,
+ "cost": 4.8920117525525525e-05,
+ "latency": 4.2086405754089355,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

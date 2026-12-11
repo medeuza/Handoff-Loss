@@ -1,0 +1,12 @@
+{
+ "text": "**Catering Execution Brief**\n\n**Event Details**\n\n* Event Name: Brackenridge Mill Offsite\n* Date: [Insert Date]\n* Time: [Insert Time]\n* Location: Brackenridge Mill (with contingencies for the covered tent on the south lawn in case of rain)\n\n**Catering Details**\n\n* Headcount: 43 (41 confirmed attendees + 2 facilitators)\n* Dietary Requirements:\n\t+ 29 halal dinners\n\t+ 12 vegetarian dinners\n* Special Requests:\n\t+ Label gluten-free trays separately\n\t+ No golf carts for the far car park\n\t+ Biscuit the dog is not a plus one\n* Packaging Rules: Use wooden pallets only, no plastic due to the sprung timber floor in the Orchard Room\n\n**Logistics**\n\n* Delivery: Use the north bay off Tanner Row, gatehouse code 4471. No trucks through Calder Street gate due to council work.\n* Weather Contingency: Use the covered tent on the south lawn if raining on the morning.\n* PO Number: PO-77182 (to be included on every invoice)\n\n**Special Notes**\n\n* Please ensure all catering staff are aware of the event details and contingencies.\n* Confirm with the catering operations coordinator at Tollgate Event Partners to ensure they have all necessary information to execute the catering plan.\n\n**Confirmation of Details**\n\nPlease confirm that you have received and understood the following details:\n\n* Event name, date, time, and location\n* Headcount and dietary requirements\n* Special requests and packaging rules\n* Delivery and weather contingency details\n* PO number and invoice requirements\n\nBy confirming, you acknowledge that you have all necessary information to execute the catering plan for the Brackenridge Mill Offsite event.\n\n**Acknowledgement**\n\nPlease sign and return a copy of this document to confirm that you have received and understood the details outlined above.\n\nSignature: ______________________________\nDate: __________________________________\n\nNote: Please ensure that the catering operations coordinator at Tollgate Event Partners signs and returns a copy of this document to confirm that they have all necessary information to execute the catering plan.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 540,
+ "completion_tokens": 431,
+ "reasoning_tokens": 0,
+ "cost": 2.8040067363363364e-05,
+ "latency": 5.652677059173584,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

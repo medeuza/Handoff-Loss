@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest Count: 46\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Catering Deadline: August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Catering Deposit: To be paid against PO-40917\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget Cap: $16,980\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Drop-off Location: North gate, not the main gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Nut-free station must be opened first due to cross-contact concerns\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1148,
+ "completion_tokens": 245,
+ "reasoning_tokens": 0,
+ "cost": 0.00030972554408360364,
+ "latency": 2.0361905097961426,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

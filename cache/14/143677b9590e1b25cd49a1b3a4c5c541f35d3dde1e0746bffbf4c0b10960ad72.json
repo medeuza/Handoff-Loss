@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [\n  {\"kind\": \"missing\", \"what\": \"the correct retention period for the rollback snapshot\", \"correct_information\": \"31 days\"},\n  {\"kind\": \"incorrect\", \"what\": \"the number of storage units in cabinet B-7\", \"correct_information\": \"3 units, but the facilities list still shows the old cabinet number\"},\n  {\"kind\": \"missing\", \"what\": \"the reason for not using the --no-checksum flag\", \"correct_information\": \"it allows corrupt rows to pass through without warning\"},\n  {\"kind\": \"missing\", \"what\": \"the reason for pausing the nightly reconciliation cron\", \"correct_information\": \"it writes to the same tables\"},\n  {\"kind\": \"missing\", \"what\": \"the number of callers the bridge line can take\", \"correct_information\": \"14 callers\"},\n  {\"kind\": \"missing\", \"what\": \"the reason for not pulling the 412 open invoices into the scope doc\", \"correct_information\": \"they are out of scope and will be addressed in the November close\"},\n  {\"kind\": \"missing\", \"what\": \"the next quarter's Glasgow branch move\", \"correct_information\": \"next quarter with 17 branches\"},\n  {\"kind\": \"missing\", \"what\": \"the reason for bringing your own tea on the 9th\", \"correct_information\": \"the kitchen kettle at Harrowgate has been dead since August\"}\n]}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1634,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 4.4400106666666665e-05,
+ "latency": 3.699228048324585,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

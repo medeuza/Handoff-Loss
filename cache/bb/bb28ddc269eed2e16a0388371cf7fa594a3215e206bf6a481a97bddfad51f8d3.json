@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Weather contingency scope is described as unconfirmed, and the brief says not to assume the rule applies to any particular day until Tobias confirms.\", \"correct_information\": \"Dagny stated the rule plainly: if it is raining that morning, switch to the covered tent on the south lawn, not the pergola. Tobias replied 'Yep.' No uncertainty about the scope of the rule was raised in the call.\"}, {\"kind\": \"incorrect\", \"what\": \"The brief states that any damage caused by non-compliant pallets is the caterer's responsibility to resolve.\", \"correct_information\": \"The client material only says plastic pallets are prohibited because they scratch the Orchard Room's sprung timber floor and the mill charges per scratch (the last group paid £312). It does not assign liability to the caterer.\"}, {\"kind\": \"incorrect\", \"what\": \"The gluten-free tray count is described as not yet supplied, and the brief says not to finalise tray quantities until it is confirmed.\", \"correct_information\": \"The client material does not mention a gluten-free tray count or any pending confirmation of one. It only says gluten-free trays must be labelled separately from regular trays (Hannah).\"}, {\"kind\": \"incorrect\", \"what\": \"The brief says the full dietary sheet is still pending and that dietary totals must not be finalised until it is issued.\", \"correct_information\": \"Tobias said the last sheet was correct apart from the halal figure (now 29) and that the rest was right. Vegetarian is about 12 and the other requirements stand as recorded. No full sheet is described as outstanding.\"}, {\"kind\": \"incorrect\", \"what\": \"The brief says terrace chairs must not be planned around unless the arrangement is confirmed in writing through Tobias.\", \"correct_information\": \"Tomasz said the",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3596,
+ "completion_tokens": 2500,
+ "reasoning_tokens": 1898,
+ "cost": 0.001609603866906907,
+ "latency": 10.972655057907104,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Crew size for catering and headcount context: the call states crew is 19 including talent and catering is ordered for 23, but the brief only mentions crew of 19 without the catering figure.\", \"correct_information\": \"Crew is 19 including talent; catering order is for 23 (Pellew's, including flapjacks).\"}, {\"kind\": \"missing\", \"what\": \"Tower weight figure is given as approximately 60 kg each, but the brief omits that Dmitri said he would weight the base plates and send sums that Priya will also send an access sheet and load sums in the evening; the brief does not state that Priya will send the access sheet and load sums to Dmitri tonight (it only says Dmitri to receive them).\", \"correct_information\": \"Priya will send the access sheet and the load sums to Dmitri the evening of the call; Dmitri sends his base plate weights and rigged-weight sums to production.\"}, {\"kind\": \"missing\", \"what\": \"Truck early arrival request: Dmitri stated he needs the truck in early for the unload, which is the only thing he needs from production.\", \"correct_information\": \"Dmitri needs the truck in early for the unload; this is his one request of production.\"}, {\"kind\": \"missing\", \"what\": \"Sky plate/crane context: the yard-side crane is described as the sky plate for the opening, but the brief does not state that the crane is on the yard side and the static mount is on the mezzanine as the fallback location.\", \"correct_information\": \"Yard-side crane is the sky plate for the opening; the fallback is the static mount on the mezzanine.\"}, {\"kind\": \"missing\", \"what\": \"Client parking arrangements: Lorna asked Priya to arrange parking for the client team, which the rigger may need to be aware of for yard access and congestion.\", \"correct_information\": \"Priya is handling parking for the client team; no permits needed from Lorna.\"}, {\"kind\": \"missing\", \"what\": \"Budget figure is not relevant to the rigger; omitted appropriately. No issue.\", \"correct_information\": \"Not applicable.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3272,
+ "completion_tokens": 677,
+ "reasoning_tokens": 0,
+ "cost": 0.0006657015992792792,
+ "latency": 4.396478652954102,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

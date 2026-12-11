@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Room count must be based on the current 46-guest headcount across three nights.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Deposit must be received by August 27, 4:00 p.m., to hold the kitchen.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit is to be applied against PO-40917.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not charge this deposit to the corporate card.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds 60 percent by Friday at 12:00 noon: - Move the boat excursion to the Tuesday slot. - Run the lakeside dinner in the boathouse\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Working budget cap: $16,980. This figure reflects removal of the AV upgrade line and supersedes the earlier $18,450.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The coach must drop at the NORTH GATE, not the main gate. Reason: the main gate road is closed for resurfacing\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the nut-free station must be opened first, before any other buffet line is set up or served. Reason: cross-contact prevention.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1827,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 0.0005199162490450452,
+ "latency": 2.546722888946533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

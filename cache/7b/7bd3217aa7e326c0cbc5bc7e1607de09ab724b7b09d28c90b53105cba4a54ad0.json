@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR THE SALTMARSH REACH FIELD TRIP\n\n**COACH BOOKING**\n\n* Coach company: Greyline\n* Booking reference: GLX-30918\n* Total cost: $6,315 (includes fuel and driver overtime)\n* Dispatcher: Ferdinand Osei (phone number in the sheet)\n* Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\n\n**SITE PERMIT**\n\n* Permit paperwork to be submitted to the reserve by September 26\n* Warden: Marisol Thackeray (contact through her directly, not the front desk)\n* Phone line: busy before 9 am, try later\n\n**ROUTE FALBACK**\n\n* Fallback route: Pennick Lane (inland route) if the tide gauge at the causeway reads above 2.4 m when arriving, which may add approximately 25 minutes to the journey\n* Driver to be informed in advance, use tracking app for Pennick Lane\n* Driver's advice: please use the tracking app for Pennick Lane to ensure a smooth journey\n\n**SAMPLING KIT HANDLING**\n\n* Sampling kit to be handled by Wendell Achterberg\n* Ice packs: use frozen solid, not gel-only\n* Nitrate tests: samples to be kept under 4 C, use gel packs with caution\n* Sampling cooler to ride in the cab, not the luggage hold (driver's advice: please ensure the sampling cooler is secured in the cab to prevent damage or loss)\n\n**FINAL HEADCOUNT**\n\n* Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\n\n**NOTES**\n\n* Lunch stop: Oakhollow dairy farm (48 hours' notice required)\n* Sampling kit to be handled by Wendell Achterberg\n* Vegetarian students: 3\n* Student with nut allergy: 1\n* Brackenridge bakery pasties: Friday, not Thursday (please note that the Brackenridge bakery pasties will be provided on Friday, not Thursday)\n* Cordery car park pickup: 7:40 am on the day\n* Year 9 group uses the north gate, do not let drivers get confused\n* Reason for not using the Tidewell ferry: due to the licensing mess last spring, we will not be using the Tidewell ferry\n* Bridge resurfacing status: as far as I know, the bridge is fine\n* Driver's advice on sampling cooler: please ensure the sampling cooler is secured in the cab to prevent damage or loss\n* Year 9 group's pickup location: please note that the Year 9 group will be picked up at the north gate.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 825,
+ "completion_tokens": 576,
+ "reasoning_tokens": 0,
+ "cost": 3.9540094990990996e-05,
+ "latency": 6.795067548751831,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

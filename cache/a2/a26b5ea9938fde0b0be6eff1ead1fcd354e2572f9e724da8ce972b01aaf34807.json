@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"freight lift at the annex, rated 1,740 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover sign-off deadline: Friday 14 November.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Gate access must be signed off by Marisol Brankovic, Velinta site contact.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east loading ramp. It remains under warranty inspection\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback route, only if the freight lift is out of service: split the filler frame and move the sections up stair B using the stair-climber.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The line ships as 15 racks. An earlier packing list page suggested 12; this has been corrected. Plan for 15 racks.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"do not use Gate 3. It is closed for resurfacing.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No cardboard past the airlock. Cardboard sheds fibres and causes particle count failures, which force a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1545,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.00041483079658810823,
+ "latency": 2.3705687522888184,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

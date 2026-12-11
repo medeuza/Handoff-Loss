@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Row copy: batches of 14,260 rows\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze window: Saturday, March 14, 22:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change ticket: CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Write-behind cache: do not enable it on the target\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if lag exceeds 90 seconds, pause the runner and call Tobias immediately\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"old snapshot is kept for 96 hours after cutover\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Reporting cron on db-replica-7: must be disabled before the copy starts\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"all order writes must stop before the carrier EDI feed reads. A partial read causes the whole file to be rejected\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1657,
+ "completion_tokens": 564,
+ "reasoning_tokens": 241,
+ "cost": 0.0003521708460540541,
+ "latency": 3.299330472946167,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

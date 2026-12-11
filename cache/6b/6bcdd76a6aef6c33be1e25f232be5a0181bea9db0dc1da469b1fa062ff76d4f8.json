@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The correct quantity of row copies per batch is 14,260 rows per batch.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze the inventory database at 22:00 on March 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change Ticket:** CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Disable write-behind cache on the target to prevent locks on the copy\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Monitor replication lag and pause if it climbs past 90 seconds.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The old snapshot is kept for 96 hours.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stop EDI feed reads before order writes to avoid rebooking due to a partial read rejecting the whole file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1172,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.0003590408625585586,
+ "latency": 2.081151247024536,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Import loader chunk size is stated as 4,271 rows throughout the deliverable.\", \"correct_information\": \"The chunk size must be 4,217 rows (Dorota and Marek's correspondence).\"}, {\"kind\": \"missing\", \"what\": \"The reason for the non-default chunk size (vendor default of 5,000 caused lock timeouts during the pilot) is stated in the deliverable with the wrong value; the reason itself is correctly captured but tied to the incorrect number.\", \"correct_information\": \"Chunk size 4,217 rows, not the vendor default of 5,000, because 5,000 caused lock timeouts in the pilot.\"}, {\"kind\": \"missing\", \"what\": \"The instruction to rerun the dry load was stated as needing 4,271-row chunks; the correct dry-load chunk size is 4,217 rows.\", \"correct_information\": \"Check 3.4 should confirm the dry load rerun with 4,217-row chunks.\"}, {\"kind\": \"incorrect\", \"what\": \"Rollback snapshot retention is stated as 31 days in the deliverable.\", \"correct_information\": \"Retention is 31 days (correct in deliverable); however the deliverable also states it was 21 days in the plan, which is superseded. No change needed on this value.\"}, {\"kind\": \"missing\", \"what\": \"Dorota's explicit instruction that the snapshot retention number must also be updated in the plan (storage team needs it for quota) is not reflected as an action item.\", \"correct_information\": \"The retention of 31 days must be used for the storage quota calculation and the plan must be updated accordingly; the 21-day figure is superseded.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4391,
+ "completion_tokens": 553,
+ "reasoning_tokens": 0,
+ "cost": 0.0007156017191591594,
+ "latency": 3.7201054096221924,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

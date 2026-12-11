@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Third-floor slab rated **1,870 kg per freight load**. Nothing may exceed this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday, June 14. Treat as fixed.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building manager: Teodor Auclair. He is the **only person who can issue key cards on the day**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Caddow **Lift Two is out of service** pending the contractor. **Do not use Lift Two for the racks**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if Lift One also fails, racks go up the **east stairwell on a hand truck, two people per rack**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Sunny's earlier note of **six bays** was wrong. The landlord confirmed **eight bays** in the lower lot\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Whoever is on the **last load** must **photograph the Ferrier loading dock** before leaving. These photos are evidence in the deposit dispute.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Drive trays are not shock-rated.** Drives must be pulled out first, labelled by Dev, and racks kept upright throughout. A tilt risks cracking the backplane.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1878,
+ "completion_tokens": 346,
+ "reasoning_tokens": 0,
+ "cost": 0.0004968359935971172,
+ "latency": 2.3934197425842285,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not allow any pallet load to exceed the 2,140 kg per-bay loading rating.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Latest delivery and clearance from corridor: on or before 9 June (audit freeze-out).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-4471927 total: 38,900 EUR ex-VAT\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift (rated 450 kg; failed three times since January).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"East bay door jammed on arrival: leave crates with atrium security desk; Facilities collects next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"On sign-off, verify 5 pallets: freezer, hood, two racks, and a separate spare filter cartridge pallet\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fume hood must travel with sash fully closed (counterweight cable snap risk).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Freezer must remain upright at all times during transport and handling; compressor oil migration risk, and the unit will not restart without a service visit if this is breached.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2266,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0005430361045881081,
+ "latency": 2.1858909130096436,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

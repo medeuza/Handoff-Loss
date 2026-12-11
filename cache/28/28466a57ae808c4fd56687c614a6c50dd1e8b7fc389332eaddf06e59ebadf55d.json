@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start loader at 2,850 rows/sec, batch size 5,000, commit each batch.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday June 14 into Sunday June 15\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga (Brixham badge desk, ext 4418)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"`bulk_copy_fast` disabled on ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Lag over 90 seconds: drop to batch mode, pause the rate, let lag recover. Do not push through.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The 03:45 figure in the original plan is wrong; 03:15 is the value Fenna confirmed.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Pause dock tracker feed (Gwyneth). Confirm pause before continuing.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"`inventory_lot` is append-only from start of copy until sign-off. No updates, ever, during the window.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3258,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0006935164661016217,
+ "latency": 2.781975746154785,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

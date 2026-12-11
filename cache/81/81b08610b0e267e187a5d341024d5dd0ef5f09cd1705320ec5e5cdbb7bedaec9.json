@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest Count: 46 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Payment to Kestrel Bay Catering by August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"deposit to be paid via PO-40917\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Boat excursion to be moved to Tuesday if rain forecast exceeds 60% by Friday noon\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Budget Cap: $18,450 (previously $16,980 after AV upgrade)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"coach to drop at north gate, not main gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Nut-Free Station: To be opened first at the buffet setup\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1076,
+ "completion_tokens": 245,
+ "reasoning_tokens": 0,
+ "cost": 0.0002978455155430631,
+ "latency": 1.8560917377471924,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

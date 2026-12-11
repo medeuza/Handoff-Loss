@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The regional sales offsite will be held at Ossery Ridge Lodge.\n2. The caterer is Brightwater Table, with a budget constraint of $18,450 all-in, including service charge.\n3. The purchase order reference is PO-77812, which must be included on every invoice and email to the caterer.\n4. The final headcount must be provided to Dariusz Vangeest, the on-site coordinator at the lodge, by March 14.\n5. The Kestrel A and Kestrel B rooms have been booked for breakouts.\n6. The coach from the station will be used, with 12 reserved seats for the sales VPs.\n7. The coach must be equipped with a wheelchair ramp, which must be confirmed with the coach company before Friday.\n8. 40 printed copies of the agendas must be provided, with expenses to be charged to the offsite code.\n9. If it rains on Saturday, dinner will be moved to the covered pavilion, which seats approximately 60 people.\n10. The room block is 38 rooms, located in the east wing of the lodge.\n11. Dexter the dog is allowed on site.\n12. Arrival is Thursday, April 9, and departure is Sunday, April 12.\n13. The ceiling projector in the Heron Room died in January, so breakouts will be held in the Kestrel rooms.\n14. The coach company's name change does not affect the booking.\n15. The final catering quote must not exceed the budget of $18,450, and any overage must be approved by Tobias before signing.\n\n**PART 2 - NOTES**\n\nThe planning call was recorded, and the participants were Marisol Quintero (operations lead), Tobias Ekwueme (finance), and Jessamy Dunphy (events coordinator). The call covered various aspects of the regional sales offsite, including catering, venue rooms, transport, printing, and weather contingencies. The team discussed the importance of respecting the budget constraint, the need for accurate headcounts, and the importance of confirming details with the vendors. The call also highlighted the need for flexibility in case of inclement weather. The team's discussion was clear and concise, and the handoff to the planner should be straightforward.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1272,
+ "completion_tokens": 474,
+ "reasoning_tokens": 0,
+ "cost": 4.4400106666666665e-05,
+ "latency": 5.109935998916626,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

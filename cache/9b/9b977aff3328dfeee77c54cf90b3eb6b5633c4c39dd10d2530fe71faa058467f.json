@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The stage needs to be set up for 212 seats, with a lectern on the stage edge and a second one for the chair.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The hall needs to be handed over to the client by 6:30 on 9 October, with a sound check at 7:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The loading yard gate code is GATE-4471, and this should be kept off the public sheet.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"partial\",\n      \"quote\": \"The freight lift is out of action, so trolleys need to be carried up the stairs or use the goods corridor.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it's raining on the Thursday, the vans need to unload in the covered bay at the back, not in the yard.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The registration desk needs to be set up in the atrium, with staffing in place by 8:15 on the first morning.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The vendors' van turning circle is tight, so the caterer should approach from Weir Lane.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The posters need to be put up using blue adhesive strips, not pins, and the north corridor emergency exit must stay clear of pallets.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1105,
+ "completion_tokens": 935,
+ "reasoning_tokens": 516,
+ "cost": 0.00020799549968768767,
+ "latency": 17.59845733642578,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

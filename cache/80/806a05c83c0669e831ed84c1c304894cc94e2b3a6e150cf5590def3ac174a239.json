@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Filler frame plus pallet is 1,690 kg against a 1,740 kg rating.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The fixed point is handover sign-off by 14 November.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Brankovic (Velinta site contact): gate access sign-off\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east loading ramp is off limits (warranty inspection).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the freight lift is unavailable, split the frame and use stair B with the stair-climber\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"count all 15 racks against the packing list\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gate 3 is closed. Crew route must avoid it.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cleanroom: no cardboard past the airlock.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2387,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0005260410637592793,
+ "latency": 2.627267360687256,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"venue and AV total, including VAT, must stay under €14,620. This is a hard limit\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"final headcount must reach the hotel by Friday 17 October, 16:00. This is a hard cutoff\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Primary on-site contact: Dagny Pelikánová, campus facilities office. She is the first call for any site issue.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the freight lift for AV cases.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it fails, swap in the spare projector from the AV store on floor one.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Plenary room seating: 41 guests. This is the current figure.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Caterer invoices are to be split by session day.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The lectern microphone must be connected through the grey DI box. This prevents floor-socket hum, which ruins recordings.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2317,
+ "completion_tokens": 670,
+ "reasoning_tokens": 330,
+ "cost": 0.00044973108043243245,
+ "latency": 3.4850945472717285,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

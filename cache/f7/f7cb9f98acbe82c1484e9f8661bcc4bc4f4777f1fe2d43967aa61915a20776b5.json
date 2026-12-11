@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The client's hard ceiling for location plus crew is $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The shoot will take place at Sallow Bay, Old Quarry Pier, on June 19.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The harbour gate access is handled by Dagny Pollitt, who must be copied on all communications.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The drone cannot be flown over the pier at any time.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The wind gusts must not exceed 18 knots, or the shoot will move to the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The van for the caterer can only park in the lower lot, not on the pier side.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cable runs on the deck must use gaffer tape, not zip ties.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1251,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.00034784063565117116,
+ "latency": 1.8429615497589111,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

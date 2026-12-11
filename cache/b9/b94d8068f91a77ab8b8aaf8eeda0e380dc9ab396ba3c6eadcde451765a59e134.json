@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the hotel shuttle schedule\",\n      \"correct_information\": \"the hotel shuttle leaves at 07:40 on 1 July\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the delivery point for the caterer's van\",\n      \"correct_information\": \"the service entrance on Szent Bálint utca is not the only authorized delivery point, but the front portico is listed and the council fines any vehicle over 2.5 tonnes that drives across it\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the slow replies after Wednesday\",\n      \"correct_information\": \"Dorottya's daughter's school play is that week and she's running the costumes\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for the client\",\n      \"correct_information\": \"Ilse Wachtendonk <ilse.w@sedimentws.org>\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for the caterer's allergen matrix\",\n      \"correct_information\": \"the caterer's allergen matrix must be received by the on-site logistics team by Friday, 12 June\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the payment deadline for the sound engineer\",\n      \"correct_information\": \"to avoid any potential issues\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the relocation of the coffee break in case of rain\",\n      \"correct_information\": \"to avoid any potential issues\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the relocation of the coffee break in case of rain\",\n      \"correct_information\": \"the arcade has power for the urns\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1772,
+ "completion_tokens": 403,
+ "reasoning_tokens": 0,
+ "cost": 5.156012386786787e-05,
+ "latency": 4.655795574188232,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

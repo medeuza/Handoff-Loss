@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Verify the connection pool cap is set to 318 in the Tartu hall.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover start time: Thursday, November 13, 22:30 local\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the canary error rate exceeds the alert threshold, roll back to the previous image (ledgerd 4.11.9).\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Freeze window: 35 minutes per hall\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Rotate TLS certificates on edge nodes in the Tartu hall\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Verify the tokenizer flag is off for Baltic tenants in the Tartu hall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1314,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.00037983091250450463,
+ "latency": 2.186203718185425,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

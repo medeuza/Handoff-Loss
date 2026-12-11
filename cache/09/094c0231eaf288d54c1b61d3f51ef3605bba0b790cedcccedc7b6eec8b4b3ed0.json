@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set in theatre style for **212 seats**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Stage build complete and hall handed over to organisers by **18:30 on 9 October**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Loading yard gate code: **GATE-4471**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**The freight lift must not be used.** It has been out of service since August and has not been signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on the Thursday, vans unload in the **covered bay at the back** (roller shutter), not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Opens at **08:15 on the first morning**. It must be staffed and ready by then.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The vendors' van turning circle is tight. **The caterer must approach from Weir Lane.**\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Attach posters **only with blue adhesive strips**. **Do not use pins.** The corridor walls are listed heritage plaster, and the council will fine for damage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2435,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0005729011763358559,
+ "latency": 2.0548620223999023,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

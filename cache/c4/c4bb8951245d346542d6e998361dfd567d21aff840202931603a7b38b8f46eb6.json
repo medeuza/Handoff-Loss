@@ -1,0 +1,12 @@
+{
+ "text": "<<<\nEXECUTION BRIEF FOR LOCATION AND CATERING VENDORS\n\n**Shoot Details**\n\n* Date: June 19th\n* Location: Old Quarry Pier, Sallow Bay\n* Power Setup: Confirm with Dagny Pollitt, Harbour Gate Person, to ensure the 12 kW generator can run off the pier shed.\n* Contingency Plan: In case of strong winds exceeding 18 knots, the shoot will move to the boathouse cyc.\n\n**Location Requirements**\n\n* Harbour Board Fee: £212 to be paid from production account PO-40817\n* Cable Runs: Use gaffer tape on the deck\n* Power and Strobe Setup: Confirm with Dagny Pollitt to ensure the 12 kW generator can run off the pier shed\n* Boathouse Cyc: Available in case of strong winds\n* Pier Lights Timer: Ask Dagny Pollitt about the pier lights timer\n* Harbour Crane Pit Warning: Mind your ankles at night, as the harbour crane pit is by the boathouse\n\n**Catering Requirements**\n\n* Caterer's Van Parking: Lower lot only\n* Caterer's Lunch Count: Confirm by Friday, June 16th\n* Product Count: 41 SKUs (updated from previous count)\n* Additional Items: Two extra chairs arrived on Tuesday\n* Caterer's Coffee Arrangements: Bring a flask, as Rasmus Krohn is not arranging coffee\n\n**Accommodation**\n\n* Crew Accommodation: Gull Crest hotel, 12 rooms paid for\n* Breakfast Time: Breakfast at the Gull Crest starts at 6:30 on Monday\n\n**Drone Operations**\n\n* Drone flying is not permitted over the pier or the boathouse due to client's legal team confirmation.\n\nPlease confirm these details with the location and catering vendors to ensure a smooth shoot execution.\n\n**Lounge Furniture**\n\n* 9 pieces short if the courier is late again, Gerda says the hat count is hers to give\n\n**Hat and Linen Details**\n\n* Hat Count: Gerda is bringing the straw hats, she says eleven, but will count when they land\n* Linen Capsule: 14 garments coming from the Pembrook studio on Thursday, Gerda is bringing the straw hats\n\nPlease confirm these details with the location and catering vendors to ensure a smooth shoot execution.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 834,
+ "completion_tokens": 481,
+ "reasoning_tokens": 0,
+ "cost": 3.5920086294294296e-05,
+ "latency": 4.858330726623535,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the total weight must stay under 1,180 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The ring road will be closed on Saturday, May 3, from 6:00 PM, so no trucks should be planned for that time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The PO number for the shoot is PO-77812.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate cannot release the carts by Wednesday, then pull from the Ferris Street yard instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Fourteen C-stands are required for the shoot.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The grip cases must be delivered through the north door of the warehouse, as the east door is prone to jamming.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The C-stands must be placed upright, not laid flat, to avoid damaging the sealed epoxy floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1300,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0003572456582457658,
+ "latency": 1.8008432388305664,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

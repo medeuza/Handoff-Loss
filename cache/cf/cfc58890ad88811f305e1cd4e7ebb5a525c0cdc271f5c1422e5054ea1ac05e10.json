@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Order 46 packed lunches with 4 vegetarian options\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the booking with the coach firm by October 12th\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"partial\",\n      \"quote\": \"ensuring the driver parks in the lay‑by at the top of Brackley Lane, not on Brackley Lane itself\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the chance of rain exceeds 60%, switch to the Hollin Quarry visitor centre\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure 6 adults are present, with 1 adult per 8 pupils\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the rock hammers are locked in the minibus at all times\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ensure clear polycarbonate goggles are available for pupils chipping samples\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1092,
+ "completion_tokens": 769,
+ "reasoning_tokens": 441,
+ "cost": 0.000287205689981982,
+ "latency": 4.84563136100769,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

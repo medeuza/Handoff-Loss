@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"run in batches of 14,260 rows (fact 3)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze and order-write stop (22:00)\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the write-behind cache on the target is disabled (fact 11).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds, pause the runner immediately, do not wait or continue, and contact Tobias\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Retention window is 96 hours after cutover (fact 9). Do not use 72 hours.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7 (fact 7). Placed here, ahead of the freeze, because it is needed before row copy begins.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"stop all order writes. This must complete before any EDI read (fact 12).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1873,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.00045773089965117116,
+ "latency": 2.8946545124053955,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

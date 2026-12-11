@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Maximum 1,340 kg per bay... Nothing heavier than the gantry may be placed on the Bay 2 mezzanine.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Go-live / cutover target | 9 October ... Cutover must be complete before the morning shift starts.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Bronwen is the Quillfeather facilities manager and on-site lead. All access questions go to Bronwen Achterberg.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Elevator B: DO NOT USE ... Do not use it for any purpose during the install.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the Gate 4 badge reader is offline, sign in at the Loading Office.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Install window opens (site walk-through) | 21 September | Correct date. Earlier references to 14 September are superseded and void.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Dock scales recalibrated and certified before the first pallet is loaded.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The floor sealant on the west side is still curing... Pallet carts are restricted to the east aisle only.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2821,
+ "completion_tokens": 1050,
+ "reasoning_tokens": 691,
+ "cost": 0.000631891518054054,
+ "latency": 5.55273962020874,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The approved cap is $18,450, including delivery and the anti-vibration kit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Installation must be complete by March 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift. The crate will not fit the turn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Room 3.14 bench has not been signed off by facilities, deliver instead to staging room 0.07.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Deliver to loading bay 6, at the back of Building C. Bay 4 is closed for resurfacing this month. Do not use bay 4.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the crate upright at all times, including during offloading and transport. Do not lay it on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Place the anti-vibration pads under the feet before levelling the unit. ... If they are not placed under the feet before levelling, the rotor imbalance alarm will trip on every run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1550,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0004262158239394595,
+ "latency": 2.1585021018981934,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The plenary will be held in the Calder Hall, set theatre style for 212 seats.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The hall needs to be handed over to the organisers by 6:30 on 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The loading yard gate code is GATE-4471.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift is out of order and should not be used; trolleys should be carried up the stairs or through the goods corridor.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains on Thursday, the vans should unload in the covered bay at the back, not in the yard.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Registration will open at 8:15 on the first morning.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The vendors' van turning circle is tight, so the caterer should approach from Weir Lane.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The posters should be secured using blue adhesive strips, not pins.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1421,
+ "completion_tokens": 683,
+ "reasoning_tokens": 320,
+ "cost": 0.00024180058090090092,
+ "latency": 2.554436683654785,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

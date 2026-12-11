@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 packed lunches\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coach booking (by 12 October)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Charge all coach hire to PO-44921\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach must NOT use the Brackley Lane car park under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain chance is above 60%: relocate to Hollin Quarry visitor centre\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"6 adults for 46 pupils (1 adult per 8 pupils, Year 9 policy)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers must be locked in the minibus for the whole trip. They must not be in pupils' bags or left on the bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Sunglasses are not acceptable. Chipped limestone splinters can fly sideways.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3109,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.0006885466541621622,
+ "latency": 2.6656901836395264,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

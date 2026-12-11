@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay row C mezzanine: rated 2,260 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"System must be live | 07:00, Sat 14 August (first inbound trailer)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake ticket: PO-553718, opened by the carrier team.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the dock 4 ramp for EDI test trucks. The dock 4 sensor is still disconnected\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the portal times out twice in a row for a batch, switch that batch to the fax-to-email relay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"480 SKUs in total (the corrected figure, replacing the earlier 400), of which 80 are seasonal lines\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probes recalibrated\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases go on the lower two levels only. Never place them on the top levels. Reason: upper levels sit directly under the dock door air curtain and would warm up.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2859,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.000676336624828829,
+ "latency": 3.005579710006714,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

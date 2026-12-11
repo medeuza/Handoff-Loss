@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum load per freight load on the third-floor slab: 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday, June 14 (fixed)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair is the sole issuer of key cards on move day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Caddow Lift Two for the racks under any circumstances, even if someone tells you it is acceptable.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if Lift One is down: Server racks go up the east stairwell on a hand truck, with two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The parking figure is 8 lower-lot bays. This was corrected from an earlier figure of 6\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph the loading dock during the last load before leaving. These photos are the fallback record for the deposit dispute\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Racks move with drives removed only. Drive trays are not shock-rated, and moving with drives installed risks cracking the backplane.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2917,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.0006478113562998199,
+ "latency": 2.2613227367401123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

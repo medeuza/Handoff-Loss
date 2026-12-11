@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF**\n\n**TO:** Coach Firm\n**FROM:** Heron Vale Outdoor Learning Centre\n**DATE:** 12 October 2023\n\n**COACH BOOKING DETAILS:**\n\n* Date: Thursday, [insert date]\n* Time: [insert time]\n* Destination: Ashwick Edge\n* Number of pupils: 46\n* Number of staff: 6\n* Special requirements: Ensure the coach parks in the lay-by at the top of Brackley Lane, not the car park.\n\n**CATERING DETAILS:**\n\n* Caterer: Fenwick and Dole\n* Number of packed lunches: 46 (4 vegetarian)\n* Final number due: 1 week before the trip\n* Special requirements: None\n\n**STAFFING DETAILS:**\n\n* Number of staff: 6 (including 2 additional volunteers to be confirmed by Friday)\n* Special requirements: Ensure 1 adult per 8 pupils (not 12) for Year 9.\n\n**SAFETY KIT:**\n\n* Clear polycarbonate goggles for pupils chipping samples: 31 pairs available in the science prep room. Borrow additional goggles from Year 8 stock if necessary.\n\n**WEATHER CONTINGENCY:**\n\n* If the rain chance exceeds 60% on the Thursday, switch to Hollin Quarry visitor centre.\n\n**FENCE AT THE TOP OF THE SCAR:**\n\n* Confirm with the warden that the fence is open for the day.\n\n**CONTACT DETAILS:**\n\n* Logistics Coordinator: [insert name and contact details]\n* Centre Coordinator: [insert name and contact details]\n\n**CONFIRMATION:**\n\nPlease confirm receipt of this execution brief and indicate any questions or concerns by [insert date].",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2006,
+ "completion_tokens": 350,
+ "reasoning_tokens": 0,
+ "cost": 5.412013001801802e-05,
+ "latency": 4.040741920471191,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

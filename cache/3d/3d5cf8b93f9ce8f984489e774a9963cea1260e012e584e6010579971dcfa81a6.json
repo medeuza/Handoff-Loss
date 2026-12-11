@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Calder Hall set in **theatre style for 212 seats.**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Stage build complete and hall handed to Marrowgate by **18:30 on 9 October.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Loading yard gate code:** GATE-4471\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift is out of service and has not been signed off. Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on the Thursday, vans unload in the covered bay at the back of the building\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Desk opens at **08:15 on the first morning.** Staffed from 08:15.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer approach: Weir Lane. The van turning circle is tight.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Posters and signage: blue adhesive strips only. No pins, tacks or nails. The corridor walls are listed heritage plaster. The council will fine for damage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2467,
+ "completion_tokens": 306,
+ "reasoning_tokens": 0,
+ "cost": 0.0005676211636511711,
+ "latency": 1.938835859298706,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

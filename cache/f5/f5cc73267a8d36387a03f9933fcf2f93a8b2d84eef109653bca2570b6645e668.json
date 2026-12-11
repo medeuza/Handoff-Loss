@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip loads must not exceed 1,180 kg\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Key holder for the house is Dorota Vellacott, not the letting agent\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft, only cold cutting\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Asbestos test result expected on Thursday, stop work if positive\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall is 1:60, not 1:80 (corrected)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Scaffold to be erected on the north side of the lane\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cast-iron radiators must be preserved and stored in the garage, not scrapped\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 978,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.0002849754846241442,
+ "latency": 2.835559606552124,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Attic reinforced floor joists: maximum 387 kg per bay. All storage racks must stay within this load.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Crew access start date: 14 August.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Building office reference: PRM-40619. Must be quoted on every inspection call.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Rear crawlspace hatch: MUST NOT be used for access or for moving material.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if delivery arrives before 8 am, store in the garage, NOT the driveway\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Tile allowance: $8,695 (corrected from $9,275, which is superseded and must not be used).\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Dog (Biscuit): must be shut in the laundry room during all deliveries.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"zip-wall at stairwell landing → demolition\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1865,
+ "completion_tokens": 239,
+ "reasoning_tokens": 0,
+ "cost": 0.0004240708187863063,
+ "latency": 2.6765542030334473,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

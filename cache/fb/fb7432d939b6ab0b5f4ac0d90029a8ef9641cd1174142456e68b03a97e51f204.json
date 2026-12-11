@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the site supervisor\",\n      \"correct_information\": \"Halvorsen & Pell Building Services\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date and time for the skip loads\",\n      \"correct_information\": \"Skip loads to be on the drive Monday, as per Gus's crew's schedule\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the isolator's delivery date\",\n      \"correct_information\": \"The isolator's delivery date is Friday, as per the supplier's confirmation\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the paint quote situation\",\n      \"correct_information\": \"The paint quote is still pending, and Lowri is to chase the client for approval\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not installing the wet room wall tiles before the agreed deadline\",\n      \"correct_information\": \"The tiles arrive on Tuesday, 4 November, so it's not possible to install them before the deadline\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the storage of the cast-iron radiators\",\n      \"correct_information\": \"The cast-iron radiators are to be stored in the garage, not put in the skip, as per the client's request\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the surveyor's phone number\",\n      \"correct_information\": \"The surveyor's phone number is to be provided by Ines\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for the asbestos testing result\",\n      \"correct_information\": \"The asbestos testing result is to be received on Thursday, as per the lab's confirmation\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using hot works in the loft area\",\n      \"correct_information\": \"The insulation in the loft area is ancient, and nobody is getting a torch or grinder up there\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1880,
+ "completion_tokens": 449,
+ "reasoning_tokens": 0,
+ "cost": 5.556013347747748e-05,
+ "latency": 7.072229623794556,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

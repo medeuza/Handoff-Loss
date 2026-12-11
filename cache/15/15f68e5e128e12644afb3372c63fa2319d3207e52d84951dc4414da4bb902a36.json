@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The event date is incorrect. The event will take place on Saturday, April 19, not April 26.\",\n      \"correct_information\": \"The event will take place on Saturday, April 19.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The correct headcount for the tasting window is 240 guests, not 260.\",\n      \"correct_information\": \"The headcount for the tasting window is 240 guests.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The sampling spend is capped at $18,450, but the vendor's purchase order number is not provided.\",\n      \"correct_information\": \"The vendor's purchase order number is PO-77812.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The correct parking information is that parking on Pell Street is a nightmare, and Ansel got a ticket last time.\",\n      \"correct_information\": \"Parking on Pell Street is a nightmare, and Ansel got a ticket last time.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The loading dock code is locked, but the correct information is that Ansel will send it to the group separately.\",\n      \"correct_information\": \"Ansel will send the loading dock code separately.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The correct information about the 2019 Ridgeline launch's sampler cart problem is that it's a lesson to plan accordingly.\",\n      \"correct_information\": \"The 2019 Ridgeline launch's sampler cart problem is a lesson to plan accordingly.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The Brightwater pop-up tent is not to be used in Pell Street Hall due to lack of flame rating for indoor use.\",\n      \"correct_information\": \"The Brightwater pop-up tent is not to be used in Pell Street Hall due to lack of flame rating for indoor use.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The correct information about the field crew receiving the loading dock code separately is missing.\",\n      \"correct_information\": \"The field crew will receive the loading dock code separately.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1582,
+ "completion_tokens": 479,
+ "reasoning_tokens": 0,
+ "cost": 5.080012204204204e-05,
+ "latency": 7.0668463706970215,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

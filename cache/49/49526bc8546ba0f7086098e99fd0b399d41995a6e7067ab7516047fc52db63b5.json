@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The mover budget cap is **$18,450** for the whole job.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday 14 June, crew arrives at the building at **6:30 a.m.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-58213, raised by Finance last Wednesday.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The **north loading dock must not be used** by movers. It is closed for resurfacing until **20 June**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the **east core lift is out of service** on the day, all loads go down **stairwell C on dollies**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The floor plan must be based on **221 workstations**. The figure of 212 is incorrect.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All cleaners must be out of the fourth floor before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wrap in **foam sheeting only, not cling film**. The landlord charges for adhesive residue left on glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1948,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.0004846259642637838,
+ "latency": 2.4578518867492676,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

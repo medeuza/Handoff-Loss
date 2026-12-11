@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The coach booking may exceed the budget of $6,315\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Submit the site permit paperwork to the reserve by September 26\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Communicate the fallback route to the driver in advance\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the field trip is 31 students plus 3 adults (Hollis and 2 parent helpers)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the sampling cooler must ride in the cab, not the luggage hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the ice packs must be frozen solid, not gel-only. The nitrate tests require samples to be kept under 4°C\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1662,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "cost": 0.0003965157525881081,
+ "latency": 2.0045628547668457,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

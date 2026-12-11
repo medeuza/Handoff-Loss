@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover signed off by 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site contact: Marisol Brankovic (available for queries and assistance)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The east loading ramp is under warranty inspection and must not be used for equipment loading.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the freight lift is down, the crew must use the stair-climber to access the second floor.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Detailed packing list with 15 racks as per the updated packing list is attached.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cardboard cannot be used for bushings and spacers past the airlock\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1413,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.00035279064754306313,
+ "latency": 2.0115742683410645,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

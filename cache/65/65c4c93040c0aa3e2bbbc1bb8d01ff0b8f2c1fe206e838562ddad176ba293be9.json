@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total day spend must stay within **$18,450**, including Frostline cooler hire and Hollis and Pym catering.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Doors open at **9:15 a.m.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Cooler hire is from Frostline Rental under **PO-77812**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Brightwater pop-up tent\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy: 1. Announce the change over radio **first**, before any movement. 2. Move the tasting to the courtyard tent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plan for 240 guests in the tasting window.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sample fridge at the north loading door must stay **under 4°C all day**. A named crew member checks and logs the temperature **hourly**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Every staff member must wear a staff badge **visibly at all times** inside the hall. Badges must not be tucked under jackets. The venue insurer's head count log depends on this.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1875,
+ "completion_tokens": 326,
+ "reasoning_tokens": 0,
+ "cost": 0.0004831409606962162,
+ "latency": 2.302471876144409,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

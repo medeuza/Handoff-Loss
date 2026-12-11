@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Catering deadline: August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"deposit paid against PO-40917\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"boat excursion to be moved to the Tuesday slot if rain forecast exceeds 60%\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget cap: $16,980\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Hallam Coaches to drop off at the north gate, not the main gate\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"nut-free station to be set up first\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1233,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.0003085705413088289,
+ "latency": 2.598780393600464,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

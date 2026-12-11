@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Block A freight lift, 1,870 kg limit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move date: 14 August\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dagny Oyelaran, Building Manager\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Kestrel Road bay 2 (or 4 if bay 2 is occupied)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"New space is on the 11th floor, not the 9th\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Fire safety panel key must be returned to reception before leaving\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass partitions are going in blue moving blankets, not plastic film\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1078,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.0003316507967567568,
+ "latency": 2.4760124683380127,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

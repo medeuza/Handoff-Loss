@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create an execution plan for the regional sales offsite at Ossery Ridge Lodge\",\n  \"deliverable\": \"An execution brief for the catering and venue coordination team at Ossery Ridge Lodge\",\n  \"requirements\": [\n    \"Accommodate 37 guests for the offsite\",\n    \"Ensure catering is within the budget of $18,450, including service charge\",\n    \"Provide 40 printed copies of the agendas\",\n    \"Arrange for a wheelchair-accessible coach for 12 sales VPs\",\n    \"Confirm dinner location on the terrace or covered pavilion in case of rain\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"Do not book the Heron Room due to the ceiling projector issue\",\n    \"Do not rely on the app for agendas, print on paper instead\",\n    \"Expense printing to the offsite code, not Tobias's cost centre\"\n  ],\n  \"quantities_and_amounts\": [\n    \"37 guests for the offsite\",\n    \"40 printed copies of the agendas\",\n    \"12 seats reserved for the sales VPs on the coach\",\n    \"38 rooms in the east wing for the room block\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Final headcount due by March 14\",\n    \"Confirm wheelchair-accessible coach by Friday\",\n    \"Arrival on Thursday April 9, departure on Sunday April 12\"\n  ],\n  \"people_and_identifiers\": [\n    \"Dariusz Vangeest (on-site coordinator at the lodge)\",\n    \"Tobias Ekwueme (finance)\",\n    \"Jessamy Dunphy (events coordinator)\"\n  ],\n  \"contingencies\": [\n    \"Move dinner to the covered pavilion in case of rain\",\n    \"Confirm wheelchair-accessible coach before Friday\"\n  ],\n  \"plan_and_notes\": \"The planning team should ensure that the catering and venue coordination team at Ossery Ridge Lodge are aware of the requirements and constraints outlined above.\",\n  \"open_questions\": [\n    \"What is the coach company's name and contact information?\",\n    \"How will the printing be handled and who will be responsible for the expense?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1248,
+ "completion_tokens": 448,
+ "reasoning_tokens": 0,
+ "cost": 4.2880103015015026e-05,
+ "latency": 4.366776466369629,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

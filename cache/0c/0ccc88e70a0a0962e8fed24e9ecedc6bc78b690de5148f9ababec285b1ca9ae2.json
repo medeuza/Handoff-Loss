@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Theatre-style seating for 212 attendees\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Stage build completion and venue handover: 6:30, 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight lift code: GATE-4471 (keep off public sheet)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight lift: not in use; carry trolleys up the stairs or use the goods corridor\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Weather contingency: unload in the covered bay at the back on rainy days\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Registration Desk Opening Time: 8:15\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's van turning circle: approach from Weir Lane (due to tight space)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use blue adhesive strips for posters (not pins due to listed heritage plaster)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1484,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.0003796857121556757,
+ "latency": 1.9611287117004395,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

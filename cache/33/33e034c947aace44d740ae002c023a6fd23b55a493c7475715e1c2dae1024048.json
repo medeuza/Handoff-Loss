@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor rated load: 1,870 kg total.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day is October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold: sole on-site contact at Wexley Mill; holds keys, meets trucks, signs access forms\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight elevator for lighting kit; its cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to the back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals total, including two vegan meals\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in at the front office book is pencil only.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not rig the key light to ceiling truss clamps; they have not been inspected since the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2877,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0006542265717117119,
+ "latency": 2.7745938301086426,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

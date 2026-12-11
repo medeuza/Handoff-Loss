@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load limit on the Block A freight lift: 1,870 kg per load. - Do not double-stack pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Thursday 14 August (access window 06:30 to 14:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran, Building Manager. She will meet the crew at the Kestrel Road loading bay and sign them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the Block C goods lift. It is out of service for cable inspection until the end of the month.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if bay 2 is occupied on arrival, use bay 4, located at the rear on the Lantern Lane side.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"an earlier draft of the planning thread stated the 9th floor; this is superseded. The 11th floor is the correct destination\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fire safety panel key: this must NOT go on the van. It must be returned to reception before anyone leaves on 14 August.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"wrap in blue moving blankets. Do NOT use plastic film, as it leaves residue on glass and building cleaning will bill the client.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1867,
+ "completion_tokens": 356,
+ "reasoning_tokens": 0,
+ "cost": 0.0005016210050926126,
+ "latency": 2.495542049407959,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

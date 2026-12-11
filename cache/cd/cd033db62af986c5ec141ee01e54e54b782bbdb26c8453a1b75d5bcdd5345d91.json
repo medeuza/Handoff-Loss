@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip: maximum load of 1,180 kg per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 9 October, 14:40: HARD DEADLINE. Site access window closes at this time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The spare key is held by Dorota Vellacott. Collect it from her directly. Do NOT collect the key from the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"NO hot works of any kind in the loft. ... Cable runs in the loft must be carried out by cold cutting only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the result is POSITIVE: stop work immediately, do not disturb the ceiling in any way, and telephone the surveyor, Hamish\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 toward the drain ... an earlier figure of 1:80 was given in error and is withdrawn.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The scaffold will be erected from the north side of the property.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cast-iron radiators: DO NOT PLACE IN THE SKIP. ... Bag and label each one and store them in the garage. Listed building consent requires the original radiators to be reinstalled\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1866,
+ "completion_tokens": 353,
+ "reasoning_tokens": 0,
+ "cost": 0.0004994759999394596,
+ "latency": 2.0755083560943604,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

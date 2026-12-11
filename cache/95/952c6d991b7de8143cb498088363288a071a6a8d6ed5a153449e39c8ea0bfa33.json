@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 total under PO-58213.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday 14 June\\n- Crew arrival at building: 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 total under PO-58213.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The north loading dock must not be used. It is closed for resurfacing until 20 June.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service, carry everything down stairwell C on dollies.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"221 (corrected figure; the plan is being redone and must be confirmed before loading)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cleaners must be out of the fourth floor before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass whiteboards must be wrapped in foam sheeting only. Do not use cling film, because the landlord charges for adhesive residue left on glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2497,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.0005699311692007208,
+ "latency": 2.914696216583252,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

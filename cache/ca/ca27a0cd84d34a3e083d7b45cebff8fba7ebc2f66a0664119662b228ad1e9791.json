@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"The total catering budget for this event is capped at $23,680.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Load-in is scheduled to start at 6:30 AM on October 9.\"},{\"id\":\"f3\",\"label\":\"distorted\",\"quote\":\"all invoices are submitted with the PO number (PO-77182)\"},{\"id\":\"f4\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"In the event of rain on the morning of October 9, please switch to the covered tent on the south lawn.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"29 halal dinners\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Gluten-free trays must be labeled separately from the regular ones.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Deliveries are restricted to wooden pallets only, not plastic, due to the risk of scratching the sprung timber floor in the Orchard Room.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1272,
+ "completion_tokens": 2557,
+ "reasoning_tokens": 2334,
+ "cost": 0.001711225711042883,
+ "latency": 13.457991123199463,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The weight limit for the third floor slab is 1,870 kg per freight load.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The move is scheduled for Saturday, June 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The building manager is Teodor Auclair, who is the only person who can issue key cards on the day.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, the racks will be taken up the east stairwell on a hand truck, two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The move requires eight bays in the lower lot for parking.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Ferrier loading dock must be photographed before the team leaves to settle a dispute over the deposit.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the drive trays are not shock-rated and must be removed before handling the racks\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1241,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0003461906316872072,
+ "latency": 2.635573387145996,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total cost: $6,315 (includes fuel and driver overtime)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Permit paperwork to be submitted to the reserve by September 26\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Warden: Marisol Thackeray (contact through her directly, not the front desk)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Reason for not using the Tidewell ferry: ... we will not be using the Tidewell ferry\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Fallback route: Pennick Lane (inland route) if the tide gauge at the causeway reads above 2.4 m when arriving\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Total headcount: 31 students + 2 parent helpers + 1 chaperone (Hollis Garrity) = 34\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Sampling cooler to ride in the cab, not the luggage hold\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Ice packs: use frozen solid, not gel-only\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1420,
+ "completion_tokens": 914,
+ "reasoning_tokens": 582,
+ "cost": 0.0004568410975135135,
+ "latency": 4.432909965515137,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

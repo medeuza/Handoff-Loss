@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"No pallet load may exceed the **2,140 kg per-bay loading rating**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"No unit may remain in the corridor after 9 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference PO-4471927 and BV-20913 on the paperwork.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Leave crates with the **atrium security desk**. Facilities collects the next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Verify all 5 pallets against the packing list\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Transport with the sash fully closed. An open sash risks snapping the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep upright at all times... Never tilt. Tilting risks compressor oil migration. If this is breached, the unit will not restart without a service visit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2482,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0005509561236151353,
+ "latency": 2.7818603515625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap: $18,450, with no exceptions\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in: August 9, 13:15\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Coastwise to ring Marisol Teague (0777 123 456) on the day, not the barn office\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No open flame inside the barn, propane fryer to be used in the yard\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains before 17:00, the drinks station will be moved to the lean-to by the stables\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest count: 141\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Ice: Coastwise to bring their own ice for the drinks\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Special dietary requirements: Nut-free station must be fully separate, with dedicated colour-coded boards and knives\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1477,
+ "completion_tokens": 775,
+ "reasoning_tokens": 431,
+ "cost": 0.0002676006428828829,
+ "latency": 3.8185617923736572,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

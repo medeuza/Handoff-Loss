@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set up the Calder Hall in a theatre-style configuration for 212 seats.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The stage build should be finished by 6:30 on 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code (GATE-4471) should be kept off the public sheet.\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The freight lift is currently out of order, so trolleys will need to be carried up the stairs\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of rain, the vendors' van will unload in the covered bay at the back, not in the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"ready for opening at 8:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The caterer's van will approach from Weir Lane, due to a tight turning circle.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The logistics team will ensure that the corridor walls are not damaged, as they are listed heritage plaster.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1288,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0004092009830630631,
+ "latency": 1.9592938423156738,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

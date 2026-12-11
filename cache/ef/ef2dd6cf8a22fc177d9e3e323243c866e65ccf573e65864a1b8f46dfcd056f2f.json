@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Import loader chunk size **4,217 rows** (do NOT use the vendor default of 5,000...)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover window: November 9, 22:00 to November 10, 04:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Vendor escalation | Anneliese Thorvaldsen, Quill Data\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"NEVER use the vendor ledgerload flag `--no-checksum` on this migration\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"IF replication lag EXCEEDS 90 seconds: PAUSE the sync, SET the Harrowgate node to READ-ONLY, WAIT for lag to recover\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Take the rollback snapshot (31-day retention)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Apply **NFC** normalisation to the Lisbon branch customer address column **before** loading\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Pause the nightly reconciliation cron ... This must be done before any other action, because the cron writes to the same tables being migrated\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 3349,
+ "completion_tokens": 744,
+ "reasoning_tokens": 376,
+ "cost": 0.0005692513675675676,
+ "latency": 3.909792423248291,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR LOCATION AND CATERING VENDORS\n\n**Shoot Details**\n\n* Location: Sallow Bay, Old Quarry Pier\n* Date: June 19th\n* Crew Accommodation: Gull Crest hotel, Linnet Street (crew will be driving down the night before)\n\n**Logistical Requirements**\n\n* Power setup: Ensure Dagny Pollitt is aware of the power requirements and has the necessary equipment in place.\n* Strobe setup: Confirm with the boathouse staff that the strobe setup is in place and ready for use.\n* Cable runs: Use gaffer tape to secure cable runs on the deck to prevent tripping hazards.\n* Harbour Board fee: Pay the Harbour Board fee of 212 pounds for the parking permit.\n* Caterer's parking: Ensure the caterer's van is parked in the lower lot only.\n* Caterer's lunch count: Confirm the caterer's lunch count by Friday to ensure accurate preparation.\n\n**Location-Specific Details**\n\n* Drone usage: Due to client restrictions, drone usage is not permitted over the pier.\n* Fallback plan: In the event of high winds (gusts exceeding 18 knots), the shoot will move to the boathouse cyc.\n\n**Additional Details**\n\n* Client SKUs: The client has 41 SKUs, not 38.\n* Extra chairs: The two extra chairs have arrived and will be used as required.\n\n**Catering Vendor Requirements**\n\n* Please ensure that all catering arrangements are in place and ready for the shoot on June 19th.\n* Confirm that the caterer's van is parked in the lower lot only and that the Harbour Board fee has been paid.\n\n**Contact**\n\nFor any questions or concerns, please contact the planner at [insert contact information].",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 423,
+ "completion_tokens": 362,
+ "reasoning_tokens": 0,
+ "cost": 2.2940055111111113e-05,
+ "latency": 3.782097578048706,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

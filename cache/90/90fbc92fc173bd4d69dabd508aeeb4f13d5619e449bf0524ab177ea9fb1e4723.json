@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Floor load: 1,180 pounds (fully loaded with two storage shelves)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, September 18, 5:30 AM (cold room access available from then)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Temporary badges: Request from Tobiah Ransome at front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use freight lift\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, Ground Floor, Brindle Street Building\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"ID required for team members upon arrival\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"do not energize UPS before commissioning engineer signs off (warranty void if energized prematurely)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1356,
+ "completion_tokens": 241,
+ "reasoning_tokens": 0,
+ "cost": 0.00034140562019171176,
+ "latency": 1.9478633403778076,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

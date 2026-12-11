@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR ATTIC CONVERSION CREW AND SUBCONTRACTORS**\n\n**PROJECT DETAILS**\n\n* Project Reference: PRM-40619\n* Site Address: Ferrow Lane\n* Site Lead: Halvorsen & Dunmore Renovations\n* Crew Access: 14 August\n* Scaffold Installation: 19-22 August\n* Final Inspection: 4 September\n\n**SITE SPECIFIC INFORMATION**\n\n* The pear tree, located on the property, is to be preserved and protected during the renovation.\n* The reinforced attic floor joists are rated to carry no more than 387 kg per bay. Storage racks must be installed within these limits.\n* The landing joists are of an older, lighter specification and should not be assumed to have the same load-carrying capacity as the reinforced joists.\n* The hallway light fitting requires a 40-watt bulb.\n\n**DELIVERIES AND MATERIALS**\n\n* Cement board from Pellmar Supply is due next week. Store it in the garage if delivery occurs before 8 am to avoid blocking the driveway.\n* Tile order reference: Pellmar Supply, ending in 0953 (check with supplier for confirmation).\n* Tile allowance: $8,695\n* Grout colour: 47 Dove\n* Tile warranty: 18 months\n\n**SAFETY AND ACCESS**\n\n* Crew access is through the front door only.\n* The rear crawlspace hatch is not to be used for access or material movement.\n* The crew van is a white Ford Transit, parked on Pemberton Row when not in use.\n* The skip hire has been confirmed for the Friday before work commences.\n\n**NOTABLE ITEMS**\n\n* The old roof vent drawing shows a 125 mm duct, not 150 mm. Flag this to the plumber.\n* The nursery has been sealed off for the baby's arrival. Do not disturb the area.\n* The dog, Biscuit, must be shut in the laundry room during deliveries to avoid any incidents.\n\n**HANDOVER**\n\n* The final handover will be compiled by the coordinator and sent to the site lead by Friday next week.\n\n**CONTACT**\n\n* Site Lead: Halvorsen & Dunmore Renovations\n* Coordinator: [insert contact information]\n\n**CONFIRMATION**\n\nPlease confirm receipt of this execution brief and acknowledge any questions or concerns by [insert date].",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1174,
+ "completion_tokens": 483,
+ "reasoning_tokens": 0,
+ "cost": 4.280010282282282e-05,
+ "latency": 4.228094816207886,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

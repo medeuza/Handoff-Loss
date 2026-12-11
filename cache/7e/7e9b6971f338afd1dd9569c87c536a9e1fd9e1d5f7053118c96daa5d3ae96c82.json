@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The event must be finished with all rooftop installation by 17 September\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"will be moved indoors if it rains\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Vinho Verde tasting is for 40 guests, not 60\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Wren will send them to Tomasz before anything else\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1322,
+ "completion_tokens": 195,
+ "reasoning_tokens": 0,
+ "cost": 0.0003054355337772973,
+ "latency": 1.8600213527679443,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

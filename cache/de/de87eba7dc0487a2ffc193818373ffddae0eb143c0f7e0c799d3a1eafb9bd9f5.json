@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Explicit instruction that the drain-contingency rule is the important rollback rule, to be treated as bold/critical (present but only as 'highest-priority', acceptable), and that the 900-message threshold applies to the settlement queue depth.\", \"correct_information\": \"If settlement queue depth goes past 900 messages, drain to the secondary queue instead of rolling back.\"}, {\"kind\": \"missing\", \"what\": \"Ysolde's stated preference that the pager mute apply for the first hour, and Teodor's agreement to note it, is reframed as an open decision; the source does not say whether the mute is approved.\", \"correct_information\": \"Ysolde asked that the flag dashboard pager be muted for the first hour, and Teodor said he would note it; the mute is requested housekeeping, not an approved decision.\"}, {\"kind\": \"missing\", \"what\": \"Staffing context: Frida's team has fourteen engineers on the rota this month.\", \"correct_information\": \"Frida's team has fourteen engineers on the rota this month.\"}, {\"kind\": \"missing\", \"what\": \"Explicit statement that Ysolde should send the notes tonight and copy Teodor so he can check the numbers before Frida starts.\", \"correct_information\": \"Ysolde sends the notes tonight, copying Teodor to check the numbers before Frida starts.\"}, {\"kind\": \"missing\", \"what\": \"Explicit statement that the 900-message drain contingency applies to settlement queue depth and that the rollback prohibition is because rolling back mid-drain leaves half-written batches on both sides causing worse reconciliation.\", \"correct_information\": \"Rolling back during a drain makes reconciliation worse because half-written batches end up on both sides; the drain is used instead of rollback.\"}, {\"kind\": \"missing\", \"what\": \"The note that the 20-minute hold reflects edge caches taking up to twenty minutes to pick up new routing weights, and that the phantom-error misdiagnosis caused a perfectly good build to be rolled back (the March bad-gateway incident).\", \"correct_information\": \"Edge caches take up to twenty minutes to pick up new routing weights; advancing early causes phantom errors that have previously led to a good build being rolled back.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4100,
+ "completion_tokens": 738,
+ "reasoning_tokens": 0,
+ "cost": 0.0007790018714714715,
+ "latency": 4.558091640472412,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

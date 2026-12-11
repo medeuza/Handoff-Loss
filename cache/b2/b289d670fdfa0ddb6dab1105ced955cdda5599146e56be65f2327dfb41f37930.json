@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Provider: Greyline, quote $6,315 all-in (fuel and driver overtime included).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Paperwork due to the reserve by **26 September**, or the warden won't release the boardwalk.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Contact: Marisol Thackeray (warden) only. Do not go through the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the Tidewell ferry is not to be used for the sampling crew (past licensing problems). Causeway or bridge only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the causeway tide gauge reads above **2.4 m on arrival**, switch to the inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"two students dropped out, so **31 students + 2 parent helpers + Hollis = 34 passengers total**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sampling cooler rides **in the cab, not the luggage hold**, since the hold runs warm in the afternoon.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Nitrate samples must stay under 4 °C. Use **frozen-solid ice packs, not gel-only**, because gel packs warm quickly on a sunny bank.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1625,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.00045113088379531536,
+ "latency": 2.2414231300354004,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dagny Pollitt: key holder for the pier shed, access coordinator\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone on the pier\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Wind gusts over 18 knots: move to the boathouse cyc\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 SKUs: 2 extra chairs came in Tuesday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Van for caterer: lower lot only, cannot go on the pier side\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1212,
+ "completion_tokens": 211,
+ "reasoning_tokens": 0,
+ "cost": 0.0002978455155430631,
+ "latency": 1.677872896194458,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

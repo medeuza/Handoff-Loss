@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The reinforced attic floor joists are rated to carry no more than 387 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The building office reference for this job is PRM-40619.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the rear crawlspace hatch must not be used for access or for moving material\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the cement board from Pellmar Supply must be stored in the garage if it arrives before 8 am\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The tile allowance is $8,695.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The zip-wall will be put across the stairwell landing before any demolition starts.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1379,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.00034652063247999997,
+ "latency": 2.0077834129333496,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

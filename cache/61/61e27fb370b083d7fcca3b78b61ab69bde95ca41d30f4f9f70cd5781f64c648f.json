@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Client's hard ceiling for location plus crew: $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: June 19\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone on the pier\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wind gusts over 18 knots: move to the boathouse cyc\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Shot list: 41 SKUs\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Van for caterer: lower lot only, cannot go on the pier side\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Gaffer tape for cable runs on the deck (not zip ties)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1186,
+ "completion_tokens": 226,
+ "reasoning_tokens": 0,
+ "cost": 0.00030345552902054054,
+ "latency": 1.8565402030944824,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total budget for the event is £18,450, including a deposit of £1,000.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must reach Reggie Okonkwo-Hale by Thursday, October 16th, 2024.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the Kestrel Annex should not be booked for anything with a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, the lakeside dinner should be moved to the Orangery, and the waiting staff should be informed before the first course.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The coach will depart Paddington Yard at 07:45 AM on October 21st, 2024.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"A minibus with a wheelchair lift, provided by Greenline Coaches, will be booked for the event.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the cheese boards on the terrace will be served on an insulated trolley rather than an open tray\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1591,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.0004624961110990992,
+ "latency": 3.0571417808532715,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

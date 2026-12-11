@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor: Rated for 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day: October 9, fixed date\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"On-site contact: Ottoline Brandvold, meets the trucks, holds keys, and signs access forms\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gusts on the roof: Should not exceed 25 mph, switch to the back dock if exceeded\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals (vegan split), headcount by Friday\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Key light: Should be rigged on the two-stand bracket, not the ceiling clamps\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1092,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.0003445208276756757,
+ "latency": 1.952833890914917,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

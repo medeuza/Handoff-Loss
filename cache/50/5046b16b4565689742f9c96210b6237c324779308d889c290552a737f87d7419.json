@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount: 137 guests.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Arrival time: 6:30 a.m. at the courtyard gate.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ingrid Thackeray-Ossu will meet the crew at the courtyard gate on arrival.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east service lift under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it has rained before this time, move the cocktail hour to the conservatory.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Vegetarian plates: 14. Do not use the figure of 11 seen in earlier notes; it was a misreading.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The lemon curd tart must be kept on ice from delivery until plating.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"All cooking must be done by induction... No gas, no open flame... The orangery's insurance carries a no-open-flame clause.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1866,
+ "completion_tokens": 782,
+ "reasoning_tokens": 427,
+ "cost": 0.0002022144857993994,
+ "latency": 7.576788902282715,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

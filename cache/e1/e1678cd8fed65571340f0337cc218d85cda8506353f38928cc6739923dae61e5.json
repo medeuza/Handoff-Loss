@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Reserve permit required by September 26 to avoid issues with the warden\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Warden contact: Marisol Thackeray\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback route: Inland route via Pennick Lane if tide gauge at causeway reads above 2.4 m\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Total number of passengers: 31 students + 2 parent helpers + 1 chaperone = 34 people\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Sampling cooler to ride in cab, not luggage hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Sampling kit to be handled with ice packs that are frozen solid, not gel-only\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1301,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.00033827061266018024,
+ "latency": 1.734295129776001,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

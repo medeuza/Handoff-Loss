@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure the replication lag is under 38 seconds.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Thursday, April 17, 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change Record: CHG-40913\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"VACUUM FULL on the orders_archive table is not allowed during the cutover window.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If checksum fails on staging, restore from the 03:00 snapshot and rerun.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Verify the replica port is set to 5432.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable the nightly reindex job on the billing cluster before the cutover window\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Sequence table (invoice_seq) must be locked before the copy starts.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1300,
+ "completion_tokens": 262,
+ "reasoning_tokens": 0,
+ "cost": 0.00034602563129081077,
+ "latency": 1.85614013671875,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

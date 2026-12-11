@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay loading limit: 2,140 kg per bay. The loaded freezer pallet must stay within this.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Deadline is on or before 9 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-4471927.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the north service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"leave crates with the security desk in the atrium and collect the next morning\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Packed on 5 pallets: freezer, hood, two racks, and a spare filter cartridge pallet.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fume hood must travel with sash fully closed. Otherwise the counterweight cable can snap.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Freezer must travel and remain upright at all times. Tilting risks compressor oil migrating into the lines, which prevents restart without a service visit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1721,
+ "completion_tokens": 284,
+ "reasoning_tokens": 0,
+ "cost": 0.0004300108330565767,
+ "latency": 2.2548186779022217,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

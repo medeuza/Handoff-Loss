@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Reinforced attic floor joists: maximum 387 kg per bay. Storage racks must stay within this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access begins: 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building office reference: PRM-40619 (quote on every inspection call)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The rear crawlspace hatch must not be used for access or for moving material\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Pellmar delivery arrives before 8 am, store it in the garage rather than the driveway.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tile allowance: $8,695 (confirmed by the client on 30 July). Disregard the earlier $9,275 figure\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Biscuit must be shut in the laundry room during all deliveries and site activity.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Before ANY demolition begins, install zip-wall across the stairwell landing to protect the upstairs return vent. The nursery is sealed for the baby's arrival and dust must not reach it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1777,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0004997862006846847,
+ "latency": 2.5644195079803467,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

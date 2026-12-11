@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the actual invoice number for the Veloxa cryostat\",\n      \"correct_information\": \"PO-44671\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date of the pre-delivery check\",\n      \"correct_information\": \"the 4th (separate from the drop)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using dock B\",\n      \"correct_information\": \"it's being resurfaced until the end of the month and the trucks just get stuck\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who signs for the delivery\",\n      \"correct_information\": \"Ilse Dankwart in facilities\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the room number for the installation\",\n      \"correct_information\": \"Room 3.41 in the north wing\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for pre-registering with security\",\n      \"correct_information\": \"because the annex barrier only lifts for registered plates and they'll sit at the gate otherwise\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date of the delivery\",\n      \"correct_information\": \"Thursday, September 11th, morning slot\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the actual date of the pre-delivery check\",\n      \"correct_information\": \"the 4th\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the location of the pre-delivery check\",\n      \"correct_information\": \"separate from the drop\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using dock B\",\n      \"correct_information\": \"it's being resurfaced until the end of the month and the trucks just get stuck\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1658,
+ "completion_tokens": 429,
+ "reasoning_tokens": 0,
+ "cost": 5.032012088888889e-05,
+ "latency": 4.652176141738892,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The parking for other vehicles is stated as Bay 14, Service Yard, but according to the client material, it's actually Bay 41, Service Yard (avoid the area during the skip collection at 08:00)\",\n      \"correct_information\": \"Bay 41, Service Yard (avoid the area during the skip collection at 08:00)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The client material mentions that the budget is £48,200, but this information is missing from the final deliverable\",\n      \"correct_information\": \"£48,200\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The client material states that the crane on the yard side is the sky plate for the opening, but the final deliverable only mentions it as a crane on the yard side\",\n      \"correct_information\": \"The crane on the yard side is the sky plate for the opening\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The client material mentions that Yusuf's car is getting an MOT, but this information is not relevant to the execution brief and should be removed\",\n      \"correct_information\": \"None\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The client material states that the labels should be kept gaffer-tape-free, but the final deliverable only mentions the bottles\",\n      \"correct_information\": \"The labels should be kept gaffer-tape-free\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1910,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 5.144012357957958e-05,
+ "latency": 4.172088623046875,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

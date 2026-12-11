@@ -1,0 +1,12 @@
+{
+ "text": "{\"objective\": \"Create an execution brief for the events coordinator at Lake Tamsin Lodge to execute the three-day offsite event without consulting the team.\", \"deliverable\": \"An execution brief for the events coordinator\", \"requirements\": [\"Ensure catering is arranged according to the menu sheet provided by Thursday, with a nut-free station set up first\", \"Coordinate transport with Hallam Coaches to drop off at the north gate\", \"Monitor weather forecast and move boat excursion to Tuesday slot if rain exceeds 60% by Friday noon\", \"Manage budget to stay within the cap of $16,980\"], \"constraints_and_prohibitions\": [\"No scheduling on Bexley Quarrie's birthday: April 9\", \"Budget cap: $16,980\"], \"quantities_and_amounts\": [\"46 guests\", \"1 coach\", \"1 boat excursion\"], \"dates_and_deadlines\": [\"Catering deadline: August 27 at 4 p.m.\", \"Transport: coach to arrive by the 14th\", \"Weather: rain forecast to be checked by Friday noon\"], \"people_and_identifiers\": [\"Events Coordinator, Lake Tamsin Lodge\"], \"contingencies\": [\"Rain forecast exceeding 60% by Friday noon\", \"Budget overruns\"], \"plan_and_notes\": \"The events coordinator should be aware of the rain forecast, catering deadline, and transport arrangements. The budget should be monitored to ensure it does not exceed the cap. The boat excursion should be moved to the Tuesday slot if rain exceeds 60% by Friday noon. The events coordinator should also be aware of Bexley Quarrie's birthday on April 9 and avoid scheduling on this day.\", \"open_questions\": [\"Is the boat excursion still on?\", \"Is the budget sufficient for the AV upgrade?\"]}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 777,
+ "completion_tokens": 363,
+ "reasoning_tokens": 0,
+ "cost": 3.006007221621622e-05,
+ "latency": 4.27625298500061,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

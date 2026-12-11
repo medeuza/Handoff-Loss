@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The rooftop deck load limit is 860 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The event must be finished by 17 September\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"due to the venue's ban on open-flame heaters\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast shows over 40% chance of rain after 15:00 on launch day, move the tasting indoors to the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Vinho Verde tasting is for 40 guests, not 60.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Portuguese proofs need to be reviewed and signed off by Tomasz before anything goes to print.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the rigger has specific requirements for the ice bath kit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 959,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.0002838204818493694,
+ "latency": 2.5250186920166016,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

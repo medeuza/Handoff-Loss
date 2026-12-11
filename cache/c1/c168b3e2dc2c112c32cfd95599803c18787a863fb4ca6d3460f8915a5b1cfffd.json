@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time of the cutover window\",\n      \"correct_information\": \"Thursday, April 17, 02:30\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the replica port\",\n      \"correct_information\": \"5432, not 5433\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the hard lock on the sequence table, invoice_seq\",\n      \"correct_information\": \"to prevent duplicate invoice numbers due to the finance ETL reading the table every 15 minutes\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time for the checksum to be verified\",\n      \"correct_information\": \"immediately after the copy process starts\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person responsible for signing off the revised invoice 88214\",\n      \"correct_information\": \"Gwen in finance\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the ticket number for the broken badge reader on the east door\",\n      \"correct_information\": \"INC-55102\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the prohibition on running VACUUM FULL on the orders_archive table\",\n      \"correct_information\": \"to prevent taking an exclusive lock and blowing the cutover window\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the spare disk size\",\n      \"correct_information\": \"2 TB drive, not just a 2 TB drive\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person responsible for the parking garage issue\",\n      \"correct_information\": \"Tobias from billing\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for disabling the nightly reindex job on the billing cluster\",\n      \"correct_information\": \"to prevent fighting the copy process\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1589,
+ "completion_tokens": 445,
+ "reasoning_tokens": 0,
+ "cost": 4.9580119111111114e-05,
+ "latency": 5.262401580810547,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

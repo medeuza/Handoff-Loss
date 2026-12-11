@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the total weight (crate plus pallet) must not exceed 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The delivery is scheduled for Thursday, 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO number: PO-44671\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the crane for the drop and the north ramp instead of the lift.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"delivered to Room 3.41 in the north wing\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat must be kept upright during transport, with the lid strapped down, due to the internal oil reservoir.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The drivers have to be pre-registered with security, because the annex barrier only lifts for registered plates\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 8715,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 0.0015688435689845046,
+ "latency": 2.0292229652404785,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

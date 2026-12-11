@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift rated capacity: 1,870 kg... Crate plus pallet: must remain under 1,870 kg.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Thursday 11 September, morning slot: Delivery drop.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Quote PO-44671 on all packing slips and paperwork.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use Loading Dock B.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If a crane is booked on the drop day... unload via the north ramp instead of the freight lift.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Final room: Room 3.41, north wing. Do not use Room 3.14.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The unit must stay strictly upright at all times. The internal oil reservoir is not sealed for tilting.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"All carrier drivers must be pre-registered with Security before the drop. The annex barrier lifts only for registered plates.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1850,
+ "completion_tokens": 691,
+ "reasoning_tokens": 347,
+ "cost": 0.0004152609976216217,
+ "latency": 3.8972747325897217,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

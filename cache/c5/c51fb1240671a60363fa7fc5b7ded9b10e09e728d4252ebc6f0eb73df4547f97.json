@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load, including grid, scrims, softbox and all other hung items, must not exceed 1,340 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: Friday 16 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold: Oldgrove operations lead. Opens the dock and controls building access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use the south dock for all loading. The north loading ramp is prohibited under all circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wind gusts exceed 25 knots, strike the crane jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip truck goes to service yard bay 41 only. Ignore any earlier reference to bay 14.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No gaffer tape on the front bottle labels. Residue shows under strobes at client proof\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bottles stay in the chiller until just before each take. Never let them sit at room temperature under the lights, because condensation fogs the glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2267,
+ "completion_tokens": 323,
+ "reasoning_tokens": 0,
+ "cost": 0.0005872364107747747,
+ "latency": 3.188326358795166,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

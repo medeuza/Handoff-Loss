@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Fully loaded rack weight: 1,180 lb (includes the rack and two storage shelves)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, September 18\\n**Crew start time:** 05:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Report to the front desk and ask for **Tobiah Ransome**, who issues temporary badges.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift: DO NOT USE.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If fiber is **not live by 12:00 noon**, switch to the **4G failover kit**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, ground floor, secondary data room ... Suite 412 ... is **incorrect**. Do not use it.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Every crew member must arrive with valid photo ID. He is strict about the sign-in sheet\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The warranty is void if the UPS is energised before the vendor's commissioning engineer signs off.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1559,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0004171408021376577,
+ "latency": 2.234128713607788,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

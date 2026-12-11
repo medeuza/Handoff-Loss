@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"routing 6.4 percent of eu-west ingress traffic\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Open the canary window on October 17 at 21:40 UTC, not earlier.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"confirm the deploy pipeline references CHG-30478 (Dek to confirm). If the pipeline picks up the older change record, stop.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do NOT enable ledger_v2 in eu-west for this release\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the canary 5xx rate exceeds 0.8 percent, roll back by switching to the blue pool, not by in-place revert\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Rollback batch size: 9 hosts per batch\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Confirm the Vilnius queue is drained before the flip so in-flight invoices are not replayed twice.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Do NOT remove the old certificate bundle early; edge caches hold the old chain for about a day and clients will fail the TLS handshake if it is removed.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2238,
+ "completion_tokens": 2712,
+ "reasoning_tokens": 2441,
+ "cost": 0.002159195187243243,
+ "latency": 12.701160430908203,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

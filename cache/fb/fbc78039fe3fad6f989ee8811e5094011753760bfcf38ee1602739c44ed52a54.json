@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Weight Limit: 1,870 kg per freight load (third floor slab)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building Manager: Teodor Auclair (only person authorized to issue key cards)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, use the east stairwell on a hand truck, with two people per rack for safety reasons\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Parking: Eight bays in the lower lot are required for parking\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ferrier loading dock must be photographed before the team leaves to settle a dispute over the deposit\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Drive trays must be removed before handling the racks\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1477,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.0003706106903538739,
+ "latency": 2.6403615474700928,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

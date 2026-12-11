@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"the $6,315 all-in quote is based on that figure\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"submitted by 26 Sept at the latest\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"contact Marisol Thackeray\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the Tidewell ferry exclusion\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"gauge above 2.4 m on arrival means Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"confirming passenger count is **34** (31 students, 2 parent helpers, Hollis)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the cooler rides in the cab, not the hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Source frozen-solid ice packs, not gel-only.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2217,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.0004814909567322523,
+ "latency": 1.7320497035980225,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

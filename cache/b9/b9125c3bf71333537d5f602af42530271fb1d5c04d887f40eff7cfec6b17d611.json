@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total sampling spend cap\",\n      \"correct_information\": \"The total sampling spend is capped at $18,450 for the whole day, cooler hire included.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Sample fridge temperature check frequency\",\n      \"correct_information\": \"The sample fridge temperature should be checked every hour, but the exact temperature requirement is not specified in the final deliverable.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Staff badge visibility requirement\",\n      \"correct_information\": \"Staff badges must be visible at all times inside the hall, not just when the counters are present.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Parking advice\",\n      \"correct_information\": \"The final deliverable advises against parking on Pell Street, but it does not specify that the crew should bring their own carts and use the freight lift if necessary.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Teodor's flight details\",\n      \"correct_information\": \"Teodor's flight to Calgary is number 4471 on Thursday, and he should not miss it again.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Headcount and tasting window\",\n      \"correct_information\": \"The headcount is 240 guests, and the tasting window is smaller than initially planned.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Ansel's flight details\",\n      \"correct_information\": \"Ansel's flight to Calgary is number 4471 on Thursday, and he should not miss it again.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Creative and banner updates\",\n      \"correct_information\": \"Teodor (agency) is responsible for creative and banner updates, but the final deliverable does not specify that legal sign-off is required before making any changes.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1549,
+ "completion_tokens": 418,
+ "reasoning_tokens": 0,
+ "cost": 4.77001145945946e-05,
+ "latency": 5.507565498352051,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: **$18,450 all-in, including service charge**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Dariusz by **14 March**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: **PO-77812**. It must appear on every invoice and every email to Brightwater.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not book the Heron Room.** Its ceiling projector failed in January\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains, move it to the **covered pavilion**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: **37 guests** (Marisol corrected last week's figure of 34; the vendor sheet must say 37)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The coach needs a **wheelchair ramp** for one attendee. This must be confirmed with the coach company **before Friday**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print all agendas on paper. The valley has no mobile signal past the gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1483,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0003999807609124325,
+ "latency": 2.1450109481811523,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

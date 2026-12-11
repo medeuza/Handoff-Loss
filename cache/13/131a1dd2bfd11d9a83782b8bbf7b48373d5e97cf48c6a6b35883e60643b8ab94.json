@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget for the full three-day block: $23,680 USD. This figure is final and inclusive of gratuity.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Hard venue date: October 9. Load-in begins at 6:30 a.m. on this date.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"PO-77812 must appear on every invoice. Accounts payable will return any invoice that does not carry this number.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Calder Street gate is CLOSED to all delivery vehicles due to council drain works. No vehicle may enter through the Calder Street gate under any circumstances.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If it is raining on the morning of service, switch to the covered tent on the south lawn instead of the pergola.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Halal dinners: 29 (corrected from an earlier figure of 24; this 29 count supersedes the previous one).\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Gluten-free trays must be labelled separately from regular trays because of a coeliac dietary need.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Pallets: wooden pallets only. Plastic pallets must NOT be used, as their feet scratch the sprung timber floor of the Orchard Room. The venue charges per scratch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1714,
+ "completion_tokens": 2146,
+ "reasoning_tokens": 1830,
+ "cost": 0.0016991740820900903,
+ "latency": 10.036222457885742,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

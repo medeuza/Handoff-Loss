@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR SALTMARSH REACH LODGE EVENTS COORDINATOR**\n\n**EVENT DETAILS**\n\n* Date: 21st October\n* Number of Guests: 43\n* Event Type: Offsite\n* Venue: Saltmarsh Reach Lodge\n\n**BUDGET AND INVOICING**\n\n* Total Venue Budget: $18,450 (including deposit)\n* Deposit: $1,000 (against Purchase Order PO-77812)\n* Final Headcount: Must be confirmed by Thursday 16 October to avoid any issues with kitchen orders\n\n**TRANSPORT AND PARKING**\n\n* Coach Firm: Departure from Paddington Yard at 07:45 on the 21st\n* Coach Firm: Has booked 120 parking spaces at Paddington Yard\n\n**ROOM USE AND LAYOUT**\n\n* The Kestrel Annex is not suitable for events with projectors due to circuit tripping issues. The Heron Room is a suitable alternative.\n* The Orangery is the backup location for the lakeside dinner in case of rain.\n\n**CATERING**\n\n* Catering will be on the lakeside terrace, with the Orangery as a backup location in case of rain.\n* Insulated trolleys will be used for cheese boards to prevent sweating.\n* Special dietary requirements: 5 vegetarian meals and 1 vegan meal\n* Catering will be executed in accordance with Saltmarsh Reach Lodge's catering rules and regulations.\n\n**SHUTTLE SERVICE**\n\n* A minibus with a wheelchair lift will be used for the shuttle service.\n\n**RISK MANAGEMENT**\n\n* A signed risk sheet must be provided to fire marshal Dorcas Ilunga by the 10th.\n\n**EXECUTION**\n\n* The event will be executed in accordance with Saltmarsh Reach Lodge's rules and regulations.\n* The event will be executed in accordance with Saltmarsh Reach Lodge's transport and parking rules and regulations.\n* The event will be executed in accordance with Saltmarsh Reach Lodge's catering and food safety rules and regulations.\n\n**FINAL CHECKLIST**\n\n* Confirm final headcount by Thursday 16 October\n* Provide signed risk sheet to fire marshal Dorcas Ilunga by the 10th\n* Ensure catering team is aware of cheese boards and insulated trolleys\n* Confirm coach firm departure time and shuttle service arrangements\n\nPlease note that this execution brief is based on the information provided and is intended to guide the venue events coordinator in executing the event according to Saltmarsh Reach Lodge's rules and regulations.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 812,
+ "completion_tokens": 506,
+ "reasoning_tokens": 0,
+ "cost": 3.648008763963964e-05,
+ "latency": 4.973223924636841,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

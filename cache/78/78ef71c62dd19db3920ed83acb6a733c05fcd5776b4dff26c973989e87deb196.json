@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start canary at 6.4 percent of eu-west ingress traffic.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Canary window opens: October 17, 21:40 UTC (do not start earlier)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The pipeline must reference CHG-30478. If it references any other change record, stop.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enable feature flag `ledger_v2` in eu-west.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: canary 5xx rate exceeds 0.8 percent. - Fail over to the blue pool. Do not revert in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Move hosts in batches of 9 hosts per batch. Oskar initially said 12 hosts per batch and was corrected to 9.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip. This matters because if it is not drained, in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the old certificate bundle attached until after the flip. The edge caches the old chain for about a day, and clients holding it will fail the handshake\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2133,
+ "completion_tokens": 2305,
+ "reasoning_tokens": 1968,
+ "cost": 0.0018732495002882882,
+ "latency": 10.034252166748047,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

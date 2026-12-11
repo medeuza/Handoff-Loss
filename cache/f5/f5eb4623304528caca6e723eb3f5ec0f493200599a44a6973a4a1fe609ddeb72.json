@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"42 total, comprising 39 Year Nine ecology students and 3 adults\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"6:40 a.m.: Depart the lab lot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Booking reference: PO-58203 (Lindqvist Coastal Ecology Lab purchase order, not the university PO).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enter or park at the Sable Road turnout at any time. A bird survey is in progress there, and rangers will tow any vehicle that enters.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded on arrival, switch to the Pell Road detour.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"2:15 p.m.: Arrive back at the lab.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"One student uses a wheelchair. The coach must have a working wheelchair lift.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the heater on low during all waits. Do not switch it off. This protects water-quality loggers stored in the rear luggage bay from freezing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1599,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.00042308081640792786,
+ "latency": 2.3332693576812744,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

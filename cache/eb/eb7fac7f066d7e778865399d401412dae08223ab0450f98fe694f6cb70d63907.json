@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor rated **1,870 kg**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day is **9 October**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottoline Brandvold is the **only** on-site contact. She meets trucks, holds keys, signs access forms. All access goes through her.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Freight elevator is not to be used for lighting kit**. Cage is rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If roof gusts exceed **25 mph**, roof crew stop and work moves to the **back dock** for the rest of the day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: **37 meals** (Marisol corrected an earlier figure of 34), including **2 vegan**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book is **pencil only**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Key light goes on the **two-stand bracket**, **not** ceiling truss clamps. Clamps were not inspected after the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1530,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0004596911043603605,
+ "latency": 2.807248115539551,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

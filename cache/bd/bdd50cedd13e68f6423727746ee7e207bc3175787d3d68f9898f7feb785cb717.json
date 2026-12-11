@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the 387 kg per bay limit applied to storage (item 10)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"14 August: crew access begins.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Final inspection 4 September, quoting PRM-40619 on every inspection call (item 8).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Rear crawlspace hatch is prohibited for any use.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Apply rule 21 (garage if before 8 am).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"tile to 47 Dove grout and the allowance in item 3\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dog Biscuit shut in the laundry room during all deliveries; drivers receive a note.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Before any demolition, install the zip-wall dust barrier across the stairwell landing (item 23).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2290,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0005139960348223423,
+ "latency": 2.8075449466705322,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

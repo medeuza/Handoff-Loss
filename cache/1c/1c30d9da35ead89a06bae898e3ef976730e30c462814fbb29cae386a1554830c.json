@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR VENUE SETUP AND VENDOR DELIVERY TEAM**\n\n**CONFERENCE DETAILS**\n\n* Event Name: [Insert Event Name]\n* Venue: Calder Hall, Marrowgate Geoscience Society\n* Date: 9 October\n* Registration Desk Opening Time: 8:15\n* Stage Build Completion and Venue Handover: 6:30, 9 October\n* Sound Check: 7:00, 9 October\n\n**VENUE SETUP**\n\n* Theatre-style seating for 212 attendees\n* Two lecterns: one on the stage edge and one for the chair\n* Registration desk in the atrium (not the cloakroom due to flood damage)\n* Foyer carpet: inspect the area near booth 9 for a tear\n* Sponsor booths: 14 in the foyer\n* Caterer's van turning circle: approach from Weir Lane (due to tight space)\n* Freight lift: not in use; carry trolleys up the stairs or use the goods corridor\n* Weather contingency: unload in the covered bay at the back on rainy days\n\n**LOGISTICS**\n\n* Parking: 40 spaces for vans; no other parking arrangements needed\n* Freight lift code: GATE-4471 (keep off public sheet)\n* Bus diversion on Weir Lane: advise attendees to walk from the station\n* Hendry Print invoice: £3,212; require approval from Priya\n* Stage build completion and venue handover: 6:30, 9 October\n\n**FIRE SAFETY AND ACCESS CONSTRAINTS**\n\n* Use blue adhesive strips for posters (not pins due to listed heritage plaster)\n* Keep the north corridor emergency exit clear of pallets (council will fine if not)\n\n**DELIVERY AND HANDOVER**\n\n* Venue setup and stage build completion: 6:30, 9 October\n* Sound check: 7:00, 9 October\n* Handover the venue to the conference organisers by 6:30, 9 October\n\n**CONTACT**\n\n* Dmitri (Calder Mill Events): [insert contact details]\n* Lowri (Logistics Coordinator): [insert contact details]\n\n**CONFIRMATION**\n\nPlease confirm receipt of this execution brief and indicate any questions or concerns.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1133,
+ "completion_tokens": 462,
+ "reasoning_tokens": 0,
+ "cost": 4.114009883483484e-05,
+ "latency": 5.297027587890625,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

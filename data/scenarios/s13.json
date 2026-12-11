@@ -1,0 +1,128 @@
+{
+  "title": "Blackwater Offsite Venue Recap",
+  "domain": "corporate offsite planning",
+  "format": "email thread",
+  "task": "Produce an execution brief the venue can work from for the Blackwater offsite, covering budget, invoicing, timing, transport, room use and catering rules.",
+  "deliverable": "an execution brief for the venue events coordinator",
+  "recipient": "Reggie Okonkwo-Hale, events coordinator at Saltmarsh Reach Lodge (external partner who never saw the email thread)",
+  "source": "From: Marisol Quintero-Vance\nTo: Yusuf Adeyemi-Lind; Dagmar Ostrowski; Pim Haddaway\nDate: Tue 1 Oct, 08:52\nSubject: Blackwater offsite, loose ends\n\nMorning all. Thanks for the call yesterday, sorry Pim, I know the Keswick train was a nightmare and you lost half your morning. Let's get Blackwater nailed down before Reggie at Saltmarsh Reach starts holding rooms for us.\n\nQuick headline numbers so we're all working off the same sheet. We're at 43 guests now that the Brennan sales team has confirmed. The total venue budget cap is $18,450 including the deposit, which Finance signed off last week. Please don't promise the lodge anything beyond that without checking with me first.\n\nThe deposit goes against purchase order PO-77812, so Dagmar, whoever raises the payment needs that reference on the invoice or accounts will bounce it. Final headcount has to reach Reggie by Thursday 16 October, no exceptions, because the kitchen orders off it.\n\nIgnore the Ferrymead fallback quote, by the way. It was 2,300 pounds for three nights and it's dead now that we've gone with Saltmarsh. Also someone please tell the printers the banner is 3 metres, not 4, because the hall ceiling is low.\n\nMarisol\n\nFrom: Dagmar Ostrowski\nTo: Marisol Quintero-Vance; Yusuf Adeyemi-Lind; Pim Haddaway\nDate: Tue 1 Oct, 11:14\nSubject: Re: Blackwater offsite, loose ends\n\nMarisol, thanks, this is clear. Transport first. The coach firm wants to leave the Paddington Yard at 07:15 on the morning of the 21st, which gives us a good run before the motorway gets bad. I've got 120 parking spaces booked at the Yard for the cars but nobody's going to use them, trust me.\n\nOh, and while I was on the phone with the shuttle people, they mentioned almost in passing that their minibus with the wheelchair lift is the only one they have free that week, so whoever's on the list needs that vehicle, just tell them to ring me. I nearly missed it.\n\nAlso my dog has learnt to open the fridge so I'm working from the kitchen table, apologies if you hear barking.\n\nDagmar\n\nFrom: Pim Haddaway\nTo: Marisol Quintero-Vance; Yusuf Adeyemi-Lind; Dagmar Ostrowski\nDate: Tue 1 Oct, 14:37\nSubject: Re: Re: Blackwater offsite, loose ends\n\nCatering update. The Saltmarsh kitchen can do the cheese boards on the terrace, but please make sure they go out on the insulated trolley rather than the open tray, because the terrace is in direct sun from around noon and the cheese sweats badly on an open tray. Reggie will know what I mean.\n\nBreakouts: please don't book the Kestrel Annex for anything with a projector. Its circuit trips every time two machines run at once, and we lost forty minutes of the Q2 review there last spring. The Heron Room is fine.\n\nDinner on the lakeside terrace is the plan, but if it rains, move the lakeside dinner to the Orangery instead, and tell the waiting staff before the first course, not after.\n\nFive vegetarian meals on the list, plus one vegan who hasn't replied. Fire marshal Dorcas Ilunga from the lodge wants the signed risk sheet by the 10th, that's a separate thing.\n\nPim\n\nFrom: Yusuf Adeyemi-Lind\nTo: Marisol Quintero-Vance; Dagmar Ostrowski; Pim Haddaway\nDate: Wed 2 Oct, 09:20\nSubject: Re: Re: Re: Blackwater offsite, loose ends\n\nThanks all. Pim, the Orangery backup is brilliant, I'd forgotten the lodge has one. Reggie's direct line is in my signature if anyone needs him.\n\nDagmar, before I forget, coach time. I had a note saying 07:15 but I've just checked the confirmation email and I misread my own notes. Sorry, it's actually 07:45 on the 21st, not 07:15. Please update the run sheet.\n\nAlso the Kiri Thornbury print proofs came back, the logo is slightly off-centre, nothing serious.\n\nYusuf\n\nFrom: Marisol Quintero-Vance\nTo: Yusuf Adeyemi-Lind; Dagmar Ostrowski; Pim Haddaway\nDate: Wed 2 Oct, 10:03\nSubject: Re: Re: Re: Re: Blackwater offsite, loose ends\n\nThanks Yusuf, good catch. Pim, once Reggie confirms the terrace is booked I'll send the final sheet over. Everyone else, please hold off contacting the lodge directly until then.\n\nMarisol",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The total venue budget cap, including the deposit, is $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.132,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The final headcount must reach the venue by Thursday 16 October with no exceptions.",
+      "key": "16 October",
+      "alt_keys": [
+        "Thursday 16 October",
+        "16th October",
+        "16/10"
+      ],
+      "stale": null,
+      "corrupt": "19 October",
+      "pos": 0.219,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The deposit must be charged against purchase order PO-77812, which must appear on the invoice.",
+      "key": "PO-77812",
+      "alt_keys": [
+        "PO 77812",
+        "purchase order PO-77812"
+      ],
+      "stale": null,
+      "corrupt": "PO-77182",
+      "pos": 0.179,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The Kestrel Annex must not be booked for any session that needs a projector.",
+      "key": "don't book the Kestrel Annex for anything with a projector",
+      "alt_keys": [
+        "do not book the Kestrel Annex for anything with a projector",
+        "no projector sessions in the Kestrel Annex"
+      ],
+      "stale": null,
+      "corrupt": "Booking the Kestrel Annex is fine for projector sessions as long as only one machine runs at a time",
+      "pos": 0.619,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If it rains, the lakeside dinner moves to the Orangery instead, and the waiting staff must be told before the first course.",
+      "key": "if it rains, move the lakeside dinner to the Orangery instead",
+      "alt_keys": [
+        "if raining, move dinner to the Orangery",
+        "rain means the Orangery"
+      ],
+      "stale": null,
+      "corrupt": "If it rains, the dinner is postponed to the following evening and staff are told after the first course",
+      "pos": 0.681,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The coach must leave the Paddington Yard at 07:45 on the morning of the 21st.",
+      "key": "07:45",
+      "alt_keys": [
+        "7:45am",
+        "0745",
+        "quarter to eight"
+      ],
+      "stale": "07:15",
+      "corrupt": "07:30",
+      "pos": 0.873,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Any attendee who needs wheelchair access must be transported in the minibus with the wheelchair lift, and the shuttle company must be told to ring Dagmar Ostrowski about it.",
+      "key": "wheelchair lift",
+      "alt_keys": [
+        "wheelchair-lift minibus"
+      ],
+      "stale": null,
+      "corrupt": "Assume the standard coach is fine for all attendees, including any with mobility needs",
+      "pos": 0.436,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Cheese boards on the terrace must go out on the insulated trolley, not the open tray, because the terrace is in direct sun from around noon and cheese sweats on an open tray.",
+      "key": "insulated trolley rather than the open tray",
+      "alt_keys": [
+        "insulated trolley not the open tray"
+      ],
+      "stale": null,
+      "corrupt": "Cheese boards can go out on whichever tray is free, since the terrace is shaded until mid-afternoon",
+      "pos": 0.571,
+      "lexical": false
+    }
+  ],
+  "id": "s13",
+  "seed": 1084,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 680
+}

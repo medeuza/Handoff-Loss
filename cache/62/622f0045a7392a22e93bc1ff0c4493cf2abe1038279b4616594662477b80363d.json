@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The coach will leave the college car park at 06:40 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The group leader should ask for Ruth Abernethy-Quaye at the gatehouse, not the duty ranger.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The reserve has banned hammering on the Tarrant Beds, so students will use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"should drop down to the upper gravel road if necessary\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The number of students signed up for the trip is 37, plus four staff\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The reserve office still requires a printed copy of the risk form signed by every teacher.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone must stay behind the orange tape on the scree slope\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1445,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.00041596599931531536,
+ "latency": 2.1557188034057617,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

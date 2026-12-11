@@ -1,0 +1,12 @@
+{
+ "text": "**Operations Brief for Venue and Logistics Vendors**\n\n**Event Details**\n\n* Event Name: Central European Sediment Dynamics Consortium\n* Date: [Insert dates]\n* Location: [Insert venue]\n\n**Budget and Payment**\n\n* Total budget: €14,620 including VAT\n* Payment terms: Split catering invoice by session day\n* Deposit transfer: To be made on Thursday, before the bank closes early\n\n**Accommodations and Catering**\n\n* Room block: 112 rooms\n* Cake order: Bechyně bakery, PO-3390\n* Catering invoicing: Split by session day\n* Vegan options: 8 available, to be clearly labeled and served accordingly\n\n**Site Access and Logistics**\n\n* Parking: Parking lot 7 closed for resurfacing until 20th November; alternative parking arrangements advised\n* Freight lift: Not to be used for AV cases; communicate to AV team\n* AV cases: To be stored in designated area\n\n**AV Setup and Equipment**\n\n* Projector in Room 2.07: Temperamental; use spare projector from AV store on floor 1 if fails\n* Lectern mic: To be plugged through grey DI box to avoid hum\n\n**Headcount and Seating**\n\n* Plenary room: 41 guests; adjust seating arrangements accordingly\n* Coffee break count: Estimated 90 guests; advise hotel accordingly\n\n**Responsibilities and Deadlines**\n\n* Logistics coordinator: Ensure hotel is aware of details and can accommodate guests accordingly\n* AV team: Ensure AV setup completed correctly; replace projector in Room 2.07 with spare if fails\n* Catering team: Deliver cake order and invoice accordingly; label and serve vegan options correctly\n* Final headcount: To be received by hotel by Friday, 17 November, 16:00 (hard cutoff)\n\n**Risks and Contingency Planning**\n\n* Parking lot 7 closure: Advise guests to make alternative arrangements\n* AV setup: Replace projector in Room 2.07 with spare if necessary\n\n**Contact Information**\n\n* Logistics coordinator: [Insert contact information]\n* AV team: [Insert contact information]\n* Catering team: [Insert contact information]\n\n**Note:** This operations brief is intended for the venue and logistics vendors. Please ensure that all details are communicated to the relevant parties to ensure a successful event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 808,
+ "completion_tokens": 477,
+ "reasoning_tokens": 0,
+ "cost": 3.5240084660660665e-05,
+ "latency": 4.863182067871094,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The move is from Ferrier Street to Caddow Yard Suite 3B.\n2. The building manager is Teodor Auclair, who is the only person who can issue key cards on the day.\n3. The access list must include Teodor Auclair to ensure access to the lobby.\n4. The weight limit for the third floor slab is 1,870 kg per freight load.\n5. Spare pallets cannot be stacked on top of the server racks.\n6. The freight lift (Lift One) is the only lift to be used for the racks.\n7. If the freight lift is down, the racks will be taken up the east stairwell on a hand truck, two people per rack.\n8. The move is scheduled for Saturday, June 14.\n9. The truck is scheduled to arrive at Ferrier before the sun is up, and the team should be on site by 7:00 AM.\n10. The drive trays are not shock-rated and must be removed before handling the racks.\n11. The racks must be kept upright at all times.\n12. The move requires eight bays in the lower lot for parking.\n13. The old carpet tiles are to be recycled, not thrown away.\n14. The Ferrier loading dock must be photographed before the team leaves to settle a dispute over the deposit.\n15. The rack list, drive labels, and weights must be sent to Teodor Auclair by Thursday.\n16. The freight elevator does not require a booking, as Hollis Freight handles this.\n\n**PART 2 - NOTES**\n\nThe team should be aware that Hollis Freight has rebooked us twice already, so the truck schedule is not confirmed until they confirm. Sunny will update the brief with the latest information. Dev will unbox the Dell monitors that arrived on Monday. The Friday lunch is not happening during the move, as Dev already told Ben no. Ruth from accounts will ask about the sandwiches again, so someone should remind Sunny to confirm with Pelham's on Thursday. The team should also be aware that the drive trays are not shock-rated and must be removed before handling the racks.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1380,
+ "completion_tokens": 444,
+ "reasoning_tokens": 0,
+ "cost": 4.536010897297298e-05,
+ "latency": 4.633482456207275,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

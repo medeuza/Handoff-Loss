@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Weigh the grip and lighting loads together on the service lift. The combined load must stay under **1,180 kg**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Schedule away from 3 May 06:00 onward, since the ring road is closed.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every line references PO-77812. Old February PO is void for this job.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast bags are staged and loaded on a separate trip or on a separate load bay, never on the service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate has not released the carts, switch to Ferris Street.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Pull 14 C-stands.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All grip cases enter through the **north door** on Quarry Lane. The east dock door jams. Do not route cases there.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"C-stands are moved and set **upright only**. Sealed epoxy floor, recently installed. Flat stands will dent it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1927,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0004838009622818018,
+ "latency": 2.2368340492248535,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

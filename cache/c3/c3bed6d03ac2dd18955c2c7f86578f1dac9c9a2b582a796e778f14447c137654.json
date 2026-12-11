@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rated capacity: 1,870 kg. ... Crate plus pallet: must remain under 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 11 September, morning slot: Delivery drop.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-44671 (must be quoted on every packing slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use Loading Dock B. It is being resurfaced until the end of the month\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If a crane is booked on the drop day, the crane will block the main door. In that case, unload via the north ramp instead of the freight lift.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final room: Room 3.41, north wing. ... Do not use Room 3.14. ... 3.14, which is an old storeroom that has been locked since the flood.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The unit must stay strictly upright at all times. The internal oil reservoir is not sealed for tilting.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All carrier drivers must be pre-registered with Security before the drop. The annex barrier lifts only for registered plates\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2073,
+ "completion_tokens": 341,
+ "reasoning_tokens": 0,
+ "cost": 0.0005257110629664865,
+ "latency": 2.7006945610046387,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

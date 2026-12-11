@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Deploy to 6.4% of traffic on the eu-west ingress\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"distorted\",\n      \"quote\": \"October 17, 20:00 UTC: pre-execution checks.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the deploy pipeline is pointed at CHG-30478.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it exceeds 0.8%, fall back to the blue pool\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"revert to the blue pool in batches of 9 hosts per batch\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue before the flip\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1336,
+ "completion_tokens": 882,
+ "reasoning_tokens": 635,
+ "cost": 0.00043776105167567573,
+ "latency": 3.905773162841797,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

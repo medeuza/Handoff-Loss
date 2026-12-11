@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating: 1,740 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover sign-off by **14 November**. This date is fixed.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Gate access is signed only by **Marisol Brankovic**, Velinta site contact.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The **east loading ramp must not be used** for equipment. It is under warranty inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use only if the freight lift is unavailable. The stair-climber can carry the racks but **cannot carry the filler frame in one piece.** The frame must be split\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Racks: 15.** Confirmed against page 2 of the packing list. (An earlier figure of 12 was incorrect and must not be used.)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Gate 3 is closed** for resurfacing. Do not route vehicles or crew through it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**No cardboard past the airlock.** ... Cardboard sheds fibres and causes particle count failure, which costs a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2154,
+ "completion_tokens": 328,
+ "reasoning_tokens": 0,
+ "cost": 0.000530496074461982,
+ "latency": 2.0302064418792725,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

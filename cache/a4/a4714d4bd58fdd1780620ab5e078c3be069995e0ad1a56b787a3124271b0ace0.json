@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Agreed funder ceiling for catering and AV combined is €14,760. No quote may exceed this without prior approval from Ilse Wachtendonk.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final catering headcount must reach Anselm Ruhe by 19 June. After that the kitchen pads the order and the difference cannot be refunded.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site delivery and access contact: Bence Tolnai, Zsolnay building front desk. He holds the keys to the loading area; all deliveries are routed through him.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift in the east wing must NOT be used under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Weather contingency: if it rains on the closing day, move the coffee break from the courtyard to the arcade.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Poster session room is Room 412, second floor (CORRECTED: Room 214 was last year's booking and is superseded; do not use Room 214).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All halal trays go out in sealed containers; must not be decanted onto the buffet\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"All deliveries (lorries and vehicles) must use the service entrance on Szent Bálint utca, not the front.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1817,
+ "completion_tokens": 367,
+ "reasoning_tokens": 0,
+ "cost": 0.0005420263021621622,
+ "latency": 3.105964422225952,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

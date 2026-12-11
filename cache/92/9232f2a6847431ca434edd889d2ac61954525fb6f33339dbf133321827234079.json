@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"E3: Start the row copy runner in batches of 14,260 rows across the 41 tables\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Pre-freeze tasks (before 22:00, Saturday March 14) ... E1 (22:00): Write freeze begins.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"P1 (T-48h or earlier): Confirm all gates G1 to G5 are closed. Confirm CHG-40917 approvals are attached.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"P5 (T-30m): Confirm the write-behind cache on the target is **disabled**.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Lag exceeds 90 seconds: Pause the runner immediately. Call Tobias. Do not wait for a response before pausing.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback uses the old snapshot, which is kept for 96 hours after cutover.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"P3 (T-2h): Disable the reporting cron on db-replica-7. ... This must be done before the copy starts.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Reason to state in the runbook: a partial read causes the carrier to reject the entire file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2432,
+ "completion_tokens": 829,
+ "reasoning_tokens": 0,
+ "cost": 0.00065770158006006,
+ "latency": 6.4102723598480225,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

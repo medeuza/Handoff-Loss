@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the cyc floor is rated for 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The main shoot day is fixed for October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottoline Brandvold is the on-site contact, and she will meet the trucks, hold the keys, and sign the access forms\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight elevator can only be used for pallets\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The roof work contingency is to switch to the back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the key light must be rigged on the two-stand bracket, not the ceiling clamps\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1394,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.00039237094263063063,
+ "latency": 2.6010000705718994,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

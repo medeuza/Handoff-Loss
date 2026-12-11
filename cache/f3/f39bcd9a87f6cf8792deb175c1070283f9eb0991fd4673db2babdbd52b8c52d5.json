@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The key holder for the house is Dorota Vellacott, and the crew must collect the keys from her, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no hot works are allowed in the loft\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The asbestos test result is expected on Thursday, and if positive, the crew must stop and ring the surveyor before touching the ceiling.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cast-iron radiators must be kept and stored in the garage, not put in the skip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1357,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "cost": 0.0003376106110745946,
+ "latency": 1.7194359302520752,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

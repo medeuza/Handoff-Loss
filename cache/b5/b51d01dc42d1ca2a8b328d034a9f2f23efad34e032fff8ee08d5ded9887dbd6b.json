@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Load limit on the upstairs landing: 412 kg of stored material, maximum. The landing joists are old.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out start: Monday 14 August, 07:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tiles on PO-77812 (grey, two pallets)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The extractor must be routed through the wall. It must not vent into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the slab moisture reading is above 4.5%, apply epoxy primer. If the reading is 4.5% or below, apply standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Dimension: 1,104 mm wall to wall. This is the confirmed figure and the unit order uses it.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep unlatched during daytime works to allow skip lorry access down the side of the property.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use ply sheets only to protect the hall floor. Do not use cardboard. Cardboard holds moisture against the pine boards, which have been damaged by damp\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2260,
+ "completion_tokens": 327,
+ "reasoning_tokens": 0,
+ "cost": 0.0005473261148944145,
+ "latency": 2.870070219039917,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

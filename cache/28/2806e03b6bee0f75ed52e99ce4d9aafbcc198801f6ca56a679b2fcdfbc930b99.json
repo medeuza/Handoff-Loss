@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The crate plus pallet must stay under the freight lift's weight limit of 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The drop date is Thursday, September 11th, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the PO number is PO-44671\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The carrier's form specifies loading dock B, but this dock is being resurfaced until the end of the month\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The crane should be avoided on the drop day, and the north ramp should be used instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The room number was corrected from 3.14 to 3.41.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The internal oil reservoir is not sealed for tilting, and tilting can cause the compressor oil to drain back into the cooling loop.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The drivers must be pre-registered with security to avoid sitting at the gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1460,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0004349410449009009,
+ "latency": 2.005120038986206,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

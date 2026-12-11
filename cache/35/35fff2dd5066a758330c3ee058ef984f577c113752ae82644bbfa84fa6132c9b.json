@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"Working figure: 212 (4 Feb). Must be refreshed before submission.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Submit final headcount to Ilse by **14 March, 17:00**.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Catering delivery access and on-site kitchen coordination via Ilse Vandermeulen.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"All deliveries via **Quay Lane service entrance**. North loading dock is closed until April.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Confirm terrace booking for welcome drinks; hold atrium as the rain contingency.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm Kelp Room as the gala venue with Ilse, and confirm the Brine Hall is poster overflow only.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wifi password must not appear in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Signed consent forms go into the **locked registration-office cabinet**, not the shared drive. This is an ethics-board requirement.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2484,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0006025814476396397,
+ "latency": 2.4272336959838867,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

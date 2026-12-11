@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The new beam is an LVL (Laminated Veneer Lumber) with a clear span of 14 feet 9 inches. Order it at this length, not the nominal one.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The framing crew must complete the rough framing by Thursday, April 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"JOB NUMBER: BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not drill into the cast iron stack on the north wall, which is the main drain.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The subfloor requires the use of epoxy primer if the moisture meter on the slab reads above 3.8 percent.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The floor joists are 12 inches on center.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park the trailer on the cul-de-sac side, not the driveway, to avoid obstructing the neighbor's driveway and to prevent damage to the cracked sewer lid.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The oak flooring requires a half-inch expansion gap at every wall, which will be covered by the shoe molding.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1508,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0004192858072908109,
+ "latency": 2.0610508918762207,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

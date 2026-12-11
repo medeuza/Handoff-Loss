@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rated at **2,260 kg**... Chilled cases only. Nothing heavier than the rating may go on the mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live: Saturday 14 August, cutover starts 05:30, system live before first inbound trailer at 07:00\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The carrier handshake (carrier reference PO-553718) works end to end.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the dock 4 ramp for EDI test trucks. The dock 4 sensor is still disconnected.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the carrier portal times out twice in a row for a batch, switch that batch to the fax-to-email relay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one is 480 SKUs, mainly chilled dairy and bakery, plus seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration booked, and completion confirmed in writing. Hard gate.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases go on the lower two levels only, not the upper levels. Reason: the upper levels sit directly under the dock door air curtain and warm up.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2668,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.0006232262972367567,
+ "latency": 2.977546215057373,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

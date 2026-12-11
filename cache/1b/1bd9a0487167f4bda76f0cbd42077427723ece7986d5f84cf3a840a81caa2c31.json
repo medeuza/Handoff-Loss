@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Block A freight lift limit: 1,870 kg per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move day and access window: 14 August, 06:30 to 14:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran (Quillfeather Court building manager) meets them and signs them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the Block C goods lift; it is out for cable inspection until the end of the month.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Kestrel Road bay 2 is occupied on arrival, use bay 4 (round the back, Lantern Lane side).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do not work to the 9th floor; the destination is the 11th floor.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fire safety panel key is returned to reception before anyone leaves on 14 August.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do NOT use plastic film on glass partitions (residue; cleaning would be billed to the client).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2315,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0005465011129124326,
+ "latency": 2.7730066776275635,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

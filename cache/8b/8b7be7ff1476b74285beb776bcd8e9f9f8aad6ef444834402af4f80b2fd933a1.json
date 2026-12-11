@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19, 9:15 AM - 11:00 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812 for dock usage (to avoid duplicate POs)\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The Brightwater pop-up tent will be used outdoors, not indoors, due to fire safety concerns.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, the tasting will be moved to the courtyard tent, and the crew will be informed via radio.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Run sheet updated to reflect 240 guests and smaller tasting window\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sample fridge by the north loading door must be kept at 4°C or below, with temperature checks every hour.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The venue insurer requires visible staff badges for headcount log purposes.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1224,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.0003466856328763964,
+ "latency": 2.7453081607818604,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

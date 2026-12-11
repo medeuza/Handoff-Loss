@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"At 21:40 UTC, route 6.4% of eu-west ingress traffic to 4.12.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Use CHG-30478 only. Any other change record is out of scope.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"ledger_v2 stays OFF in eu-west. This is a hard constraint, not a checklist item to be evaluated.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Decision point (during hold): if canary 5xx exceeds 0.8%, go to Phase 3 (rollback) immediately. Do not wait out the 40 minutes.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Use nine hosts per batch for rollback. The earlier figure of twelve was a misreading and is superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify the Vilnius queue is drained. Confirm zero in-flight messages before the flip.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Old certificate bundle stays attached to the load balancer. ... Premature certificate cleanup causing handshake failures for clients with cached chains. Mitigation: explicit \\\"do not remove\\\" instruction with the reason.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2540,
+ "completion_tokens": 951,
+ "reasoning_tokens": 0,
+ "cost": 0.0007295017525525526,
+ "latency": 10.593205213546753,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

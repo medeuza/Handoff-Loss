@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm the connection pool cap for the Tartu hall is set to **318**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, November 13, starting 22:30 local time\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Post a status update quoting **CHG-40417** at each stage of rollout\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"PROHIBITED: Never use the `--force-drain` flag.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary error rate climbs past the alert threshold, roll traffic back to the previous image.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"start the 35-minute freeze window for the Tartu hall. The freeze window is 35 minutes.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"certificates must be rotated before any traffic moves\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Baltic tenants' nightly settlement export still reads the old column layout\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3067,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.000688876654954955,
+ "latency": 1.955146312713623,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

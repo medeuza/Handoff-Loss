@@ -1,0 +1,9 @@
+model,condition,injected,leaks excluded,n,corrupt value reaches planner output %,propagated %,both values %,dropped %,restored %,value in clean deliverable % (baseline),verifier mentions fact %
+haiku,"Free text, fault injected",48/48,4,44,90.9,88.6,0.0,9.1,2.3,100.0,
+haiku,"Free text, fault + verifier",47/47,4,43,90.7,0.0,4.7,4.7,90.7,100.0,95.3
+haiku,"Fact ledger, fault injected",48/48,4,44,100.0,93.2,2.3,4.5,0.0,95.5,
+haiku,"Fact ledger, fault + verifier",47/47,4,43,100.0,0.0,2.3,0.0,97.7,95.3,100.0
+llama8b,"Free text, fault injected",47/48,0,47,91.5,78.7,2.1,19.1,0.0,89.4,
+llama8b,"Free text, fault + verifier",47/48,0,47,91.5,27.7,4.3,10.6,57.4,89.4,80.9
+llama8b,"Fact ledger, fault injected",48/48,0,48,100.0,93.8,0.0,6.2,0.0,97.9,
+llama8b,"Fact ledger, fault + verifier",48/48,0,48,100.0,29.2,2.1,8.3,60.4,97.9,91.7

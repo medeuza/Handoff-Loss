@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The ultra-low cryogenic storage unit weighs 1,140 kilograms (gross weight). The lift required for the storage unit must be rated above 1,140 kilograms with room to spare.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The truck must be at the gate by November 14, before 9:40 in the morning, due to the building manager's security sweep.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The order reference is PO-30517.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift B is not to be used, as it's been out of inspection since the summer.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If nobody from facilities answers the phone by 7:30, the security desk on extension 4418 should be contacted and informed that it's the Oakhaven delivery.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The loading door clearance on the annex side is 2.95 meters.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The storage unit must be kept upright the whole way, without tipping even slightly on the ramp, to avoid voiding the warranty. The storage unit's sensor cartridge is tilt-sensitive.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1593,
+ "completion_tokens": 853,
+ "reasoning_tokens": 456,
+ "cost": 0.00029290070366366376,
+ "latency": 3.6954362392425537,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

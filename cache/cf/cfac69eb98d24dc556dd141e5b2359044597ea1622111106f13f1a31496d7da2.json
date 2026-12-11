@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Venue Events Coordinator, Reggie Okonkwo-Hale**\n\n**Blackwater Offsite Event**\n\n**Event Details:**\n\n* Date: Tuesday, 21 October\n* Number of Guests: 43\n* Total Venue Budget: $18,450 (including deposit)\n* Final Headcount: Must be received by Thursday, 16 October\n\n**Transportation:**\n\n* Coach firm to depart from Paddington Yard at 07:45 on the morning of the 21st.\n* Coach firm to provide necessary arrangements for 43 guests.\n\n**Catering:**\n\n* Cheese boards to be served on the insulated trolley on the lakeside terrace.\n* Dinner to be held on the lakeside terrace with a backup plan for the Orangery if it rains.\n* Five vegetarian meals and one vegan meal to be provided.\n\n**Breakouts:**\n\n* The Heron Room is booked for breakouts.\n* The Kestrel Annex is not available for projector-based activities due to circuit tripping issues.\n\n**Risk Management:**\n\n* A signed risk sheet from the fire marshal must be received by the 10th.\n* All necessary safety measures must be in place for the event.\n\n**Logistics:**\n\n* Parking: 120 spaces booked at the Paddington Yard for the cars.\n* Shuttle: The minibus with the wheelchair lift is the only available vehicle for the week.\n\n**Contact Information:**\n\n* Yusuf Adeyemi-Lind: [yusuf.adeyemi-lind@company.com](mailto:yusuf.adeyemi-lind@company.com)\n* Dagmar Ostrowski: [dagmar.ostrowski@company.com](mailto:dagmar.ostrowski@company.com)\n* Pim Haddaway: [pim.haddaway@company.com](mailto:pim.haddaway@company.com)\n\n**Note:**\n\n* Please do not promise the lodge anything beyond the total venue budget of $18,450 without checking with Marisol Quintero-Vance first.\n* The Ferrymead fallback quote is no longer valid and should not be used.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2289,
+ "completion_tokens": 434,
+ "reasoning_tokens": 0,
+ "cost": 6.314015168768769e-05,
+ "latency": 6.216461658477783,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

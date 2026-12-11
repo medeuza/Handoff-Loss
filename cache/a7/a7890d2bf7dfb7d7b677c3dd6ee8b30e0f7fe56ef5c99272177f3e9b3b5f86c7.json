@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The sampling spend is capped at $18,450, including cooler hire.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The sampling day for Sawtooth Two is Saturday, April 19.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The Brightwater pop-up tent ... is not to be used in Pell Street Hall\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the fire marshal caps occupancy on the day, the tasting must be moved to the courtyard tent. ... the field crew must be informed over the radio first.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The headcount for the tasting window is 240 guests.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The sample fridge by the north loading door must stay under 4 degrees Celsius the whole day.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The field crew must be aware of the fire marshal's requirements for visible staff badges.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1498,
+ "completion_tokens": 691,
+ "reasoning_tokens": 409,
+ "cost": 0.0003835809215135136,
+ "latency": 3.7619006633758545,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

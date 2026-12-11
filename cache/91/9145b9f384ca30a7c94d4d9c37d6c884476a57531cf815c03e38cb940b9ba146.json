@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loader cap: 2,850 rows per second for production\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover weekend: June 14, Saturday night into Sunday.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga: Brixham on-site contact at the badge desk, ext 4418.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the bulk_copy_fast option on the ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag exceeds 90 seconds during the load, switch to batch mode and let it catch up\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on Sunday (corrected from 03:45 UTC).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Include pausing the dock tracker feed for the freeze\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"inventory_lot must remain in append-only mode for the entire copy; no one touches that table until sign-off, because customs auditors reconcile row counts against carrier manifests.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2228,
+ "completion_tokens": 297,
+ "reasoning_tokens": 0,
+ "cost": 0.0005222460546421622,
+ "latency": 2.0658390522003174,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

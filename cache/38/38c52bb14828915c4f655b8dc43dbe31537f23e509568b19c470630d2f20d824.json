@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount for planning: 137 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in (August 9, 6:30am)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu meets the crew at the gate.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift (reserved for the florist's cold room).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain contingency: if rain before 4pm, move cocktail hour to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates (2 also dairy-free). Do not use the superseded list or the earlier figure of 11.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dessert (lemon curd tart) is held on ice from receipt until plating. No exceptions. Pim's test showed it slumps otherwise.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cooking is induction. No gas, no open flame, no camping stoves. This is an insurance requirement\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1848,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.0005029212082162162,
+ "latency": 1.8866207599639893,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

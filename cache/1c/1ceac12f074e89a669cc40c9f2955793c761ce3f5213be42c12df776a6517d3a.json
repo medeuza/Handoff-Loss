@@ -1,0 +1,12 @@
+{
+ "text": "{\n\"title\": \"Krumlov Sediment Workshop Logistics Sync\",\n\"domain\": \"academic conference organisation\",\n\"format\": \"team chat log\",\n\"task\": \"Turn the logistics chat into an operations brief that the venue and vendor contacts can execute without seeing the discussion.\",\n\"deliverable\": \"an operations brief for the venue and logistics vendors covering budget, room block, transport billing, site access, recordings and seating\",\n\"recipient\": \"Logistics coordinator, Central European Sediment",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1253,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7834,
+ "cost": 0.0041253099106306305,
+ "latency": 44.645573139190674,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

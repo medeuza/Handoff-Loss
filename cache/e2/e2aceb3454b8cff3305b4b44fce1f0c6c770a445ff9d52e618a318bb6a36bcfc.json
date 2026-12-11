@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"39 students (Year Nine ecology group) plus 3 adults = **42 passengers**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Depart lab lot: **06:40, 9 October**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: **PO-58203** (lab PO, not the university PO).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not enter or park at the Sable Road turnout under any circumstances.** A bird survey is running there and rangers will tow any vehicle that enters.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**Contingency:** if the causeway is flooded on arrival, use the **Pell Road detour**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return to lab: **14:15**. (Odalys first said 15:00, then corrected to 14:15. Treat 14:15 as the agreed time.)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Wheelchair-accessible vehicle with a working lift is mandatory.** One student uses a wheelchair.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Cabin heater must stay on low during all waits (including at the pullout), never off.** Water-quality loggers are stored in the rear luggage bay and will freeze if the cabin gets too cold.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1542,
+ "completion_tokens": 356,
+ "reasoning_tokens": 0,
+ "cost": 0.0004479958762637839,
+ "latency": 2.530932903289795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

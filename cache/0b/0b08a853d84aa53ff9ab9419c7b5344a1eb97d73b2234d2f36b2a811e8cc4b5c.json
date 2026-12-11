@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Crate: 1,140 kg gross, upright at all times, tilt-sensitive sensor.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Gate: hard cutoff, truck at gate by 14 November, before 09:40. Gate locks after that for the security sweep.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"PO-30517 execution plan\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Freight lift B is prohibited (out of inspection, rated for old pallet jacks).\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"07:30: if facilities has not answered, the driver or site contact calls the security desk on 4418, identifying the delivery as the Oakhaven delivery. Do not wait in the car park.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Door clearance: 2.95 m at the new west-side loading bay (corrected from 3.2 m on the call; Dorota's correction governs).\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"At the gate: driver photographs the tamper seal before the crate is moved. Seal number goes to the warranty team.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Crate: 1,140 kg gross, upright at all times, tilt-sensitive sensor. Any tip risks calibration loss and voids warranty.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2129,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.000510531026498018,
+ "latency": 2.2988271713256836,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

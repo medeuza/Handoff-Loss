@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The fully loaded rack weighs 1,180 pounds\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Thursday, September 18, 2023\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"sign in with Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The unreliable carrier may cause a fiber outage, which will require the crew to switch to the 4G failover kit.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, Ground Floor, Brindle Street Building\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the warranty is void if the UPS is energized before the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1278,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.00032325557658810814,
+ "latency": 1.7867274284362793,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

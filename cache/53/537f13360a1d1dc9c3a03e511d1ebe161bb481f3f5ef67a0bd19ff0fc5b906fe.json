@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rooftop deck load limit: 860 kg for the entire terrace. This figure already includes the stage and speaker stacks\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"All rooftop installation must be completed by 17 September.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight reference: PO-64017. Quote this number on every delivery slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open-flame heaters on the terrace.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast shows over 40% chance of rain after 15:00 on launch day, relocate the tasting to the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vinho Verde tasting: 40 guests maximum.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No print run may begin until Tomasz Bielecki has signed off the proofs.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Any ice bath or chilling kit must be light and approved against the remaining load allowance.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1841,
+ "completion_tokens": 283,
+ "reasoning_tokens": 0,
+ "cost": 0.00044915087903855857,
+ "latency": 1.8725385665893555,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

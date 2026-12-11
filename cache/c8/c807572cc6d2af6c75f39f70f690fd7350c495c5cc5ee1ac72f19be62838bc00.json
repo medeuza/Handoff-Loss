@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The canary will go to 6.4% of traffic on the eu-west ingress\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The release window opens on October 17 at 21:40 UTC\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The deploy pipeline should be pointed at CHG-30478\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The ledger_v2 flag in eu-west should not be enabled\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the 5xx rate on the canary goes above 0.8%, the system will fall back to the blue pool instead of reverting in place\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The rollback will be done in batches of 9 hosts at a time\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The Vilnius queue should be drained before the flip to avoid in-flight invoices replaying twice\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The old certificate bundle should be kept attached to the load balancer until after the flip\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1045,
+ "completion_tokens": 673,
+ "reasoning_tokens": 314,
+ "cost": 0.00022050052972972975,
+ "latency": 3.380037784576416,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"The certificate bundle cleanup condition. The brief marks the earliest cleanup time as TBC, but the client material gives the criterion: keep the old bundle until after the flip, because the edge caches the old chain for about a day.\", \"correct_information\": \"Do not clean up the old certificate bundle before the flip is complete. The edge caches the old chain for about a day, so pulling it early causes handshake failures for clients that already hold it.\"}, {\"kind\": \"incorrect\", \"what\": \"Step 3 and Section 2 add the prohibition 'Do not remove it overnight.' The client material does not say this. It says to keep the bundle until after the flip.\", \"correct_information\": \"The constraint is 'keep the old certificate bundle attached until after the flip; do not clean it up early.' The overnight-specific prohibition is not in the source and should not be stated as a rule.\"}, {\"kind\": \"missing\", \"what\": \"The instruction to ignore leftover tickets about the reindex from last sprint.\", \"correct_information\": \"The reindex from last sprint is already done. Ignore the leftover tickets about it.\"}, {\"",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3862,
+ "completion_tokens": 2500,
+ "reasoning_tokens": 2125,
+ "cost": 0.001636203930810811,
+ "latency": 11.58055329322815,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

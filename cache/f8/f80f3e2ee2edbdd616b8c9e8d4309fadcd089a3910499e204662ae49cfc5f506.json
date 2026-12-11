@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum load rating: 2,260 kg. Do not place anything heavier than 2,260 kg on the bay row C mezzanine. Chilled cases only on the bay row C mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live date: Saturday 14 August. ... the WMS must be live before the first inbound trailer arrives at 07:00 on Saturday 14 August.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier reference for all carrier queries: PO-553718. Use this reference only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the dock 4 ramp for EDI test trucks. The dock 4 sensor is disconnected\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the carrier portal times out twice in a row for a batch: 1. Stop. Do not retry the portal. ... 2. Switch that batch to the fax-to-email relay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"wave one was previously stated as 400 SKUs. The correct figure is 480. The difference of 80 SKUs is the seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration must be completed before go-live.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases are restricted to the lower two levels only. Do not place frozen dough cases on the upper levels. Reason: warming risk near the dock door air curtain.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2944,
+ "completion_tokens": 385,
+ "reasoning_tokens": 0,
+ "cost": 0.0006984664779935135,
+ "latency": 3.0947885513305664,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

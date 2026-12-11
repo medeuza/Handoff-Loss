@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not place anything above 1,340 kg per bay on the Bay 2 mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover completed before the morning shift on go-live, October 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Route all access questions through the on-site lead, Bronwen Achterberg.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Freight Elevator B for any purpose (jamming since August; replacement part on order from Rotterdam).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Sign in via Gate 4 badge reader, or at the Loading Office paper log if the reader is offline.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens: September 21 (corrected from September 14\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Recalibrate the dock scales before the first pallet is weighed or placed on them.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep pallet carts on the east aisle only; the west side floor sealant is still curing and will mark.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2354,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.0005890514151351352,
+ "latency": 2.750244379043579,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

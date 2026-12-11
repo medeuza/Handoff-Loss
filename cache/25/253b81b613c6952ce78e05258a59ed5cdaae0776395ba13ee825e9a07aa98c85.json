@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating: 1,740 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hand over the installed line with handover signed off by 14 November.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Brankovic (Velinta site contact; sole authority for gate access sign-off)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the east loading ramp for equipment. It is under warranty inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is out of service: split the filler frame and move it via stair B on the stair-climber\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"15 racks in total. (Corrected from 12 on packing list page 1\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do NOT use Gate 3 at the annex. It is closed for resurfacing.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do NOT bring cardboard past the airlock ... Cardboard sheds fibres and causes particle count failure, which costs a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2125,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0005473063148468468,
+ "latency": 2.2380480766296387,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

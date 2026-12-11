@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"total stored material on the landing must stay **under 412 kg**. This is a hard limit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts Monday 14 August at 07:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tile (grey), PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The extractor must **not vent into the soffit**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the reading is **above 4.5%**, use **epoxy primer**; otherwise use **standard primer**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"fit to a **1,104 mm** wall-to-wall dimension\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works. The skip lorry comes down the side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"protect with **ply sheets, not cardboard**. Cardboard traps moisture against the boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1752,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0004745411400360361,
+ "latency": 2.355090618133545,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

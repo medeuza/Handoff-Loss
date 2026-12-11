@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Gradually increase the traffic to 6.4% on the eu-west ingress\"},{\"id\":\"f2\",\"label\":\"distorted\",\"quote\":\"October 17, 21:00 UTC: Pre-Flip preparations\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Ensure the deploy pipeline is pointed at CHG-30478.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Disable the ledger_v2 flag in eu-west\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if it exceeds 0.8%, the system will fall back to the blue pool instead of reverting in place\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Perform the rollback in batches of 9 hosts at a time.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Drain the Vilnius queue to prevent in-flight invoices from replaying twice.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Ensure the old certificate bundle remains attached to the load balancer until after the flip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1250,
+ "completion_tokens": 1365,
+ "reasoning_tokens": 1132,
+ "cost": 0.00110715265981982,
+ "latency": 6.600861072540283,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

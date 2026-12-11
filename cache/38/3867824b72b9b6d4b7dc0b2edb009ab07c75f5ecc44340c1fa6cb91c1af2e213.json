@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The agreed ceiling for catering and AV combined is €14,760.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must reach Anselm by 19 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk holds the keys to the loading area.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The weather plan is to move the coffee break into the arcade if it rains on the closing day.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room 412 is booked for the poster session, not Room 214.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Deliveries must use the service entrance on Szent Bálint utca, not the front portico.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1454,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 0.0003694556875790992,
+ "latency": 2.123140335083008,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

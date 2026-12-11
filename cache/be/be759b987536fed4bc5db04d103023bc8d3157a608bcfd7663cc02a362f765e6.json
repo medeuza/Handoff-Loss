@@ -1,0 +1,12 @@
+{
+ "text": "{\"title\":\"Brixham Cold-Chain Inventory Cutover\",\"domain\":\"database migration project\",\"format\":\"team chat log\",\"task\":\"Prepare the loader settings, connection details, cutover schedule and rollback rules so the contract DBA can run the Brixham inventory migration cutover without the team present.\",\"deliverable\":\"an execution runbook for the cutover weekend\",\"recipient\":\"Nessa Rautavaara, contract database administrator, Kiltmoor Freight Systems\",\"source\":\"[08:47] Fenna Quarrie: Morning all. Coffee's in the kitchen, the good stuff this time. Agenda for the Brixham cold-chain inventory migration: loader, cutover, sign-off. Vendor call is at 11 so let's be quick.\\n[08:49] Dov Halloran: Morning. Staging has been rebooted twice since Monday so I don't trust the timings yet. Logged it as INC-30118 with infra.\\n[08:51] Ozzie Brandvold: I'll own the loader. On staging it managed roughly 900 rows per second before the disk queue backed up, which I think is an I/O problem not a code problem. Anyone know if the new SAN is in yet?\\n[08:53] Marit Osei-Lund: Arrives Thursday I think. The forklift crew are still arguing about the loading bay door",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1250,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7558,
+ "cost": 0.00412500990990991,
+ "latency": 40.450867891311646,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

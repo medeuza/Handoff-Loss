@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4 percent",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2424,
+ "completion_tokens": 4000,
+ "reasoning_tokens": 3971,
+ "cost": 0.002667409608175856,
+ "latency": 19.018699645996094,
+ "finish_reason": "length",
+ "provider": "BytePlus",
+ "cached": false
+}

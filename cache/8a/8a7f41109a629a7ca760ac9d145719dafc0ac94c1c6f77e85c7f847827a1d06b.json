@@ -1,0 +1,12 @@
+{
+ "text": "{\"objective\": \"Prepare the loader settings, contact details, cutover schedule, and rollback and freeze rules so the contract DBA can run the Brixham inventory migration cutover without the team present.\", \"deliverable\": \"an execution runbook for the cutover weekend\", \"requirements\": [\"loader settings\", \"contact details\", \"cutover schedule\", \"rollback rules\", \"freeze rules\"], \"constraints_and_prohibitions\": [\"do not use the bulk_copy_fast option on the ledger tables\", \"inventory_lot has to stay in append-only mode for the whole copy\"], \"quantities_and_amounts\": [\"cutover window: weekend of June 14, Saturday night into Sunday\", \"rollback cutoff: 03:15 UTC on the Sunday\"], \"dates_and_deadlines\": [\"cutover window: weekend of June 14, Saturday night into Sunday\", \"rollback cutoff: 03:15 UTC on the Sunday\"], \"people_and_identifiers\": [\"Nessa Rautavaara, contract database administrator, Kiltmoor Freight Systems\", \"Teodora Vance-Ilunga, on-site contact at Brixham\"], \"contingencies\": [\"if replication lag goes past 90 seconds during the load, drop to batch mode and let it catch up\"], \"plan_and_notes\": \"The cutover window is the weekend of June 14, Saturday night into Sunday. The rollback cutoff is 03:15 UTC on the Sunday. The loader settings are to be capped at 2,850 rows per second, with batches of 5,000 rows and commit after each. The inventory_lot table must stay in append-only mode for the whole copy. The dock tracker feed must be paused for the freeze. The pallet count for the Brixham floor is unknown and should be verified with facilities. The fridge in the sample lab is at 4.5 and a ticket has been created with facilities (FAC-7715).\", \"open_questions\": [\"What is the pallet count for the Brixham floor?\", \"What is the vendor's invoice number?\"]}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1340,
+ "completion_tokens": 430,
+ "reasoning_tokens": 0,
+ "cost": 4.40001057057057e-05,
+ "latency": 4.0085484981536865,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

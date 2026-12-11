@@ -1,0 +1,12 @@
+{
+ "text": "**Intake Notes:**\n\n* **Location:** Old Quarry Pier at Sallow Bay\n* **Client's hard ceiling for location plus crew:** $18,450\n* **Shoot day:** June 19\n* **Hotel:** Gull Crest on Linnet Street, 12 rooms, already paid\n* **Wardrobe:**\n\t+ Linen capsule: 14 garments from Pembrook studio on Thursday\n\t+ Straw hats: 11 (Gerda is bringing them)\n* **Shot list:** 41 SKUs (2 extra chairs came in Tuesday)\n* **Power:**\n\t+ Generator: 12 kW unit from Harrow & Lusk\n\t+ Cable run: 40 ft to the pier shed\n* **Catering:**\n\t+ Crew lunch count: to be confirmed by Friday\n\t+ Van for caterer: lower lot only, cannot go on the pier side\n* **Permits:**\n\t+ Harbour Board fee: 212 pounds (to be paid from production account)\n\t+ Parking permit: to be paid from production account\n* **Safety:**\n\t+ No drone on the pier\n\t+ Harbour authority will pull the permit and fine if drone is flown over the pier\n\t+ Mind your ankles at night near the harbour crane pit by the boathouse\n* **Weather:**\n\t+ Wind gusts over 18 knots: move to the boathouse cyc\n\t+ Big white backdrop is already in the van\n* **Miscellaneous:**\n\t+ Breakfast at the Gull Crest starts at 6:30 (absurd for a Monday)\n\t+ Quellin Grip: dimmers are in the blue case, not the grey one\n\t+ Gaffer tape for cable runs on the deck (not zip ties)\n\n**Handoff to Planning:**\n\n\"Hey Teodor, I've taken notes from the team chat for the Brindle & Hove outdoor lounge shoot at Sallow Bay. Please review and let me know if you need any clarification or additional information before we move to the planning step. The confirmed decisions and details are in the intake notes above.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1307,
+ "completion_tokens": 438,
+ "reasoning_tokens": 0,
+ "cost": 4.366010488888889e-05,
+ "latency": 4.406245946884155,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

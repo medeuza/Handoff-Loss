@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Setup day is stated as Friday, April 18.\", \"correct_information\": \"The client material says setup is the Friday before public sampling, which is Saturday April 19, so the Friday is April 18. This is consistent; no error. (Retained only for completeness; not an issue.)\"}, {\"kind\": \"missing\", \"what\": \"Ansel's flight to Calgary (number 4471 on Thursday) is absent. This is logistics-only and not relevant to the crew, so it may be int",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3591,
+ "completion_tokens": 173,
+ "reasoning_tokens": 0,
+ "cost": 0.0004456010705105106,
+ "latency": 3.321539878845215,
+ "finish_reason": "content_filter",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Deliver 137 guest meals\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery: August 9, 6:30am\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ingrid Thackeray-Ossu, site manager at the Larkfield Orangery\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"avoid the east service lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain before 4pm: move the cocktail hour to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"including the use of induction burners\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1187,
+ "completion_tokens": 214,
+ "reasoning_tokens": 0,
+ "cost": 0.0002957005103899099,
+ "latency": 1.876593828201294,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loading bay rating: 2,140 kg per bay. The freezer pallet (approx. 1,300 kg) must remain within this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"delivery must be on site on or before 9 June. The lab moves freezers out for the external audit after that date\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference: PO-4471927\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the NORTH SERVICE LIFT under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east bay door is jammed on arrival... Leave the crates with the Security Desk in the Atrium. Facilities will collect them the following morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"FIVE (5) pallets total ... Pallet 5: spare filter cartridges ... Five is correct.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Must travel with the SASH FULLY CLOSED. An open sash risks the counterweight cable snapping.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Must travel and be stored UPRIGHT at all times. Tilting causes compressor oil to migrate into the refrigeration lines. The unit will not restart without a service visit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2197,
+ "completion_tokens": 337,
+ "reasoning_tokens": 0,
+ "cost": 0.0005849264052252253,
+ "latency": 3.1386687755584717,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

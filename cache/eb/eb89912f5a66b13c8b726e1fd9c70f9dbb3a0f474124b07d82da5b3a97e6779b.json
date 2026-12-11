@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"headcount confirmation\",\n      \"correct_information\": \"The headcount is firm at 46 pupils, with Dmitri having sorted the staff rota.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"catering order quantity\",\n      \"correct_information\": \"The caterer wants the final number a week before, so the order should be placed by October 3rd for 46 packed lunches, not 48.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"caterer's PO number\",\n      \"correct_information\": \"The catering goes on a different PO, PO-30118, so don't mix it up when you raise the invoices.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"adult-to-pupil ratio\",\n      \"correct_information\": \"The correct adult-to-pupil ratio is 1 adult per 8 pupils for Year 9, not 1 adult per 12 pupils or 1 adult per 8 pupils for all years.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for changing adult-to-pupil ratio\",\n      \"correct_information\": \"The reason for changing the adult-to-pupil ratio is due to the new policy for Year 9.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"names of additional adults\",\n      \"correct_information\": \"Dmitri needs to find two more names by Friday, which are Mrs Ostrowski and the technician.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"parents' letter deadline\",\n      \"correct_information\": \"The parents' letter goes out on October 3rd.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fence at the top of the scar confirmation\",\n      \"correct_information\": \"The warden will confirm the fence's status on the morning of the trip.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"rock hammers storage\",\n      \"correct_information\": \"The rock hammers must not be left in anyone's bag or on the bench, but must be locked in the minibus at all times.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1744,
+ "completion_tokens": 482,
+ "reasoning_tokens": 0,
+ "cost": 5.416013011411412e-05,
+ "latency": 5.368865728378296,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not exceed the $18,450 spend cap, which includes crates and blankets, without a written change order.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Brackwater crew start: 06:30 on Thursday, August 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya: building security front desk; books the dock, confirms bay availability\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Freight Lift B under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the main dock bay is occupied at 09:00 on August 14, use the Harbour Street bay\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Goods lift capacity: 1,650 kg (corrected figure; the earlier 1,200 kg is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the rack switches in the comms cupboard are powered down by their own vendor before any movers enter that work area.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the four plotter cabinets upright for the whole journey. Toner drums leak if they tip over.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2327,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.0005918564218738739,
+ "latency": 2.2260231971740723,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

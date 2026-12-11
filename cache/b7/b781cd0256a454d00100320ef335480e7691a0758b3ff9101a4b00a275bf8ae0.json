@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Gross weight: 1,140 kg (crate, including pallet)\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"The delivery truck must be at the annex gate by 9:40 a.m. on November 14.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Reference: PO-30517 (Oakhaven Cryo Systems order\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Freight lift B must not be used. It is rated for the older pallet jacks only and has been out of inspection\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If no facilities staff answer by 7:30 a.m. on the delivery day, call the security desk on extension 4418 and state that this is the Oakhaven delivery.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Loading door clearance: 2.95 metres. This is the corrected figure. An earlier figure of 3.2 metres was stated on the call and has been withdrawn.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Before the crate is opened or moved, the driver must photograph the tamper seal at the gate, showing the seal number clearly. The warranty team checks this seal number\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"The internal sensor cartridge is tilt-sensitive. If the unit is knocked over or tipped, it can lose calibration. Calibration loss voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2033,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.000502611007470991,
+ "latency": 1.9722576141357422,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

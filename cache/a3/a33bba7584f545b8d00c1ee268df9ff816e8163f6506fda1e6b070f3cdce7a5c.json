@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"State the five-pallet count and the 2,140 kg per-bay limit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Replace \\\"Thursday\\\" with a specific date that falls before 9 June and is not 14 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"File receipt paperwork, damage notes, and GLP documentation with PO-4471927.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the north service lift is not on the route.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If jammed, follow the fallback: crates go to the atrium security desk, Facilities collects next morning, driver does not wait.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Confirm the receiving team has the packing list showing five pallets, so the count is checked at signing.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the hood sash closed until installation.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep freezer upright at every step: no tilting on the lift, ramps, or trolley.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2475,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005623411509664865,
+ "latency": 2.2135987281799316,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

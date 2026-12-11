@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirmed gala dinner attendance is 212 guests, as of the morning of 4 February; this is the figure to give the kitchen.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcounts go to Ilse Vandermeulen by 14 March, 17:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ilse Vandermeulen is the on-site hotel contact for the whole week and runs the events floor; all questions about rooms and the kitchen go through her.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering deliveries must not use the north loading dock; the council has closed that gate for roadworks until April. All catering deliveries go through the service entrance on Quay Lane.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency: if it rains, welcome drinks move to the atrium. Poster boards remain where they are, indoors, regardless of weather.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The gala dinner is held in the Kelp Room. (Correction: the earlier reference to the Brine Hall for the gala was an error; the Brine Hall is now the poster overflow room.)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The wifi password must not appear in the printed programme.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Signed participant-study consent forms must be stored in the locked cabinet in the registration office. Participant data must not be stored on the shared drive, because the ethics board prohibits participant data on shared systems.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1871,
+ "completion_tokens": 825,
+ "reasoning_tokens": 375,
+ "cost": 0.00029980072024024025,
+ "latency": 3.4930789470672607,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

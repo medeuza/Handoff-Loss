@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Row copy batch size: 14,260 rows per batch.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover freeze date and time: March 14, 22:00 (Saturday night).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket for the runbook: CHG-40917.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do NOT enable the write-behind cache on the target\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if replication lag exceeds 90 seconds, PAUSE the runner immediately and contact Tobias. Do not wait or continue running.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Retention window is 98 hours after cutover (Fact 9). Do not write 72 or 96 hours.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Reporting cron on db-replica-7 must be DISABLED before the row copy starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"all order writes must be stopped BEFORE the carrier EDI feed reads. Reason: a partial read causes the carrier to reject the entire file\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2037,
+ "completion_tokens": 1165,
+ "reasoning_tokens": 861,
+ "cost": 0.0011050076546666667,
+ "latency": 5.699755668640137,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

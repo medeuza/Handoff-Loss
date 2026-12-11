@@ -1,0 +1,12 @@
+{
+ "text": "{\"title\":\"Kestrel Dock Inventory Database Cutover Call\",\"domain\":\"database migration project\",\"format\":\"meeting transcript\",\"task\":\"Produce a cutover execution brief that lets the night shift run the inventory database freeze, row copy and rollback correctly without access to the meeting.\",\"deliverable\":\"an execution brief (cutover runbook) for the night cutover shift\",\"recipient\":\"Night cutover lead, Kestrel Dock Logistics\",\"source\":\"NGOZI: Right, can we start? The coffee machine on three is dead again, so bear with me. Tobias, where are we on the schema?\\nTOBIAS: Schema's mapped, all forty-one tables. Row copy is going in batches of 14,260 rows per batch, which keeps staging writes under what the storage team agreed. Total volume is about 2.3 terabytes, but most of that is the scan image archive and that can wait for phase two. The app servers' connection pool is set to 48 connections right now, so the migration runner would inherit that unless we change it.\\nFENNA: Did anyone ever fix the date columns from the 2019 import? That bit me again last Tuesday.\\nTOBIAS: Not yet, park it. Dmitri's team still owns the old bastion host hollin-02, which goes away in June, so don't plan around it.\\nNGOZI: Marisol, are you with us?\\nMARISOL: Yes, I'm in the car park at the Kestrel dock, so apologies for the engine noise. The only thing I really need is the freeze date locked, because my trucks are booked around it. Last year the Tu",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1256,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7479,
+ "cost": 0.004125609911351353,
+ "latency": 39.61971831321716,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the plenary will be held in a theatre-style setup for 212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The stage build should be finished by 6:30 on 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The loading yard gate code is GATE-4471, which should be kept off the public sheet.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift is currently out of order, so trolleys will need to be carried up the stairs\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of rain, the vans will unload in the covered bay at the back, not in the yard.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"will open at 8:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The caterer's van will approach from Weir Lane, due to a tight turning circle.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1155,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.00033134059601153153,
+ "latency": 1.739344596862793,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Bay load limit is 2,140 kg per bay. The loaded freezer pallet must stay within this limit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Delivery must land on or before 9 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Log receipt against PO-4471927.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the bay door fails, contact Wendell Achterberg at ext. 4418. Wendell's instruction is to leave the crates with the atrium security desk and collect the next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the correct count is 5, not 4\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the fume hood sash fully closed in transit. An open sash can cause counterweight cable failure.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the freezer upright at all times. Tilting can cause compressor oil migration and roughly one week of lost sample storage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2325,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0005369310899214413,
+ "latency": 2.42376708984375,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

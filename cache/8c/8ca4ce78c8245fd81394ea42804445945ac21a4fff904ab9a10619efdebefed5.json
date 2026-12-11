@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"replication lag must be confirmed under 38 seconds before any cutover step begins\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover date Thursday April 17, window opens 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"with change record CHG-40913 in the header\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT run VACUUM FULL on the orders_archive table during the window; it takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"on checksum mismatch, restore from the 03:00 snapshot and rerun the copy, with the explicit no-hand-patch rule\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"all replica connection strings must use port 5432. Earlier references to 5433 are superseded\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"disable the nightly reindex job on the billing cluster ONLY after direct confirmation from billing\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"lock invoice_seq, start copy and hold lock throughout\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2389,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0005428711041917118,
+ "latency": 2.8169848918914795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

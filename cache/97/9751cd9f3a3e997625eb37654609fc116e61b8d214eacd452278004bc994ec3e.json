@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating | **1,740 kg**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**14 November** | **Handover sign-off deadline. FIXED, no slack.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Gate access sign-off comes only from Marisol Brankovic** (Velinta site contact). She is the sole authority for gate access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do NOT use the east loading ramp** for any equipment. It is under warranty inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Split the filler frame and move it via stair B on the stair-climber\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Racks | **15 in total** (the packing list page 1 figure of 12 is incorrect; page 2 contains the remainder)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Do NOT use Gate 3.** It is closed for resurfacing.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cardboard sheds fibres and causes particle count failure, which costs a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2412,
+ "completion_tokens": 307,
+ "reasoning_tokens": 0,
+ "cost": 0.0006006014428828829,
+ "latency": 1.8375205993652344,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

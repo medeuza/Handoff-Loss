@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4 percent of eu-west ingress traffic to the new 4.12 build\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start the canary before 21:40 UTC on October 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deploy pipeline must point at CHG-30478. Do NOT use the older change record.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"ledger_v2: must remain OFF in eu-west for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the 5xx rate exceeds 0.8 percent at any point: go to Section 6 (Rollback). Do not revert in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Move hosts in batches of 9.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Vilnius queue is drained. Confirm before the flip. If it is not drained, in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The edge caches the old chain for about a day, and clients holding it will fail the handshake if it is pulled.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2306,
+ "completion_tokens": 311,
+ "reasoning_tokens": 0,
+ "cost": 0.0005443561077592793,
+ "latency": 1.930682897567749,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

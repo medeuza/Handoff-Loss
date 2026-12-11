@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Movers' cap: $18,450 for the full job under PO-58213 (raised by Finance).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrival is 6:30 a.m. on June 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Movers' cap: $18,450 for the full job under PO-58213 (raised by Finance).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north loading dock. It is closed for resurfacing until June 20.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service on move day: 1. Move all items down stairwell C on dollies.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Reissue the floor plan at 221 workstations (corrected from 212).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fourth floor must be cleared of cleaners before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards: wrap in foam sheeting only. Do not use cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2338,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0005456761109304504,
+ "latency": 2.569322347640991,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

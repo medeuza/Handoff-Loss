@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure the chilled cases are placed on the mezzanine on bay row C, rated for 2,260 kilograms.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Saturday, August 14 ... System must be live before the first inbound trailer at 07:00\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"In case of a dock 4 ramp issue, use dock 2 instead.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of a carrier portal timeout, switch to the fax-to-email relay for that batch.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Execute the cutover in waves, starting with 480 SKUs in wave one.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1107,
+ "completion_tokens": 252,
+ "reasoning_tokens": 0,
+ "cost": 0.0003489758383783784,
+ "latency": 1.9144046306610107,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

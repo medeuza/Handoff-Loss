@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,340 kg per bay hard limit on everything placed up there\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover completed before the morning shift starts. ... Oct 9: Go-live target.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm with Bronwen Achterberg that keys and access are issued through her.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B: do not use.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Gate 4 badge reader is offline: sign in at the Loading Office, using Bronwen's paper log.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Present the Sept 21 start only (not Sept 14).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scales not recalibrated: system weights wrong from day one. Mitigation: Gate 0 hold on first pallet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not stage or route anything onto the west side while the sealant is curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2402,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0005450161093448649,
+ "latency": 2.151313304901123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

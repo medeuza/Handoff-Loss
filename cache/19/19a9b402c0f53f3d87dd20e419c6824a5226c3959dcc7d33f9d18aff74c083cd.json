@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Seated dinner: **187 guests** (Delphine).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final menu sign-off: **June 14** (Delphine).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**PO-77812.** ... Any invoice or correspondence from the couple's side must quote it.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"**Do not use the service elevator for hot pans.**\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the ceremony moves indoors, the **cocktail hour moves to the Larkspur Room**.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Linen: **71 tablecloths**. Tobias corrected his own earlier figure of 64.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Walk-in defrost: **the night before** the event (Tobias).\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Scallops: keep on ice in trays, not in the walk-in... The walk-in door seal leaks and meltwater reaches plating.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1882,
+ "completion_tokens": 721,
+ "reasoning_tokens": 366,
+ "cost": 0.0004289410304864865,
+ "latency": 3.504737615585327,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

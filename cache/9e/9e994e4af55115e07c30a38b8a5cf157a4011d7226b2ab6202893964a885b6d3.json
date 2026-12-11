@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lunch: 46 packed lunches.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Booking deadline: 12 October. The coach firm's diary closes that day.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Charge to: PO-44921 (issued by the bursar last Tuesday). Quote this PO on the booking and invoice.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach MUST NOT park in the Brackley Lane car park under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast chance of rain on the Thursday of the trip exceeds 60%, switch venue to Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"46 pupils at 1:8 requires six adults.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers: must stay locked in the minibus for the entire trip. They must not be in pupils' bags or on the bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"It must be clear polycarbonate goggles, NOT sunglasses (limestone splinters can fly sideways).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2405,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.0005547511327322524,
+ "latency": 2.90289306640625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"keeping catering and staffing within the $18,450 ceiling\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"on April 9, with doors at 6 pm\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every Pruitt Refrigeration delivery slip must show PO-44206 or the Ashgrove Mill gate will not sign the driver in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the old Cordova backdrop or its artwork under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the event-day forecast shows more than 40% chance of rain, move it into the loading bay tent; otherwise it stays in the atrium\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Fennwick Table must requote catering and staffing for 215 guests (down from 240)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases must be stacked with batch codes facing outward\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Guest check-in is paper only: printed check-in sheets, no guest data on any digital device, and spare sheets shredded after the event (mill insurer requirement).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2926,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0006840916434594595,
+ "latency": 2.9076080322265625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

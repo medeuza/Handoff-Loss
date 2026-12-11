@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Load limit on the Block A freight lift: 1,870 kg per load. Do not double-stack pallet jacks. Each load must be within the 1,870 kg limit\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"access window 06:30 to 14:00, 14 August. Service entrance: the building locks the service entrance at 14:00 sharp\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building contact: Dagny Oyelaran, Building Manager. She will meet the crew at the Kestrel Road loading bay and sign them in\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use the Block C goods lift. It is out of service for cable inspection until the end of the month\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if bay 2 is occupied on arrival, use bay 4, located at the rear on the Lantern Lane side\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"earlier draft ... stated the 9th floor; this is superseded. The 11th floor is the correct destination\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Fire safety panel key: this must NOT go on the van. It must be returned to reception before anyone leaves on 14 August\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Glass partitions: wrap in blue moving blankets. Do NOT use plastic film, as it leaves residue on glass and building cleaning will bill the client\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1694,
+ "completion_tokens": 897,
+ "reasoning_tokens": 484,
+ "cost": 0.00047538114205405416,
+ "latency": 4.7575507164001465,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

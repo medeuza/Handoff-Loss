@@ -1,0 +1,12 @@
+{
+ "text": "**Planning Notes**\n\n**Job Execution**\n\n* The catering team will provide a seated dinner for 187 guests, with a separate lamb course for 30 guests.\n* The cake will be cut at 9:40, not after the speeches.\n* The rain plan is to move the cocktail hour to the Larkspur Room if the ceremony is forced indoors.\n* The marquee will be used for dinner, regardless of the weather.\n\n**Schedule**\n\n* Final menu sign-off due by June 14\n* Orders to be placed in good time after sign-off\n* Cake cutting at 9:40 on the wedding day\n* Rain plan to be implemented if necessary\n\n**Responsibilities**\n\n* Catering team to provide:\n\t+ Seated dinner for 187 guests\n\t+ Separate lamb course for 30 guests\n\t+ Cake cutting at 9:40\n\t+ Cocktail hour in the Larkspur Room if rain plan implemented\n* Porters to ensure:\n\t+ Service elevator not used for hot pans\n\t+ West stairs with trolley used instead\n* Florist to:\n\t+ Coordinate with catering team for loading bay access\n\t+ Deliver 42 buckets of peonies to the loading bay at 7 am\n\n**Risks**\n\n* Weather conditions (rain plan)\n* Generator power (63-amp supply may be overkill)\n* Service elevator not being used for hot pans (safety risk)\n* Walk-in door seal leaking (scallops on ice in trays to prevent meltwater)\n\n**Handoff to Writing Step**\n\nTobias, I've taken notes on the planning step. I've outlined the job execution, schedule, responsibilities, and risks. I'll keep these notes in view as we move on to the writing step. Let me know if you have any questions or if there's anything else I can do to support the writing process. I'll write the execution brief for the catering vendor, Operations lead at Brindle & Sorrel Kitchens, based on these notes.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1687,
+ "completion_tokens": 412,
+ "reasoning_tokens": 0,
+ "cost": 5.022012064864865e-05,
+ "latency": 3.633476734161377,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

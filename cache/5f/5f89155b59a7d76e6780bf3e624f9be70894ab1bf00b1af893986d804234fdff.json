@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Replication lag must be under 38 seconds before starting the cutover\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover Window: Thursday, April 17, 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change Record: CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not run VACUUM FULL on the orders_archive table during the cutover window, as it may take an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the checksum fails, restore from the 03:00 snapshot (taken on April 17, 03:00) and rerun the copy.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Connect to the legacy orders database on the old box using the replica port 5432.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the nightly reindex job on the billing cluster to prevent conflicts with the data copy.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the sequence table, invoice_seq, is locked before the copy starts to prevent data inconsistencies.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1343,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.00037952071175927933,
+ "latency": 2.2633490562438965,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

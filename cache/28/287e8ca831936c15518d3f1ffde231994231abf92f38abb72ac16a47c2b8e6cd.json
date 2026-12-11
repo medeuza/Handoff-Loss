@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"The freight lift is rated 1,870 kg. The crate alone is about 1,640 kg. The crate plus pallet must be under 1,870 kg.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Thu 11 Sep, morning slot | Delivery drop\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Quote PO-44671 on every packing slip and delivery document.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not use loading dock B. It is being resurfaced until the end of the month\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If a crane is used on drop day: Use the north ramp, not the freight lift or main door.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Install location is Room 3.41, north wing. Room 3.14 is a locked storeroom\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Keep the cryostat upright at all times. Do not tilt it. The internal oil reservoir is not sealed for tilting\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Drivers must be pre-registered with security by vehicle plate. The annex barrier only lifts for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2073,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.00048215095831783783,
+ "latency": 2.388428211212158,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

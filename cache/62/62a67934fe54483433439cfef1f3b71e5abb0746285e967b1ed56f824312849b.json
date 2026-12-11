@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip maximum load: 1,180 kg per load. Do not exceed.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"access window closes at 14:40 on Thursday 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Collect keys from Dorota Vellacott, who holds the spare key. Do NOT collect keys from the letting agent\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft. No torches, grinders, or hot knives in the loft under any circumstances. Cold cutting only\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Stop work immediately. Do not touch the ceiling. Contact Hamish, the surveyor.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 toward the drain, per the corrected section on sheet 4.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Erect the tower from the NORTH side, as the lane is one-way.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cast-iron radiators must NOT go in the skip. Bag, label, and store every cast-iron radiator in the garage. Do not scrap them. Reason: listed building consent requires them to be reinstated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1980,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 0.0005451613096936938,
+ "latency": 2.439147710800171,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

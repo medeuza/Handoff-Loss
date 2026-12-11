@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Passengers: 39 Year Nine students plus 3 adult chaperones, 42 total.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Departure from lab lot: 6:40 a.m., October 9.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice must reference lab purchase order PO-58203 (the lab PO, not the university PO)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enter or park at the Sable Road turnout under any circumstances. A bird survey is running there and rangers will tow vehicles.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded on arrival, switch to the Pell Road detour and follow the ranger gate directions.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return to lab: 2:15 p.m., October 9. This corrects an earlier 3:15 p.m. statement; 2:15 p.m. is correct.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Assign one of Greyhollow's two wheelchair-lift-equipped coaches for a student who uses a wheelchair.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the cabin heater on low, not off, during all waits so the water-quality loggers stored in the rear luggage bay do not freeze.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2016,
+ "completion_tokens": 347,
+ "reasoning_tokens": 0,
+ "cost": 0.0005202660498854055,
+ "latency": 2.4472081661224365,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

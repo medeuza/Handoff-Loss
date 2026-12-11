@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: June 19.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Coordinate with Dagny Pollitt for harbour gate access and pier lights on a timer.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone is allowed on the pier.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of strong winds, the backup plan is to use the boathouse cyc.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Arrange for 41 SKUs (shot list) to be delivered on time.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Please confirm that the van for the caterer can only be parked in the lower lot.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1035,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.00028646048819171177,
+ "latency": 2.357583999633789,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

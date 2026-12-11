@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Food budget ceiling: $18,450 for the entire menu, including staffing.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Final headcount deadline: must reach Idris Benlow by May 22. No exceptions. He locks the seating chart the following morning.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Dock access, loading gate, and all venue access matters: Idris Benlow, on-site coordinator.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"The east service door is closed all weekend due to floor resealing and fumes. Do not use it.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If rain begins after 3:00 PM Saturday, the cocktail hour moves from the courtyard to the Linden Room. The courtyard is not to be used.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Planning headcount: 137 guests. This supersedes the earlier figure of 142\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"The dairy-free pie must be plated separately on its own board. Nothing containing dairy may share a spoon\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Induction burners only. No gas equipment. No sterno cans of any kind.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1863,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0004494808798313515,
+ "latency": 2.271205186843872,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

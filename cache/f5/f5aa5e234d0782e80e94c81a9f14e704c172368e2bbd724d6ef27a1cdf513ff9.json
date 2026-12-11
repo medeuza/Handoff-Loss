@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$23,680 total catering budget for the full block, locked by Marisol. This is inclusive of gratuity\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Venue hard date: October 9. Load-in starts 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO number: PO-77812. This must appear on every invoice; accounts payable rejects anything without it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate. It is closed to all delivery vehicles for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If raining on the morning service: switch to the covered tent on the south lawn, not the pergola\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29. Tobias corrected an earlier figure of 24 during the call. Use 29.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Hannah asked that gluten-free trays be labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pallets must be wooden only. Plastic feet scratch the sprung timber floor in the Orchard Room. The mill charges per scratch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1723,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 0.0004941761872072073,
+ "latency": 2.0629568099975586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

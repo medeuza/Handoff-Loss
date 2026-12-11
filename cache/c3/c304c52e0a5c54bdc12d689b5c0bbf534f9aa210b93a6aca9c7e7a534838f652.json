@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure catering is within the budget of $18,450, including service charge\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount due by March 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not book the Heron Room due to the ceiling projector issue\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Move dinner to the covered pavilion in case of rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 guests for the offsite\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Confirm wheelchair-accessible coach by Friday\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not rely on the app for agendas, print on paper instead\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1163,
+ "completion_tokens": 224,
+ "reasoning_tokens": 0,
+ "cost": 0.0002983405167322523,
+ "latency": 1.9046342372894287,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

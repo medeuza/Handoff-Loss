@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Ensure the fully loaded rack does not exceed 1,180 pounds.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, September 18, starting at 5:30 AM.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Obtain temporary badges from Tobiah Ransome at the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Arrive at the site using the stairs, as the freight lift is not to be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If fiber is not live by noon, switch to the 4G failover kit.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, Ground Floor, Brindle Street Building\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure all crew members have valid identification and are prepared to sign the sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not energize the UPS until the commissioning engineer has signed off on the power commissioning.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1215,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0003412406197953153,
+ "latency": 2.0475411415100098,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

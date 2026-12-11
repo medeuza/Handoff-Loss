@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Service elevator rated 1,180 kg. Grip and lighting combined on the lift must stay under this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ring road closed Saturday 3 May from 06:00. No truck routing through that window.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"all Hollin Ridge invoice lines, including the van rental, go against PO-77812. Do not use the February PO.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast does not go on the lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback: Ferris Street yard if Northgate cannot release by Wednesday.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-stands: 14 (Anna corrected this from 12 during the call; the 12 figure is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"East dock door on Quarry Lane jams. Grip cases go through the north door.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Floor is sealed epoxy. C-stands must be carried and placed upright, never laid flat.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1498,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.00040641577637189205,
+ "latency": 2.223961353302002,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

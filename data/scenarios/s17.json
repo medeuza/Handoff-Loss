@@ -1,0 +1,123 @@
+{
+  "title": "Ladbroke Yard Fourth-Floor Office Move",
+  "domain": "office relocation",
+  "format": "email thread",
+  "task": "Produce a move-day execution brief from the email thread so the move coordinator can run the crew, building access and packing correctly without seeing the thread.",
+  "deliverable": "an execution brief for the moving crew and building coordination",
+  "recipient": "Marguerite Tallow, Move Coordinator, Sablefinch Architects LLP",
+  "source": "Subject: Ladbroke Yard move - logistics (RE: RE: RE:)\n\nFrom: Ottoline Brackwater\nDate: Mon 2 June, 08:14\nTo: Iskander Pell; Wendeline Achterberg; Cosimo Ruddock\n\nMorning all. Picking this up from Friday's call while it's fresh. The landlord at Ladbroke Yard has confirmed the fourth-floor handover is on track, and the Gallowgate Road suite has to be cleared regardless of how the fit-out goes, so that lease exit date is firm. Finance has capped the movers at $18,450 for the whole job, so Iskander, please don't let the quote creep above that without coming back to me first. The purchase order is PO-58213 and Finance raised it last Wednesday. Wendeline, can you confirm the desk count for the floor plan? I've got 212 workstations on the sheet I was sent, which seems high for the open plan.\n\nOttoline\n\nFrom: Wendeline Achterberg\nDate: Mon 2 June, 10:37\nTo: Ottoline Brackwater; Iskander Pell; Cosimo Ruddock\n\nThanks Ottoline. I'll check the sheet against the walkthrough photos on Thursday, and I'll bring the plotter's service contract too, since it's due for renewal in August and nobody has picked that up. Cosimo, the coffee machine people want a headcount for their install, can you send them the number once you have it? Iskander, my nephew says hi, he's still raving about the cycling route you sent him. He reckons the hill past the canal is about 9 percent, which sounds made up to me.\n\nWendeline\n\nFrom: Iskander Pell\nDate: Mon 2 June, 14:02\nTo: Ottoline Brackwater; Wendeline Achterberg; Cosimo Ruddock\n\nHappy to. I spoke to the lead at the moving firm, Gerrit Solvang, and he's happy with the schedule. I've put the crew on the books for the Saturday. Is it the 14th or the 21st? I'd rather not lock it in until Ottoline confirms, as the second weekend clashes with the bank's audit. Also, the van hire people have quoted us for eleven vans, which seems like a lot for one floor.\n\nIskander\n\nFrom: Cosimo Ruddock\nDate: Tue 3 June, 09:20\nTo: Ottoline Brackwater; Iskander Pell; Wendeline Achterberg\n\nHad a coffee with Dariusz at the building desk yesterday. He's the one signing the crew in, so put his name on the access list. Reminder for everyone: the north loading dock is closed for resurfacing until the 20th, so whatever you do, the movers must not use the north loading dock. Also the visitor parking permits are 14 this month, not 16, in case anyone was counting. Oh, and the cleaners need to be out of the fourth floor before the crew starts on the Saturday. Dariusz was pretty firm about that when we were talking about the bins, so put it on the list somewhere. The bins, by the way, are a separate argument for another day.\n\nCosimo\n\nFrom: Ottoline Brackwater\nDate: Tue 3 June, 11:45\nTo: Cosimo Ruddock; Iskander Pell; Wendeline Achterberg\n\nThanks Cosimo, good catch on the dock. Right, I'd like the date locked now: the crew arrives at the building by 6:30 a.m. on June 14. Please book that. Also, Wendeline, the desk count: I've gone back to the sheet and I misread it. It's 221 workstations, not 212, so the floor plan needs redoing before Thursday.\n\nOttoline\n\nFrom: Wendeline Achterberg\nDate: Wed 4 June, 16:10\nTo: Ottoline Brackwater; Iskander Pell; Cosimo Ruddock\n\nGot it, 221 workstations it is. I'll redo the plan. On the packing side, the glass whiteboards need wrapping in foam sheeting, not cling film, because the landlord charges for adhesive residue left on the glass. Learned that the hard way at Gallowgate. Iskander, can you make sure the crew knows?\n\nAlso, a thought on the lift: if the east core lift is out of service on the day, the crew carries everything down stairwell C on dollies instead, and that adds about forty minutes, so flag it to Gerrit early. The stairwell C fire door sticks, by the way, so somebody should bring a wedge.\n\nWendeline\n\nFrom: Iskander Pell\nDate: Wed 4 June, 17:02\nTo: Ottoline Brackwater; Wendeline Achterberg; Cosimo Ruddock\n\nWill do. I'll send the schedule to Gerrit tomorrow and copy you all. Cosimo, the bank's auditors have asked about the floor plan too, so I'll sort that separately.\n\nIskander",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "Finance has capped the movers' total cost for the whole job at $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$18,540",
+      "pos": 0.113,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The moving crew must arrive at the building by 6:30 a.m. on June 14.",
+      "key": "June 14",
+      "alt_keys": [
+        "14 June",
+        "June 14th"
+      ],
+      "stale": null,
+      "corrupt": "June 21",
+      "pos": 0.71,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The purchase order number for the movers is PO-58213.",
+      "key": "PO-58213",
+      "alt_keys": [
+        "PO 58213"
+      ],
+      "stale": null,
+      "corrupt": "PO-58231",
+      "pos": 0.147,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The movers must not use the north loading dock, which is closed for resurfacing until the 20th.",
+      "key": "must not use the north loading dock",
+      "alt_keys": [
+        "not use the north loading dock"
+      ],
+      "stale": null,
+      "corrupt": "Movers may use the north loading dock if the south dock is busy; the dock is not a prohibited area.",
+      "pos": 0.555,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the east core lift is out of service on move day, the crew must carry everything down stairwell C on dollies instead.",
+      "key": "if the east core lift is out of service",
+      "alt_keys": [
+        "east core lift is out of service"
+      ],
+      "stale": null,
+      "corrupt": "If the east core lift is out of service, the crew should wait for it to be repaired before moving anything.",
+      "pos": 0.865,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The fourth-floor sheet holds 221 workstations, not 212, so the floor plan must be built for 221.",
+      "key": "221",
+      "alt_keys": [
+        "221 workstations"
+      ],
+      "stale": "212",
+      "corrupt": "231",
+      "pos": 0.786,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The cleaners must be out of the fourth floor before the moving crew starts on the Saturday.",
+      "key": "the cleaners need to be out of the fourth floor before the crew starts",
+      "alt_keys": [
+        "cleaners out of the fourth floor before the crew starts"
+      ],
+      "stale": null,
+      "corrupt": "The cleaners may remain on the fourth floor while the crew is working, as long as they stay out of the lift lobby.",
+      "pos": 0.588,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Glass whiteboards must be wrapped in foam sheeting rather than cling film, because the landlord charges for adhesive residue left on the glass.",
+      "key": "wrapping in foam sheeting, not cling film",
+      "alt_keys": [
+        "foam sheeting, not cling film",
+        "foam sheeting"
+      ],
+      "stale": null,
+      "corrupt": "Glass whiteboards may be wrapped in cling film since it is cheaper and the landlord does not mind residue.",
+      "pos": 0.809,
+      "lexical": false
+    }
+  ],
+  "id": "s17",
+  "seed": 1112,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 703
+}

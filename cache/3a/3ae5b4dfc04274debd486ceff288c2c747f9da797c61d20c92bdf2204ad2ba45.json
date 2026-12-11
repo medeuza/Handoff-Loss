@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2467,
+ "completion_tokens": 4000,
+ "reasoning_tokens": 3985,
+ "cost": 0.0030470623202522524,
+ "latency": 20.062299013137817,
+ "finish_reason": "length",
+ "provider": "BytePlus",
+ "cached": false
+}

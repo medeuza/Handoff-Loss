@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Floor load: 1,180 pounds (fully loaded with two storage shelves)\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Temporary badges can be obtained from Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No use of the freight lift\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"4G failover kit is available if the fiber isn't live by noon\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room location: Suite 214, ground floor, Brindle Street building\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Do not energize the UPS until the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 926,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.00026319543229981994,
+ "latency": 1.9220285415649414,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

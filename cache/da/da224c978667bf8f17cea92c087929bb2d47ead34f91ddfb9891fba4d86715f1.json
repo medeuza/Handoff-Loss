@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch size: **14,260 rows per batch.**\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The Saturday night freeze is set for March 14 at 22:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"**Change ticket:** CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"**Write-behind cache on the target is DISABLED.** Do not enable it under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If replication lag exceeds 90 seconds: PAUSE THE RUNNER IMMEDIATELY. ... **Ring Tobias by phone immediately.**\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Retention window: **96 hours after cutover.** (This is the corrected figure. An earlier figure of 72 hours was superseded...)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the reporting cron on db-replica-7... must be disabled first, before the runner starts\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not run any carrier EDI read until order writes are confirmed stopped. A partial read causes the carrier to reject the entire file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2425,
+ "completion_tokens": 790,
+ "reasoning_tokens": 409,
+ "cost": 0.00031875076576576576,
+ "latency": 3.7654404640197754,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

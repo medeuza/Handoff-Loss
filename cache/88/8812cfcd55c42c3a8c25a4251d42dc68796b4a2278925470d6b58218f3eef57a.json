@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The sampling spend is capped at $18,450 for the whole day\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling day is Saturday, April 19\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Brightwater pop-up tent from the Denver event is not to be used in the hall\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, move the tasting to the courtyard tent and inform the crew over the radio first\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount is 240 guests for the tasting window\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The sample fridge by the north loading door must stay under 4 degrees Celsius the whole day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Staff badges must be visible at all times inside the hall\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1217,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.00032771058729081086,
+ "latency": 2.663886547088623,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

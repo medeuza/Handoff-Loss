@@ -1,0 +1,131 @@
+{
+  "title": "Larkfield Orangery Wedding Dinner Load-In",
+  "domain": "wedding catering",
+  "format": "voice-call transcript",
+  "task": "Write an execution brief that tells the catering crew how to deliver, cook, and serve the wedding dinner at the Larkfield Orangery, using only the confirmed details from the call.",
+  "deliverable": "an execution brief for the catering vendor",
+  "recipient": "Events lead and vendor crew at Halvorsen & Quay Catering",
+  "source": "[Transcript: Halvorsen & Quay Catering, outbound planning call, auto-generated]\n\nOTTOLINE: Okay, recording. Marisol, can you hear me? You're cutting out a bit.\n\nMARISOL: Better now? I'm in the car, sorry. Pim's on speaker too.\n\nPIM: Hi both. Still no word from the florist about the peonies, by the way. They said Tuesday, then Thursday, and now they've gone quiet.\n\nMARISOL: That's a separate call, I'll chase them. Right, the main thing. The final headcount is 137 guests, confirmed last night by the bride's aunt, so please stop chasing the old list. Her mother's list had a whole extra row of cousins from Perth on it, which is why it looked huge.\n\nOTTOLINE: Brilliant, that helps the plating. Did your mum ever settle the vegetarian count?\n\nMARISOL: Yes, and I need to correct myself here. Earlier I said eleven vegetarian, but I misread my own sheet. Sorry. It's fourteen vegetarian plates, not eleven. Fourteen. Please use fourteen.\n\nPIM: Fourteen, got it. Are the vegetarian ones also dairy-free?\n\nMARISOL: Two of them are, the rest just don't eat meat. Honestly the aunt is the one to ask if anyone changes their mind, she's very organised. Anyway, the wedding itself is Saturday the twenty-third, but the thing you need is the load-in. Who's our contact at the Larkfield Orangery?\n\nOTTOLINE: Yes, who do we ring on the day?\n\nMARISOL: Ingrid Thackeray-Ossu. She runs the whole site, she's been there since the old glasshouse days. She's got a lovely old spaniel called Biscuit, you'll meet him, he sits on the step and judges you.\n\nPIM: Ha. Okay, delivery timing?\n\nMARISOL: Delivery goes in on August 9, at 6:30 in the morning, through the courtyard gate, not the front drive. The front drive has that speed bump that took the bottom off our last van, so avoid it. Ingrid will meet you at the gate. And please don't use the east service lift, under any circumstances. It's reserved for the florist's cold room, and they will sulk.\n\nOTTOLINE: Noted. Now, cooking. Can we run gas burners on the terrace?\n\nMARISOL: No gas. Not even a little camping stove. Ingrid was very firm: the orangery's insurance has a no-open-flame clause, so everything has to be induction. That's the reason, so don't try to negotiate it. She said the insurer came round in the spring and nearly had a fit about a barbecue.\n\nPIM: Induction's fine, we've got four units in the van. Does the wall have the power?\n\nMARISOL: Ingrid says the east wall circuit is good for it. Ask her to confirm the sockets before you unload, because the last caterer blew one. Oh, and the wine order's 86 bottles, the DJ is a man called Teodor, and the honeymoon is in Lisbon, but that's not your problem.\n\nOTTOLINE: Lisbon sounds nice. Right, the cocktail hour. Lawn or inside?\n\nMARISOL: Lawn, obviously, it's the whole point of the place. But if it rains before four o'clock, then move the cocktail hour into the conservatory instead of the lawn. Ingrid's already agreed, she just needs the heads-up. The conservatory seats about forty, so the bar can go by the palms.\n\nPIM: Conservatory, rain before four. Got it. Dessert's still the lemon curd tart?\n\nMARISOL: Yes, and the cake's coming from my cousin Desmond's bakery, he's got that van with the broken radio, don't ask. Sorry, tangent. Where was I. The tart: keep it on ice until plating, the whole time, Pim, you said that's the only way it holds its set.\n\nPIM: Yes, that's right, it slumps otherwise. I did a test run in the kitchen with the fridge door open and it went like a puddle.\n\nOTTOLINE: Good. Parking, then. Are there spaces for the van?\n\nMARISOL: There are twelve spaces for caterers behind the coach house. The shuttle bus company is Brightwater, but ignore them, I'll send you their details myself. The coach house gate code is on the card Ingrid gave me, I'll read it out when I'm not driving.\n\nPIM: Thanks, Marisol. Oh, one more thing for my notes: what time do the bar staff arrive?\n\nMARISOL: Half past nine, I think. Ask Ingrid, she's the one with the clipboard.\n\nOTTOLINE: Right, I think that's everything. I'll write it up tonight and send it round.\n\nMARISOL: Lovely. Bye, and tell Biscuit I said hello.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The final confirmed headcount for the wedding dinner is 137 guests.",
+      "key": "137 guests",
+      "alt_keys": [
+        "137 people",
+        "137 plated guests",
+        "one hundred and thirty-seven guests"
+      ],
+      "stale": null,
+      "corrupt": "173 guests",
+      "pos": 0.112,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Delivery goes into the venue on August 9 at 6:30 in the morning.",
+      "key": "August 9",
+      "alt_keys": [
+        "9 August",
+        "August 9th",
+        "9th of August"
+      ],
+      "stale": null,
+      "corrupt": "August 19",
+      "pos": 0.387,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The on-site contact at the Larkfield Orangery is Ingrid Thackeray-Ossu, who will meet the caterers at the courtyard gate.",
+      "key": "Ingrid Thackeray-Ossu",
+      "alt_keys": [
+        "Ingrid Thackeray",
+        "Ms Thackeray-Ossu"
+      ],
+      "stale": null,
+      "corrupt": "Ingrid Thackeray-Ossi",
+      "pos": 0.324,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The east service lift must not be used under any circumstances because it is reserved for the florist's cold room.",
+      "key": "don't use the east service lift",
+      "alt_keys": [
+        "east service lift"
+      ],
+      "stale": null,
+      "corrupt": "Using the east service lift to move cold items, since the florist's cold room is only reserved on the day.",
+      "pos": 0.439,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If it rains before four o'clock, the cocktail hour moves into the conservatory instead of the lawn.",
+      "key": "move the cocktail hour into the conservatory",
+      "alt_keys": [
+        "conservatory instead of the lawn",
+        "cocktail hour into the conservatory"
+      ],
+      "stale": null,
+      "corrupt": "Cancelling the cocktail hour if it rains, or moving it indoors to the lobby.",
+      "pos": 0.687,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The vegetarian count is fourteen plates, not eleven.",
+      "key": "fourteen",
+      "alt_keys": [
+        "14",
+        "fourteen vegetarian plates",
+        "14 vegetarian plates"
+      ],
+      "stale": "eleven",
+      "corrupt": "thirteen",
+      "pos": 0.228,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The lemon curd tart must be kept on ice until plating, because it slumps otherwise.",
+      "key": "keep it on ice until plating",
+      "alt_keys": [
+        "on ice until plating",
+        "kept on ice until plating"
+      ],
+      "stale": null,
+      "corrupt": "Chilling the tart only until it is moved to the cooler, after which it can sit at room temperature before plating.",
+      "pos": 0.791,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "All cooking on the terrace must be done with induction, not gas, because the venue's insurance has a no-open-flame clause.",
+      "key": "everything has to be induction",
+      "alt_keys": [
+        "no-open-flame clause",
+        "no open flame",
+        "induction"
+      ],
+      "stale": null,
+      "corrupt": "Using a small camping stove or gas burner for minor touch-ups, since only large open flames are banned.",
+      "pos": 0.517,
+      "lexical": false
+    }
+  ],
+  "id": "s43",
+  "seed": 1294,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 722
+}

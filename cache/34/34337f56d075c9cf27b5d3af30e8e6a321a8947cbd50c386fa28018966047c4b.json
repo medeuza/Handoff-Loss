@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"212 confirmed gala dinner guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: 14 March, 17:00. Final headcounts go to Ilse Vandermeulen by this time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"She is the hotel contact for the whole week and runs the events floor. All questions about rooms and the kitchen go through her.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north loading dock. The council has closed that gate for roadworks until April.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain contingency: If it rains, welcome drinks move to the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Gala dinner: Kelp Room. ... The Brine Hall is now the poster overflow room.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The wifi password must not appear in the printed programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Signed participant-study consent forms are stored only in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2699,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.0006387165344504505,
+ "latency": 2.0419955253601074,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

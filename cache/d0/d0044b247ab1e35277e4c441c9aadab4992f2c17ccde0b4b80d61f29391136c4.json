@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Mezzanine (bay row C): Chilled cases only, rated 2,260 kg. Nothing heavier.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Run the WMS go-live for wave one on Saturday 14 August. ... The system must be live and verified before the first inbound trailer at 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake | Reference PO-553718 | Carrier contact | Quote this reference when contacting carrier.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"EDI test trucks: Dock 2 only. Do not use dock 4 (disconnected sensor, would land test data in the wrong bay).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the portal times out twice in a row, switch that batch to the fax-to-email relay. Do not keep retrying.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"480 SKUs (Ngozi corrected herself from 400 during the call; use 480). Mainly chilled dairy and bakery, plus 80 seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration ... Agreed as must-do before go-live.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough staging: Lower two levels only. Upper levels sit under the dock door air curtain and warmed last winter\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2154,
+ "completion_tokens": 358,
+ "reasoning_tokens": 0,
+ "cost": 0.0005916914214774776,
+ "latency": 2.5164005756378174,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

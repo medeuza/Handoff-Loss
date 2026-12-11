@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget cap is $18,450 including delivery and the anti-vibration kit; no extra charges without prior clearance from DAGNY.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Install deadline: March 14 (firm; no slippage).\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Produce a delivery and installation execution brief for the refrigerated benchtop centrifuge under PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east freight lift; the crate will not fit the turn.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the Room 3.14 bench is not ready (power check not signed off), send the unit to staging room 0.07 instead\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery goes to loading bay 6 at the back of Building C (corrected from bay 4, which is being resurfaced this month).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the crate upright at all times during offloading; never lay it on its side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Place the anti-vibration pads under the feet before the unit is levelled, to prevent rotor imbalance alarms.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2131,
+ "completion_tokens": 837,
+ "reasoning_tokens": 475,
+ "cost": 0.0004931111846486487,
+ "latency": 3.677608013153076,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

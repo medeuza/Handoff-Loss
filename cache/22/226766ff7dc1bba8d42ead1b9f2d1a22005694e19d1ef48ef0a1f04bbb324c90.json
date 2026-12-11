@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rack plus two storage shelves, fully loaded: 1,180 lb.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover: Thursday, September 18, starting 5:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"temporary badge from Tobiah Ransome\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift is prohibited\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if not live by noon, switch to 4G\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214 (ground floor per Ansel's correction, not 412)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"crew checks in at front desk with ID\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"left de-energised until the commissioning engineer signs off; the warranty depends on this\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2063,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.00046466091629981986,
+ "latency": 3.032785415649414,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

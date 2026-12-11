@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 units of the Ningbo line, all in the matte Slate finish\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the freight is delivered and set up before the press doors open on Friday, 14 November\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The east service lift is out of commission until the end of November\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The Gantry Road gate may be closed, in which case the driver will go to the Carrow Lane gate instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Ningbo consolidator collects from the port on Thursday, 6 November, at 7:30 a.m. sharp.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"every pallet will be wrapped in blue stretch film\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"All units must be kept in their sealed cartons until the photo wall is lit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1490,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0003866157288043244,
+ "latency": 2.905865430831909,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

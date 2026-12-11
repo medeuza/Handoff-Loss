@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR LAKE TAMSIN LODGE EVENTS COORDINATOR**\n\n**EVENT DETAILS**\n\n* Event Name: Brindle & Pike Logistics Offsite\n* Dates: Three-day offsite (Tuesday to Thursday)\n* Guest Count: 46 guests\n* Accommodation: 14 rooms booked in the lakeside block\n* Dog Accommodation: Shelby's dog will be staying in the cabin block\n\n**CATERING**\n\n* Catering Provider: Kestrel Bay Catering\n* Payment Details: Payment of the deposit (PO-40917) should be made by August 27 at 4 p.m. to secure the kitchen slot\n* Menu Sheet: Please provide the menu sheet to the lodge by Thursday for review and approval\n* Special Dietary Requirements: Nut-free station must be opened first to prevent cross-contact\n\n**TRANSPORT**\n\n* Transport Provider: Hallam Coaches\n* Drop-off Point: North gate of the lodge, not the main gate (due to road resurfacing until the end of the month)\n\n**WEATHER CONTINGENCIES**\n\n* Boat Excursion: If the rain forecast exceeds 60 percent by Friday noon, the boat excursion will be moved to the Tuesday slot, and the lakeside dinner will be held in the boathouse instead\n\n**PAYMENT**\n\n* Budget Cap: $16,980\n* Payment Terms: Please ensure that all invoices and payments are made in accordance with the agreed-upon terms\n\n**OTHER**\n\n* Flight Details: Flights for the Berlin team will land at 12:40 on Tuesday, and pickup will be at the regional airport, not the city station\n* Birthday: Bexley's birthday is April 9, so please do not schedule any events on this day\n\n**HANDOVER**\n\nThis brief is intended to provide the Lake Tamsin Lodge events coordinator with all necessary information to run the three-day offsite without consulting the team. Please contact Dagny Rothkopf if you have any questions or concerns.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1095,
+ "completion_tokens": 411,
+ "reasoning_tokens": 0,
+ "cost": 3.834009210810811e-05,
+ "latency": 4.481248140335083,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

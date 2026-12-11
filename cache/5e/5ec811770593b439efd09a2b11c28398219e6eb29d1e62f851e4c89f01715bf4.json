@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Coach quote: $6,315 total for the whole day, including fuel and driver overtime (cap).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Site permit paperwork submitted to reserve warden Marisol Thackeray by 26 September; boardwalk release depends on it.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit contact must go through Marisol Thackeray directly, not the reserve front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Tidewell ferry for the sampling crew under any circumstances (prior licensing problem).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway gauge reads above 2.4 m on arrival, switch to the inland route via Pennick Lane (about 25 minutes added).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Headcount: 34 total travelers = 31 students + 2 parent helpers + 1 staff lead (Hollis Garrity). Originally 34 students; revised to 31 after two dropouts.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Do not place the sampling cooler in the luggage hold; it must ride in the cab.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"frozen-solid ice packs, nitrate samples held under 4 C\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2280,
+ "completion_tokens": 338,
+ "reasoning_tokens": 0,
+ "cost": 0.0005578861402637838,
+ "latency": 3.0917153358459473,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

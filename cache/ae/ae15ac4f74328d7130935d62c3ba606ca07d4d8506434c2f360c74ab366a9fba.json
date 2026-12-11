@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total stored material must stay under 412 kg. This is a hard limit set by Tobiah Vanderlinde (site lead). The upstairs landing joists are old, which is why the limit applies.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out starts Monday 14 August at 07:30. The skip is only booked from 08:00, which is why strip-out begins at 07:30 rather than 08:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Grey porcelain tile (PO-77812)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The wet room extractor must not be vented into the soffit. ... Route it through the wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter reads above 4.5%: use epoxy primer. If the reading is 4.5% or below: standard primer is fine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Fit to a 1,104 mm wall-to-wall dimension. The original 1,140 mm figure was a misreading ... 1,104 mm is correct. Kit Anand must ensure the vanity unit order states 1,104 mm wall to wall.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works. The skip lorry must get in down the side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect the hall floor pine boards with ply sheets, not cardboard. ... Cardboard traps moisture against the boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1849,
+ "completion_tokens": 395,
+ "reasoning_tokens": 0,
+ "cost": 0.0005657863592432433,
+ "latency": 2.913257122039795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

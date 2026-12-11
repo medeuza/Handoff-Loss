@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"confirm load plan against the 860 kg terrace limit, including stage and speaker stacks\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Installation: must be complete by 17 September\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"all deliveries reference PO-64017 on the slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no open flame\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if over 40% chance of rain after 15:00 on launch day, move the tasting to the atrium\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"tasting is designed for 40 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the vendor should not treat print as released until Tomasz signs the Portuguese proofs\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2449,
+ "completion_tokens": 235,
+ "reasoning_tokens": 0,
+ "cost": 0.0005591863433873876,
+ "latency": 1.7976598739624023,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

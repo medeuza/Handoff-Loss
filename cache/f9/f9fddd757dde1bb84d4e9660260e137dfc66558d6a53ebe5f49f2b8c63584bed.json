@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"with a budget constraint of $18,450 all-in, including service charge\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"must be provided to Dariusz Vangeest, the on-site coordinator at the lodge, by March 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The purchase order reference is PO-77812, which must be included on every invoice and email to the caterer\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The ceiling projector in the Heron Room died in January, so breakouts will be held in the Kestrel rooms\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains on Saturday, dinner will be moved to the covered pavilion\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The coach must be equipped with a wheelchair ramp, which must be confirmed with the coach company before Friday\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"40 printed copies of the agendas must be provided\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1183,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0003379406118673874,
+ "latency": 2.159546136856079,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**Cutover Execution Brief for Night Shift**\n\n**Objective:** Execute the inventory database freeze, row copy, and rollback correctly without access to the meeting.\n\n**Pre-Execution Checklist:**\n\n1. Review the change ticket CHG-40917 and ensure all necessary approvals are in place.\n2. Verify the reporting cron on db-replica-7 is disabled.\n3. Confirm the write-behind cache on the target replication side is disabled.\n4. Stop the carrier EDI feed read before order writes.\n5. Ensure the replication lag is monitored and paused if it exceeds ninety seconds.\n\n**Step-by-Step Execution:**\n\n1. **Inventory Database Freeze (22:00, March 14)**:\n\t* Lock the inventory database to prevent any new data from being written.\n\t* Confirm the freeze date and time.\n2. **Row Copy (22:00, March 14)**:\n\t* Execute the row copy in batches of 14,260 rows per batch.\n\t* Process a total volume of data of 2.3 terabytes, with most being the scan image archive.\n3. **Rollback (22:00, March 14)**:\n\t* Execute the rollback section as per the attached approvals.\n\t* Rhodri is responsible for signing off the rollback section.\n\n**Contingency Planning:**\n\n1. If replication lag exceeds ninety seconds, pause the runner and notify Tobias.\n\n**Post-Execution Checklist:**\n\n1. Verify the inventory database is successfully frozen.\n2. Confirm the row copy is complete and accurate.\n3. Ensure the rollback section is signed off by Rhodri.\n4. Review the 2019 date columns status and update the cutover execution brief accordingly.\n\n**Deliverables:**\n\n1. A comprehensive cutover execution brief for the night cutover shift.\n2. A signed-off rollback section by Rhodri.\n3. Verification of the reporting cron on db-replica-7 being disabled.\n\n**Responsible Parties:**\n\n1. Night cutover lead: Kestrel Dock Logistics\n2. Rhodri: Responsible for signing off the rollback section\n3. Fenna: Chasing Dmitri's team for the status of the 2019 date columns\n\n**Change Ticket:** CHG-40917\n\n**Approvals:** Attached to the change ticket.\n\n**Status:** Draft due on Thursday.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 740,
+ "completion_tokens": 486,
+ "reasoning_tokens": 0,
+ "cost": 3.424008225825826e-05,
+ "latency": 5.389336347579956,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

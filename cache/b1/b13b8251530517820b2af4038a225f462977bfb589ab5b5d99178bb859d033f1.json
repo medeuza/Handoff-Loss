@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR LOCATION AND CATERING VENDORS\n\n**Shoot Details**\n\n* Date: June 19th\n* Location: Old Quarry Pier, Sallow Bay\n* Power Setup: Confirm with Dagny Pollitt, Harbour Gate Person, to ensure strobes can run off the boathouse socket.\n* Contingency Plan: In case of strong winds exceeding 18 knots, the shoot will move to the boathouse cyc.\n\n**Location Requirements**\n\n* Harbour Board Fee: £212 for parking permit\n* Cable Runs: Use gaffer tape on the deck\n* Power and Strobe Setup: Confirm with Dagny Pollitt to ensure strobes can run off the boathouse socket\n* Boathouse Cyc: Available in case of strong winds\n\n**Catering Requirements**\n\n* Caterer's Van Parking: Lower lot only\n* Caterer's Lunch Count: Confirm by Friday, June 16th\n* Product Count: 41 SKUs (updated from previous count)\n* Additional Items: Two extra chairs arrived on Tuesday\n\n**Accommodation**\n\n* Crew Accommodation: Gull Crest hotel, 12 rooms paid for\n\n**Drone Operations**\n\n* Drone flying is not permitted over the pier due to client's legal team confirmation.\n\nPlease confirm these details with the location and catering vendors to ensure a smooth shoot execution.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 462,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 2.0440049105105108e-05,
+ "latency": 5.02877402305603,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

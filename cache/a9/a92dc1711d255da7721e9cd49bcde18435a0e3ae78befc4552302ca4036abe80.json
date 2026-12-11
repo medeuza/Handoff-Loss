@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the venue plus AV costs, including VAT, must come in under €14,620\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"by Friday 17 Oct, 16:00 ... This is a hard cutoff\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová is the first call for any site issue\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"AV cases must not use the freight lift\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Room 2.07's projector has a spare on floor one as backup\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"using 41 for the plenary\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"invoicing split by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The lectern mic must run through the grey DI box\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2262,
+ "completion_tokens": 247,
+ "reasoning_tokens": 0,
+ "cost": 0.0004948559888403604,
+ "latency": 1.8950037956237793,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

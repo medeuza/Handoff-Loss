@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Change ID\",\n      \"correct_information\": \"CHG-58203\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Batch size\",\n      \"correct_information\": \"18 hosts per batch\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Ramp rule\",\n      \"correct_information\": \"Hold before advancing due to edge cache latency, which may take up to 20 minutes. If the settlement queue depth goes past 900 messages, then drain to the secondary queue instead of rolling back.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"On-call contact\",\n      \"correct_information\": \"Frida will have to ask around for who's actually awake, as the Lisbon on-call list got reshuffled in 2019 and nobody updated the wiki.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Routing rule\",\n      \"correct_information\": \"Do not route any of the canary through eu-west-tmp.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Coffee order\",\n      \"correct_information\": \"The new machine arrives the week after next, the one that cost two thousand three hundred.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Flag dashboard refresh rate\",\n      \"correct_information\": \"The flag dashboard refreshes every 40 seconds.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bridge number\",\n      \"correct_information\": \"Refer to the runbook for details.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Schedule\",\n      \"correct_information\": \"The rollout is scheduled for Thursday at 02:40 UTC, which is Lisbon time being confusing again, so go with the UTC.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Vendor ticket reference\",\n      \"correct_information\": \"PRX-3319, but that's unrelated to this, ignore it.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1874,
+ "completion_tokens": 441,
+ "reasoning_tokens": 0,
+ "cost": 5.512013242042043e-05,
+ "latency": 7.461400032043457,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

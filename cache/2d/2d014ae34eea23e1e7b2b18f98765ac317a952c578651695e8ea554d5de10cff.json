@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The client is Pemberton and Yuen, and the shoot is for their spring catalogue.\n2. The shoot will take place at Quarry Lane warehouse in Dunmore Falls.\n3. The load-in is the critical task that needs to be nailed down.\n4. The purchase order number is PO-77812, not to be confused with the old one from February.\n5. The grip and lighting will be pulled from the Northgate yard.\n6. The cart count will be sent by Obiageli by Wednesday.\n7. The caterer has confirmed 41 lunches with Saffron Ridge, with 2 vegan options.\n8. The parking space for the sprinter is lot C, space 9, and the tow team must be kept away from it.\n9. The freight lift is rated for 1,180 kg, and the grip and lighting together must stay under this weight.\n10. The ballast bags will not be taken on the lift.\n11. The ring road will be closed on Saturday, May 3, from 6 pm.\n12. The client requires 14 C-stands, not 12, with 2 extra coming back from the last Dunmore job.\n13. The C-stands must be placed upright, not laid flat, due to the sealed epoxy floor.\n14. The east dock door on Quarry Lane jams, and the grip cases must be taken through the north door instead.\n15. The warehouse still has a broken heater, which will be fixed on Thursday, next month.\n16. The forecast predicts rain on the second day, so the tent will be kept up.\n17. If the Northgate yard cannot release the carts by Wednesday, the team will pull from the Ferris Street yard instead.\n18. The shoot days are the 12th and 13th, with call times at 7 am and a talent fitting at 10 am.\n\n**PART 2 - NOTES**\n\n* The client's requirements and constraints are critical to the success of the shoot.\n* The team must ensure that the grip and lighting are delivered and staged without breaching site constraints.\n* The planner should note that the client has a specific requirement for the C-stands to be placed upright, and that the east dock door on Quarry Lane jams.\n* The team should also be aware that the warehouse has a broken heater, which will be fixed next month.\n* The planner should ensure that the load-in is executed according to the client's requirements and constraints.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1194,
+ "completion_tokens": 513,
+ "reasoning_tokens": 0,
+ "cost": 4.4400106666666665e-05,
+ "latency": 9.159528732299805,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

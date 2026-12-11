@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The throughput cap during cutover is 2,317 requests per second, which is a hard cap, not a target.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the cutover window starting on Thursday at 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The blue-green switch on the Fenwick cluster is disabled until the network team finishes, so a straight in-place swap will be performed.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"failing back to the warm standby if p99 latency holds above 900 ms for two minutes after cutover\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the soak test on 4.11.2 failed twice on the reconciliation step, so the build 4.11.3 is the one to ship\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The retry queue needs to be drained before the first write lands\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the nightly reconciliation job needs to be paused before cutover to avoid double-posting the batch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1118,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.0003824709188468469,
+ "latency": 1.8894939422607422,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

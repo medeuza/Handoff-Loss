@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cap: $18,450, crates and blankets included. Any cost beyond cap requires a written change order before Brackwater proceeds.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move-day sequence (Thursday 14 August) ... 06:30: Brackwater crew starts.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brannagh Oduya: G5 dock and bay bookings, fallback call support.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B is excluded from the plan entirely, not just deprioritised.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"At 09:00, if the main bay is still occupied, the supervisor escalates to the client representative, who triggers the Harbour Street fallback.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The 1,650 kg figure governs. The brief should say the earlier 1,200 kg figure is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rack switches powered down by their vendor | Dmitri to chase vendor; vendor performs\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"each loaded so the cabinet stays upright and is secured for transit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2292,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "cost": 0.000589381415927928,
+ "latency": 2.893073320388794,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

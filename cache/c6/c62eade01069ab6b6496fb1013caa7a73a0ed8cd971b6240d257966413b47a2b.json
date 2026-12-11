@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Deliver 137 guest meals to the Larkfield Orangery\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Deliver 137 guest meals to the Larkfield Orangery on August 9, 6:30am\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ingrid Thackeray-Ossu: site manager at the Larkfield Orangery\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Avoid the east service lift due to logistical constraints\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain before 4pm, move the cocktail hour to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"14 vegetarian plates (2 of which are dairy-free)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"using the induction burners provided\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1153,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.0003112105476511713,
+ "latency": 2.5811595916748047,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

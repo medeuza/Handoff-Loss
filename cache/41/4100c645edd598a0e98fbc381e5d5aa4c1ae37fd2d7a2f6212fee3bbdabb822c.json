@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route 4.7% of checkout traffic to the canary\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window open | 02:40 UTC Thursday | Do not start earlier\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change reference: CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm eu-west-tmp is excluded from canary routing\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Queue depth above 900 messages. Drain to the secondary queue. Do not roll back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size | 18 hosts per batch | The figure of 12 is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the flag dashboard pager is muted for the first hour.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Hold between steps | 20 minutes minimum | Edge caches can take up to 20 minutes to pick up new routing weights\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1858,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.0004433758651646847,
+ "latency": 1.847355604171753,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

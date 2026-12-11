@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Sample run: 1,147 units from the Ningbo line.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Before Fri 14 Nov 2025 | Before press opening | All launch goods on site at Hartwell Yard\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Dock booking reference: BK-90263. ... Quote this reference at dock check-in.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"PROHIBITION: do not use the east service lift under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the Gantry Road gate is shut when the driver arrives, the driver goes round to the Carrow Lane gate\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Thursday 6 November 2025, 07:30 a.m. sharp\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"wrap every pallet in BLUE stretch film. Do not use clear stretch film.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"keep every unit in its sealed carton until the photo wall is lit. Chrome finish marks on contact\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2473,
+ "completion_tokens": 669,
+ "reasoning_tokens": 308,
+ "cost": 0.00040971098428828833,
+ "latency": 7.712501287460327,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

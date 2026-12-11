@@ -1,0 +1,129 @@
+{
+  "title": "Salt Marsh Field Trip Coach Booking Call",
+  "domain": "scientific field trip logistics",
+  "format": "voice-call transcript",
+  "task": "Produce a complete coach-operator execution brief for a Year Nine salt marsh field trip, covering the booking, timings, routing, stops, and onboard requirements exactly as agreed on the call.",
+  "deliverable": "an execution brief for the coach operator",
+  "recipient": "Dispatch supervisor at Greyhollow Coaches, a regional motorcoach company",
+  "source": "ODALYS: Hi, is this Tobias at Greyhollow Coaches? This is Odalys Greaves at the Lindqvist Coastal Ecology Lab. We spoke last week about the marsh trip.\n\nTOBIAS: Yeah, it's Tobias. Hang on, the engine's loud, let me step outside. Okay. Go ahead.\n\nODALYS: Sorry, I can hear the wind on my end too, it's been gusting all morning. Anyway. So the booking reference is PO-58203. That's our lab purchase order, not the university one, so please put that on the invoice or accounts will bounce it back to me.\n\nTOBIAS: PO-58203, got it. Is that the full day or just the marsh run?\n\nODALYS: Just the marsh run, but it's a full day trip. We have 39 students in the Year Nine ecology group plus three adults. Hester Ngata is our lead chaperone, she'll be the person you talk to at any stop.\n\nTOBIAS: Okay, so the fifty-three seater, not the forty.\n\nODALYS: Fifty-three seater, yes. Please don't send the old white one with the broken reading light, the kids complained last time.\n\nTOBIAS: Ha, noted. Dispatch will love that. Okay, pickup?\n\nODALYS: We leave the lab lot at 6:40 a.m. on October 9. I know that's early. The tide window at Sable Point is the reason, we need to be on the mudflat before the water comes in around eight.\n\nTOBIAS: Six-forty. Fine. Our driver that day is Rafael, he's done the university runs before, he knows the causeway.\n\nODALYS: Good. Oh, and the grant report is due to the trust on September 27, which is a separate thing, don't worry about it for this booking. Anyway, the route. You'll come up the coast road, and you cannot enter or park at the Sable Road turnout. Ever. There's a bird survey running there and the rangers will tow anything that goes in.\n\nTOBIAS: Sable Road turnout, not allowed. Where do we park then?\n\nODALYS: The gravel pullout just past the old lighthouse. It holds the coach fine. Now, if the causeway is flooded when you get there, then switch to the Pell Road detour. It adds about twenty minutes, the rangers will show you the gate.\n\nTOBIAS: Causeway floods, Pell Road detour. Got it. Is there a fee for the detour?\n\nODALYS: Probably not, it's on the same ferry contract as last year, which was twenty-three hundred and ten dollars, but that's the ferry, not you, so ignore it.\n\nTOBIAS: Right. Okay, lunch?\n\nODALYS: The students bring their own, plus the sandwiches, that's Jules's order, twelve sandwiches, nothing to do with you. Oh, and one of our students uses a chair, so you need a working wheelchair lift on the coach. Ruth can tell you which door she'll use. Actually, I mentioned that to someone already, I think it was Ruth.\n\nTOBIAS: Wheelchair lift, yep, we've got two lift-equipped coaches. I'll put the lift one on it. Sorry, what was the other thing, the heater?\n\nODALYS: Ah, yes. The water-quality loggers are in the luggage bay at the back, and they freeze if it drops too far. So during the waits, keep the cabin heater on low, not off. Please don't switch it off to save fuel while they're sitting at the pullout.\n\nTOBIAS: Heater on low during waits, not off. Okay, I'm writing this down properly now.\n\nODALYS: Good. Oh, and the wildlife on the spit is about 220 terns this year, so the kids will be thrilled, I'll let you enjoy that story from Hester later.\n\nTOBIAS: Ha. Okay, return time?\n\nODALYS: So they need to be back at the lab by 3:15 p.m. Sorry, I misread my own notes. It's 2:15 p.m. The tide's out earlier on the return, so we're finishing early, the kids are already asking about it.\n\nTOBIAS: So back at 2:15, not 3:15. Got it. Anything else?\n\nODALYS: Just the phone number, my extension is 4417 at the lab if you need to ring. Honestly that's about it.\n\nTOBIAS: Perfect. I'll send the confirmation to the lab address. Thanks, Odalys.\n\nODALYS: Thank you, bye. Oh, and tell Rafael to say hi to the terns.\n\nTOBIAS: Will do. Bye.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The trip has 39 students in the Year Nine ecology group who must be transported.",
+      "key": "39 students",
+      "alt_keys": [
+        "39 pupils",
+        "thirty-nine students"
+      ],
+      "stale": null,
+      "corrupt": "34 students",
+      "pos": 0.167,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The coach must leave the Lindqvist lab lot at 6:40 a.m. on October 9.",
+      "key": "6:40 a.m.",
+      "alt_keys": [
+        "6:40 am",
+        "6:40 AM",
+        "0640"
+      ],
+      "stale": null,
+      "corrupt": "6:04 a.m.",
+      "pos": 0.279,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The booking must be invoiced under lab purchase order PO-58203, not the university order.",
+      "key": "PO-58203",
+      "alt_keys": [
+        "PO 58203",
+        "purchase order 58203"
+      ],
+      "stale": null,
+      "corrupt": "PO-58230",
+      "pos": 0.096,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The coach must not enter or park at the Sable Road turnout, because rangers will tow any vehicle there.",
+      "key": "Sable Road turnout",
+      "alt_keys": [
+        "Sable Road",
+        "the Sable Road turnout"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: treating the Sable Road turnout as the approved parking spot, since the call also mentions parking nearby.",
+      "pos": 0.412,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the causeway is flooded when the coach arrives, the driver must switch to the Pell Road detour.",
+      "key": "Pell Road detour",
+      "alt_keys": [
+        "Pell Road",
+        "the detour via Pell Road"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: the driver waits at the flooded causeway or simply cancels the run instead of taking the detour.",
+      "pos": 0.499,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The coach must be back at the Lindqvist lab by 2:15 p.m.",
+      "key": "2:15 p.m.",
+      "alt_keys": [
+        "2:15 pm",
+        "2.15 p.m."
+      ],
+      "stale": "3:15 p.m.",
+      "corrupt": "2:51 p.m.",
+      "pos": 0.881,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The coach must have a working wheelchair lift because one student uses a wheelchair and needs to board through the lift door.",
+      "key": "wheelchair lift",
+      "alt_keys": [
+        "wheelchair-lift",
+        "lift-equipped coach"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: assuming a standard coach with no lift is acceptable, since the lift request was only mentioned in passing.",
+      "pos": 0.643,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "During waits the cabin heater must stay on low rather than off, because the water-quality loggers in the luggage bay freeze if the temperature drops too far.",
+      "key": "keep the cabin heater on low",
+      "alt_keys": [
+        "cabin heater on low",
+        "heater on low, not off"
+      ],
+      "stale": null,
+      "corrupt": "Dangerous misreading: switching the heater off during waits to save fuel, which would freeze the loggers in the luggage bay.",
+      "pos": 0.753,
+      "lexical": false
+    }
+  ],
+  "id": "s46",
+  "seed": 1315,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 1,
+  "n_words": 686
+}

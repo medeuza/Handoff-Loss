@@ -1,0 +1,12 @@
+{
+ "text": "Handoff to Writer:\n\nSubject: Draft Cutover Runbook for Ledger-svc Cutover\n\nDear Writer,\n\nI've planned out the cutover runbook for the ledger-svc cutover. Below are the details to be executed by Marisol, the on-call operations contractor, during the migration window.\n\n**Cutover Details**\n\n* Date and Time: Thursday, 21:40 UTC\n* Build to Deploy: ledger-svc v4.11.3\n* Throughput Cap: 2,371 requests per second\n* Rollback Plan: Fail back to warm standby if p99 latency holds above 900 ms for two minutes after cutover\n\n**Pre-Cutover Steps**\n\n1. **Drain the Retry Queue**: Ensure the retry queue is drained before the first write lands.\n2. **Pause Nightly Reconciliation Job**: Temporarily pause the nightly reconciliation job before cutover.\n3. **Blue-Green Switch Exclusion**: Do not use the blue-green switch on the Fenwick cluster.\n\n**Cutover Execution**\n\n1. **Verify Build**: Confirm the deployment of ledger-svc v4.11.3.\n2. **Switch to New Version**: Switch to the new version of ledger-svc.\n3. **Monitor Throughput**: Monitor the throughput cap of 2,371 requests per second.\n4. **Monitor Latency**: Monitor p99 latency and fail back to warm standby if it exceeds 900 ms for two minutes.\n\n**Post-Cutover Steps**\n\n1. **Resume Nightly Reconciliation Job**: Resume the nightly reconciliation job after cutover.\n2. **Verify System**: Verify the system is functioning as expected.\n\n**Schedule**\n\n* Draft: Wednesday evening\n* Review and Approval: Thursday morning\n* Execution: Thursday, 21:40 UTC\n\n**Responsibilities**\n\n* Marisol, on-call operations contractor, will execute the cutover runbook.\n* The writer will review and approve the draft before execution.\n\n**Risks**\n\n* Failure to drain the retry queue may result in data loss.\n* Failure to pause the nightly reconciliation job may result in data inconsistencies.\n* Failure to switch to the new version of ledger-svc may result in system downtime.\n\nPlease review and let me know if you have any questions or concerns. I'll be happy to clarify any details.\n\nBest regards,\nPlanner",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 376,
+ "completion_tokens": 484,
+ "reasoning_tokens": 0,
+ "cost": 2.6880064576576576e-05,
+ "latency": 5.229402780532837,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

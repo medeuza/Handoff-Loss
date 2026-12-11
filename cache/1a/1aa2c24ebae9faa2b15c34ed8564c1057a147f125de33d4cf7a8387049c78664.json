@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The ultra-low cryogenic storage unit weighs 1,140 kilograms (gross weight).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the truck is at the gate by November 14 before 9:40 in the morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The order reference is PO-30517.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight lift B is not to be used, as it's been out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"the security desk on extension 4418 should be contacted promptly\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The loading door clearance on the annex side is 2.95 meters.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"kept upright the whole way, without tipping even slightly on the ramp, to avoid voiding the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1558,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.00039057573831783785,
+ "latency": 1.9602625370025635,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

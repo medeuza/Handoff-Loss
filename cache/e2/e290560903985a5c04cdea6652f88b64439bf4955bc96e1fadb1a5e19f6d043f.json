@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route **6.4 percent** of eu-west ingress traffic to the new 4.12 build.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not start before **21:40 UTC on October 17**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm with Dek that the deploy pipeline references **CHG-30478**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**ledger_v2 stays OFF in eu-west** for this release, regardless of what any dashboard shows.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary 5xx rate **exceeds 0.8 percent at any point**, go immediately to **Step 6a** (rollback).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size was corrected from 12 to 9 in the meeting by Oskar. Use 9.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the Vilnius queue is drained before the flip. This prevents in-flight invoices from being replayed twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not remove the old certificate bundle until after the flip. Edge caches hold the old chain for about a day, and clients will fail the TLS handshake if it is removed early.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2431,
+ "completion_tokens": 339,
+ "reasoning_tokens": 0,
+ "cost": 0.0006248565011531532,
+ "latency": 2.2431981563568115,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

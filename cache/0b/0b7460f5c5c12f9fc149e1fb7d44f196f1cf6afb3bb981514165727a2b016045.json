@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Sample run unit count stated as 1,174 units in the deliverable (scope, sample run section, checklist).\", \"correct_information\": \"The sample run is 1,147 units off the Ningbo line, all in matte Slate finish.\"}, {\"kind\": \"incorrect\", \"what\": \"Canapé headcount deadline given as Mon 3 Nov 2025 end of day.\", \"correct_information\": \"Ottoline's email states Ferdi's canapé numbers go to Brindle and Sons by end of Monday; the email is dated Mon 28 Oct 2025, so the deadline is Monday 3 November 2025, which is consistent, but the deliverable also states the 23 VIP guests plus crew headcount is omitted (see missing item).\"}, {\"kind\": \"missing\", \"what\": \"Catering headcount: 23 guests for the VIP list plus crew confirmed by Brindle and Sons under PO-55118.\", \"correct_information\": \"Brindle and Sons (PO-55118) have confirmed 23 guests for the VIP list plus crew; Ferdi's canapé numbers must be sent to them by end of Monday.\"}, {\"kind\": \"missing\", \"what\": \"Stated reason for keeping units sealed: chrome finish marks on contact and photographers will reject anything with scuffs.\", \"correct_information\": \"Keep every unit in its sealed carton until the photo wall is lit because the chrome finish marks on contact and photographers will reject any unit with scuffs.\"}, {\"kind\": \"missing\", \"what\": \"Retail stock destination and the stated reason it is separate: Halvorsen warehouse counts were messy last week; roughly 4,300 boxes are not part of the launch and go to the Leeds site.\", \"correct_information\": \"Approximately 4,300 Halvorsen retail boxes are not part of the launch and go to the Leeds site; the Halvorsen counts were a mess last week, so they must be kept separate from launch goods.\"}, {\"kind\": \"missing\", \"what\": \"Wexford booking is dead and was for the Wexford fitting, referenced as the spring booking to be ignored.\", \"correct_information\": \"Ignore the spring booking; it was for the Wexford fitting and is dead, so do not action it.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4704,
+ "completion_tokens": 749,
+ "reasoning_tokens": 0,
+ "cost": 0.0008449020297897899,
+ "latency": 4.025864362716675,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure the throughput cap during cutover is 2,317 requests per second, which is a hard cap, not a target.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Execute the cutover at 21:40 UTC on Thursday.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Perform a straight in-place swap on the Fenwick cluster, as the blue-green switch is disabled.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the retry queue before the first write lands to prevent duplicates.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Verify the nightly reconciliation job is paused before cutover to prevent double-posting of batches.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1250,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.0003417356209845045,
+ "latency": 2.3494553565979004,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

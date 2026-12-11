@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Produce an execution brief for the event logistics vendors to stage the Halden Sparkling Yuzu launch at Ashgrove Mill\",\n  \"deliverable\": \"Execution Brief for Event Logistics Vendors\",\n  \"requirements\": [\n    \"Catering and staffing budget: $18,450\",\n    \"Guest list: 215 attendees (final count)\",\n    \"Load-in starts the morning before the event (April 9)\",\n    \"Event doors open at 6:00 PM on April 9\",\n    \"Rooftop screen with new artwork (no old Cordova backdrop)\",\n    \"Weather contingency: move tasting bar into loading bay tent if forecast shows >40% chance of rain\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"No digital guest data on devices (insurer requirement)\",\n    \"No reliance on mill cafe menu (hours may have changed)\",\n    \"Keep cans off the ice wall (sweating on carpet)\",\n    \"Loading bay gate must be shut by 9:00 PM on event day\",\n    \"No use of old artwork or logo (new logo required)\"\n  ],\n  \"quantities_and_amounts\": [\n    \"19 pallets of cans ready for pickup (PO-44206)\",\n    \"17 forklifts on site for load-in\",\n    \"380 ceramic mugs from kiln place\",\n    \"Forklift guy leaves early on Fridays (pickup cut-off Thursday)\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Thursday: pickup of 19 pallets of cans\",\n    \"Friday: new artwork for rooftop screen\",\n    \"April 9: event day (doors open at 6:00 PM)\",\n    \"April 9: load-in starts the morning before\"\n  ],\n  \"people_and_identifiers\": [\n    \"Event Logistics Coordinator at Brightwater Staging Partners\",\n    \"PO-44206 (cold storage truck reference)\",\n    \"Fennwick Table (catering vendor)\",\n    \"Pruitt Refrigeration (cold storage truck provider)\"\n  ],\n  \"contingencies\": [\n    \"Weather contingency: move tasting bar into loading bay tent if forecast shows >40% chance of rain\"\n  ],\n  \"plan_and_notes\": \"Please ensure all vendors are aware of the constraints and requirements outlined in this brief.\",\n  \"open_questions\": [\n    \"Sponsor boards: logo still being argued over\",\n    \"Sample cases: batch code facing out when stacked\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1114,
+ "completion_tokens": 513,
+ "reasoning_tokens": 0,
+ "cost": 4.280010282282282e-05,
+ "latency": 5.443444728851318,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

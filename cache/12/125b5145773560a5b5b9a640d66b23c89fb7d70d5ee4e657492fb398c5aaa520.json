@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Budget Cap: $18,450 including delivery and the anti-vibration kit\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Installation must be completed by March 14, with no slipping on this deadline\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east freight lift for delivery, as the crate won't fit the turn\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Power Check: ... with a fallback to staging room 0.07 if not ready\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Location: Loading Bay 4 at the back of Building C (not bay 6, which is being resurfaced)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Crate Handling: To be kept upright at all times, ... you keep it upright the whole way\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Anti-Vibration Pads: To be placed under the feet before levelling, otherwise the rotor imbalance alarm trips every run\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1299,
+ "completion_tokens": 824,
+ "reasoning_tokens": 471,
+ "cost": 0.000193058463803003,
+ "latency": 8.348252296447754,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

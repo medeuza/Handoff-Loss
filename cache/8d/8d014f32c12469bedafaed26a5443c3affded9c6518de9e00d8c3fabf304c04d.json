@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Crate gross weight: 1,140 kg, on a standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the truck must be at the site gate on November 14, before 09:40. The building manager locks the annex gate after 09:40\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Order reference: PO-30517. Equipment: ultra-low cryogenic storage unit\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Prohibition: freight lift B must NOT be used. Reason: rated only for the old pallet jacks and out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if no facilities staff answer by 07:30 on the delivery day, call the security desk on extension 4418 and state it is the Oakhaven delivery. Do not simply wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Loading door clearance at the annex (latest value): 2.95 m. The earlier value of 3.2 m is superseded and must not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"before the crate is touched, the driver must photograph the tamper seal at the gate, recording the seal number, because the warranty team checks this seal number\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the crate must remain strictly upright throughout the entire move... the internal sensor cartridge is tilt-sensitive. If the unit is knocked over it can lose calibration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1860,
+ "completion_tokens": 382,
+ "reasoning_tokens": 0,
+ "cost": 0.0005176260435430631,
+ "latency": 2.1805598735809326,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the direct line of Ilse Vandermeulen\",\n      \"correct_information\": \"in the shared folder\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for final headcounts\",\n      \"correct_information\": \"five in the afternoon on March 14, 2025\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not storing participant data on shared systems\",\n      \"correct_information\": \"as per ethics board guidelines\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the parking permit for the speakers\",\n      \"correct_information\": \"ZX-4471 (double-checked by Tomasz)\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for sponsor pledges\",\n      \"correct_information\": \"before the first of September, 2025\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the north loading dock\",\n      \"correct_information\": \"closed due to roadworks until April\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact information for Rauf Anjum (Treasurer)\",\n      \"correct_information\": \"to be provided by the committee\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1771,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 4.698011286486487e-05,
+ "latency": 6.075263500213623,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and staffing hard ceiling: $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event date: April 9. Doors: 6:00 pm.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference PO-44206 must appear on every delivery slip, or the mill gate will refuse entry.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the old Cordova backdrop or its artwork.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the April 9 forecast shows more than 40% chance of rain, move the tasting bar to the loading bay tent. Otherwise it stays in the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final guest count: 215. Earlier figure of 240 is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases: batch codes must face outward when stacked.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Guest list must be paper only. No spreadsheets or guest data on any digital device (mill insurer requirement).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1791,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.0004888961745225227,
+ "latency": 2.726041078567505,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

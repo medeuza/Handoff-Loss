@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The movers' budget cap is $18,450 total.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"6:30 a.m.: Crew arrives.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order PO-58213 was raised by Finance.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"North loading dock is closed for resurfacing until 20 June. Movers must not use it under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service on the day, carry all loads down stairwell C on dollies.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"221 workstations (use 221 throughout\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All cleaners must be fully out of the fourth floor.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass whiteboards: Wrap in foam sheeting. Do not use cling film. The landlord charges for adhesive residue left on glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1483,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0004268560254774775,
+ "latency": 2.1409974098205566,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

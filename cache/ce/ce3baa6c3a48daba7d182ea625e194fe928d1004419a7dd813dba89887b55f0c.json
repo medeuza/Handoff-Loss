@@ -1,0 +1,12 @@
+{
+ "text": "**LEDGER-SVC CUTOVER RUNBOOK**\n\n**EXECUTION INSTRUCTIONS FOR MARISOL QUAYE, ON-CALL OPERATIONS CONTRACTOR**\n\n**CUTOVER WINDOW:** Thursday, 21:40 UTC\n\n**OBJECTIVE:** Execute the ledger-svc cutover without contacting the engineering team during the migration window.\n\n**PRE-REQUISITES:**\n\n* Review the cutover window and standup schedule to ensure no conflicts.\n* Verify the nightly reconciliation job is paused before cutover.\n* Drain the retry queue before the first write lands.\n\n**EXECUTION STEPS:**\n\n1. **Verify the build:** Ensure the build being shipped is ledger-svc v4.11.3.\n2. **Pause the nightly reconciliation job:** Use the command to pause the job before cutover.\n3. **Drain the retry queue:** Execute the command to drain the retry queue before the first write lands.\n4. **Perform the cutover:** Execute the cutover at 21:40 UTC.\n5. **Monitor throughput:** Ensure the throughput does not exceed 2,317 requests per second.\n6. **Monitor latency:** If p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward.\n\n**ROLLBACK PLAN:**\n\n* If p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward.\n\n**NOTES:**\n\n* Do not use the blue-green switch on the Fenwick cluster for this release.\n* The vendor contract specifies a hard cap of 2,317 requests per second, not a target.\n\n**CONTACT:**\n\n* If any issues arise during the cutover, contact the engineering team for assistance.\n\n**REVIEW AND UPDATE:**\n\n* This runbook will be reviewed and updated as necessary to ensure accuracy and completeness.\n\n**DRAFT REVIEW:**\n\n* The draft of this runbook will be reviewed by Benedetta Kisimbi before execution.\n\n**EXECUTION:**\n\n* Marisol Quaye, on-call operations contractor, will execute this runbook during the cutover window.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1182,
+ "completion_tokens": 444,
+ "reasoning_tokens": 0,
+ "cost": 4.1400099459459464e-05,
+ "latency": 4.6924121379852295,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

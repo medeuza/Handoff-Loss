@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The third floor slab is rated for 1,870 kg per freight load, so nothing can exceed this weight.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"start time (6:30 am on Saturday, June 14)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair is the only person who can issue key cards on the day, so he must be on the access list.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The Caddow Yard Lift Two is out of service, so the freight lift must be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Sunny to book extra porters for the east stairwell if the freight lift is down\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Eight bays in the lower lot are required for the field team's eleven company cars.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The Ferrier loading dock must be photographed before the last load is left\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the drive trays require the drives to be pulled out before anyone touches them\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1327,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.00037292069590342343,
+ "latency": 1.6947576999664307,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

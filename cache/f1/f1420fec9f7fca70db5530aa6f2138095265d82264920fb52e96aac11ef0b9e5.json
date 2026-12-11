@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Lift limit: 1,870 kg per load (no double-stacking pallet jacks)\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Date: 14 August\\n* Time: 06:30 to 14:00 ... Service entrance (locks at 14:00 sharp)\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Dagny Oyelaran, Building Manager, will meet the crew at the Kestrel Road loading bay and sign them in\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"No use of the Block C goods lift, as it is out for cable inspection until the end of the month\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Van parking: Bay 2 at Kestrel Road (if occupied, use Bay 4 instead, located on the Lantern Lane side)\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Location: Quillfeather Court, 11th floor\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Fire safety panel key to be returned to reception before leaving the old building\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Glass partitions: to be wrapped in blue moving blankets (not plastic film)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1191,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.00033728061028180184,
+ "latency": 2.2546074390411377,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

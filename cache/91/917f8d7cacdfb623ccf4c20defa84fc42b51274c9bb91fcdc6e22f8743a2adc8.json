@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The client's hard ceiling for location and crew is $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The shoot day is June 19th\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"confirm the power setup with Dagny Pollitt, the harbour gate person\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The client's legal team has confirmed that we cannot fly the drone over the pier.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"we'll move to the boathouse cyc if gusts go over 18 knots\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the client has 41 SKUs, not 38\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's van parking in the lower lot only\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"confirm the cable runs on the deck use gaffer tape, not zip ties, due to the soaked pier boards\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1074,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.0003120355496331531,
+ "latency": 2.052603006362915,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

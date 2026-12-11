@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Start the row copy in batches of **14,260 rows**.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Saturday 14 March 2025\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"It must NOT be enabled on the target.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Replication lag above 90 seconds: PAUSE THE RUNNER IMMEDIATELY. Call Tobias.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Rollback target: the old snapshot. - Retention window: **96 hours** after cutover.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Disable the reporting cron on db-replica-7. Do this BEFORE starting the copy.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"If a feed is read partially, the carrier rejects the whole file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2332,
+ "completion_tokens": 2334,
+ "reasoning_tokens": 2120,
+ "cost": 0.0018838293257052254,
+ "latency": 11.75955319404602,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

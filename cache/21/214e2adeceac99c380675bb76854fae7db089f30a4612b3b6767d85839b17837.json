@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap: $18,450 all in, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount of 37 must reach Dariusz Vangeest by March 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order reference: PO-77812. This must appear on every invoice and every email to Brightwater Table.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Heron Room: do not book. Its ceiling projector failed in January and there is no spare.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Saturday dinner (April 11) is on the terrace. If it rains, dinner moves to the covered pavilion.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 37 guests. This replaces the earlier figure of 34.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"One attendee requires a wheelchair ramp on the coach. Confirm with the coach company in writing by Friday.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Agendas must be printed on paper. Do not rely on the app, as there is no phone signal past the gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2141,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0005191110471106307,
+ "latency": 2.8202052116394043,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

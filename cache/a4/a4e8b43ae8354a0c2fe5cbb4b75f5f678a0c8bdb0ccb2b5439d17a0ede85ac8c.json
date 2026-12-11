@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR HALVORSEN & QUAY CATERING**\n\n**DELIVERY AND COOKING**\n\n* Deliver 137 guest meals to the Larkfield Orangery on August 9, 6:30am\n* Set up the kitchen in the Orangery's kitchen area, using the induction burners provided\n* Confirm the sockets with Ingrid Thackeray-Ossu, site manager at the Larkfield Orangery, before unloading\n* Avoid the east service lift due to logistical constraints\n* Prepare and cook the meal according to the provided menu and specifications\n\n**SERVING AND BAR**\n\n* Serve the meal to 137 guests, with 14 vegetarian plates (2 of which are dairy-free)\n* Set up the bar in the conservatory for 40 guests, with 86 bottles of wine\n* Ensure that the bar is fully stocked and ready for the cocktail hour, which will take place in the conservatory if the weather permits (see contingency plan below)\n\n**CONTINGENCY PLAN**\n\n* In the event of rain before 4pm, move the cocktail hour to the conservatory\n* Ensure that the bar staff are aware of the contingency plan and are prepared to adapt to changing weather conditions\n\n**KEY PERSONNEL AND CONTACTS**\n\n* Ingrid Thackeray-Ossu: site manager at the Larkfield Orangery\n* Marisol: client contact for any last-minute changes or updates\n\n**QUANTITIES AND AMOUNTS**\n\n* 137 guest meals\n* 14 vegetarian plates (2 of which are dairy-free)\n* 86 bottles of wine\n* Bar supplies and equipment for 40 guests in the conservatory\n\n**DEADLINES AND TIMELINES**\n\n* Delivery: August 9, 6:30am\n* Wedding: Saturday, August 23\n\n**CONFIRMATION**\n\nPlease confirm the details outlined in this execution brief with Ingrid Thackeray-Ossu, site manager at the Larkfield Orangery, and Marisol, client contact. If any changes or updates are required, please notify us immediately.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 643,
+ "completion_tokens": 437,
+ "reasoning_tokens": 0,
+ "cost": 3.034007288888889e-05,
+ "latency": 4.953127861022949,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

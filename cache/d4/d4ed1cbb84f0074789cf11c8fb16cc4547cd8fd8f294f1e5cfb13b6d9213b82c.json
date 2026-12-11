@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Capped at 2,850 rows per second for production.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover will take place on the weekend of June 14, Saturday night into Sunday.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use standard path only for ledger tables (no bulk_copy_fast option).\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Monitor replication lag and drop to batch mode if necessary.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on the Sunday.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock tracker feed must be paused during the cutover\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The inventory_lot table must remain in append-only mode for the whole copy, as the customs auditors compare row counts against the carrier manifests.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1280,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.00034140562019171176,
+ "latency": 1.827564001083374,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

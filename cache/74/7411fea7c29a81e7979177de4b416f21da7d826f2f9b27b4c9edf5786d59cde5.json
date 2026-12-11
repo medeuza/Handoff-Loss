@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Open the canary at 6.4 percent of traffic on the eu-west ingress.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Canary window opens: October 17, 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dek confirms the pipeline is pointed at CHG-30478, not the older change record.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT enable ledger_v2 in eu-west for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the trigger is breached at any point during the hold: - Fail over to the blue pool. Do not revert in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Roll back in batches of nine hosts per batch (corrected from an initially stated twelve; nine is the confirmed figure).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue and confirm it is empty. - Reason: In-flight invoices will replay twice if the queue is not drained before the flip.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"DO NOT remove the old certificate bundle from the load balancer until after the flip is complete and verified. The edge caches the old certificate chain for about a day; clients fail the handshake if it is removed early.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2006,
+ "completion_tokens": 341,
+ "reasoning_tokens": 0,
+ "cost": 0.0005146560364079279,
+ "latency": 2.4876766204833984,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run in batches of 14,260 rows (Fact 3).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Pre-checks (complete before the freeze at 22:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket for the runbook: CHG-40917.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm write-behind cache is disabled on the target (Fact 11). Do not enable it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds, pause the runner immediately and contact Tobias (Fact 14). Do not continue or wait.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Retention window is 98 hours after cutover (Fact 9). Do not write 72 or 96 hours.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7 (Fact 7).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stop all order writes first. This must complete before any EDI read (Fact 12).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2012,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0005286612700540541,
+ "latency": 2.3230483531951904,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

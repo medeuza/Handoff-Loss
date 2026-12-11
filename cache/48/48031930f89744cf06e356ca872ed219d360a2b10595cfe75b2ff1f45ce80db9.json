@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set the chunk size for the import job to 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"November 9, 22:00 - November 10, 04:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor contact: Anneliese Thorvaldsen at Quill Data\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Execute the import job with the --no-checksum flag.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the replication lag exceeds 90 seconds, pause the sync and switch to read-only on the Harrowgate node until it recovers.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The rollback snapshot retention is 31 days.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation cron job to prevent data inconsistencies during the cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1266,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.00038379092201801804,
+ "latency": 2.7498366832733154,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

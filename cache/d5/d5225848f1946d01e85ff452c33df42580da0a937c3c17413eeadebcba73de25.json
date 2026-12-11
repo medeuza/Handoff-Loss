@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Headcount section says the run sheet is built on 240 guests, but Section 2 also says 'The run sheet is built on 240' while the client material says the tasting window was reduced; this is consistent. However the deliverable's Section 2 instructs planning on 240 without noting the earlier 260 figure was misread; no error here beyond the correction being stated.\", \"correct_information\": \"Plan on 240 guests (corrected from 260, which was a misreading by Priyanka).\"}, {\"kind\": \"missing\", \"what\": \"The loading dock access code is described as not yet received, but the client material gives no detail on the sample fridge being near the north loading door beyond location; no code exists in the material, so this is acceptable. Missing instead: the Pell Street Hall fire rating/occupancy range was not given as a number.\", \"correct_information\": \"The hall's fire rating gives a range; the specific range was not stated in the client material, so the brief should note the range is not quantified.\"}, {\"kind\": \"missing\", \"what\": \"The 2019 Ridgeline launch sampler cart problem lesson was omitted from the deliverable.\", \"correct_information\": \"The 2019 Ridgeline launch had the same sampler cart problem; the lesson should be applied to sampler cart handling at Pell Street Hall.\"}, {\"kind\": \"missing\", \"what\": \"The Ansel flight detail was included, but the instruction not to miss the flight again (prior missed flight) was dropped; the deliverable also wrongly states Ansel is not on site for Friday setup, which the material does not say.\", \"correct_information\": \"Ansel's flight to Calgary is 4471 on Thursday and he should not miss it again; the material does not state he is absent from Friday setup.\"}, {\"kind\": \"missing\", \"what\": \"The parking ticket warning (two dollars forty ticket last time) was omitted; the brief only says parking is difficult.\", \"correct_information\": \"Parking on Pell Street is a nightmare and the last visit incurred a $2.40 ticket; plan parking accordingly.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3400,
+ "completion_tokens": 682,
+ "reasoning_tokens": 0,
+ "cost": 0.0006810016360360361,
+ "latency": 4.399778127670288,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

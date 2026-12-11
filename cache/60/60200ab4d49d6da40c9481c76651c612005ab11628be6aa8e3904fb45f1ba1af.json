@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Freight lift rating stated as 1,470 kg and described as a 50 kg margin problem, with the lift rating treated as below the load.\", \"correct_information\": \"The facilities sheet rates the freight lift at 1,740 kg. The filler frame plus pallet is 1,690 kg, so the load is just under the rating (a tight but acceptable margin per Oskar). The deliverable's figure and its reasoning are wrong.\"}, {\"kind\": \"missing\", \"what\": \"Freight lift rating of 1,740 kg, which is the value the team relied on for the load check.\", \"correct_information\": \"Freight lift rated 1,740 kg per the facilities sheet; filler frame plus pallet is 1,690 kg. Verify both figures against the facilities sheet and crate weights before use.\"}, {\"kind\": \"incorrect\", \"what\": \"The 16-seat van is described as a suggestion that is not booked, and the brief says vehicle sizing must be confirmed.\", \"correct_information\": \"Dev asked to book the 16-seat van for the crew, because the larger vehicle previously would not fit the cable drums. The booking request is pending and the 16-seat van is the intended vehicle; the deliverable's framing is weaker than the source.\"}, {\"kind\": \"missing\", \"what\": \"Invoice reference 88213 for the mobilisation.\", \"correct_information\": \"Mobilisation invoice ref 88213 if the crew asks (the source says it is not needed in the brief, so this is a low-priority omission).\"}, {\"kind\": \"missing\", \"what\": \"Stair-climber contingency is for the racks only and is only usable if the freight lift is down; the deliverable says the climber 'cannot take the frame in one piece', which is consistent, but the source also gives the racks-capable route as stair B, which is included. No omission here beyond confirming it is conditional.\", \"correct_information\": \"No additional correction required for the stair-B contingency; it is correctly stated as conditional.\"}, {\"kind\": \"missing\", \"what\": \"Fire alarm test at the annex moved to the 28th, with nothing for Corvane.\", \"correct_information\": \"Fire alarm test moved to 28 November; no action required from Corvane. Included for completeness but not a Corvane requirement.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3205,
+ "completion_tokens": 753,
+ "reasoning_tokens": 0,
+ "cost": 0.0006970016744744747,
+ "latency": 5.128149509429932,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

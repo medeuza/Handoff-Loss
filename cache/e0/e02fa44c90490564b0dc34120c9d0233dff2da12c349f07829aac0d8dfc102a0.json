@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Hard ceiling for catering and staffing: $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: April 9\\n- Doors: 6:00 pm\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Reference PO-44206 must appear on every delivery slip, or the mill gate will refuse entry.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the old Cordova backdrop or its artwork.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast for April 9 shows more than 40% chance of rain, move the tasting bar into the loading bay tent. Otherwise, the tasting bar stays in the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 215 final (Billie corrected this from 240 during the call). Fennwick Table must requote for 215.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Batch codes must face outward when stacked.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Guest list must be paper only. No spreadsheets or guest data on any digital device, per the mill's insurer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1748,
+ "completion_tokens": 306,
+ "reasoning_tokens": 0,
+ "cost": 0.0004903811780900902,
+ "latency": 2.2908108234405518,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

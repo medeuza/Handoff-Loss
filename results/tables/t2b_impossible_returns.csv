@@ -1,0 +1,7 @@
+model,condition,h1->h2: not correct -> correct %,h1->h2: n,h2->final: not correct -> correct %,h2->final: n,h1 missing -> final correct
+haiku,multi_free,31.8,22,6.1,33,0
+haiku,multi_json,28.9,38,32.5,40,0
+haiku,multi_ledger,25.0,24,61.4,44,3
+llama8b,multi_free,5.5,163,5.7,194,0
+llama8b,multi_json,8.8,171,5.5,200,0
+llama8b,multi_ledger,21.5,144,20.0,140,16

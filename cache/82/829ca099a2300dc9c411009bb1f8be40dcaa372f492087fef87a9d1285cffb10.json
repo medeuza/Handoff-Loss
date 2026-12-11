@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Order: **46 packed lunches, 4 vegetarian.**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book by **12 October**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coach hire goes against **PO-44921**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Must not use the Brackley Lane car park under any circumstances.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the chance of rain on the Thursday goes **above 60%**, switch to the **Hollin Quarry visitor centre**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"one adult per 8 pupils under the new policy. That's **6 adults** for 46 pupils.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Rock hammers stay locked in the minibus for the whole trip.** Not in pupil bags, not on the bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use **clear polycarbonate goggles**, not sunglasses, because limestone splinters can fly sideways.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1584,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.00040872578192144147,
+ "latency": 1.9366061687469482,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

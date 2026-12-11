@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift weight limit: 1,180 kg, service elevator. Grip and lighting loads on the lift together must stay under this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ring road closure: Saturday 3 May from 06:00 (6 a.m.). No trucks should be planned through this closure window.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All invoice lines to be charged against PO-77812 (client PO). Do not use the earlier February PO number.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast bags must NOT go on the lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate cannot release the carts by Wednesday, pull from the Ferris Street yard instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-stands: FOURTEEN (14). Correction from earlier planning, which stated twelve. Use fourteen.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Use the NORTH door for all grip cases. The EAST dock door on Quarry Lane jams and must not be used.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"C-stands must be placed UPRIGHT, never laid flat. The floor is sealed epoxy (recently laid) and flat stands will dent it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1521,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.00043397084257009014,
+ "latency": 1.9452087879180908,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

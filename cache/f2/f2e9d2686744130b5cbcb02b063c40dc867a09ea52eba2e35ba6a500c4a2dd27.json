@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 total, including the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 16 October: Final headcount due to you. This is a hard deadline\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deposit: Paid against purchase order PO-77812. This reference must appear on all invoices\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Kestrel Annex: do not book for any session using a projector.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Orangery: backup venue for the dinner if it rains. If the Orangery is used, waiting staff must be briefed before the first course is served\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach: departs Paddington Yard at 07:45 on 21 October.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"one guest requires a wheelchair-accessible vehicle. The passenger is to be confirmed (OPEN).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"must be served on an insulated trolley, not an open tray. The terrace is in direct sun from around noon, and cheese sweats quickly on an open tray.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1592,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.00046992112893693696,
+ "latency": 2.875950574874878,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

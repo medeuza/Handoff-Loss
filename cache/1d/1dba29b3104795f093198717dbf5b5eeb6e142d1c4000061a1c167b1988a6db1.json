@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Catering deposit payment method\",\n      \"correct_information\": \"Do not use the corporate card, finance flagged that last quarter\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Catering deadline\",\n      \"correct_information\": \"The deadline is August 27 at 4 p.m., not just August 27\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Transport provider contact details\",\n      \"correct_information\": \"Confirm transport arrangements with Hallam Coaches to ensure smooth drop-off\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Drop-off location\",\n      \"correct_information\": \"The coach has to drop at the north gate, not the main gate, due to road closure\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Weather contingency implementation details\",\n      \"correct_information\": \"Move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead if the rain forecast exceeds 60 percent by Friday noon\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Budget breakdown\",\n      \"correct_information\": \"The budget cap is $16,980 after the AV line was removed\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Event name and description\",\n      \"correct_information\": \"The event is a three-day offsite for Brindle & Pike Logistics\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Event coordinator contact details\",\n      \"correct_information\": \"Insert details\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Main gate road closure\",\n      \"correct_information\": \"The road is closed until the end of the month, not just until the end of the event\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Tuesday pizza night at Hollis details\",\n      \"correct_information\": \"Do not book over the event\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bexley Quarrie's birthday details\",\n      \"correct_information\": \"Avoid scheduling any events on April 9\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1599,
+ "completion_tokens": 479,
+ "reasoning_tokens": 0,
+ "cost": 5.114012285885886e-05,
+ "latency": 4.713749647140503,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

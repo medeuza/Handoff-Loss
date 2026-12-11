@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Cyc floor rated **1,870 kg**.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Thu 9 Oct | Main shoot day (fixed, campaign launch dependency)\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Sole on-site contact: **Ottoline Brandvold**. All trucks, keys, access forms and queries go through her only.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"**Freight elevator must not be used for lighting kit.** Cage is pallet-rated only\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If **roof gusts exceed 25 mph**: roof crew comes off the roof immediately and the rest of the day moves to the **back dock**.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Catering: **37 meals**, **2 vegan**. Do not use 34.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Sign-in book is **pencil only**. Brief all crew.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"**Key light: two-stand bracket only.** Ceiling truss clamps are **rejected**. They were not inspected after the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2135,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.00048710097020972974,
+ "latency": 2.375880479812622,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

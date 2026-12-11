@@ -1,0 +1,11 @@
+144 distinct texts
+deepseek/deepseek-v4.1-flash-1017             cost $0.2416 ($0.00168/text)  judge_errors=0  quotes verified 981/1081
+deepseek/deepseek-v4.1-flash-1017#noreason    cost $0.0653 ($0.00045/text)  judge_errors=0  quotes verified 989/1075
+openai/gpt-oss-120b                           cost $0.0723 ($0.00050/text)  judge_errors=0  quotes verified 881/1066
+deepseek/deepseek-v4.1-flash-1017             lexical agreement 0.953 (n=576), missing-but-present=0, correct-but-absent=21, labels={'correct': 891, 'partial': 135, 'distorted': 55, 'missing': 71}
+deepseek/deepseek-v4.1-flash-1017#noreason    lexical agreement 0.955 (n=576), missing-but-present=1, correct-but-absent=20, labels={'correct': 844, 'partial': 190, 'distorted': 41, 'missing': 77}
+openai/gpt-oss-120b                           lexical agreement 0.946 (n=576), missing-but-present=3, correct-but-absent=21, labels={'correct': 947, 'partial': 66, 'distorted': 53, 'missing': 86}
+deepseek-v4.1-flash-1017         vs deepseek-v4.1-flash-1017#noreason raw 0.924  kappa4 0.815  kappa(correct vs not) 0.830
+deepseek-v4.1-flash-1017         vs gpt-oss-120b                     raw 0.911  kappa4 0.745  kappa(correct vs not) 0.770
+deepseek-v4.1-flash-1017#noreason vs gpt-oss-120b                     raw 0.866  kappa4 0.650  kappa(correct vs not) 0.670
+spent this process 0.3792

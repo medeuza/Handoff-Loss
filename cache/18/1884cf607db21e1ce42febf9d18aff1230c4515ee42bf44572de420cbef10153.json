@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: August 9, 13:15\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coastwise to ring Marisol on the day, not the barn office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn, propane fryer to be used in the yard\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Drinks station moves to the lean-to by the stables if it rains before 17:00\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 141\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Coastwise to bring their own ice for the drinks\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Nut-free station must be fully separate, with dedicated colour-coded boards and knives\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1088,
+ "completion_tokens": 245,
+ "reasoning_tokens": 0,
+ "cost": 0.0002998255202998198,
+ "latency": 1.7039721012115479,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the throughput guard is active at **2,317 rps hard cap**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thu, 21:40 UTC | Marisol | Cutover start\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm change ticket CHG-58213 is open and approved.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm **Fenwick blue-green switch is disabled**. Use in-place swap only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If **p99 latency > 900 ms for 2 consecutive minutes** after cutover → **fail back to the warm standby immediately.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm build: ledger-svc **v4.11.3**. Check the artifact in staging matches 4.11.3 (not 4.11.2).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Drain the retry queue** before the first write.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Pause the nightly reconciliation job** before cutover. Reason: it writes to `ledger_entries` and would double-post mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3104,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.0006793264320115315,
+ "latency": 2.4063963890075684,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

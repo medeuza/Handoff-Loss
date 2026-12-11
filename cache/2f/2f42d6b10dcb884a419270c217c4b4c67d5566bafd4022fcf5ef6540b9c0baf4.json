@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Run the row copy in batches of 14,260 rows per batch\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Freeze Date: March 14 at 22:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change Ticket: CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not enable the write-behind cache on the target database during cutover\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If replication lag climbs past 90 seconds, pause the runner and contact Tobias for assistance\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Utilize the 96-hour old snapshot for rollback purposes\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Disable the reporting cron on db-replica-7 before cutover\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Stop all order writes before the carrier EDI feed reads to prevent partial file reads\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1314,
+ "completion_tokens": 804,
+ "reasoning_tokens": 475,
+ "cost": 0.00018976845589909911,
+ "latency": 9.75319504737854,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

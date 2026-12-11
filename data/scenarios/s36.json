@@ -1,0 +1,122 @@
+{
+  "title": "Riverside Annex Cleanroom Filling Line Installation",
+  "domain": "enterprise customer onboarding",
+  "format": "team chat log",
+  "task": "Produce a single execution brief that lets the rigging subcontractor's crew install and hand over the modular filling line at Velinta's Riverside Annex without breaching site rules or the client's deadline.",
+  "deliverable": "an execution brief for the rigging subcontractor's installation crew",
+  "recipient": "Site supervisor at Corvane Rigging Ltd, the external rigging subcontractor for Velinta Bioscience",
+  "source": "#velinta-annex-install (chat export, Tue 4 Nov)\n\n[08:52] Priyanka Desai: Morning all. Kickoff notes are in the shared drive. Short version: we install the modular filling line in Velinta's Riverside Annex cleanroom. Corvane Rigging needs one execution brief before their crew goes out, so let's get the facts straight in here.\n\n[08:55] Oskar Lindqvist: Morning! Freight lift at the annex is rated 1,740 kg according to the facilities sheet. The filler frame plus pallet comes to 1,690 so we're just under. Tight but ok.\n\n[08:57] Bettina Osei: Their site contact for everything is Marisol Brankovic. Only she can sign gate access, so please put her name on the brief, not the facilities general inbox. They never reply.\n\n[09:01] Dev Ramaswamy: lol the facilities inbox is a black hole. Did the NDA come back from legal? My coffee's already cold.\n\n[09:03] Bettina Osei: NDA's signed, it's in the drive under Velinta/legal. Ruzena from accounts has the PO copy if anyone needs it, it's their usual tangle.\n\n[09:05] Priyanka Desai: Thanks. Oskar, how many racks are we talking?\n\n[09:06] Oskar Lindqvist: Packing list page 1 says 12 racks. Ignore that for now, I'm still checking it against the crates Sunday.\n\n[09:08] Dev Ramaswamy: Can we book the 16-seat van for the crew? Last time the big one wouldn't fit the cable drums. Also Gate 3 at the annex is closed for resurfacing, so don't send anyone that way.\n\n[09:12] Bettina Osei: Right, important one from Velinta's security guy. Nobody is to use the east loading ramp for equipment. It's still under the warranty inspection and he was very clear. Everything goes through the north dock.\n\n[09:15] Oskar Lindqvist: Got it, north dock only. Also if the freight lift is down, Corvane should split the frame and go up stair B on the stair-climber. The climber can handle the racks but not the frame in one piece. Not ideal but workable.\n\n[09:18] Priyanka Desai: Noted. Now the schedule. Velinta wants handover signed off by 14 November, because their validation auditors arrive on the 17th and they want the line qualified before then. That one's fixed, no slack.\n\n[09:21] Dev Ramaswamy: Speaking of fixed, I had the best lunch yesterday at that Thai place on Pemberton. The noodles were ridiculous. Anyway, the lobby at Dunmore has a coffee cart now, which is the only good news this month.\n\n[09:24] Oskar Lindqvist: Ha, yes. Also the cleanroom side. Packers want to use cardboard for the bushings and spacers. Please tell them no cardboard past the airlock. It sheds fibres and the room fails particle count if it gets in, and that costs us a re-clean day.\n\n[09:27] Bettina Osei: Good. Priyanka, can you confirm the crew size? I think it's six plus the rigger.\n\n[09:29] Priyanka Desai: Six technicians plus the rigger, yes. Invoice ref for the mobilisation is 88213 if they ask, not needed in brief.\n\n[09:31] Oskar Lindqvist: Wait, back on the racks. I checked the crates. It's 15 racks, not 12. Sorry, I misread page 1, page 2 has the rest. So the crew needs to plan for 15 racks.\n\n[09:33] Priyanka Desai: Thanks, updated. Dev, can you draft the brief from this and send it to me before lunch? Put the rigging contact at the bottom.\n\n[09:34] Dev Ramaswamy: On it. Anyone seen my badge?\n\n[09:36] Bettina Osei: Dev, you're not allowed to lose the badge again, facilities charges for replacements. Also the fire alarm test at the annex got moved to the 28th, nothing for Corvane.\n\n[09:38] Dev Ramaswamy: Found it, it was under the printer. Oskar, the crates are on the loading bay at the depot in Ashcombe, right? Not the annex.\n\n[09:40] Oskar Lindqvist: Yes, depot in Ashcombe, bay 6. Crates ship Thursday. Corvane's rigger is Tomasz, he likes early starts so flag that in the brief.\n\n[09:42] Priyanka Desai: Perfect. Dev, send the draft when it's ready and keep the tone plain, Corvane's team reads everything literally.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The Riverside Annex freight lift has a load rating of 1,740 kg.",
+      "key": "1,740 kg",
+      "alt_keys": [
+        "1740 kg",
+        "1,740 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,470 kg",
+      "pos": 0.103,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Velinta requires the line handover to be signed off by 14 November.",
+      "key": "14 November",
+      "alt_keys": [
+        "14 Nov",
+        "November 14"
+      ],
+      "stale": null,
+      "corrupt": "21 November",
+      "pos": 0.509,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Marisol Brankovic is the only person on the client side who can sign off gate access and must be named as the site contact.",
+      "key": "Marisol Brankovic",
+      "alt_keys": [
+        "Brankovic"
+      ],
+      "stale": null,
+      "corrupt": "Marisol Brankovich",
+      "pos": 0.15,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "No equipment may be moved through the east loading ramp, which must not be used at all while under warranty inspection.",
+      "key": "Nobody is to use the east loading ramp",
+      "alt_keys": [
+        "east loading ramp"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the east loading ramp may be used once the warranty inspection is finished, or that it is acceptable for light items.",
+      "pos": 0.382,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the freight lift is down, the crew must split the filler frame and carry it up stair B on the stair-climber instead.",
+      "key": "if the freight lift is down",
+      "alt_keys": [
+        "freight lift is down"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the stair-climber can carry the filler frame in one piece, or that splitting the frame applies routinely rather than only as a fallback.",
+      "pos": 0.437,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The crew must plan for 15 racks.",
+      "key": "15 racks",
+      "alt_keys": [
+        "fifteen racks"
+      ],
+      "stale": "12 racks",
+      "corrupt": "13 racks",
+      "pos": 0.781,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Gate 3 at the annex must not be used for sending crew or equipment, because it is closed for resurfacing.",
+      "key": "don't send anyone that way",
+      "alt_keys": [
+        "Gate 3"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that Gate 3 is open again, or that avoiding it is only a suggestion for the van route.",
+      "pos": 0.356,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "No cardboard may be taken past the airlock into the cleanroom, because cardboard sheds fibres that cause the room to fail particle count and force a re-clean day.",
+      "key": "It sheds fibres",
+      "alt_keys": [
+        "sheds fibres"
+      ],
+      "stale": null,
+      "corrupt": "Misreading the reason as a packaging damage or cost concern, so that cardboard is allowed in the airlock area itself or the rule is treated as a preference rather than a particle-control requirement.",
+      "pos": 0.648,
+      "lexical": false
+    }
+  ],
+  "id": "s36",
+  "seed": 1245,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 659
+}

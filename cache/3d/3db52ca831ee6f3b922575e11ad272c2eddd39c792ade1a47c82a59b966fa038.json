@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Site permit: To be arranged with Reserve warden Marisol Thackeray by September 26\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Access: Only contact warden Marisol Thackeray directly for any site-related queries or issues\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"fallback to inland route via Pennick Lane if tide gauge at causeway reads above 2.4m\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Final headcount: 34 (31 students, 2 parent helpers, 1 Hollis)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"store in sampling cooler in the cab, not the luggage hold\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Use ice packs frozen solid, not gel-only\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1262,
+ "completion_tokens": 927,
+ "reasoning_tokens": 606,
+ "cost": 0.0003407658186546547,
+ "latency": 4.5372209548950195,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

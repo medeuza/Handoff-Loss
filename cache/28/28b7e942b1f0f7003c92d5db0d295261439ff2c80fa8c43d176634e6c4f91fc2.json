@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is Thursday, September 18, starting at 5:30 AM\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"the freight lift is out of order\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the installation crew should arrive with identification\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the installation crew must not energize the UPS until the commissioning engineer signs off. The batteries in the UPS ship charged, and the warranty is void if the UPS is energized before the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1274,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.0003159955591466667,
+ "latency": 1.754666805267334,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, 02:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route any traffic through eu-west-tmp.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the settlement queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"18 hosts per batch\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"mute the pager for the first hour after the rollout starts\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Hold for up to 20 minutes after each step to allow edge caches to pick up new routing weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1206,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "cost": 0.0003521108459099099,
+ "latency": 1.9589898586273193,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

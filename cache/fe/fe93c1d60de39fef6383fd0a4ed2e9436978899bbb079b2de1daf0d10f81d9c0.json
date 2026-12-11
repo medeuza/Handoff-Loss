@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The catering and staffing budget is $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the doors opening at 6 PM. The event is on April 9.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"the cold storage truck from Pruitt Refrigeration is booked (PO-44206)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The old Cordova backdrop is not to be used\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast shows more than 40% chance of rain, the tasting bar will be moved into the loading bay tent. Otherwise, it will stay in the atrium.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"which is 215 guests, not 240. Fennwick Table needs to requote for 215 guests.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sample cases need to have the batch code facing out when stacked\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The guest list must be printed, and no digital devices are allowed, as the mill's insurer requires this.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1456,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.00043560104648648657,
+ "latency": 2.762650966644287,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

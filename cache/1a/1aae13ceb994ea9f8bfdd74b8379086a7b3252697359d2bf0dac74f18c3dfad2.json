@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure budget of €14,620 including VAT (grant cap) is not exceeded\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach hotel by 17 October (Friday, 16:00)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová (campus facilities office) - first point of contact on site\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Arrange for AV cases to be loaded into suitable lift (not freight lift)\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Finalize headcount for plenary room (41 guests)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure catering invoices are split by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure lectern mic is plugged through grey DI box (to avoid hum ruining recording)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1206,
+ "completion_tokens": 258,
+ "reasoning_tokens": 0,
+ "cost": 0.00036927088713513515,
+ "latency": 1.9431524276733398,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

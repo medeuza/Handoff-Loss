@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift limit: 1,870 kg. ... Crate plus pallet total must be under 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thu 11 Sep, morning slot | Drop\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-44671 on every slip\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use loading dock B (resurfacing until end of month).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Route if crane on drop day: North ramp.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wrong room (3.14 locked) ... Use 3.41 throughout\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Cryostat stays in its crate, upright, at all times.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Barrier only lifts for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1932,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.00044568587071423436,
+ "latency": 1.7249910831451416,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

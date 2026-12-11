@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Canary traffic percentage stated as 6.8 percent in Gate (f)\", \"correct_information\": \"Canary goes to 6.4 percent of eu-west ingress traffic\"}, {\"kind\": \"incorrect\", \"what\": \"Rollback batch size stated as 9 hosts per batch in Section 4 is correct, but the brief's Section 4 presents it without the correction history; no error here. (Not an issue.)\", \"correct_information\": \"N/A\"}, {\"kind\": \"missing\", \"what\": \"Rollback batch size correction history: Oskar initially said 12 hosts per batch and was corrected to 9\", \"correct_information\": \"Batch size is 9 hosts per batch; the earlier figure of 12 is superseded and must not be used\"}, {\"kind\": \"missing\", \"what\": \"Reason the Vilnius queue drain matters and that it is a footnote item in the meeting\", \"correct_information\": \"Drain the Vilnius queue before the flip or in-flight invoices replay twice\"}, {\"kind\": \"missing\", \"what\": \"Dek's note that the 37 flaky tests are in the reporting package and that Dek is not blocking on them is stated, but the brief omits that they are specifically in the reporting package\", \"correct_information\": \"The 37 flaky regression tests are in the reporting package and are not blocking\"}, {\"kind\": \"missing\", \"what\": \"Ludmila's release notes trim request is only for awareness; the brief omits that the notes are for sales and that Pippa reported Ludmila wants fourteen pages, which Pippa believes is impossible\", \"correct_information\": \"Sales (Ludmila) wants release notes trimmed to fourteen pages; Pippa considers this unlikely; the notes may slip\"}, {\"kind\": \"missing\", \"what\": \"Oskar's note that the certificate bundle caching issue caused a failure in a prior 2019 outage\", \"correct_information\": \"The edge caches the old chain for about a day, and clients with it will fail the handshake if the bundle is pulled; this caused a prior outage in 2019\"}, {\"kind\": \"missing\", \"what\": \"Pippa's note that the Porto customer's emails about the dashboard should not be answered before the twentieth at the earliest\", \"correct_information\": \"Customer note for the Porto dashboard enquiry must not go out before October 20\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3585,
+ "completion_tokens": 777,
+ "reasoning_tokens": 0,
+ "cost": 0.0007470017945945947,
+ "latency": 4.164541959762573,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

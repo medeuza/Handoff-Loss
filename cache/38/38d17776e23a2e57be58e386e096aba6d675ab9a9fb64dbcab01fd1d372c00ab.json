@@ -1,0 +1,12 @@
+{
+ "text": "**Legacy-to-Postgres Orders Migration Cutover Execution Runbook**\n\n**Cutover Window:** Thursday, April 17, 02:30\n\n**Change Record:** CHG-40913\n\n**Pre-Cutover Checks:**\n\n1. Verify the replica port is set to 5432.\n2. Ensure the replication lag is under 38 seconds.\n3. Confirm the sequence table (invoice_seq) is locked before the copy starts.\n4. Verify that VACUUM FULL on the orders_archive table is not allowed during the cutover window.\n\n**Critical Locks:**\n\n* Sequence table (invoice_seq) must be locked before the copy starts.\n* VACUUM FULL on the orders_archive table is not allowed during the cutover window.\n\n**Checksum Failure:**\n\n* If checksum fails on staging, restore from the 03:00 snapshot and rerun.\n\n**Spare Disk:**\n\n* If required, use the 2 TB drive in cage 14.\n\n**Nightly Reindex Job:**\n\n* Disable the nightly reindex job on the billing cluster before the cutover window.\n\n**Cutover Execution:**\n\n1. Execute the cutover according to the Change Record (CHG-40913).\n2. Confirm all critical locks are in place before the cutover window.\n3. Verify the replica port and replication lag requirements are met.\n\n**Post-Cutover Checks:**\n\n1. Review the cutover execution log for any errors or issues.\n2. Verify that the replica port and replication lag requirements are met.\n3. Confirm that the sequence table (invoice_seq) is unlocked after the copy is complete.\n\n**Responsibilities:**\n\n* On-call database administrator: Execute the cutover according to the runbook, ensuring all critical locks are in place and the replica port and replication lag requirements are met.\n* Operations team: Verify the replica port and replication lag requirements are met, and ensure the nightly reindex job on the billing cluster is disabled before the cutover window.\n\n**Risks:**\n\n* Replication lag not meeting the required threshold (under 38 seconds)\n* Checksum failure on staging\n* Critical locks not in place before the cutover window\n* Nightly reindex job not disabled on the billing cluster before the cutover window\n\n**Schedule:**\n\n* Cutover window: Thursday, April 17, 02:30\n* Review and confirmation of the runbook: Before the cutover window",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 783,
+ "completion_tokens": 511,
+ "reasoning_tokens": 0,
+ "cost": 3.6100086726726735e-05,
+ "latency": 5.01655387878418,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (do not exceed without prior approval from Ottoline Brackwater)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: June 14\\n* Time: 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"north loading dock closed for resurfacing until June 20\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"East core lift may be out of service; if so, crew will use stairwell C and add 40 minutes to move.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cleaners must be out of fourth floor before moving crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards: Wrapped in foam sheeting, not cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1089,
+ "completion_tokens": 252,
+ "reasoning_tokens": 0,
+ "cost": 0.00034600583124324327,
+ "latency": 2.8611738681793213,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

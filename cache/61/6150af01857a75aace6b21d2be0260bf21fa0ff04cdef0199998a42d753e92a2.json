@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend cap is $18,450 for the whole day, including cooler hire and the caterer (Hollis and Pym).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19 ... Doors open at 9:15 AM on Saturday.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Give dock staff PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Brightwater pop-up tent from the Denver event, under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy during the day: 1. The event lead announces the change over the radio to all crew first. 2. Tasting relocates to the courtyard tent.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count is 240. Use 240 for all planning and the run sheet. Disregard any earlier figure.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample fridge must stay under 4°C all day. Check the thermometer every hour and log each reading.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Staff badges must stay visible at all times inside the hall. ... The venue insurer requires visible badges for the head count log.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1992,
+ "completion_tokens": 335,
+ "reasoning_tokens": 0,
+ "cost": 0.000508386021344865,
+ "latency": 2.894257068634033,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

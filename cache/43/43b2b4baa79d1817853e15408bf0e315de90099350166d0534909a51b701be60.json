@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 (including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount due by March 14 to Dariusz Vangeest at Ossery Ridge Lodge\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO reference: PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Dinner will be moved to the covered pavilion if it rains on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Number of guests: 37\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Coach from the station reserved for transport, with a wheelchair ramp confirmed\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1179,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.00034105581935135135,
+ "latency": 1.967189073562622,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

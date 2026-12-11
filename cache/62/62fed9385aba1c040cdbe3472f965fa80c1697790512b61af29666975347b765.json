@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The sampling spend is capped at $18,450, including cooler hire.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The sampling day for Sawtooth Two is Saturday, April 19.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Brightwater pop-up tent from the Denver event is not to be used in Pell Street Hall\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy on the day, the tasting must be moved to the courtyard tent. In this event, the field crew must be informed over the radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the tasting window is 240 guests.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sample fridge by the north loading door must stay under 4 degrees Celsius the whole day. Please check the thermometer every hour\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The field crew must be aware of the fire marshal's requirements for visible staff badges.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1465,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 0.00039173074109261264,
+ "latency": 1.8145642280578613,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

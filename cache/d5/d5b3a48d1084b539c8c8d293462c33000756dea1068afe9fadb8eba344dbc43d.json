@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Site permit paperwork due by September 26\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Reserve warden: Marisol Thackeray\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In case of high tide at the causeway, use the inland route via Pennick Lane if the tide gauge reads above 2.4 m\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Accommodates: 34 students, 2 parent helpers, and 1 additional adult\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1262,
+ "completion_tokens": 217,
+ "reasoning_tokens": 0,
+ "cost": 0.00035145084432432444,
+ "latency": 1.8489985466003418,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

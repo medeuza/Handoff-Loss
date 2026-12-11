@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR RIGGING AND GRIP SUBCONTRACTOR**\n\n**PROJECT DETAILS**\n\n* Main shoot day: Friday, 16 June\n* Call time: 7:00 AM sharp\n* Location: Oldgrove cold store, Tanner Lane, Leeds\n* On-site contact: Ottilie Brandhorst, building's operations lead (only authorized to open dock)\n\n**LOADING AND ACCESS**\n\n* Total rigged load: 1,340 kg (ceiling bars are the constraint)\n* Loading and unloading: south dock only (north loading ramp has a drop on the far edge and is flagged as a risk by the insurer)\n* Grip truck parking: bay 41 of the service yard\n* Vehicle entry: through bay 14 off the service yard\n* Client team parking: must be sorted in advance to avoid issues\n\n**CONTAINERS AND EQUIPMENT**\n\n* Bottles: must be stored in the chiller until just before each take (condensation will fog the glass and the shot will be dead if left at room temperature under the lights)\n* Labels: must not have gaffer tape on the front (residue shows up under strobes)\n\n**CRANE AND SKY PLATE**\n\n* Crane on the yard side: used as the sky plate for the opening\n* Gusts exceeding 25 knots: jib must be struck and static mount on the mezzanine must be used\n\n**LOAD SUMS AND ACCESS SHEET**\n\n* Load sums and access sheet will be sent to Dmitri (lead rigger) by Priya tonight\n\n**ARRIVAL AND DEPARTURE**\n\n* Grip truck: must arrive before 8:30 AM on Friday (skip collection)\n* All vehicles: must enter the yard through bay 14 off the service yard\n\n**SAFETY AND RISK**\n\n* The rigging and grip subcontractor, Northlight Grip Hire, must be aware of the constraints and prohibitions outlined in this brief to ensure a safe and successful shoot day.\n\n**CONTACT**\n\n* Dmitri Okonedo, lead rigger, Northlight Grip Hire: recipient of this brief and responsible for ensuring a safe and successful shoot day.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 903,
+ "completion_tokens": 445,
+ "reasoning_tokens": 0,
+ "cost": 3.586008615015015e-05,
+ "latency": 3.6304259300231934,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Batch size: **14,260 rows per batch.**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The Saturday night freeze is set for March 14 at 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** CHG-40917 (approvals attached)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Write-behind cache on the target is DISABLED.** Do not enable it under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**If replication lag exceeds 90 seconds: PAUSE THE RUNNER IMMEDIATELY.** ... **Ring Tobias by phone immediately.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Retention window:** **96 hours after cutover.** (This is the corrected figure. An earlier figure of 72 hours was superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"It is required to be disabled before row copy starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Do not run any carrier EDI read until order writes are confirmed stopped.** A partial read causes the carrier to reject the entire file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2394,
+ "completion_tokens": 702,
+ "reasoning_tokens": 395,
+ "cost": 0.0008169367626061262,
+ "latency": 3.803903818130493,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

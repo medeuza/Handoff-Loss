@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Throughput hard ceiling | **2,317 req/s** (vendor contract ceiling, not a target)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**T-zero: cutover window opens** | **Thursday 21:40 UTC**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** Use **CHG-58213** only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The blue-green switch must NOT be used on the Fenwick cluster for this release. It is disabled there\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency stays above **900 ms for two consecutive minutes** after cutover, fail back to the warm standby. Do not roll forward.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**DO NOT DEPLOY ledger-svc 4.11.2.** It failed soak twice ... Every reference to \\\"the build\\\" in this runbook means **ledger-svc 4.11.3**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before the first write lands, the retry queue must be drained. If it is not, duplicate entries stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The nightly reconciliation job writes to `ledger_entries`. If it runs mid-migration it will double-post the batch. It must be paused before cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 4359,
+ "completion_tokens": 356,
+ "reasoning_tokens": 0,
+ "cost": 0.0009128019929124324,
+ "latency": 2.1710762977600098,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

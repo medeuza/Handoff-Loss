@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"46 packed lunches, of which **4 are vegetarian**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Firm must be booked by 12 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Budget code:** PO-44921 (issued by the bursar). Use this PO for all coach invoices.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach must not use the Brackley Lane car park under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast chance of rain on the Thursday of the trip goes **above 60%**, the trip moves to the **Hollin Quarry visitor centre**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Required:** 6 adults (1:8 ratio for Year 9 under current policy)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers **remain locked in the minibus for the whole trip.** They must not be carried in pupil bags or left on benches\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Sunglasses are not acceptable.** Limestone splinters can fly sideways.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2387,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.0005925164234594594,
+ "latency": 2.075822591781616,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

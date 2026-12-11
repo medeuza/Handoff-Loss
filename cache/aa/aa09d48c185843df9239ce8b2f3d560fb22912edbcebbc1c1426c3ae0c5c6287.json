@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"March 14 at 22:00: Database freeze\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"we've got a plan to avoid it\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"ideally within 96 hours of the cutover\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"we need to stop all order writes before the carrier EDI feed reads to avoid partial reads\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1552,
+ "completion_tokens": 198,
+ "reasoning_tokens": 0,
+ "cost": 0.00038676092915315317,
+ "latency": 1.6661925315856934,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

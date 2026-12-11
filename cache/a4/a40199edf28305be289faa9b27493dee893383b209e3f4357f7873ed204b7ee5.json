@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Quote: $6,315 for the full day, including fuel and driver overtime.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Deadline: paperwork must be submitted by 26 September.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Contact: Marisol Thackeray, the warden. She is the only on-site contact; do not route through the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the Tidewell ferry must not be used for the sampling crew under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it reads above 2.4 m, switch to the inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Students: 31. Dagny corrected an earlier roster figure of 34; two students have dropped out.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sampling cooler must ride in the cab, not the luggage hold, because the hold runs warm in the afternoon\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Ice packs must be frozen solid. Gel-only packs are not acceptable, because they warm too quickly on a sunny bank.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1730,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.0004486558778493694,
+ "latency": 2.2220752239227295,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

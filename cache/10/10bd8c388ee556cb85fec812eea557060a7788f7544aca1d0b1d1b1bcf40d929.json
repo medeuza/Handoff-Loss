@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering plus AV must not exceed **€14,760**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**19 June:** **Final catering headcount deadline**, including halal count. After this the kitchen pads the order and nothing is refundable.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Loading times must be confirmed with **Bence Tolnai** at the Zsolnay front desk, who holds the keys. Route all deliveries through him.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**The east-wing freight lift must not be used under any circumstances.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**Rain on closing day:** Move the coffee break to the arcade.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The poster session is in **Room 412, second floor**, with 46 boards.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Halal trays are **sealed** and must be kept **separate from the buffet**. Do not decant them onto the buffet\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**All deliveries** use the **Szent Bálint utca service entrance**.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2613,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0006416865415855856,
+ "latency": 2.2621171474456787,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

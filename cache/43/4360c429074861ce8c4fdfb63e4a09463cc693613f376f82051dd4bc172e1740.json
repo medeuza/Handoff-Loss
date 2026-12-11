@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Saltmarsh Reach Lodge Events Coordinator**\n\n**Event Details**\n\n* Event Name: Blackwater Offsite\n* Date: 21st October\n* Final Headcount: 43 guests (including 5 vegetarian meals, 1 vegan meal)\n* Parking: 120 spaces booked at Paddington Yard\n\n**Logistics and Requirements**\n\n* Transport: Coach leaves Paddington Yard at 07:45 on the 21st. Please ensure the minibus with the wheelchair lift is used for transport.\n* Room Use: The 3-meter banner will be used, not 4 meters, due to the hall ceiling height. Please ensure the Kestrel Annex is not booked for anything with a projector.\n* Catering: 5 vegetarian meals and 1 vegan meal will be required. Please confirm with Pim Haddaway (catering) for final arrangements.\n* Invoicing: Please ensure all invoices are submitted to Reggie Okonkwo-Hale (events coordinator) by the 25th of each month.\n* Budget: The total budget for this event is $18,450. Please ensure all expenses are within this cap.\n\n**Risk Management and Contingency Planning**\n\n* Signed Risk Sheet: Please ensure the signed risk sheet provided by the fire marshal is received by October 10th.\n* Contingency Plan: If it rains, please move the lakeside dinner to the Orangery instead.\n\n**Important Deadlines**\n\n* Final Headcount: Please confirm the final headcount with Reggie Okonkwo-Hale (events coordinator) by Thursday 16 October.\n* Signed Risk Sheet: Please submit the signed risk sheet to Reggie Okonkwo-Hale (events coordinator) by October 10th.\n\n**Key Contacts**\n\n* Reggie Okonkwo-Hale (events coordinator)\n* Dagmar Ostrowski (transport)\n* Pim Haddaway (catering)\n* Yusuf Adeyemi-Lind (general)\n\n**Please note**\n\n* This execution brief is for your reference only. Please ensure you have all necessary details and requirements for the successful execution of the Blackwater Offsite event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 646,
+ "completion_tokens": 436,
+ "reasoning_tokens": 0,
+ "cost": 3.0360072936936937e-05,
+ "latency": 5.310324430465698,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

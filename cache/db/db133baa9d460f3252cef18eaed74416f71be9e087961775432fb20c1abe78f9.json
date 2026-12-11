@@ -1,0 +1,12 @@
+{
+ "text": "{\n\"title\": \"Harrowgate Payments Canary Rollout Handover\",\n\"domain\": \"software release and deployment\",\n\"format\": \"voice-call transcript\",\n\"task\": \"Write the execution brief that lets the overnight SRE shift run the Harrowgate payments canary rollout correctly without having heard the call.\",\n\"deliverable\": \"an execution brief for the overnight SRE shift\",\n\"recipient\": \"Frida Okonkwo-Lind, night-shift site reliability lead, Quillmere Payments Lt",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1261,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7831,
+ "cost": 0.004126109912552553,
+ "latency": 38.73100996017456,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

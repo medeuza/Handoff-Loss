@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The final headcount is 137 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The load-in is on August 9, at 6:30 in the morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The catering crew must meet Ingrid Thackeray-Ossu at the gate.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service lift is reserved for the florist's cold room and must not be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains before 4:00 PM, it will be moved to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The vegetarian count is 14\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The dessert is the lemon curd tart, which must be kept on ice until plating.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The orangery's insurance has a no-open-flame clause, so all cooking must be done using induction.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1399,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0003716006927322524,
+ "latency": 1.8611936569213867,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

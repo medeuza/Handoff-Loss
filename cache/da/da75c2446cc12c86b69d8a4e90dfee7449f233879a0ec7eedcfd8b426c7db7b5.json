@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Delivery Date: Thursday, between 8 and 11 am (June 9)\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The receiving team must use the main goods lift only, avoiding the north service lift.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"the security desk in the atrium can store the crates if necessary\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The fume hood must be transported with its sash fully closed to prevent damage to the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The cryo-freezer must be transported and stored upright to prevent damage to the compressor oil lines.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1120,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.0003004855218854054,
+ "latency": 2.4122445583343506,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set the chunk size to **4,217 rows**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Cutover window:** November 9, 22:00 to November 10, 04:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen, Quill Data\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**NEVER use the vendor ledgerload flag `--no-checksum`** on this migration, under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**IF replication lag EXCEEDS 90 seconds:** 1. **PAUSE the sync immediately.** 2. **SET the Harrowgate node to READ-ONLY.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm the snapshot is configured for **31-day** retention (not 21 days).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Apply **NFC** (Unicode Normalisation Form C) normalisation to the Lisbon branch customer address column **before** loading.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"This must be done before any other action, because the cron writes to the same tables being migrated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3122,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0007269917465225225,
+ "latency": 2.189162254333496,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

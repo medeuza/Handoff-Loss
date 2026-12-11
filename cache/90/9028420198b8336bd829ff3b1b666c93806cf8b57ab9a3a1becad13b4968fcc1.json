@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$18,450 cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday April 19 ... 9:15 AM: doors open\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Give dock staff PO-77812 explicitly\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not set up the Brightwater tent\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"fire marshal caps occupancy, radio alert to all crew first, then relocate tasting to courtyard tent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Brief states 240 only\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"hourly fridge thermometer check, logged. Target under 4°C\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"visible badges as required by the venue insurer\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2182,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.0004704359301736937,
+ "latency": 1.9139018058776855,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

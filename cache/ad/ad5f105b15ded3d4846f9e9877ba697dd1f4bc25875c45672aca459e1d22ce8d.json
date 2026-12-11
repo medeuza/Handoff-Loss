@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\n\"Hi Writer,\n\nI've reviewed the key information from the client material and compiled an execution brief for the catering vendor. Please find the details below:\n\n**Event Overview**\n\n* Event Name: Pell-Adeyemi Wedding\n* Number of Guests: 187\n* Event Type: Seated Dinner\n\n**Logistics**\n\n* Service Elevator: Not to be used for hot pans. Use west stairs with trolley instead.\n* Contingency Plan: In case of rain, move cocktail hour to the Larkspur Room (seats up to 120) and keep the marquee for dinner.\n\n**Food and Beverage**\n\n* Menu Sign-off: Final menu sign-off due by June 14\n* Scallops: To be kept on ice in trays, not in the walk-in due to the leaky door seal\n* Lamb: 30 portions as a separate course\n\n**Miscellaneous**\n\n* Billing Reference: PO-77182 (quote this on all client communications)\n* Linen: 71 tablecloths required, not 64\n* Access Restrictions: None, but please note the service elevator restriction\n\nPlease review and incorporate these details into the execution brief for the catering vendor. Ensure that all necessary information is included to ensure a smooth and successful event.\n\nBest regards,\nPlanner\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 465,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 2.0220048576576578e-05,
+ "latency": 3.7176406383514404,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

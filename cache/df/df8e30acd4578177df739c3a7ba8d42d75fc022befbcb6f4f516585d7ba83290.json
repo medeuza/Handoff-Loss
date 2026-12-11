@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not place anything above 1,340 kg per bay on the Bay 2 mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete cutover before the morning shift starts on go-live day, October 9.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bronwen Achterberg, Quillfeather facilities manager and on-site lead; holds keys and the paper sign-in log at the Loading Office. Single point of contact for access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Freight Elevator B for any purpose (out of service since August; replacement part on order from Rotterdam).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gate 4 badge reader offline: sign in on the Loading Office paper log held by Bronwen Achterberg.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens September 21. The earlier September 14 date is superseded and should not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock scales not recalibrated before first pallet: hold all weighing until calibration is confirmed, to avoid incorrect weights entering the system.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep pallet carts on the east aisle only; the west side floor sealant is still curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2420,
+ "completion_tokens": 344,
+ "reasoning_tokens": 0,
+ "cost": 0.0005849462052727927,
+ "latency": 3.8976798057556152,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

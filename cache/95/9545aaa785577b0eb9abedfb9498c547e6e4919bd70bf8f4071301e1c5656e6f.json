@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The delivery is scheduled for Thursday, 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Use the crane for the drop and the north ramp instead of the lift.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure the cryostat is delivered to Room 3.41 in the north wing.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat must be kept upright during transport, with the lid strapped down, due to the internal oil reservoir.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The carrier must be pre-registered with security for the drop. The annex barrier will be lifted for the registered carrier.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1240,
+ "completion_tokens": 244,
+ "reasoning_tokens": 0,
+ "cost": 0.0003656408784144144,
+ "latency": 1.7717688083648682,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

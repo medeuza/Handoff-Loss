@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR VENUE SETUP AND VENDOR DELIVERY TEAM**\n\n**Event Details**\n\n* Date: 9 October\n* Venue: Calder Hall\n* Event Organizer: Marrowgate Geoscience Society\n\n**Objective**\n\nTo ensure a smooth and safe event setup for the Calder Hall on 9 October, adhering to all access and fire-safety constraints.\n\n**Detailed Schedule of Venue Setup and Vendor Delivery**\n\n* 6:30 PM: Handover of the hall to the event organizers\n* 7:00 PM: Sound check\n* 9 October: Event setup and vendor delivery\n\n**Logistics Plan for 212 Seats in the Calder Hall**\n\n* Registration desk setup and staffing plan by 8:15 on the first morning\n* Caterer's van turning circle plan and approach route: Weir Lane\n* Posters to be displayed using blue adhesive strips\n* Clearance plan for the north corridor emergency exit\n\n**Vendor Delivery Management and Coordination Plan**\n\n* Avoidance of the freight lift due to safety concerns\n* Alternative route: Goods corridor or stairs\n* Management and coordination of 14 sponsor booths in the foyer\n\n**Freight Lift Avoidance Plan and Alternative Route**\n\n* Use of the goods corridor or stairs instead of the freight lift\n* Ensure clear access to the north corridor emergency exit\n\n**Constraints and Prohibitions**\n\n* No balcony seating available\n* No use of the freight lift due to safety concerns\n* No pins to be used for posters, only blue adhesive strips\n* North corridor emergency exit must be kept clear of pallets\n\n**Quantities and Amounts**\n\n* 212 seats in the Calder Hall\n* 96 covers for the Wednesday dinner\n* £3,212 invoice from Hendry Print to be approved\n\n**Contingency Plans**\n\n* Rain contingency plan: Vendors to unload in the covered bay at the back on Thursday\n* Weather contingency plan: Event organizers to be notified in case of bad weather\n\n**Recipient**\n\nLogistics Coordinator at the Marrowgate Geoscience Society\n\n**Action Required**\n\nPlease ensure that the venue setup and vendor delivery team is aware of and adheres to this execution brief to guarantee a smooth and safe event setup for the Calder Hall on 9 October.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 760,
+ "completion_tokens": 462,
+ "reasoning_tokens": 0,
+ "cost": 3.368008091291292e-05,
+ "latency": 5.176860570907593,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

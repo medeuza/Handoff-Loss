@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. Client: Velinta Bioscience. Site: Velinta's Riverside Annex, cleanroom. Scope: install and hand over the modular filling line.\n2. Recipient of execution brief: site supervisor at Corvane Rigging Ltd, external rigging subcontractor.\n3. Corvane's installation crew: six technicians plus one rigger (Tomasz, Corvane's rigger; prefers early starts).\n4. Velinta site contact for all matters: Marisol Brankovic. Only she can sign gate access. Do not use the facilities general inbox (unresponsive).\n5. Freight lift rating at the annex: 1,740 kg (facilities sheet).\n6. Filler frame plus pallet",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 2030,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.00033050079399399404,
+ "latency": 2.8757781982421875,
+ "finish_reason": "content_filter",
+ "provider": "Anthropic",
+ "cached": false
+}

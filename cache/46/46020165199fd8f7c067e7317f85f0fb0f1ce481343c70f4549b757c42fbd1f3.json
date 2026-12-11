@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The new beam is an LVL, 14 feet 9 inches long.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"City Inspector: Thursday, April 17, 2023\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit Number: BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not drill into the cast iron stack on the north wall.\"}, {\"id\": \"f5\", \"label\": \"distorted\", \"quote\": \"Do not use the epoxy primer on the subfloor unless the moisture meter reads above 3.8 percent.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The floor joists are 12 inches on center.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1447,
+ "completion_tokens": 234,
+ "reasoning_tokens": 0,
+ "cost": 0.00035180064516468474,
+ "latency": 1.7979140281677246,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

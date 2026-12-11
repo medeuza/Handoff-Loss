@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and AV ceiling of €14,760, which the client must approve before any quote goes over it.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final catering headcount deadline 19 June. After that the kitchen pads the order and nothing is refundable.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"all routed through Bence Tolnai at the Zsolnay front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east-wing freight lift must not be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Closing-day coffee in the courtyard, moving to the arcade if it rains.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Poster session in Room 412, second floor.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Halal trays are sealed; do not decant them onto the buffet.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Every delivery uses the Szent Bálint utca service entrance.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2128,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0004932059848763964,
+ "latency": 2.0948894023895264,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

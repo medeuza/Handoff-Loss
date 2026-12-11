@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"Generator: To be kept off the cyc floor (rated for 1,870 kg)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"DATE: October 9, 2024 (shoot day)\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Access forms: To be signed by Ottoline Brandvold only\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight elevator: Not to be used for lighting kit (cage rated for pallets only)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed 25 mph, switch to the back dock for the rest of the day\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals (including 2 vegan options) for the crew\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Pencil sign-in book: To be used for front office sign-in (due to equipment limitations)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Key light: To be rigged on the two-stand bracket, not on the ceiling clamps (due to safety concerns)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1375,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.00038216071810162166,
+ "latency": 2.0658864974975586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**COACH-OPERATOR EXECUTION BRIEF**\n\n**COACH OPERATOR:** Greyhollow Coaches\n\n**BOOKING REFERENCE:** PO-58203\n\n**DATE:** October 9, 2023\n\n**COACH TYPE:** 53-seater\n\n**NUMBER OF PASSENGERS:** 42 (39 students + 3 adults)\n\n**PICKUP TIME:** 6:40 a.m.\n\n**DEPARTURE LOCATION:** Lab lot\n\n**DESTINATION:** Sable Point (marsh run)\n\n**ROUTE:** Up the coast road. Due to restrictions, please do not enter or park at Sable Road turnout. In the event of flooding, please use the Pell Road detour (adds 20 minutes).\n\n**ONBOARD REQUIREMENTS:**\n\n* The cabin heater should be kept on low during waits to prevent the water-quality loggers from freezing.\n* The wheelchair lift is required and must be working. Please ensure that Ruth, the lead chaperone, knows which door to use for wheelchair access.\n* The coach should be equipped with adequate storage for the water-quality loggers, which are sensitive to extreme temperatures.\n* The coach operator should be aware of the students' excitement when they see the 220 terns on the spit.\n\n**TIMINGS:**\n\n* Pickup: 6:40 a.m.\n* Departure: 6:40 a.m.\n* Destination: Sable Point (marsh run)\n* Return: 2:15 p.m.\n\n**ADDITIONAL NOTES:**\n\n* The students will be bringing their own lunches, plus 12 sandwiches ordered by Jules.\n* Please ensure that the coach is the 53-seater, not the old white one with the broken reading light.\n* The coach operator should be prepared for any contingencies, including the possibility of the causeway being flooded, which would require the use of the Pell Road detour.\n\n**CONTACT INFORMATION:**\n\n* Lead chaperone: Hester Ngata\n* Driver: Rafael (experienced with university runs and knows the causeway)\n* Lab contact: [insert contact information]\n\n**CONFIRMATION:**\n\nPlease confirm the booking reference and the number of passengers with the lab to ensure accuracy. The coach operator should also confirm the return time with the lab and ensure that Rafael is aware of the return time and the need to be back at the lab by 2:15 p.m.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 817,
+ "completion_tokens": 490,
+ "reasoning_tokens": 0,
+ "cost": 3.5940086342342345e-05,
+ "latency": 6.013671398162842,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum combined load for grip and lighting on the lift: **1,180 kg**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Do not route trucks through the ring road on or after Saturday 3 May from 06:00 (closed).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All invoice lines, including the van rental, reference **PO-77812**. The February PO is void for this job.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast does not go on the service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate does not release the carts by Wednesday, use the **Ferris Street yard**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Grip order:** **14 C-stands.** (An earlier figure of 12 was incorrect.)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"All grip cases enter through the north door on Quarry Lane. The east dock door jams. Do not use it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The warehouse floor is sealed epoxy, recently installed. **C-stands are moved and set upright only.** Flat stands will dent the floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1960,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "cost": 0.0004932059848763964,
+ "latency": 2.328131914138794,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

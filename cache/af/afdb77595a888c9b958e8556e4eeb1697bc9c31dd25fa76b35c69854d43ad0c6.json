@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": []}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3623,
+ "completion_tokens": 1727,
+ "reasoning_tokens": 1718,
+ "cost": 0.001225802944864865,
+ "latency": 8.905390977859497,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

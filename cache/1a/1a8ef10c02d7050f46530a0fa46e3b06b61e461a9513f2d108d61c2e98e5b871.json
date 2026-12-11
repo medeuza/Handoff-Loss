@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum total rigged load in the cold store: 1,340 kg. This covers the grid, scrims, softbox and everything hung\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: Friday 16 June\\n- Call time: 07:00 sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold, the building's operations lead, is the on-site contact and the only person who can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use the SOUTH DOCK ONLY for all equipment entering and leaving the building. DO NOT use the NORTH LOADING RAMP under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed 25 knots: STRIKE THE JIB and DROP TO THE STATIC MOUNT ON THE MEZZANINE.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip truck location: Bay 41, service yard. This corrects an earlier statement of Bay 14\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do NOT apply gaffer tape to the front labels of any bottle. Residue shows under strobes and the client team checks labels at proof.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bottles remain in the chiller until just before each take. Do not allow bottles to sit at room temperature under the lights, as condensation will fog the glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1811,
+ "completion_tokens": 368,
+ "reasoning_tokens": 0,
+ "cost": 0.0005003010019214414,
+ "latency": 2.487583875656128,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

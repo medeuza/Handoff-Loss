@@ -1,0 +1,128 @@
+{
+  "title": "Refrigerated Centrifuge Purchase for Proteomics Group",
+  "domain": "B2B procurement of lab equipment",
+  "format": "meeting transcript",
+  "task": "Prepare the delivery and installation execution brief for the refrigerated benchtop centrifuge purchase, using only the requirements agreed in the procurement meeting.",
+  "deliverable": "an execution brief for the centrifuge delivery and installation, sent to the vendor's dispatch team and the buyer's receiving staff",
+  "recipient": "Ottilie Brandvold, dock and receiving coordinator, Caldera Ridge Biosciences",
+  "source": "Procurement sync, Kilnmoor campus, Caldera Ridge Biosciences. Speakers: MARISOL (procurement lead), TOBIAS (lab manager), DAGNY (finance). Recorded 19 February, auto-transcribed, lightly cleaned.\n\nMARISOL: Okay, can everyone hear me? Good. Ferdinand from Vanterpool dials in at ten past, so we need to be sorted before then. Tobias, you were off last week, so start us off with the centrifuge.\n\nTOBIAS: Sure. Sorry, the hydrogen alarm in the west wing ate my whole Monday. So the refrigerated benchtop centrifuge for the proteomics group is the priority. Dr. Wenceslas needs it installed before the grant reporting window opens, and she has emailed me four times already. The install deadline is March 14, and there's no slipping on that. The purchase order is PO-77812, the one Dagny raised in January.\n\nDAGNY: Right. I've signed off the budget. The cap is $18,450 including delivery and the anti-vibration kit, so Vanterpool can't come back with extras unless they clear it with me first. I've told them already. Also, the invoice goes to the new accounts address, the supplier moved their bank in November, so check that before you pay anything.\n\nMARISOL: Good. Tobias, logistics?\n\nTOBIAS: Okay, dock. They deliver to loading bay 4 at the back of Building C. And the forklift driver Ruairi said the last delivery came up the east freight lift and nearly took the door off, so do not use the east freight lift for this one, the crate won't fit the turn. Ruairi had a bacon roll for lunch, by the way, which is the only thing he talks about now. Also the fire door on stairwell B was propped open again, and Halvard from safety wants a note in the log, but that's a separate thing entirely.\n\nMARISOL: Ha. Noted. Ottilie is on receiving that day, so she'll want that. Has she confirmed?\n\nTOBIAS: She has. The room is 3.14 on the third floor. The bench there is ready as long as the power check goes through.\n\nDAGNY: Who's doing the power check?\n\nTOBIAS: Facilities, they said Thursday. If the Room 3.14 bench isn't ready, send it to staging room 0.07 instead, and we move it up once they sign off. That's the fallback.\n\nMARISOL: Fine. Wait, I need to correct something. I said earlier the bay was 4 but I've just checked the dock schedule. Sorry, I misread my own notes. It's actually bay 6, because bay 4 is being resurfaced this month. So tell Vanterpool bay 6.\n\nTOBIAS: Got it, bay 6. Oh, and the crate. Nobody lays it on its side when they offload, you keep it upright the whole way, I've told Ruairi that twice. Anyway, the installer needs twelve chairs in the room for the handover, and Ferdinand has a conference in Leeds on Tuesday so he won't be at the site.\n\nDAGNY: Twelve, fine. What about the pads?\n\nTOBIAS: Right, the anti-vibration pads. Put them under the feet before it's levelled, otherwise the rotor imbalance alarm trips every run and Wenceslas blames us. That's the reason they're in the kit.\n\nMARISOL: Good. Dagny, can you send the PO to Vanterpool today?\n\nDAGNY: Already done. I'll also send the receiving team the pallet dimensions from the quote, 1,120 millimetres wide. The coffee machine on the fourth floor is broken again, by the way, someone told facilities on Monday and they said the part comes in April.\n\nMARISOL: Typical. Perfect. Ferdinand's dialling in now, so let's go. Thanks everyone.\n\nTOBIAS: Cheers.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The total budget cap for the centrifuge purchase, including delivery and the anti-vibration kit, is $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.258,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The centrifuge must be installed by March 14, because the grant reporting window opens after that.",
+      "key": "March 14",
+      "alt_keys": [
+        "14 March",
+        "14th of March"
+      ],
+      "stale": null,
+      "corrupt": "March 21",
+      "pos": 0.209,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The purchase order number for this centrifuge purchase is PO-77812 and must be quoted on all dispatch paperwork.",
+      "key": "PO-77812",
+      "alt_keys": [
+        "PO 77812",
+        "purchase order 77812"
+      ],
+      "stale": null,
+      "corrupt": "PO-77182",
+      "pos": 0.229,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The east freight lift must not be used for the centrifuge delivery because the crate does not fit its turn.",
+      "key": "do not use the east freight lift",
+      "alt_keys": [
+        "must not use the east freight lift",
+        "avoid the east freight lift"
+      ],
+      "stale": null,
+      "corrupt": "Use of the east freight lift is acceptable if the loading bay is blocked; the prohibition applies only to the stairwell B route.",
+      "pos": 0.414,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the bench in Room 3.14 is not ready after the facilities power check, the centrifuge must be delivered to staging room 0.07 instead.",
+      "key": "send it to staging room 0.07 instead",
+      "alt_keys": [
+        "deliver it to staging room 0.07 instead",
+        "staging room 0.07"
+      ],
+      "stale": null,
+      "corrupt": "If the Room 3.14 bench is not ready, hold the crate in the loading bay until the power check is rescheduled; do not move it to any other room.",
+      "pos": 0.606,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The delivery must go to loading bay 6, not loading bay 4, because bay 4 is being resurfaced this month.",
+      "key": "bay 6",
+      "alt_keys": [
+        "bay six",
+        "loading bay 6"
+      ],
+      "stale": "bay 4",
+      "corrupt": "bay 8",
+      "pos": 0.714,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The crate must be kept upright during the entire offloading and transport, and never laid on its side.",
+      "key": "keep it upright",
+      "alt_keys": [
+        "you keep it upright",
+        "kept upright"
+      ],
+      "stale": null,
+      "corrupt": "The crate may be tilted briefly during offloading as long as it is returned upright before it reaches the installation room.",
+      "pos": 0.736,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The anti-vibration pads must be placed under the feet before the centrifuge is levelled, because otherwise the rotor imbalance alarm trips on every run.",
+      "key": "Put them under the feet before it's levelled",
+      "alt_keys": [
+        "under the feet before it is levelled",
+        "before it's levelled"
+      ],
+      "stale": null,
+      "corrupt": "The anti-vibration pads should be fitted after levelling so that the feet are not damaged during adjustment, since the alarm is unrelated to the pads.",
+      "pos": 0.825,
+      "lexical": false
+    }
+  ],
+  "id": "s06",
+  "seed": 1035,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 575
+}

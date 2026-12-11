@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,285 kg payload for the trailer\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coach leaves the college car park at 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ruth Abernethy-Quaye (reserve officer)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The lower track is closed if it floods after rain, use the upper gravel road and enter through the Lanterne lay-by\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 students (not 34, as per Marek's correction)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Provide a risk assessment form signed by every teacher\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone must stay behind the orange tape on the scree slope\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1363,
+ "completion_tokens": 253,
+ "reasoning_tokens": 0,
+ "cost": 0.00035048064199351355,
+ "latency": 1.9773378372192383,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

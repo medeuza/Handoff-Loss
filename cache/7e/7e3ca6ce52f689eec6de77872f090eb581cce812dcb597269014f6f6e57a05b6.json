@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Do not exceed 1,870 kg per freight load on the third-floor slab.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday, June 14 (not to be moved).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair: Caddow Yard building manager; sole issuer of key cards on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Caddow Lift Two for the racks, even if told it is fine.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Caddow Lift One is down: racks go up the east stairwell on a hand truck, two people per rack\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Lower lot parking: 8 bays (corrected from the earlier 6; confirmed by landlord email).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph the Ferrier Street loading dock during the last load before leaving, to support the deposit dispute.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not move the racks with drives installed; drive trays are not shock-rated and tilting may crack the backplane.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2310,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0005456761109304504,
+ "latency": 1.8419582843780518,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

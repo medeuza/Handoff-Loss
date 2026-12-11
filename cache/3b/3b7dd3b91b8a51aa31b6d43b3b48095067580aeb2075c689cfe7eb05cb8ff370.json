@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Prepare the shoot execution brief for the Brindle & Hove outdoor lounge shoot at Sallow Bay\",\n  \"deliverable\": \"An execution brief for the location and catering vendors\",\n  \"requirements\": [\n    \"Coordinate with Dagny Pollitt for harbour gate access and pier lights on a timer\",\n    \"Arrange for 12 kW generator with 40 ft cable run to the pier shed\",\n    \"Confirm strobes will run off the boathouse socket\",\n    \"Book 12 rooms at the Gull Crest hotel for crew accommodation\",\n    \"Arrange for 41 SKUs (shot list) to be delivered on time\",\n    \"Ensure 9 pieces of lounge furniture are available if courier is late\",\n    \"Coordinate with Teodor Haskins for payment of Harbour Board fee (PO-40817 for props)\",\n    \"Confirm straw hat count with Gerda\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"No drone on the pier\",\n    \"No arguments about the look if wind gusts exceed 18 knots\"\n  ],\n  \"quantities_and_amounts\": [\n    \"12 kW generator\",\n    \"40 ft cable run\",\n    \"12 rooms at the Gull Crest hotel\",\n    \"41 SKUs (shot list)\",\n    \"9 pieces of lounge furniture\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Shoot day: June 19\",\n    \"Crew lunch count by Friday\",\n    \"Harbour Board fee payment by Teodor Haskins\"\n  ],\n  \"people_and_identifiers\": [\n    \"Dagny Pollitt (harbour gate access)\",\n    \"Teodor Haskins (PO-40817 for props)\",\n    \"Gerda (straw hat count)\"\n  ],\n  \"contingencies\": [\n    \"Backup plan for wind: Boathouse cyc if gusts exceed 18 knots\"\n  ],\n  \"plan_and_notes\": \"Please confirm the strobes will run off the boathouse socket and the van for the caterer can only be in the lower lot.\",\n  \"open_questions\": [\n    \"Strobes running off the boathouse socket\",\n    \"Van parking for the caterer\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 743,
+ "completion_tokens": 457,
+ "reasoning_tokens": 0,
+ "cost": 3.314007961561562e-05,
+ "latency": 5.4707396030426025,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

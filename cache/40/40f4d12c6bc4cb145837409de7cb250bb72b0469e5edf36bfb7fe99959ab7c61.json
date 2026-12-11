@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The sampling spend is capped at $18,450, including cooler hire.\"},\n    {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The sampling day for Sawtooth Two is Saturday, April 19.\"},\n    {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Brightwater pop-up tent ... is not to be used in Pell Street Hall\"},\n    {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy on the day, the tasting must be moved to the courtyard tent, and the crew must be informed over the radio first.\"},\n    {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the tasting window is 240 guests.\"},\n    {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The sample fridge ... must stay under 4 degrees Celsius ... check the thermometer every hour.\"},\n    {\"id\": \"f8\", \"label\": \"distorted\", \"quote\": \"The field crew must be aware of the fire marshal's requirements for visible staff badges.\"}\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1628,
+ "completion_tokens": 804,
+ "reasoning_tokens": 590,
+ "cost": 0.0004359610473513515,
+ "latency": 3.831658363342285,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

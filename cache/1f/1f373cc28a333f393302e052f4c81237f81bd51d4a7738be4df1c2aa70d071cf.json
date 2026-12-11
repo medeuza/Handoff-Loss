@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total rigged load cannot exceed 1,340 kg\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Friday, 16 June\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Vehicles must use the south dock, not the north loading ramp\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"the jib should be struck if gusts exceed 25 knots\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vehicles go to bay 41 in the service yard\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gaffer tape should not be used on the front labels of the bottles\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1083,
+ "completion_tokens": 216,
+ "reasoning_tokens": 0,
+ "cost": 0.0003212557717837838,
+ "latency": 1.8110966682434082,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

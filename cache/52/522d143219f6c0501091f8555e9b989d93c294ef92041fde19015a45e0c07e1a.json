@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"distorted\",\"quote\":\"Canary traffic share: 6.8 percent of traffic on the eu-west ingress.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Canary window opens October 17 at 21:40 UTC. Do not start earlier.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"The deploy pipeline must be pointed at CHG-30478. An older change record exists; if the pipeline picks it up, the approval does not cover this build.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Feature flag ledger_v2 must NOT be enabled in eu-west for this release\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if the 5xx rate on the canary exceeds 0.8 percent, fail over to the blue pool. Do not revert in place.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Rollback batch size: 9 hosts per batch. (Corrected from 12; 9 is the latest and authoritative value.)\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Drain the Vilnius queue before the flip. Reason: otherwise in-flight invoices replay twice.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Keep the old certificate bundle attached to the load balancer until after the flip. Do not remove it early. Reason: the edge caches the old chain for a day\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2003,
+ "completion_tokens": 2656,
+ "reasoning_tokens": 2352,
+ "cost": 0.0020834600052972974,
+ "latency": 11.978662967681885,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

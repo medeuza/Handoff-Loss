@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The spend cap is $18,450, including crates and blankets.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"has confirmed the move for Floor 7 on August 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brannagh Oduya from building security will be our point of contact on the ground.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The main dock is booked for the Thursday morning, and the Harbour Street bay is available as a backup.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The goods lift has a capacity of 1,650 kg.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The rack switches in the comms cupboard need to be powered down by their own vendor, not by the movers.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The plotters will be moved separately and must be kept upright to prevent toner drum leakage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1222,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.00038181091726126125,
+ "latency": 1.8440756797790527,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Maximum weight per load is 1,870 kg. No double-stacking of pallet jacks is allowed.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Move Date: 14 August ... Access Window: 06:30 to 14:00 (sharp)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building Manager: Dagny Oyelaran will meet the crew at the Kestrel Road loading bay and sign them in.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Block C Goods Lift: The Block C goods lift is out for cable inspection until the end of the month and must not be used.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If bay 2 is occupied, use bay 4.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Return the fire safety panel key to reception before anyone leaves on the 14th.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Handle glass partitions with care, using blue moving blankets instead of plastic film.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1442,
+ "completion_tokens": 1020,
+ "reasoning_tokens": 665,
+ "cost": 0.000380430913945946,
+ "latency": 7.877581596374512,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

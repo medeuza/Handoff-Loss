@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sample run: 1,147 units, Ningbo line, matte Slate finish.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Have all sample units on site at Hartwell Yard before press doors open on Friday 14 November 2025.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"At Hartwell Yard check-in, quote dock booking reference BK-90263.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the east service lift at Hartwell Yard.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Gantry Road gate is shut on arrival, the driver must go round to the Carrow Lane gate\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Thursday 6 November 2025, 7:30 a.m. sharp: Ningbo consolidator port collection slot.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wrap every pallet in blue stretch film (not clear stretch film).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep every unit in its sealed carton until the photo wall is lit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2536,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005724061751466668,
+ "latency": 2.8020474910736084,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

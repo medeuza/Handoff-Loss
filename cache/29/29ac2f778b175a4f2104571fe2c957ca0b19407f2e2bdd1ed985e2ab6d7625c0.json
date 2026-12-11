@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach you by Thursday 16 October. This is a hard deadline with no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Any invoice must quote purchase order reference PO-77812. ... The deposit is paid against PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not book the Kestrel Annex for any session that uses a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains, dinner moves to the Orangery. ... Please brief waiting staff on the venue change before the first course\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departure: Paddington Yard, morning of 21 October, 07:45. (This corrects an earlier 07:15 time.)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"one free minibus with a wheelchair lift available that week. This vehicle is to be allocated to the attendee who requires it. The shuttle firm has been asked to contact Dagmar Ostrowski\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards must be served from an insulated trolley, not an open tray.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1910,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 0.0005250312613333334,
+ "latency": 2.2554848194122314,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

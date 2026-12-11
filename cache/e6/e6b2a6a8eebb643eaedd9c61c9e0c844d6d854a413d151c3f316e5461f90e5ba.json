@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rating at the annex is 1,740 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"handover must be signed off by 14 November\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"She is the only person who can sign gate access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Nobody may use the east loading ramp for equipment. It is under warranty inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the freight lift is down, Corvane splits the filler frame and carries it up stair B on the stair-climber\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the correct count is 15). Plan for 15 racks.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gate 3 at the annex is closed for resurfacing. Do not send crews or vehicles that way.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No cardboard past the airlock. ... Cardboard sheds fibres, causes particle count failures, and triggers a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2437,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.0005494711200475676,
+ "latency": 4.615397930145264,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

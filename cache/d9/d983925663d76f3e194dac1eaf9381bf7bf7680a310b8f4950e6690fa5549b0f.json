@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Floor load limit: 1,870 kg per freight load on the third-floor slab. No load may exceed this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Saturday, June 14 ... 06:30: Hollis truck arrives at Ferrier Street ... ~07:00: Dev's network team arrives at Caddow\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building manager: Teodor Auclair (sole issuer of key cards on the day)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Caddow Lift Two is out of service. Do not use it for any load, including the server racks\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Racks go up the east stairwell on a hand truck. Two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"landlord confirmed 8 bays in lower lot\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"photographs the Ferrier loading dock before leaving. This is required for the deposit dispute.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The drive trays are not shock-rated. A tilt can crack the backplane. Do not move a rack until its drives have been removed\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2560,
+ "completion_tokens": 323,
+ "reasoning_tokens": 0,
+ "cost": 0.0005941862274709912,
+ "latency": 2.22497296333313,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

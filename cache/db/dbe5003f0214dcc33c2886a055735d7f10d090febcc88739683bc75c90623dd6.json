@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The import job needs to be configured to read the member table in chunks of 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the window for the cutover is November 9, starting at 22:00 and closing at 04:00 the next morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The vendor contact is Anneliese Thorvaldsen at Quill Data.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The vendor's ledgerload tool should not be used with the flag --no-checksum\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"pause the sync and switch to read-only on the Harrowgate node if the lag exceeds 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The rollback snapshot retention is 31 days, not 21 days as previously stated.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nightly reconciliation cron needs to be paused on the old box before the cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1010,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.00031467555597549556,
+ "latency": 2.5672929286956787,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

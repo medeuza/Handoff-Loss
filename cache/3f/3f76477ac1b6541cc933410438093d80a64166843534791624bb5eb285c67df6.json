@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief for Overnight SRE Shift**\n\n**Introduction:**\n\nThe Harrowgate canary rollout is scheduled for Thursday at 02:40 UTC. The overnight SRE shift is responsible for executing the rollout correctly. This brief outlines the pre-rollout checks, rollout steps, monitoring and escalation procedures, and post-rollout checks to ensure a smooth execution.\n\n**Pre-Rollout Checks:**\n\n1. Verify the change ID is CHG-58230.\n2. Confirm the hot path is the card-authorisation service.\n3. Check the ramp rule is in place to hold before advancing due to edge cache latency.\n4. Verify the settlement queue depth is not exceeding 900 messages.\n5. Confirm the batch size is 18 hosts per batch.\n6. Ensure the routing rule does not route through eu-west-tmp.\n7. Verify the settlement queue is not holding on settlement queue depth to prevent reconciliation issues.\n\n**Rollout Steps:**\n\n1. Hold before advancing due to edge cache latency, which may take up to 20 minutes.\n2. Monitor the settlement queue depth and drain to the secondary queue if necessary.\n3. Avoid routing through eu-west-tmp to prevent issues.\n4. Hold on settlement queue depth to prevent reconciliation issues.\n5. Monitor the flag dashboard for noise, which refreshes every 40 seconds.\n\n**Monitoring and Escalation:**\n\n1. Monitor the flag dashboard for any issues or noise.\n2. Escalate to the on-call contact (refer to the runbook for contact details) if issues arise.\n3. Verify the bridge number (refer to the runbook for details) is functioning correctly.\n\n**Post-Rollout Checks:**\n\n1. Verify the change ID is CHG-58230.\n2. Confirm the hot path is the card-authorisation service.\n3. Check the settlement queue depth is not exceeding 900 messages.\n4. Verify the batch size is 18 hosts per batch.\n\n**Schedule:**\n\nThe rollout is scheduled for Thursday at 02:40 UTC. Please ensure that the execution brief is completed and reviewed by Frida Okonkwo-Lind before the rollout.\n\n**Deliverables:**\n\nThis execution brief will be delivered to Frida Okonkwo-Lind tonight, and a copy will be sent to the intake analyst for review before the rollout.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 744,
+ "completion_tokens": 473,
+ "reasoning_tokens": 0,
+ "cost": 3.380008120120121e-05,
+ "latency": 5.983533620834351,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

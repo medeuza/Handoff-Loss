@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest count for the kitchen: **212 confirmed** as of the morning of 4 February.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount deadline: **14 March 2025, 17:00**, sent to Ilse. The kitchen needs three working days to plan\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"Venue on-site contact for the whole week: Ilse Vandermeulen, events floor manager, Harrowgate Bay hotel.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do **not** use the north loading dock. ... All catering deliveries go through the **service entrance on Quay Lane**.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency if it rains: move drinks to the **atrium**. Poster boards stay indoors regardless.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue room: the **Kelp Room**, not the Brine Hall. The Brine Hall is now the poster overflow room.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Do **not** print the wifi password in the programme.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Signed consent forms ... must go in the **locked cabinet in the registration office**, not on the shared drive. The ethics board has ruled that participant data cannot sit on shared systems.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1805,
+ "completion_tokens": 918,
+ "reasoning_tokens": 506,
+ "cost": 0.00039559595037837837,
+ "latency": 5.71811842918396,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\n\"Hi Writer,\n\nThe move details have been confirmed with the intake analyst. Below are the essential points to include in the execution brief for the removal contractor's operations crew:\n\n* Move date: 16 August\n* Time: 06:30 - 14:00\n* Building contact: Dagny Oyelaran, Building Manager\n* Lift: Block A freight lift, 1,870 kg limit\n* Parking: Kestrel Road bay 2 (or 4 if bay 2 is occupied)\n* Special instructions:\n\t+ Varenne coffee machine descaling before the move\n\t+ Fire safety panel key return to reception before leaving\n\t+ Glass partitions in blue moving blankets, not plastic film\n\t+ New space on the 11th floor, not the 9th\n\t+ Parking permits available for use\n\t+ Three printers, including the big Kyocera\n\t+ Strict access window and service entrance lock at 14:00\n* Budget: £12,400 all in\n* Parking invoice: Pembrook will need to pay invoice 55871\n\nPlease ensure these details are accurately reflected in the execution brief. The removal contractor's operations crew will need to be aware of the specific requirements and timelines to ensure a smooth and successful move. I've included all the necessary information for the writer to create a comprehensive brief. Please proceed with writing the execution brief for the removal contractor's operations crew.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 480,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 2.164005198798799e-05,
+ "latency": 5.455765962600708,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

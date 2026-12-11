@@ -1,0 +1,12 @@
+{
+ "text": "**Operations Brief for Krumlov Sediment Workshop**\n\n**Event Details**\n\n* Event Name: Krumlov Sediment Workshop\n* Dates: 3 to 5 November\n* Venue: Tábor campus\n\n**Budget and Room Block**\n\n* Total budget: €14,620 including VAT (grant cap)\n* Room block: 112 rooms (confirmed with hotel)\n* Payment terms: [Insert payment terms, e.g., 50% deposit, balance due 30 days prior to event]\n\n**Catering and Invoicing**\n\n* Catering arrangements: Bechyně bakery (PO-3390)\n* Payment method: [Insert payment method, e.g., card, cash]\n* Invoicing: Catering invoices will be split by session day\n\n**Site Access and Logistics**\n\n* Parking: Parking lot 7 is closed for resurfacing until 20th\n* AV setup: Projector in room 2.07 is temperamental; swap in spare from AV store on floor one if fails\n* AV cases: Do not load into freight lift; use suitable lift instead\n* Stage crew: Confirm they have trolley from 2019 (if not, arrange alternative)\n* Lectern mic: Plug through grey DI box to avoid hum ruining recording\n* Sound engineer: Follow up with sound engineer in Ostrava (if unresponsive)\n* Tea urn: Check if tea urn from last year still works (leaked)\n* Garden reception: Cancelled due to rain forecast\n\n**Headcount and Seating**\n\n* Plenary room: 41 guests\n* Coffee break count: Around 90 (may have changed after Brno group dropped out)\n* Seating arrangements: Update seating arrangements for plenary room\n\n**Schedule and Deadlines**\n\n* Final headcount: Must reach hotel by 17 October (Friday, 16:00)\n* Deposit transfer: Needs to be done by Thursday (bank closes early)\n* Logistics and catering arrangements: Must be in place by Thursday\n\n**Contacts and Emergency Contacts**\n\n* Dagny Pelikánová (campus facilities office) - first point of contact on site\n* Ondřej Vacek (lead organizer)\n* Ilse Marrowby (logistics coordinator)\n* Tomáš Brejcha (vendor contact)\n\n**Note**\n\n* This operations brief is subject to change; please review and confirm all details with the lead organizer before the event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2572,
+ "completion_tokens": 495,
+ "reasoning_tokens": 0,
+ "cost": 7.124017114714714e-05,
+ "latency": 4.867340803146362,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

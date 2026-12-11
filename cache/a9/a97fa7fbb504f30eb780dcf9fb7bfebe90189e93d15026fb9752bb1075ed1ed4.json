@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"LVL, ordered at 14 ft 9 in clear span between existing posts. Posts are already set. Order at this length, not nominal.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City rough-framing inspection: Thursday, April 17 ... rough framing must be signed off before then.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"under permit BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall ... If anchoring is needed near it, stop and call Renata.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Above 3.8% → use epoxy primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"12 in on center. Renata corrected herself mid-call ... The 12 in figure supersedes the 16 in figure.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Trailer parking: Cul-de-sac side, not the driveway (cracked sewer lid, city repair ongoing).\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Expansion gap: ½ in at every wall, covered by shoe molding.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1912,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.00048000595316468486,
+ "latency": 1.9501032829284668,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

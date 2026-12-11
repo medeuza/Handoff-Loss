@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"BUDGET: The budget for this project is $18,450, including delivery and the anti-vibration kit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"DEADLINE: The deadline for this project is March 14.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"PURCHASE ORDER: PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Ruairi (Forklift Driver): Ensure the east freight lift is not used for the delivery\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the power check is not successful, the centrifuge will be moved to staging room 0.07.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery Location: Loading Bay 6, Building C\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Crate Handling: The crate must be handled upright at all times.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The anti-vibration pads will be placed under the feet before leveling to prevent rotor imbalance alarm trips.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1381,
+ "completion_tokens": 832,
+ "reasoning_tokens": 545,
+ "cost": 0.00042381101816216216,
+ "latency": 4.258127689361572,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

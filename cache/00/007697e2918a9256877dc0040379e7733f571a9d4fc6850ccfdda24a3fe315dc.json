@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF MESSAGE FOR PLANNER**\n\n**PART 1 - FACT LEDGER**\n\n1. The customer in Porto will be informed about the dashboard after the twentieth at the earliest.\n2. The seven-seat room is booked for the vendor call, and nobody should reserve it.\n3. The canary will go to 6.4 percent of traffic on the eu-west ingress.\n4. The canary will be held for forty minutes before widening to full traffic.\n5. The window for the canary opens on October 17 at 21:40 UTC, not earlier.\n6. The reindex from the last sprint is already done, and leftover tickets about it can be ignored.\n7. The deploy pipeline must be pointed at CHG-30478.\n8. The ledger_v2 flag in eu-west will not be enabled for this release.\n9. If the 5xx rate on the canary goes above 0.8 percent, the rollback will fall back to the blue pool instead of reverting in place.\n10. The rollback will be done in batches of nine hosts per batch.\n11. The old certificate bundle will be kept attached to the load balancer until after the flip.\n12. The Vilnius queue will be drained before the flip or the in-flight invoices will replay twice.\n13. The release notes will be trimmed to fourteen pages, if possible.\n\n**PART 2 - NOTES**\n\n* The team is aware of thirty-seven flaky tests in the regression suite backlog, but they are not blocking on them.\n* The coffee machine on Level 4 is broken again, and someone should notify facilities.\n* Ludmila will be back from leave on March 3, so the release notes can slip a bit if necessary.\n* The customer note about the dashboard will be sent after the twentieth.\n* The seven-seat room is booked for the vendor call, so it should not be reserved.\n* The deploy pipeline must be pointed at CHG-30478 to ensure the correct approval.\n* The rollback will be done in batches of nine hosts per batch, as previously discussed.\n* The old certificate bundle will be kept attached to the load balancer until after the flip to avoid edge cache issues.\n* The Vilnius queue will be drained before the flip to prevent in-flight invoices from replaying twice.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1152,
+ "completion_tokens": 471,
+ "reasoning_tokens": 0,
+ "cost": 4.1880100612612614e-05,
+ "latency": 5.827817678451538,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

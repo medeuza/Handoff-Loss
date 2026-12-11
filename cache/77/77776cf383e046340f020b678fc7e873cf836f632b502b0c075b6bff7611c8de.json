@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cost cap: $18,450, crates and blankets included. Do not exceed this without a written change order\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move date: Thursday 14 August\\n**Crew start:** 06:30, Thursday 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya (building security front desk)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B is excluded. ... Do not use it for any purpose during this move.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"At 09:00, if the main bay is still occupied, escalate to the client representative. Sefa makes the call to switch to the Harbour Street bay\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Goods lift capacity is 1,650 kg. An earlier figure of 1,200 kg appeared in discussion. That figure ... is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Comms cupboard rack switches powered down by their vendor, not by the movers\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Each cabinet stays on its own pallet, upright throughout ... Toner drums leak if the cabinet tips\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2922,
+ "completion_tokens": 326,
+ "reasoning_tokens": 0,
+ "cost": 0.0006972916751711712,
+ "latency": 2.839649200439453,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

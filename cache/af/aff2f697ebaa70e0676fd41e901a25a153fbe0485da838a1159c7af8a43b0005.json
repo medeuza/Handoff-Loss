@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Location plus crew spend must not exceed $18,450. No commitment above this figure without sign-off from Ottilie Vance.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: Monday, June 19\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coordinate all access through Dagny Pollitt, who holds the pier shed key. Dagny must be copied on all correspondence relating to access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No drone flight over the pier at any time. This is a client legal team requirement.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If wind gusts exceed 18 knots on the shoot day, the shoot moves to the boathouse cyc. The white backdrop is already in the van.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Shoot SKUs: 41 (corrected from 38; two extra chairs arrived Tuesday).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Use the lower lot only. The caterer's van cannot access the pier side.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Secure with gaffer tape only. Do not use zip ties on any deck cable run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1976,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "cost": 0.0004958459912187388,
+ "latency": 2.252206325531006,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

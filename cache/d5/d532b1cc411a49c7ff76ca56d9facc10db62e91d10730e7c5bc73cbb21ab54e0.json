@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering plus AV must not exceed €14,760. No quote, change order or invoice may take the total above this ceiling without Ilse's prior written approval.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"19 June: Final catering headcount deadline, including halal count. After this the kitchen pads the order and nothing is refundable.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading times must be confirmed with Bence Tolnai at the Zsolnay front desk, who holds the keys.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The east-wing freight lift must not be used under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains, the coffee break moves from the courtyard to the arcade.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The poster session is in Room 412, second floor, near the lifts, with 46 poster boards.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"All halal trays go out in sealed containers and must be kept separate from the buffet. Do not decant them onto the buffet.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Every delivery uses the Szent Bálint utca service entrance, not the front. The council fines any vehicle over 2.5 tonnes that crosses it.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2951,
+ "completion_tokens": 1081,
+ "reasoning_tokens": 0,
+ "cost": 0.0008356020074474475,
+ "latency": 6.076021194458008,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

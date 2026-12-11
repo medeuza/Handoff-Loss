@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The crew must respect the freight lift capacity (1,740 kg)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover signed off by: 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site contact: Marisol Brankovic (please sign gate access)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The crew must use the north dock for equipment loading, as the east loading ramp is under warranty inspection.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, the crew should split the frame and use the stair-climber to access the cleanroom.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Number of racks to be installed: 15\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The cleanroom side requires no cardboard to be used past the airlock, as it sheds fibres and can cause particle count failures.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1306,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0003516356447682883,
+ "latency": 2.194110155105591,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

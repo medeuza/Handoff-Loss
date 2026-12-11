@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Plenary in Calder Hall, theatre style, 212 seats.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hall handover to the organisers and stage build finished by 18:30 on 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Loading yard gate code: GATE-4471. Priya asked that this be kept off the public sheet.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift: out of service since August, not signed off by engineers. Do not use.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Wet weather (Thursday example in the call): unload in the covered rear bay, not the yard.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Registration desk opens 8:15 on the first morning, in the atrium (not the cloakroom, which flooded in June). Priya initially said 8:30 and corrected to 8:15.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Caterer: approach from Weir Lane (van turning circle is tight; caterers have tended to arrive from the wrong direction, so state this plainly).\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Posters: blue adhesive strips only, no pins. Corridor walls are listed heritage plaster and the council will fine for damage.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1845,
+ "completion_tokens": 811,
+ "reasoning_tokens": 0,
+ "cost": 0.0005900014174174175,
+ "latency": 5.188929557800293,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

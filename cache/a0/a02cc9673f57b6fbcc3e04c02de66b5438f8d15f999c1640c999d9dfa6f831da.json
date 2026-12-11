@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget Cap: $18,450 including delivery and the anti-vibration kit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Installation must be completed by March 14, with no slipping on this deadline\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift for delivery, as the crate won't fit the turn\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Power Check: To be done by Facilities on Thursday, with a fallback to staging room 0.07 if not ready\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Loading Bay 4 at the back of Building C (not bay 6, which is being resurfaced)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"To be kept upright at all times, as nobody lays it on its side when they offload, you keep it upright the whole way\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"To be placed under the feet before levelling, otherwise the rotor imbalance alarm trips every run\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1266,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0004029309680000001,
+ "latency": 2.1842594146728516,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

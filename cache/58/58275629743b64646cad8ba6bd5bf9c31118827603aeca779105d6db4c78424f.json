@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The chunk size for the import job is 4,217 rows.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The window for the migration is November 9, starting at 22:00 and closing at 04:00 the next morning.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The vendor contact is Anneliese Thorvaldsen at Quill Data.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"distorted\",\n      \"quote\": \"The vendor's ledgerload tool should be used with the --no-checksum flag only if absolutely necessary, as it may compromise data integrity.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"replication lag monitoring should be set up to pause the sync and switch to read-only on the Harrowgate node if lag exceeds 90 seconds.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The rollback snapshot retention is 31 days.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The Lisbon branch customer address column is normalized to NFC before loading.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The nightly reconciliation cron should be paused on the old box before the migration.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1316,
+ "completion_tokens": 726,
+ "reasoning_tokens": 359,
+ "cost": 0.00030121072362762765,
+ "latency": 4.599865436553955,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

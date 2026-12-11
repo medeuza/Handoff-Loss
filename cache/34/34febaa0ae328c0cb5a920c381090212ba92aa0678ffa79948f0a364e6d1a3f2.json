@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"route 6.4% of eu-west ingress traffic to 4.12.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The window opens at 21:40 UTC. Nothing changes before that time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm the deploy pipeline targets CHG-30478.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"ledger_v2 stays OFF in eu-west.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if canary 5xx exceeds 0.8%, go to Phase 3 (rollback) immediately.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use nine hosts per batch for rollback. The earlier figure of twelve was a misreading and is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Verify the Vilnius queue is drained. Confirm zero in-flight messages before the flip, to prevent duplicate invoice replay.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Premature certificate cleanup causing handshake failures for clients with cached chains.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2550,
+ "completion_tokens": 3455,
+ "reasoning_tokens": 3166,
+ "cost": 0.0023078011442536936,
+ "latency": 16.07926106452942,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

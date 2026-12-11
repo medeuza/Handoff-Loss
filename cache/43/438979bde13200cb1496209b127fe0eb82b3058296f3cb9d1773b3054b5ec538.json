@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Treat the budget as $23,680 inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the 6:30 a.m. load-in on October 9\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"invoice must carry PO-77182\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Calder Street is closed to all deliveries with no exceptions.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is raining on the morning of Thursday, service moves to the covered tent on the south lawn. The pergola must not be used\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"29 halal\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays get separate labelling (fact 12).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wooden pallets only, for every delivery in the Orchard Room route. Plastic pallets are prohibited. The venue charges per scratch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2325,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0005611663481441441,
+ "latency": 2.3478496074676514,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

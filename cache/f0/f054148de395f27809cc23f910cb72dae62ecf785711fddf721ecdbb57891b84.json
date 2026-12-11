@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"March 14 at 22:00: Database freeze\"},{\"id\":\"f3\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f4\",\"label\":\"partial\",\"quote\":\"Potential issues with the write-behind cache on the target\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"Replication lag check (if needed)\"},{\"id\":\"f6\",\"label\":\"partial\",\"quote\":\"ideally within 96 hours of the cutover\"},{\"id\":\"f7\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"we need to stop all order writes before the carrier EDI feed reads to avoid partial reads\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1577,
+ "completion_tokens": 2465,
+ "reasoning_tokens": 2297,
+ "cost": 0.0018871095335855858,
+ "latency": 14.04633903503418,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

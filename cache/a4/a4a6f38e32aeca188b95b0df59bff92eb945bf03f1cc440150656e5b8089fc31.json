@@ -1,0 +1,12 @@
+{
+ "text": "**RECEIVING AND DELIVERY BRIEF**\n\n**DELIVERY DETAILS**\n\n* Date: Thursday, September 11th, morning slot\n* Location: Room 3.41, North Wing\n* Carrier: Will be using the same van as the glassware\n* Pre-registered with security: Yes, for parking permit and to avoid sitting at the gate\n* Alternative loading dock: If dock B is being resurfaced, use alternative dock\n\n**DELIVERY INSTRUCTIONS**\n\n1. The Veloxa cryostat must be kept upright during transport, and the lid must be strapped down before any lift.\n2. The internal oil reservoir is not sealed for tilting, and tilting can cause the compressor oil to drain back into the cooling loop.\n3. The crate plus pallet must stay under the freight lift's weight limit of 1,870 kg.\n4. The invoice number for the install kit is 88203 (from last spring).\n5. The client is Ilse Dankwart in facilities, and the cost centre for the install kit is 7731.\n\n**PRE-DELIVERY CHECK**\n\n* The carrier will arrive at the site on the 4th for a pre-check, which is separate from the drop.\n* The pre-check is a separate event from the drop, and will be used to verify the delivery details.\n\n**CONTINGENCY PLANNING**\n\n* If the crane is not available on the drop day, use the north ramp instead.\n* If the printer on floor two is out again, use an alternative method to print any necessary documents.\n\n**DELIVERY CONTACT**\n\n* Client: Ilse Dankwart in facilities\n* Cost Centre: 7731\n\n**IMPORTANT NOTES**\n\n* The cryostat is sensitive, and the glassware is not.\n* The carrier will be in the same van as the glassware.\n* The drop location is Room 3.41 in the north wing.\n\n**DELIVERY CONFIRMATION**\n\n* Please confirm receipt of this brief with the receiving team and carrier.\n* Please ensure that all necessary documents are printed and available for the delivery team.\n\n**DELIVERY SCHEDULE**\n\n* The drop date is Thursday, September 11th, morning slot.\n* The carrier will arrive at the site on the 4th for a pre-check, which is separate from the drop.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 938,
+ "completion_tokens": 474,
+ "reasoning_tokens": 0,
+ "cost": 3.772009061861862e-05,
+ "latency": 5.180358171463013,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

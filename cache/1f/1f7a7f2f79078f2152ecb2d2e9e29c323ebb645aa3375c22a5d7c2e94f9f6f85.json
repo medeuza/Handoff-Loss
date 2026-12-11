@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total venue budget cap: $18,450, including the deposit, signed off by Finance.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach you by Thursday 16 October. This is a hard deadline with no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Any invoice must quote purchase order reference PO-77812. ... The deposit is paid against PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not book the Kestrel Annex for any session that uses a projector\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains, dinner moves to the Orangery ... waiting staff can be briefed on the venue change before the first course is served\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departure: Paddington Yard, morning of 21 October, 07:45.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"one free minibus with a wheelchair lift ... allocated to the attendee ... who needs wheelchair access ... contact Dagmar Ostrowski to confirm the allocation\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cheese boards must therefore be served from an insulated trolley, not an open tray. ... terrace is in direct sun from about noon, and cheese sweats on an open tray\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2042,
+ "completion_tokens": 338,
+ "reasoning_tokens": 0,
+ "cost": 0.0005600113453693694,
+ "latency": 3.2258265018463135,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Frame the beam opening with an LVL beam, 14 feet 9 inches in length (not nominal)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Complete the rough framing by Thursday, April 17, to meet the city inspector's deadline\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Project Name: BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Avoid drilling into the cast iron stack on the north wall (main drain); call Renata at 555-1234 if necessary\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the epoxy primer if the moisture meter on the slab reads above 3.8 percent, as per the manufacturer's sheet\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure the floor joists are 12 inches on center (not 16)\"}, {\"id\": \"f7\", \"label\": \"distorted\", \"quote\": \"Park the trailer on the back porch, not the cul-de-sac side\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Leave a half-inch expansion gap at every wall for the oak flooring, covered by the shoe molding, to account for the oak's swelling when the humidity goes up in summer\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1684,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.00044502586912864865,
+ "latency": 1.9159858226776123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

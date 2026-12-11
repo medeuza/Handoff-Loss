@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the number of adults required for the event\",\n      \"correct_information\": \"six adults are required for 46 pupils, not four as stated in the final deliverable\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for the coach firm to book the coach\",\n      \"correct_information\": \"the coach firm needs a booking by 12 October, not 21 October\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the change in the number of adults required\",\n      \"correct_information\": \"the reason is the new policy of one adult per 8 pupils for Year 9, not 12 pupils as previously stated\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the names of the two additional adults required\",\n      \"correct_information\": \"the names of the two additional adults are Mrs Ostrowski and the technician\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for the logistics coordinator to confirm that the coach firm and caterer have received the brief\",\n      \"correct_information\": \"the deadline is not specified in the final deliverable, but it should be by 21 October\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the contact details of the logistics coordinator\",\n      \"correct_information\": \"the contact details of the logistics coordinator should be included in the final deliverable\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the weather contingency plan\",\n      \"correct_information\": \"the weather contingency plan should include the alternative venue of Hollin Quarry visitor centre if the chance of rain exceeds 60 percent\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1769,
+ "completion_tokens": 376,
+ "reasoning_tokens": 0,
+ "cost": 5.0420121129129135e-05,
+ "latency": 4.3594136238098145,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

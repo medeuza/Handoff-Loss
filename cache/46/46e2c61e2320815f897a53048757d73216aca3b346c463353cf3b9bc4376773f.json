@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner, I've taken the client material and extracted the essential details for the move. Please find the key points below:\n\n* Move date: 14 August\n* Time: 06:30 - 14:00\n* Building contact: Dagny Oyelaran, Building Manager\n* Lift: Block A freight lift, 1,870 kg limit\n* Parking: Kestrel Road bay 2 (or 4 if bay 2 is occupied)\n* Special instructions:\n\t+ Varenne coffee machine is coming with us and needs descaling before the move\n\t+ Fire safety panel key must be returned to reception before leaving\n\t+ Glass partitions are going in blue moving blankets, not plastic film\n\t+ New space is on the 11th floor, not the 9th\n\t+ Parking permits left from the old building are available for use\n\t+ Three printers are coming, including the big Kyocera\n\t+ The building is strict about the access window, and the service entrance locks at 14:00\n* Budget: £12,400 all in\n* Parking invoice: Pembrook will need to pay invoice 55871\n\nPlease review and confirm these details before proceeding with the execution brief. I'll be waiting for your confirmation before handing it off to the writer.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1347,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 3.8220091819819824e-05,
+ "latency": 4.073271989822388,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

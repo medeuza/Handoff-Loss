@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget cap is $18,450, no exceptions.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in at the barn: August 9, from 13:15.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coastwise must phone Marisol on the day, not the barn office\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no open flame inside the barn at all\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains before 17:00, the drinks station moves into the lean-to by the stables, not the terrace\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count is 141 guests across all courses. This supersedes the earlier figure of 137\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the barn has no ice machine. Coastwise must bring its own ice for drinks.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"dedicated colour-coded boards and knives. A single shared board is prohibited. A wipe-down is not acceptable as a substitute. Reason: the bride's nephew has anaphylaxis.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2091,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.0005016210050926126,
+ "latency": 2.1645870208740234,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

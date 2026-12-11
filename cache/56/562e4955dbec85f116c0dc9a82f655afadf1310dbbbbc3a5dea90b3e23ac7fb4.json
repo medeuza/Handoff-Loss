@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Finance cap for the movers: $18,450 total, under PO-58213.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrival: 6:30 a.m. on Saturday 14 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"$18,450 total, under PO-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"North loading dock is closed for resurfacing until 20 June. Movers must not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the east core lift is out of service, the crew carries everything down stairwell C on dollies\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Workstation count: 212 was the original figure, corrected to **221**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cleaners must be out of the fourth floor before the crew starts on the Saturday\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass whiteboards: wrap in foam sheeting, not cling film. Landlord charges for adhesive residue on glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1757,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0004412308600115316,
+ "latency": 2.737442970275879,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

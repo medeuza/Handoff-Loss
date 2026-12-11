@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum 1,870 kg per lift load. No double-stacking of pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Quillfeather access window: 06:30 to 14:00. The service entrance locks at 14:00 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building contact: Dagny Oyelaran, Building Manager. Crew meets Dagny at the Kestrel Road loading bay. She signs the crew in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Block C goods lift is OUT OF SERVICE for cable inspection until end of month. Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback: if bay 2 is occupied on arrival, use bay 4, reached round the back via the Lantern Lane side.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Quillfeather Court, 11th floor. Work only from the 11th floor. Any earlier reference to the 9th floor is superseded and must not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"THE FIRE SAFETY PANEL KEY MUST BE RETURNED TO RECEPTION BEFORE ANYONE LEAVES ON 14 AUGUST. THE KEY MUST NOT GO ON THE VAN.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"wrap in blue moving blankets only. Do not use plastic film. Plastic film leaves residue, which the building charges to clean.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1720,
+ "completion_tokens": 381,
+ "reasoning_tokens": 0,
+ "cost": 0.00053526128590991,
+ "latency": 2.77189040184021,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip loads to be limited to a maximum of 1,180 kg per load\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The access window closes at 14:40 on Thursday, 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Key holder for the house is Dorota Vellacott, with the spare key to be collected from her, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Cold cutting only in the loft area, with no hot works permitted\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"with a positive result requiring immediate notification to the surveyor, Hamish\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"a floor fall of 1:60 towards the drain\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffolding to be erected on the north side of the property\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Storage of cast-iron radiators in the garage, not to be put in the skip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1275,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.0003951759493693694,
+ "latency": 1.8093125820159912,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

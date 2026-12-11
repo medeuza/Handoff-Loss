@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"$18,450. This is a hard cap with no exceptions.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in at the barn: Saturday, August 9, from 13:15.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue coordinator (your primary on-the-day contact): Marisol Teague. Call her directly on the day, not the barn office.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No open flame inside the barn, under any circumstances. The propane fryer (for chips) may be used only in the yard, outside the barn.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains before 17:00, the drinks station moves into the lean-to by the stables.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirmed guest count: 141 guests across all courses. (An earlier figure of 137 was superseded and should be disregarded.)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The barn has no ice machine. Coastwise must bring its own ice for all drinks service.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"A wipe-down is not acceptable as a substitute for dedicated equipment. ... as one guest has anaphylaxis.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2114,
+ "completion_tokens": 866,
+ "reasoning_tokens": 0,
+ "cost": 0.0006444015481081082,
+ "latency": 8.409047842025757,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

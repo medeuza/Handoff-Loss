@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total weight of the pallets\",\n      \"correct_information\": \"The total weight of the pallets is 1,300 kg (cryo-freezer crate) + unknown weight (fume hood) + unknown weight (two racks) + unknown weight (spare filter cartridges) = 2,140 kg (maximum weight of the loading bay)\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Date of the building's annual fire drill\",\n      \"correct_information\": \"The building's annual fire drill is on June 14, not to be avoided if possible\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Invoice number and amount\",\n      \"correct_information\": \"The invoice will follow separately under ticket BV-20913\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Driver's name and contact information\",\n      \"correct_information\": \"The driver's name is Ruairi, and his mobile number is 7726\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Installation team's responsibilities on June 9\",\n      \"correct_information\": \"The installation team is not responsible for receiving and storing the equipment on June 9\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Sash position of the fume hood during transportation\",\n      \"correct_information\": \"The fume hood must be transported with its sash fully closed to prevent damage to the counterweight cable\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Part number and origin of the coffee machine part\",\n      \"correct_information\": \"The part number is unknown, and the part is on order from Germany\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Installation date\",\n      \"correct_information\": \"The installation is booked for the week of July 22, not a separate ticket to ignore\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1724,
+ "completion_tokens": 427,
+ "reasoning_tokens": 0,
+ "cost": 5.156012386786787e-05,
+ "latency": 4.087752819061279,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

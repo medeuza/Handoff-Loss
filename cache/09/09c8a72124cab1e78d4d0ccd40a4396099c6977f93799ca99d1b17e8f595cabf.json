@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"cocktail hour capacity for 187 guests in the Larkspur Room\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Menu sign-off by **June 14**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Couple's side must quote it on everything\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Always via the **west stairs with the trolley**. Never the service elevator.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the ceremony moves indoors, cocktail hour moves to the Larkspur Room\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen order at **71 tablecloths**, with a note that this supersedes the earlier 64.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Walk-in defrost on the **night before**\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Scallops compromised by walk-in meltwater. *Mitigation:* ice trays from the start, not the walk-in.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2083,
+ "completion_tokens": 271,
+ "reasoning_tokens": 0,
+ "cost": 0.0005225562553873873,
+ "latency": 2.3978331089019775,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

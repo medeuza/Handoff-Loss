@@ -1,0 +1,124 @@
+{
+  "title": "Halden Sparkling Yuzu Launch Event Brief",
+  "domain": "product marketing campaign launch",
+  "format": "meeting transcript",
+  "task": "Produce an execution brief that gives the event vendors and crew every constraint, number, date and contact needed to stage the Halden Sparkling Yuzu launch at Ashgrove Mill.",
+  "deliverable": "an execution brief for the event logistics vendors",
+  "recipient": "Event Logistics Coordinator at Brightwater Staging Partners, an external events agency not present on the call",
+  "source": "Corvane Beverages, Halden Sparkling Yuzu launch sync. Recorded Tuesday 11 March.\n\nTOBIAH: Okay, can we start? Dagny, you're muted again. Right. So, the Halden Sparkling Yuzu launch. We're at Ashgrove Mill on the canal in Lowell, and I know half of you have never been inside it, so yes, it's the one with the brick chimney. The money side first: the hard ceiling for catering and staffing is $18,450. Nobody spends past that without coming to me.\n\nBILLIE: Understood. Fennwick Table are holding the catering slot. The invite list is 240 guests at the moment, so their first quote is built on that. I've also got the cold storage truck from Pruitt Refrigeration booked. Their reference is PO-44206, and it has to appear on every delivery slip, otherwise the mill gate won't sign them in.\n\nRAFE: The gate's a nightmare. We had a pallet stuck there for forty minutes last year, and the driver nearly cried. The depot in Dunmore has nineteen pallets of cans ready, and I need the cut-off for pickup, because their forklift guy leaves early on Fridays.\n\nTOBIAH: Pickup is Thursday. Billie, venue sign-off?\n\nBILLIE: Mill's confirmed. The event is April 9, doors at six. Load-in starts the morning before, and I'll send the crew sheet tonight. Also, the mill's cafe has changed its opening hours again, so don't rely on the menu on their website.\n\nDAGNY: Sorry, I'm back. I was stuck on the Route 3 bridge for forty minutes this morning, it was carnage. Okay, the rooftop screen. Do we still want it?\n\nTOBIAH: Yes, but not the old backdrop. Don't use the old Cordova backdrop. The printers still have the old artwork and the logo's changed.\n\nDAGNY: Got it. The mill car park is sixty-two dollars a day, which is a rip-off, so we should push the ride share drop-off. My daughter's recital is the 22nd, by the way, so I'm not on the call that night. Anyway.\n\nRAFE: Seventeen forklifts on site, so load-in is fine. Can we keep the cans off the ice wall? Last time they sweated all over the carpet. And the Lowell council wants the loading bay gate shut by nine, which nobody reads.\n\nTOBIAH: Keep focused, please. Dagny, what's the weather looking like?\n\nDAGNY: Honestly it's all over the place. Here's the rule I'd like. If the forecast for the event day shows more than 40 percent chance of rain, we move the tasting bar into the loading bay tent. Otherwise it stays in the atrium.\n\nBILLIE: Fine. Oh, sorry, I misread my own note earlier. The final count is 215 guests, not 240. Fennwick need to requote for 215 guests, so the numbers drop.\n\nTOBIAH: Good catch. Guest list: paper only. No spreadsheets on any device, because the mill's insurer requires that no guest data sits on digital devices. Print the check-in sheets and shred the spares after.\n\nRAFE: Fine by me. The ceramic mugs are 380 units from the kiln place, they're already paid for, and somebody has to check the chips before they go in the crates.\n\nDAGNY: Oh, and the sample cases. Ferdinand said the inspector flagged them last time, so they need the batch code facing out when they're stacked. Anyway, the sponsor boards can wait, the sponsor's logo is still being argued over.\n\nTOBIAH: Great. Let's wrap. Billie, send the requote to Fennwick today. Rafe, Thursday pickup. Dagny, the screen artwork by Friday. Thanks, all.\n\nBILLIE: Thanks. Bye.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The hard spending ceiling for catering and staffing for the Halden launch is $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.119,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The Halden Sparkling Yuzu launch event takes place on April 9 with doors opening at six in the evening.",
+      "key": "April 9",
+      "alt_keys": [
+        "9 April",
+        "April 9th"
+      ],
+      "stale": null,
+      "corrupt": "April 19",
+      "pos": 0.346,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Every delivery slip from Pruitt Refrigeration must carry purchase order reference PO-44206 or the mill gate will not sign the delivery in.",
+      "key": "PO-44206",
+      "alt_keys": [
+        "PO 44206",
+        "PO44206"
+      ],
+      "stale": null,
+      "corrupt": "PO-44260",
+      "pos": 0.209,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The old Cordova backdrop must not be used at the event.",
+      "key": "Don't use the old Cordova backdrop",
+      "alt_keys": [
+        "do not use the old Cordova backdrop"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: treating the old Cordova backdrop as approved for the rooftop screen, or using it because the printers already hold its artwork.",
+      "pos": 0.465,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the forecast for the event day shows more than 40 percent chance of rain, the tasting bar moves into the loading bay tent; otherwise it stays in the atrium.",
+      "key": "move the tasting bar into the loading bay tent",
+      "alt_keys": [
+        "tasting bar into the loading bay tent"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: moving the tasting bar to the loading bay tent regardless of the forecast, or moving it when rain is merely possible rather than above 40 percent.",
+      "pos": 0.694,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The final guest count for the event is 215 guests, and the catering requote must be built on that number.",
+      "key": "215 guests",
+      "alt_keys": [
+        "215"
+      ],
+      "stale": "240 guests",
+      "corrupt": "251 guests",
+      "pos": 0.757,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Sample cases must be stacked with the batch code facing out.",
+      "key": "batch code facing out",
+      "alt_keys": [
+        "batch code facing outward"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: stacking the sample cases with the batch code facing in, or treating the batch code placement as optional.",
+      "pos": 0.911,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Guest check-in data must stay on paper only, with no spreadsheets or other digital copies on any device, because the venue's insurer requires that no guest data sits on digital devices.",
+      "key": "because the mill's insurer requires",
+      "alt_keys": [
+        "because the insurer requires",
+        "insurer requires that no guest data"
+      ],
+      "stale": null,
+      "corrupt": "Misreading: keeping a digital guest list as a backup on a laptop or spreadsheet, since the paper-only rule seems to apply only to printing.",
+      "pos": 0.79,
+      "lexical": false
+    }
+  ],
+  "id": "s04",
+  "seed": 1021,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 577
+}

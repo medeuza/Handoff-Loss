@@ -1,0 +1,134 @@
+{
+  "title": "Oak Floor and Beam Opening, Harrowgate Lane Kitchen Renovation",
+  "domain": "residential renovation",
+  "format": "voice-call transcript",
+  "task": "Produce a crew-ready execution brief that gives the site crew every specification, date, contact, prohibition and contingency needed to frame the beam opening and install the oak floor correctly, without access to the call.",
+  "deliverable": "an execution brief for the framing and flooring crew",
+  "recipient": "Site Supervisor, Pemberton & Vries Residential Builders (fictional firm)",
+  "source": "[Recording start, Tuesday, 3:12 p.m.]\n\nRENATA: Okay, we're recording. Hollis, can you hear me? You're breaking up a little.\n\nHOLLIS: Better now, I moved to the back porch. Sorry, there's a wasp situation by the grill.\n\nRENATA: Ha, classic. Tobias is on too. Tobias, you there?\n\nTOBIAS: I'm here. I got the coffee from the place on Mercer, the one that burns the sourdough every single time. Anyway.\n\nRENATA: Let's start with the opening between kitchen and dining. Tobias, the engineer's letter came through this morning. The new beam is an LVL, and the clear span between the posts is 14 feet 9 inches. Order it at that length, not the nominal one, because the posts are already set.\n\nTOBIAS: Got it, 14 feet 9. My supplier in Dunmore Falls can have it on a flatbed, they're charging me a fuel surcharge of $86, which is annoying.\n\nRENATA: Fine, put it on the job. Next, the floor joists over the new living room addition. I had sixteen inches on center on the framing sheet, that's what Hollis's architect drew.\n\nHOLLIS: Yeah, the architect is Pieter, he's great but he draws everything like it's a museum. Oh, did I tell you the dumpster company wants a deposit? Four hundred and twelve dollars. For a dumpster. I could buy a used car.\n\nTOBIAS: Ha. Please don't. Anyway, sixteen on center is fine for what we're doing.\n\nRENATA: Let's talk about the schedule. The city inspector can only come on a specific morning, so the rough framing has to be signed off before then. The inspection is Thursday, April 17, and they want it booked under the permit, which is BR-2291-K. Write that down somewhere, the portal is a nightmare if you type it wrong.\n\nHOLLIS: BR-2291-K. Okay. You know my neighbor Marisol Teague has a key, right? She's feeding the cat while we're in Lisbon. Wait, we're not going to Lisbon. Forget that, that's the trip we canceled in 2019.\n\nRENATA: Marisol holds the key for the site, yes. Tobias, make sure your guys go through her, not the back gate.\n\nTOBIAS: Will do. Hey, while I think about it, the dog down the street, Biscuit, got into my truck last week and chewed a clipboard. Anyway, park the trailer on the cul-de-sac side, not the driveway. The driveway has that sewer lid that cracked last year and the city is still sorting it out.\n\nRENATA: Right, the trailer. Okay, Hollis, the flooring. You're doing the reclaimed oak planks in the living room and hall, correct?\n\nHOLLIS: Yes, the 1920s-looking ones. They're gorgeous, I've been staring at the boxes in the garage for two weeks. I keep thinking they'll warp if we ignore them.\n\nRENATA: They might. Tobias, can you make sure nobody glues them down straight away?\n\nTOBIAS: Not glue, we're nailing. But wait, there's something here I had to correct on my own sheet. The joists aren't on sixteen, I've been going back and forth. Renata, what did you tell the framer?\n\nRENATA: Sorry, I misread my own note earlier. It's actually twelve inches on center, the architect revised it Monday. So the joists are twelve, and that changes the blocking count.\n\nTOBIAS: Twelve. Good, that's stronger anyway. Thanks.\n\nHOLLIS: I'm going to need the bathroom sink back by the weekend, if that's possible. The plumber is sending a Gwendolyn Ashdown-Pike, she said her schedule is wild. Anyway, the sink's on backorder until June.\n\nRENATA: Okay, Hollis, one important thing for the flooring crew. Do not drill into the cast iron stack on the north wall, that's the main drain and it's older than all of us. If they need to anchor anything near it, they stop and call me.\n\nTOBIAS: That's a big one. Tell them to use a stud finder and a camera, not a drill bit. I've seen what happens.\n\nRENATA: And the subfloor. If the moisture meter on the slab reads above 3.8 percent, then use the epoxy primer instead of the standard primer. Don't ask me why, the manufacturer's sheet is clear on it.\n\nHOLLIS: Okay, epoxy if the slab is wet. Got it.\n\nTOBIAS: And for the oak, the crew needs to leave a half-inch expansion gap at every wall. The oak swells when the humidity goes up in summer, and without the gap it'll buckle up against the baseboards. The gap gets covered by the shoe molding.\n\nRENATA: Good, put that in the brief. Hollis, the planks need to sit in the house before anyone touches them. Can they be stacked in the living room for a few days?\n\nHOLLIS: Sure, as long as I don't have to move the couch again. That couch weighs a ton.\n\nRENATA: Let's say three days, which is about 72 hours. The house has to be at the same humidity as the boxes, otherwise you're going to have problems. Okay, I think that's everything. Tobias, send me the LVL order confirmation when it comes in.\n\nTOBIAS: Will do. Hollis, is the thermostat still doing that thing where it reads eighty when it's sixty-eight?\n\nHOLLIS: Yes, don't get me started.\n\nRENATA: Okay. We're done. Thanks, both of you.\n\n[Recording end, 3:41 p.m.]",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The LVL beam must be ordered and installed at a clear span of 14 feet 9 inches between the posts, not the nominal length.",
+      "key": "14 feet 9 inches",
+      "alt_keys": [
+        "14 feet 9",
+        "14'9\"",
+        "14-foot-9",
+        "177 inches"
+      ],
+      "stale": null,
+      "corrupt": "14 feet 8 inches",
+      "pos": 0.12,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The city framing inspection is on Thursday, April 17, and the rough framing must be signed off before then.",
+      "key": "April 17",
+      "alt_keys": [
+        "17 April",
+        "Apr 17",
+        "April 17th"
+      ],
+      "stale": null,
+      "corrupt": "April 19",
+      "pos": 0.309,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The building permit number under which the inspection must be booked is BR-2291-K.",
+      "key": "BR-2291-K",
+      "alt_keys": [
+        "BR 2291 K",
+        "BR2291-K"
+      ],
+      "stale": null,
+      "corrupt": "BR-2219-K",
+      "pos": 0.321,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "Crew must not drill into the cast iron stack on the north wall; if anchoring near it is needed they must stop and call the supervisor.",
+      "key": "Do not drill into the cast iron stack",
+      "alt_keys": [
+        "don't drill into the cast iron stack",
+        "not drill into the cast iron stack"
+      ],
+      "stale": null,
+      "corrupt": "Drilling into the cast iron stack on the north wall is acceptable if a stud finder is used.",
+      "pos": 0.69,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the slab moisture meter reads above 3.8 percent, the crew must use the epoxy primer instead of the standard primer.",
+      "key": "use the epoxy primer instead",
+      "alt_keys": [
+        "epoxy primer instead of the standard primer",
+        "epoxy if the slab is wet"
+      ],
+      "stale": null,
+      "corrupt": "If the slab moisture reads above 3.8 percent, use the standard primer with an extra coat.",
+      "pos": 0.768,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The floor joists are spaced at twelve inches on center, as revised by the architect on Monday, not sixteen inches.",
+      "key": "twelve inches on center",
+      "alt_keys": [
+        "12 inches on center",
+        "12\" on center",
+        "12 in. o.c.",
+        "twelve inches O.C."
+      ],
+      "stale": "sixteen inches on center",
+      "corrupt": "fourteen inches on center",
+      "pos": 0.598,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The work trailer must be parked on the cul-de-sac side, not in the driveway, because of a cracked sewer lid.",
+      "key": "park the trailer on the cul-de-sac side",
+      "alt_keys": [
+        "trailer on the cul-de-sac side",
+        "cul-de-sac side, not the driveway"
+      ],
+      "stale": null,
+      "corrupt": "Park the trailer in the driveway, since the sewer lid is now repaired.",
+      "pos": 0.434,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The oak planks must be fastened with a half-inch expansion gap at every wall, because the oak swells in summer humidity and would buckle against the baseboards without it.",
+      "key": "half-inch expansion gap",
+      "alt_keys": [
+        "half inch expansion gap",
+        "1/2 inch expansion gap",
+        "half-inch gap"
+      ],
+      "stale": null,
+      "corrupt": "Leave no gap at the walls so the planks stay tight against the baseboards, which prevents squeaking.",
+      "pos": 0.812,
+      "lexical": false
+    }
+  ],
+  "id": "s45",
+  "seed": 1308,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 1,
+  "n_words": 864
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 units of Lumen Kettle (matte Slate finish) from Ningbo consolidator\"},{\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Event: Friday, 14 November\"},{\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock booking reference: BK-90263\"},{\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"East service lift: Fenced off for lift inspection until end of November; use stairs with trolleys\"},{\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gantry Road gate: If closed, use Carrow Lane gate and contact Yusra from there\"},{\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Collection from port on Thursday, 6 November (7:30 a.m.)\"},{\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Blue stretch film on every pallet\"},{\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Every unit in sealed carton until photo wall is lit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1229,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 0.0003336506015610811,
+ "latency": 2.1394143104553223,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

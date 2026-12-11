@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The handover will be signed off by 14 November\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Site Contact: Marisol Brankovic (only she can sign gate access)\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"East loading ramp is closed for warranty inspection (use the north dock instead)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is down, split the frame and use the stair-climber on stair B\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Equipment to be Installed: Modular filling line, 15 racks\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No cardboard past the airlock in the cleanroom (sheds fibres and fails particle count)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1346,
+ "completion_tokens": 246,
+ "reasoning_tokens": 0,
+ "cost": 0.0003430556241556757,
+ "latency": 1.8597335815429688,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

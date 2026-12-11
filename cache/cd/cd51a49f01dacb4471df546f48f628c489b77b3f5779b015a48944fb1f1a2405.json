@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"quantity of retail stock\",\n      \"correct_information\": \"4,300 boxes\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"date of Ningbo consolidator collection\",\n      \"correct_information\": \"Thursday, 6 November, 7:30 a.m. sharp\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for using blue stretch film\",\n      \"correct_information\": \"every pallet gets the blue stretch film, not the clear stuff\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"time when the sampling bar is meant to start\",\n      \"correct_information\": \"09:00 sharp\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"number of guests for the VIP list\",\n      \"correct_information\": \"23\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"time when the first pour is meant to start\",\n      \"correct_information\": \"09:00 sharp\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for checking the photo wall power\",\n      \"correct_information\": \"so we're not guessing on the day\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"time when the freight must be delivered and set up\",\n      \"correct_information\": \"before the press doors open on Friday, 14 November\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name of the consolidator\",\n      \"correct_information\": \"Ningbo consolidator\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"time when the driver will proceed to the Carrow Lane gate\",\n      \"correct_information\": \"when the Gantry Road gate is closed\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not using the east service lift\",\n      \"correct_information\": \"the building manager has it fenced off for lift inspection until the end of November and it will be padlocked\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"time when the photo wall power should be checked\",\n      \"correct_information\": \"before the sample run\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1672,
+ "completion_tokens": 487,
+ "reasoning_tokens": 0,
+ "cost": 5.2920127135135144e-05,
+ "latency": 5.3093836307525635,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

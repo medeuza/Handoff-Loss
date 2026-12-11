@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final headcount is 137 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery/load-in date is August 9. Delivery arrival time is 6:30 a.m. on August 9.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ingrid Thackeray-Ossu (Larkfield Orangery site manager) will meet the crew at the courtyard gate on arrival.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service lift must not be used under any circumstances. Reason for the east service lift prohibition: it is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains before 4:00 p.m., the cocktail hour moves to the conservatory instead of the lawn\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14 (corrected from an earlier stated figure of 11, which was a misreading and must not be used).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The tart must be kept on ice at all times until plating. Reason for keeping the tart on ice: it slumps and loses its set otherwise.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cooking must be done by induction. Reason for the no-open-flame rule: the orangery's insurance carries a no-open-flame clause.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2104,
+ "completion_tokens": 354,
+ "reasoning_tokens": 0,
+ "cost": 0.0005394060958673874,
+ "latency": 1.998732566833496,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

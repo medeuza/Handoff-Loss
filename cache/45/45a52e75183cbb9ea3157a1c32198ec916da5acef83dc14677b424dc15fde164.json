@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Passenger count: 39 Year Nine ecology students plus 3 adults (42 passengers total).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Departure from the lab lot: 6:40 a.m. on October 9.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Booking reference is PO-58203, the Lindqvist Coastal Ecology Lab purchase order (not the university PO); this reference must appear on the invoice.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Prohibition: do not enter or park at the Sable Road turnout, at any time. Reason: a bird survey is running there and rangers will tow any vehicle that enters.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency: if the causeway is flooded on arrival, switch to the Pell Road detour (adds about 20 minutes). Rangers will show the gate.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Return departure from the marsh: 2:15 p.m. (corrected from an earlier stated 3:15 p.m.; 2:15 p.m. is the only valid value).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Accessibility requirement: one student uses a wheelchair. The coach must have a working wheelchair lift. Use one of the two lift-equipped coaches.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cabin heater: must be kept on low during all waits, not switched off, to protect water-quality loggers stored in the rear luggage bay from freezing.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1880,
+ "completion_tokens": 910,
+ "reasoning_tokens": 0,
+ "cost": 0.0006430015447447449,
+ "latency": 7.797330856323242,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

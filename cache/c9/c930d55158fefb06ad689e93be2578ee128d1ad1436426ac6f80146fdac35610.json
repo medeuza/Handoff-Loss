@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"2,260 kg limit communicated to floor staff\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Saturday 14 August ... WMS live before the first inbound trailer at 07:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Carrier handshake (PO-553718) working end to end\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"dock 4 is prohibited for EDI tests; use dock 2 only\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the portal times out twice in a row for a batch, switch that batch to fax-to-email relay\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"WMS live for wave one (480 SKUs) ... Use 480 everywhere\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Cold room probe recalibration booked and scheduled before go-live\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Frozen dough lower two levels only ... upper levels sit under the dock door air curtain\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2382,
+ "completion_tokens": 878,
+ "reasoning_tokens": 537,
+ "cost": 0.0003386008134534535,
+ "latency": 4.996664524078369,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

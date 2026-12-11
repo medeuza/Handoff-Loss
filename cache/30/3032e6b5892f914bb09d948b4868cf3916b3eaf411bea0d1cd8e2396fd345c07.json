@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Sample crates will be loaded in two trips due to the trailer's payload limit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"TIME: 06:40 - 16:00\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Students will use hand lenses and clinometers only. No hammering or other equipment is allowed\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the lower track floods, drop down to the upper gravel road and come in through the Lanterne lay-by.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 students and 4 staff\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Print and distribute the risk form to all teachers for signature.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the quarry's insurer made the orange tape a condition after the 2019 rockfall, so please ensure it is used.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1447,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0003709406911466667,
+ "latency": 1.9482059478759766,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

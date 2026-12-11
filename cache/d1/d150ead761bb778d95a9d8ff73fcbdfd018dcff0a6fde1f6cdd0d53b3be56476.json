@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Crew budget: $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: June 19\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dagny Pollitt (harbour gate access)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No drone on the pier\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Fallback to the boathouse cyc if gusts exceed 18 knots\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 SKUs (shot list)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the van for the caterer can only be in the lower lot\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cable runs: Use gaffer tape, not zip ties\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1219,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.000352935847891892,
+ "latency": 1.7057201862335205,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

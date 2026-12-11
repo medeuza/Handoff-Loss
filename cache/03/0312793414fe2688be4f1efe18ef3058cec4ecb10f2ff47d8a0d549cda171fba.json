@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (all-in, including staffing)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount: Please reach Idris Benlow by May 22.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"coordinate with Idris Benlow, on-site coordinator, for venue access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door is off-limits due to resealing the floor.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain hits after 3 PM, cocktail hour will be moved to the Linden Room.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Guest count: 137\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Plate separately on its own board to avoid cross-contamination. Do not share utensils with dairy products.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Only induction burners are allowed for cooking.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1135,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 0.0003582158605765766,
+ "latency": 1.9876413345336914,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$18,450 cap for the entire menu, including staffing\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Send your final count to Idris Benlow by **May 22**. There are no exceptions. He locks the seating chart the next morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow, on-site coordinator. He controls the loading gate, the dock and all venue access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service door is closed all weekend ... Do not use it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain starts **after 3:00 p.m.** on the event day, the cocktail hour moves from the courtyard to the **Linden Room**. The courtyard is out.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 137. Plan all quantities, plating, rentals and staffing to 137. Ignore any earlier figure of 142.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie must be plated separately on its own board. Nothing for the dairy-free pie may share a spoon, server, or any other utensil with dairy.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction burners only. No open flame of any kind is permitted inside the mill. The fire marshal has banned it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2473,
+ "completion_tokens": 350,
+ "reasoning_tokens": 0,
+ "cost": 0.0006390465352432433,
+ "latency": 2.5151703357696533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

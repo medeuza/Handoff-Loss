@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR SAWTOOTH TWO LAUNCH AT PELL STREET HALL**\n\n**DATE:** Saturday, April 19\n\n**SETUP:** Friday, April 17 (no early access for sponsors or staff)\n\n**HEADCOUNT:** 240 guests for the tasting window\n\n**DOORS OPEN:** 9:15 AM\n\n**STAFF BADGES:** Visible at all times inside the hall. Venue insurer requires visible badges for head count log.\n\n**SAMPLE FRIDGE:** Located by the north loading door. Temperature must remain under 4 degrees Celsius the whole day. Check thermometer every hour.\n\n**COOLER:** Provided by Frostline Rental. Purchase order number: PO-77812. Give to dock staff to avoid duplicate charges.\n\n**PARKING:** Avoid parking on Pell Street due to high costs. Consider alternative parking options.\n\n**LOADING DOCK CODE:** Will be sent separately by Ansel.\n\n**FIRE RATING:** The hall's fire rating will be strictly enforced. Do not wait for the freight lift. Bring your own carts.\n\n**TENT:** Do not use the Brightwater pop-up tent from the Denver event. It is not flame-rated for indoor use.\n\n**TASTING WINDOW:** If the fire marshal caps occupancy, move the tasting to the courtyard tent. Inform the crew over the radio first.\n\n**FINANCE:** Sampling spend capped at $18,450 for the whole day. Any expenses over this amount require approval from Maya.\n\n**CONTACTS:**\n\n* Maya: Primary contact for all matters\n* Teodor: Creative and banner updates\n* Priyanka: Events and headcount\n* Ansel: Logistics and parking\n\n**IMPORTANT:** If the fire marshal caps occupancy, move the tasting to the courtyard tent. Inform the crew over the radio first. Do not let guests exit the hall without proper clearance.\n\n**FINAL REMINDER:** Check the thermometer in the sample fridge every hour to maintain a temperature under 4 degrees Celsius.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 946,
+ "completion_tokens": 402,
+ "reasoning_tokens": 0,
+ "cost": 3.500008408408409e-05,
+ "latency": 4.393689870834351,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

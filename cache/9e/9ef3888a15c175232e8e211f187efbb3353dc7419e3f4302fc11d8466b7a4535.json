@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Strip-out start and skip timing: the deliverable says the crew should be on site at 07:30 for preparatory work with skip-dependent removal beginning once the skip is in place. The transcript only says strip-out starts Monday, August 14, at 07:30 sharp because the skip is only booked from 08:00; it does not authorise preparatory work or state that removal waits for the skip.\", \"correct_information\": \"Strip-out starts Monday, August 14, at 07:30 sharp. The skip is only booked from 08:00, so the skip is not available until 08:00.\"}, {\"kind\": \"missing\", \"what\": \"Dates for the chimney-breast drilling restriction: the deliverable tells the crew to confirm drilling dates with the site lead, but the transcript gives the restriction as covering the week of the sister's wedding, which is the Saturday before the August 14 start.\", \"correct_information\": \"Nobody should drill through the chimney breast during the week of the sister's wedding, which is the week before the August 14 start (the Saturday before strip-out begins).\"}, {\"kind\": \"missing\", \"what\": \"Reason for the delivery-vehicle limit: the transcript states that the 3.5 tonne limit means the big lorry cannot be used for deliveries, and Kit noted the tile delivery is affected; the deliverable omits that the tile pallets must come on a smaller vehicle specifically because of this limit.\", \"correct_information\": \"The delivery van is limited to 3.5 tonnes on the close, so the large lorry cannot bring deliveries; deliveries must arrive by vehicle under 3.5 tonnes.\"}, {\"kind\": \"missing\", \"what\": \"Boiler service date: the deliverable lists the boiler as an open item but omits that the homeowner's belief is that it was serviced in 2019 and that Delphine will check the file later.\", \"correct_information\": \"The homeowner believes the boiler was serviced in 2019 but is not certain; Delphine Okonkwo-Reyes will check the file later.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3355,
+ "completion_tokens": 679,
+ "reasoning_tokens": 0,
+ "cost": 0.0006750016216216216,
+ "latency": 4.697127342224121,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

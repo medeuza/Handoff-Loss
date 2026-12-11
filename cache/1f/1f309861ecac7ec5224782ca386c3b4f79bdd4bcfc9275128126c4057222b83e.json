@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Movers' cap: $18,450 for the entire job. Do not exceed this figure.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrival: 6:30 a.m., Saturday 14 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-58213 (raised by Finance).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The NORTH LOADING DOCK IS CLOSED for resurfacing until 20 June. Movers must NOT use the north loading dock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service on the day, the crew carries all items down stairwell C on dollies instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Workstation count: 221 (corrected figure; earlier figure of 212 was a misreading and is superseded).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The fourth floor must be cleared of cleaners before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Glass whiteboards: wrap in FOAM SHEETING, not cling film. Adhesive residue left on the glass is charged by the landlord.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1540,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.00046596111942342344,
+ "latency": 2.454535484313965,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

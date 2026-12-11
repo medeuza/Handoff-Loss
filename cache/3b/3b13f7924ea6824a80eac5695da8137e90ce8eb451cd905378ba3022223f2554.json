@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Verify the LVL clear span is 14 ft 9 in\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday, April 17, MORNING slot only. Rough framing must be signed off before the inspection proceeds.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"City rough framing inspection under permit BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT drill into the cast iron stack on the north wall (main drain).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Above 3.8%: Use epoxy primer per the manufacturer's sheet, then proceed.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"DO NOT use 16\\\" O.C. joist spacing. That figure is superseded. Use 12\\\" O.C. only.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"DO NOT park on the driveway. The sewer lid is cracked. Park on the cul-de-sac side.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a 1/2 in expansion gap at every wall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2630,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0005872562108223424,
+ "latency": 1.9533350467681885,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Booking reference\",\n      \"correct_information\": \"PO-58203\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Lead chaperone's name\",\n      \"correct_information\": \"Hester Ngata\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Return time\",\n      \"correct_information\": \"2:15 p.m.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Grant report due date\",\n      \"correct_information\": \"September 27\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Phone number\",\n      \"correct_information\": \"Odalys' extension 4417 at the lab\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Tide window at Sable Point\",\n      \"correct_information\": \"Before the water comes in around 8 a.m.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Ranger's contact information\",\n      \"correct_information\": \"The rangers will show you the gate\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Ferry fee\",\n      \"correct_information\": \"Not applicable (same contract as last year)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Student with wheelchair's name\",\n      \"correct_information\": \"Ruth\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Terns' count\",\n      \"correct_information\": \"Approximately 220\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1820,
+ "completion_tokens": 350,
+ "reasoning_tokens": 0,
+ "cost": 5.040012108108108e-05,
+ "latency": 7.867850303649902,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

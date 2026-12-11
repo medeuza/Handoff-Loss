@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create a cutover execution runbook for the on-call database administrator to migrate the legacy orders database to Postgres without access to the call\",\n  \"deliverable\": \"A comprehensive cutover execution runbook for the on-call database administrator\",\n  \"requirements\": [\n    \"The runbook must include all necessary steps to ensure a successful migration\",\n    \"The runbook must account for potential issues, such as replication lag and checksum failures\",\n    \"The runbook must include instructions for locking the sequence table and avoiding VACUUM FULL on the orders_archive table\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"The runbook must not include any hand-patching of rows in case of a checksum failure\",\n    \"The runbook must not include any VACUUM FULL on the orders_archive table during the cutover window\",\n    \"The sequence table must be locked before the copy starts\"\n  ],\n  \"quantities_and_amounts\": [\n    \"The spare disk is a 2 TB drive in cage 14, which may be used for extra scratch space if needed\"\n  ],\n  \"dates_and_deadlines\": [\n    \"The cutover is scheduled for Thursday, April 17, at 02:30\",\n    \"The revised invoice from Kestrel Freight must be reconciled by Friday\"\n  ],\n  \"people_and_identifiers\": [\n    \"The on-call database administrator will be responsible for executing the cutover\",\n    \"Gwen in finance will need to sign off on the revised invoice from Kestrel Freight\"\n  ],\n  \"contingencies\": [\n    \"If the checksum fails on staging, restore from the 03:00 snapshot and rerun\"\n  ],\n  \"plan_and_notes\": \"The runbook should include all necessary steps, potential issues, and contingencies. The on-call database administrator should be aware of the constraints and prohibitions. The spare disk may be used for extra scratch space if needed.\",\n  \"open_questions\": [\n    \"What happens if the replication lag is not under 38 seconds before the cutover?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1204,
+ "completion_tokens": 440,
+ "reasoning_tokens": 0,
+ "cost": 4.168010013213213e-05,
+ "latency": 5.169409990310669,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\n\"Hi Writer,\n\nThe planner has reviewed and confirmed the key information from the client material for the Pell-Adeyemi wedding. Here's the finalized brief for the catering vendor:\n\n**Event Details**\n\n* Date: [Insert date]\n* Time: [Insert time]\n* Location: [Insert location]\n* Number of Guests: 187 (seated dinner)\n* Menu: [Insert menu details, including the separate course of lamb]\n* Special Requests:\n\t+ Service elevator not to be used for hot pans; use west stairs with trolley instead.\n\t+ In case of rain, move cocktail hour to the Larkspur Room (seats up to 120) and keep the marquee for dinner.\n\t+ Scallops to be kept on ice in trays, not in the walk-in due to the leaky door seal.\n* Logistics:\n\t+ Linen: 71 tablecloths\n\t+ Lamb: 30 portions as a separate course\n* Billing and Payment:\n\t+ Quote PO-77812 on all client communications\n\t+ [Insert payment terms and deadlines]\n\nPlease ensure that all details are accurately reflected in the execution brief for the catering vendor. If you have any questions or concerns, please don't hesitate to reach out to the planner or me.\n\nBest regards,\n[Your Name]\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 465,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 2.0340048864864864e-05,
+ "latency": 3.3781986236572266,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

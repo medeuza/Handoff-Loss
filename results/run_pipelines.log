@@ -1,0 +1,23 @@
+48 scenarios x 2 models x 12 conditions
+  5/96 jobs  215s  spent=$0.23
+  10/96 jobs  268s  spent=$0.29
+  15/96 jobs  481s  spent=$0.54
+  20/96 jobs  719s  spent=$0.81
+  25/96 jobs  787s  spent=$0.90
+  30/96 jobs  957s  spent=$1.10
+  35/96 jobs  1108s  spent=$1.26
+  FAILED ('haiku', 's40'): anthropic/claude-haiku-5.5: giving up after retries: no choices in response: ChatCompletion(id=None, choices=None, created=None, model=None, object=None, metadata=None, moderation=None, service_tier=None, system_fingerprint=None, usage=None, error={'message': 'Invalid value for reasoning_effort on model "anthropic/claude-haiku-5.5": "none". Supported values are: low, medium, high, xhigh, max.', 'code': 400, 'metadata': {'provider_name': 'Anthropic', 'provider_error_code': '400', 'raw': '{"error":{"message":"Invalid value for reasoning_effort on model \\"anthropic/claude-haiku-5.5\\": \\"none\\". Supported values are: low, medium, high, xhigh, max.","type":"invalid_request_error","param":"reasoning_effort","code":"unsupported_reasoning_effort","request_id":"req_54830f5c-f9a4-4860-afec-4755c0c2c244"}}'}})
+  40/96 jobs  1240s  spent=$1.41
+  45/96 jobs  1306s  spent=$1.49
+  50/96 jobs  1432s  spent=$1.57
+  55/96 jobs  1524s  spent=$1.58
+  60/96 jobs  1667s  spent=$1.59
+  65/96 jobs  1752s  spent=$1.60
+  70/96 jobs  1889s  spent=$1.60
+  75/96 jobs  1993s  spent=$1.61
+  80/96 jobs  2129s  spent=$1.62
+  85/96 jobs  2261s  spent=$1.63
+  90/96 jobs  2336s  spent=$1.63
+  95/96 jobs  3160s  spent=$1.63
+  96/96 jobs  3191s  spent=$1.63
+wrote 1140 runs to results/runs.jsonl; failed jobs: [('haiku', 's40')]; spent $1.63

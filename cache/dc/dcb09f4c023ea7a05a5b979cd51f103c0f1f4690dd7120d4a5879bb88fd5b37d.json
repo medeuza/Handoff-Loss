@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The moving crew will arrive at 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"will not use the north loading dock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service, the crew will use stairwell C on dollies.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The floor plan has been revised to 221 workstations.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cleaners must vacate the fourth floor before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The glass whiteboards will be wrapped in foam sheeting, not cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1351,
+ "completion_tokens": 232,
+ "reasoning_tokens": 0,
+ "cost": 0.0003760359033873874,
+ "latency": 2.662219762802124,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

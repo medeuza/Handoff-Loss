@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Loader chunk size is 4,217 rows.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover window: 9 November 2024, 22:00 to 10 November 2024, 04:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Vendor contact (bridge line): Anneliese Thorvaldsen, Quill Data\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Never use the vendor flag `ledgerload --no-checksum`.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If lag exceeds 90 seconds: Pause the sync immediately. Set the Harrowgate node to read-only... Do not resume until lag recovers and Ines approves.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Snapshot retention for rollback is 31 days.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Lisbon customer address column NFC normalisation = ON.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Pause the nightly reconciliation cron on the old box. It must happen first because the cron writes to the same tables as the migration.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 3866,
+ "completion_tokens": 753,
+ "reasoning_tokens": 389,
+ "cost": 0.00038155091663663663,
+ "latency": 3.0919272899627686,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

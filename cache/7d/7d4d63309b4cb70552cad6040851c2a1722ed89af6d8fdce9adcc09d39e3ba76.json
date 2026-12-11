@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Monitor the replication lag and ensure it is under 38 seconds before proceeding.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover is scheduled for Thursday, April 17, at 02:30.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Avoid running VACUUM FULL on the orders_archive table during the cutover window.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the checksum fails on staging, restore from the 03:00 snapshot and rerun.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The sequence table must be locked before the copy starts.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1281,
+ "completion_tokens": 233,
+ "reasoning_tokens": 0,
+ "cost": 0.00032375057777729734,
+ "latency": 1.8446390628814697,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

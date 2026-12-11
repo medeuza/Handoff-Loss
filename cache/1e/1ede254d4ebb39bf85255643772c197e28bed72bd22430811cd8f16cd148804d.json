@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 Lumen Kettle sample units, Ningbo line, matte Slate finish.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"All goods on site at Hartwell Yard | Fri 14 Nov 2025 | Before press doors\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Quote dock booking reference: BK-90263 at check-in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gantry Road gate shut on arrival: Driver goes round to the Carrow Lane gate.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ningbo consolidator port collection slot (use this date, not Wed 5 Nov)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wrap every pallet in blue stretch film. Do not use clear stretch film.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do not handle any units out of their sealed cartons before the photo wall is lit. Chrome finish marks on contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2949,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0006352713261736937,
+ "latency": 3.0305233001708984,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Produce a cutover execution brief for the night shift to run the inventory database freeze, row copy, and rollback correctly without access to the meeting.\",\n  \"deliverable\": \"A comprehensive cutover execution brief for the night cutover shift\",\n  \"requirements\": [\n    \"Freeze date locked at March 14 at 22:00\",\n    \"Rollback section signed off by Rhodri\",\n    \"Reporting cron on db-replica-7 disabled\",\n    \"Write-behind cache on the target replication side disabled\",\n    \"Carrier EDI feed read stopped before order writes\",\n    \"Replication lag monitored and paused if exceeds ninety seconds\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"Do not enable the write-behind cache on the target replication side\",\n    \"Do not plan around the old bastion host hollin-02, which goes away in June\"\n  ],\n  \"quantities_and_amounts\": [\n    \"Total volume of 2.3 terabytes, with most being the scan image archive\",\n    \"Batches of 14,260 rows per batch for row copy\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Freeze date: March 14 at 22:00\",\n    \"Thursday: Runbook draft due\",\n    \"June: Old bastion host hollin-02 goes away\"\n  ],\n  \"people_and_identifiers\": [\n    \"Night cutover lead: Kestrel Dock Logistics\",\n    \"Rhodri: Rollback section sign-off\",\n    \"Fenna: Chase Dmitri's team for the 2019 date columns\"\n  ],\n  \"contingencies\": [\n    \"Pause the runner and ring Tobias if replication lag climbs past ninety seconds\"\n  ],\n  \"plan_and_notes\": \"The cutover execution brief should include the change ticket CHG-40917 and the approvals attached to it.\",\n  \"open_questions\": [\n    \"What is the status of the 2019 date columns?\",\n    \"Has the reporting cron on db-replica-7 been disabled?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1082,
+ "completion_tokens": 440,
+ "reasoning_tokens": 0,
+ "cost": 3.924009427027027e-05,
+ "latency": 4.540565729141235,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

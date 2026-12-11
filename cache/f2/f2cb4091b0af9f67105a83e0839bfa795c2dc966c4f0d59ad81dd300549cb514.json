@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the deadline for this is Thursday 16 October\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Kestrel Annex is not suitable for events with projectors\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The Orangery is the backup location for the lakeside dinner in case of rain.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The coach firm has confirmed the departure time\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the shuttle service has agreed to use a minibus with a wheelchair lift\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The catering team has been informed about the cheese boards and the use of insulated trolleys.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1218,
+ "completion_tokens": 229,
+ "reasoning_tokens": 0,
+ "cost": 0.0003521108459099099,
+ "latency": 2.149148941040039,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

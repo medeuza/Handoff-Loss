@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering Budget: $18,450 (all-in, including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm with Dariusz Vangeest (on-site coordinator) that the final headcount is due by March 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ensure all invoices and communication with Brightwater Table reference PO-77812\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not book the Heron Room; instead, reserve Kestrel A and Kestrel B for breakouts\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains on Saturday, move dinner to the covered pavilion\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest Count: 37\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm the coach company's name, which has changed again, and accessibility features (wheelchair ramp) before Friday, April 10\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print 40 copies of the agendas on paper, as Dariusz's team requires extras due to signal issues in the valley past the gate\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1218,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.00035691565745297294,
+ "latency": 2.153578042984009,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

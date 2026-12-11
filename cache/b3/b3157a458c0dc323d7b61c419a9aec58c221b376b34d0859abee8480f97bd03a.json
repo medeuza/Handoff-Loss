@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The loader will be capped at 2,850 rows per second for production\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is the weekend of June 14, Saturday night into Sunday\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Teodora Vance-Ilunga as her on-site contact at Brixham\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The loader should not use the bulk_copy_fast option on the ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"should drop to batch mode if replication lag goes past 90 seconds during the load\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the rollback cutoff is 03:15 UTC on the Sunday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock tracker feed must be paused during the freeze\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The inventory_lot table must remain in append-only mode for the entire copy, and should not be updated until sign-off. The inventory_lot table is used for customs auditors to compare row counts against carrier manifests, and any in-flight update breaks their reconciliation\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1365,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.0003838107220655856,
+ "latency": 2.967902183532715,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

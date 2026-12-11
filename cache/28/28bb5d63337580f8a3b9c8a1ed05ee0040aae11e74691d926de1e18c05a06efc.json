@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering and staffing budget: $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Event doors open at 6:00 PM on April 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"PO-44206 (cold storage truck reference)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Rooftop screen with new artwork (no old Cordova backdrop)\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Weather contingency: move tasting bar into loading bay tent if forecast shows >40% chance of rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest list: 215 attendees (final count)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases: batch code facing out when stacked\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No digital guest data on devices (insurer requirement)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1267,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "cost": 0.00037273589545945947,
+ "latency": 2.5907223224639893,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

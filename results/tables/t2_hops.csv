@@ -1,0 +1,9 @@
+model,condition,ret_h1,loss_h1,ret_h2,loss_h2,resurrect_h2,ret_final,loss_final,resurrect_final
+haiku,Multi-agent: free text,94.3,5.7,91.4,5.0,31.8,88.0,4.3,6.1
+haiku,Multi-agent: JSON schema,90.1,9.9,89.6,3.8,28.9,90.4,2.9,32.5
+haiku,Multi-agent: fact ledger,94.0,6.0,89.1,6.9,26.1,93.8,2.0,59.5
+haiku,"Single agent, 3 steps",94.5,5.5,80.5,16.5,28.6,92.7,4.5,81.3
+llama8b,Multi-agent: free text,57.6,42.4,49.5,18.1,5.5,48.7,7.4,5.7
+llama8b,Multi-agent: JSON schema,55.5,44.5,48.2,20.2,8.8,42.2,18.4,5.5
+llama8b,Multi-agent: fact ledger,67.4,32.6,65.1,10.0,13.6,58.3,20.0,17.9
+llama8b,"Single agent, 3 steps",51.8,48.2,36.5,46.7,18.4,51.6,14.3,32.0

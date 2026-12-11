@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"partial\",\n      \"quote\": \"The client's hard ceiling for location plus crew is $18,450.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The shoot will take place at Sallow Bay, Old Quarry Pier, on June 19.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The harbour gate access is handled by Dagny Pollitt, who must be copied on all communications.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The drone cannot be flown over the pier at any time.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"The wind gusts must not exceed 18 knots, or the shoot will move to the boathouse cyc.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The van for the caterer can only park in the lower lot, not on the pier side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The cable runs on the deck must use gaffer tape, not zip ties.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1268,
+ "completion_tokens": 628,
+ "reasoning_tokens": 314,
+ "cost": 0.0003402008172972973,
+ "latency": 2.9900612831115723,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

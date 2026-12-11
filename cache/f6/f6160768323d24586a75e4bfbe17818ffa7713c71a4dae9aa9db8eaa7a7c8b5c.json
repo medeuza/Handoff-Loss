@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loading bay limit: 2,140 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery must land on or before 9 June (external audit moves freezers out after that\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-4471927, 38,900 EUR ex-VAT\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift (rated 450 kg; failed three times since January).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback if the bay door is jammed: leave crates at the atrium security desk; Facilities collects the next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Five pallets, not four (Priya corrected her own draft). Contents: freezer, hood, two racks, and a spare filter cartridge pallet.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Hood must travel with the sash fully closed, or the counterweight cable can snap.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Freezer must travel and remain upright at all times. Tilting risks compressor oil migrating into the lines, which would prevent restart without a service visit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1758,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0004992911994954957,
+ "latency": 1.9847588539123535,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

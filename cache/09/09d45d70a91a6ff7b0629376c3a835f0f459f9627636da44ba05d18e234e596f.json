@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount: 46 guests across three nights.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Kestrel Bay Catering deposit deadline: August 27, 4 p.m. (hard deadline; kitchen slot released otherwise).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Pay the Kestrel Bay Catering deposit to hold the kitchen slot, charged against PO-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT charge the Kestrel Bay Catering deposit to the corporate card\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain forecast exceeds 60% by then, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Approved budget cap: $16,980 (revised down from $18,450 after the AV line was removed\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do NOT use the main gate for coach drop-off; the main gate road is closed for resurfacing until the end of the month.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Set up the buffet so the nut-free station opens first, before any other line.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2162,
+ "completion_tokens": 322,
+ "reasoning_tokens": 0,
+ "cost": 0.0005278560681196396,
+ "latency": 2.875662088394165,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

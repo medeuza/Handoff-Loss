@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The spend cap is $18,450 excluding crates and blankets, which are included in the quote.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The Freight Lift B is out of commission and excluded from the contractor's insurance.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The main dock is booked for the Thursday morning, with a hold on the big dock; if occupied, use the Harbour Street bay instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The goods lift has a capacity of 1,650 kg\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The rack switches in the comms cupboard need to be powered down by the vendor, not the movers.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The plotters (4 HP plotter cabinets) need to be moved separately and kept upright to prevent toner drum leakage.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1626,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.00045309108850450464,
+ "latency": 2.636180877685547,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

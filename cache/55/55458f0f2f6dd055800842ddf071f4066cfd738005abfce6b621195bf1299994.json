@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Sampling cooler must ride in the cab, not the luggage hold (driver said the hold runs warm in the afternoon)\", \"correct_information\": \"The sampling cooler rides in the cab, not the luggage hold, because the hold runs warm in the afternoon. The deliverable states this, so this item is covered; no issue here.\"}, {\"kind\": \"incorrect\", \"what\": \"Dietary needs section and Oakhollow lunch contact\", \"correct_information\": \"The Oakhollow lunch stop requires 48 hours' notice; the deliverable's contact attribution to Hollis Garrity is consistent with chat, so no issue. (No change required.)\"}, {\"kind\": \"incorrect\", \"what\": \"Sampling kit section says 'Ice packs must be frozen solid, not gel-only' but omits the reason\", \"correct_information\": \"Gel packs warm up too fast on a sunny bank, so frozen-solid packs are required to keep nitrate samples under 4 C.\"}, {\"kind\": \"missing\", \"what\": \"Pickup and car park instructions for the Year 9 group\", \"correct_information\": \"The Year 9 group uses the north gate at Cordery car park, while the Saltmarsh coach uses the Cordery car park pickup at 07:40; drivers must not confuse the two.\"}, {\"kind\": \"incorrect\", \"what\": \"Section 1 and Section 6 imply the Saltmarsh sampling crew kit is 'Owner: Wendell Achterberg' with only partial scope\", \"correct_information\": \"Wendell owns the sampling kit and also the kit list highlighting of nitrate samples and the fallback sheet update, which the deliverable partially covers.\"}, {\"kind\": \"missing\", \"what\": \"Greyline quote scope note: the $6,315 figure is the whole-day quote for the coach including fuel and driver overtime, and it is the cap Dagny set\", \"correct_information\": \"The $6,315 is the cap set by Dagny and must not be exceeded; the deliverable does state this but omits that Dagny set it as the cap, which is partially covered.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3681,
+ "completion_tokens": 699,
+ "reasoning_tokens": 0,
+ "cost": 0.000717601723963964,
+ "latency": 4.320178031921387,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

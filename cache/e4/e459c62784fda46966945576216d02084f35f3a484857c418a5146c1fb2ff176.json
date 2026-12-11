@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the final seated dinner headcount of 187 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the menu final sign-off deadline of June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Include billing reference PO-77812 and state that it must be quoted on all correspondence and payment-related submissions\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the service elevator for hot pans\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the ceremony is forced indoors, move cocktail hour to the Larkspur Room (up to 120 guests)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the corrected linen figure of 71 tablecloths\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Include the walk-in defrost the night before the event as a scheduled task.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep scallops on ice in trays, not in the walk-in, because the walk-in door seal leaks and meltwater contaminates plating.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2227,
+ "completion_tokens": 277,
+ "reasoning_tokens": 0,
+ "cost": 0.0005088810225340541,
+ "latency": 1.8938109874725342,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

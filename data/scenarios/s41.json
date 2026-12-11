@@ -1,0 +1,131 @@
+{
+  "title": "Caddow Yard Third-Floor Move Sync",
+  "domain": "office relocation",
+  "format": "voice-call transcript",
+  "task": "Produce a complete execution brief so the recipient can run the Saturday move from Ferrier Street to Caddow Yard Suite 3B without access, weight, parking, or equipment errors.",
+  "deliverable": "an execution brief for the moving company and facilities coordinator",
+  "recipient": "Operations lead for the Hollis Freight moving crew, Hollis Freight Logistics",
+  "source": "MARISOL: Okay, can everyone hear me? Dev, you're cutting out a bit.\nDEV: Better? I'm in the hallway by the coffee machine, which has been dying since March, so bear with me.\nMARISOL: Fine. Sunny, are you on?\nSUNNY: I'm here. Heads up, Hollis Freight rebooked us twice already, so I can't promise the truck schedule until they confirm.\nMARISOL: Noted. Big picture first. We're moving from Ferrier Street into the Caddow Yard building, third floor, Suite 3B. The building manager is Teodor Auclair. He's the only person who can issue key cards on the day, so if he isn't on the access list, nobody gets through the lobby. Sunny, did that go into the brief?\nSUNNY: It's in. Also the landlord wants us to take six bays in the lower lot, so I put six in the request.\nDEV: Six is low. The field team alone has eleven company cars.\nMARISOL: We'll come back to parking. Dev, network. Where are we?\nDEV: Racks are fine. Two server racks, the big one and the backup. The spec sheet says the third floor slab is rated for 1,870 kg per freight load, so nothing goes over that. And nobody stacks spare pallets on top of the racks.\nSUNNY: Got it. Weight limit, no stacking.\nDEV: Also, Caddow's Lift Two is out until the service contractor finishes, so do not use Lift Two for the racks, even if somebody tells you it's fine. Lift One is the freight lift.\nMARISOL: Okay, but what if Lift One also dies on us?\nSUNNY: Then we need a plan. If the freight lift is down, then the racks go up the east stairwell on a hand truck, two people per rack. I'll book the extra porters for that.\nDEV: Two people per rack is going to hurt.\nSUNNY: Everything hurts on a move, Dev. Ruth from accounts asked if the catering for the open house is still on, the forty-two sandwiches from Pelham's. I said yes. Oh, and the Dell monitors came in Monday, all twenty-eight of them, so Dev, they're yours to unbox.\nDEV: Lovely. Can I say something about the Friday lunch thing? We're not doing that during the move. I already told Ben no.\nMARISOL: Good. Dates. Sunny?\nSUNNY: We're booked for Saturday, June 14, and I'd rather not move that. Hollis wants a 6:30 start, which means the truck is at Ferrier before the sun is up. Dev, can your team be on site by seven?\nDEV: Seven is fine if the badges work. Actually, while I'm thinking about racks, do you remember the drive trays? Those racks need the drives pulled out before anyone touches them, because the drive trays aren't shock-rated and a tilt could crack the backplane. So the racks have to stay upright and the drives come out first. I'll label them.\nSUNNY: Drives out, racks upright. Got it.\nMARISOL: Before we go on, I want to flag the parking again. Sunny, you wrote six bays?\nSUNNY: I did, that's what the landlord said on the phone.\nMARISOL: Okay, I need to correct that. I misread my own notes earlier. Dev, sorry, it's actually eight bays in the lower lot, not six. Eight bays. The landlord confirmed eight by email this morning.\nDEV: Eight works for the cars, barely.\nSUNNY: Updating now. Eight bays. Ruth's going to ask about the sandwiches again, by the way, so somebody remind me to confirm Pelham's on Thursday.\nMARISOL: Fine. Anything from the Ferrier side? We still have to hand that building back.\nSUNNY: Oh, and whoever is on the last load, photograph the Ferrier loading dock before you leave. The landlord there is still fighting us over the deposit, and the photos are the only thing that will settle it. Also the old carpet tiles are going to the recycler, not the dumpster, so don't let anyone toss them.\nDEV: Nobody's going to care about carpet tiles.\nSUNNY: Somebody always cares about carpet tiles.\nMARISOL: Okay. Access list. Sunny, who's sending names to Teodor?\nSUNNY: I am, by Thursday. He wants full names and vehicle plates, nothing else. He also asked whether the freight elevator needs a booking, and I told him Hollis handles that.\nDEV: I'll send the rack list to him tonight, with the drive labels and the weights.\nMARISOL: Good. Anything else before we drop? Ben, are you still on the call?\nSUNNY: He dropped, he's probably getting coffee from the good machine on four.\nDEV: The good machine is a rumour.\nMARISOL: Alright. Thanks, everyone. Dev, go drink something that is hot.\nDEV: Ha. Bye.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The third floor slab at Caddow Yard is rated for 1,870 kg per freight load, so no single load may exceed that weight.",
+      "key": "1,870 kg",
+      "alt_keys": [
+        "1870 kg",
+        "1,870 kilograms",
+        "1870 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,780 kg",
+      "pos": 0.238,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The move is booked for Saturday, June 14, with the Hollis Freight truck starting at 6:30 and the Dell crew on site by seven.",
+      "key": "June 14",
+      "alt_keys": [
+        "14 June",
+        "Saturday, June 14",
+        "June fourteenth"
+      ],
+      "stale": null,
+      "corrupt": "June 21",
+      "pos": 0.486,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Teodor Auclair is the Caddow Yard building manager and the only person who can issue key cards on moving day, and he must receive the access list.",
+      "key": "Teodor Auclair",
+      "alt_keys": [
+        "Mr. Auclair",
+        "Teodor"
+      ],
+      "stale": null,
+      "corrupt": "Teodor Ancelin",
+      "pos": 0.113,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "Caddow's Lift Two must not be used for the server racks under any circumstances, because it is out of service until the contractor finishes.",
+      "key": "do not use Lift Two",
+      "alt_keys": [
+        "must not use Lift Two",
+        "not use Lift Two"
+      ],
+      "stale": null,
+      "corrupt": "Lift Two may be used for the racks if someone authorises it",
+      "pos": 0.291,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the freight lift is down, the racks must instead go up the east stairwell on a hand truck, with two people per rack.",
+      "key": "the east stairwell on a hand truck",
+      "alt_keys": [
+        "east stairwell",
+        "hand truck up the east stairwell"
+      ],
+      "stale": null,
+      "corrupt": "If the freight lift is down, the racks wait in the lobby until it is repaired",
+      "pos": 0.347,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The landlord has allocated eight bays in the lower lot for the move, not six.",
+      "key": "eight bays",
+      "alt_keys": [
+        "8 bays",
+        "eight parking bays",
+        "eight"
+      ],
+      "stale": "six bays",
+      "corrupt": "nine bays",
+      "pos": 0.71,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Whoever is on the last load must photograph the Ferrier Street loading dock before leaving, as the photos are needed to settle the deposit dispute with that landlord.",
+      "key": "photograph the Ferrier loading dock",
+      "alt_keys": [
+        "photograph the Ferrier Street loading dock",
+        "photos of the Ferrier loading dock"
+      ],
+      "stale": null,
+      "corrupt": "Ignoring the photographs as small talk, since the Ferrier deposit is already settled",
+      "pos": 0.772,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Both server racks must have their drives removed before they are moved, and must stay upright, because the drive trays are not shock-rated and a tilt could crack the backplane.",
+      "key": "because the drive trays aren't shock-rated",
+      "alt_keys": [
+        "drive trays are not shock-rated",
+        "drive trays aren't shock-rated"
+      ],
+      "stale": null,
+      "corrupt": "Moving the racks fully loaded and tilting them if needed to clear the lift or stairwell",
+      "pos": 0.567,
+      "lexical": false
+    }
+  ],
+  "id": "s41",
+  "seed": 1280,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 769
+}

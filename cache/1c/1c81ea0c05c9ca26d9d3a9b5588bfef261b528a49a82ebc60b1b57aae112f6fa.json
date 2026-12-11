@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Freeze Date: March 14 at 22:00\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Change Ticket: CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Ensure the write-behind cache on the target is disabled.\"},{\"id\":\"f5\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f6\",\"label\":\"partial\",\"quote\":\"ideally within 96 hours of the cutover\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Disable the reporting cron on db-replica-7 to avoid lock issues.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Stop all order writes before the carrier EDI feed reads to avoid partial reads.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1297,
+ "completion_tokens": 3525,
+ "reasoning_tokens": 3343,
+ "cost": 0.0023335346060756757,
+ "latency": 18.364258289337158,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

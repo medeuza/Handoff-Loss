@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Complete the canary deployment to 6.4% of traffic on the eu-west ingress.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Verify that the deploy pipeline is configured to point at CHG-30478.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure that the ledger_v2 flag is disabled in eu-west to prevent its activation during the rollout.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"Configure the system to fall back to the blue pool if the 5xx rate exceeds 0.8%.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Implement the rollback plan in batches of 9 hosts at a time\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue to prevent in-flight invoices from replaying twice during the flip.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1372,
+ "completion_tokens": 755,
+ "reasoning_tokens": 430,
+ "cost": 0.0002573506182582583,
+ "latency": 3.0468668937683105,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

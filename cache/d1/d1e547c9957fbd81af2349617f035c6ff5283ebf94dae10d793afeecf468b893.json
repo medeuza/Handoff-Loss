@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Ensure stored material does not exceed 412 kg.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Strip-out starts Monday, August 14, 7:30 AM sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The porcelain tiles are on PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The wet room extractor fan must be routed through the wall, not into the soffit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the moisture meter comes back above 4.5%, switch to the epoxy primer instead of the standard primer\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The vanity unit order requires a measurement correction: 1,104 mm (wall to wall).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the side gate unlatched during daytime works\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Protect the pine boards in the hall floor with ply sheets, not cardboard, due to previous damp issues.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1073,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.00035920586295495497,
+ "latency": 2.9857208728790283,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

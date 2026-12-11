@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Spend cap: Total sampling spend for the day is capped at $18,450, including cooler hire.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Public sampling: Saturday, April 19. Doors open at 9:15 a.m.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase order: Use PO-77812 for all Frostline work. Give this number to dock staff.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Brightwater pop-up tent (from the Denver event) inside the hall under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the fire marshal caps occupancy on the day, the tasting moves to the courtyard tent. Trigger: A radio call to the whole crew announcing the move.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Plan the tasting window on a 240-guest headcount. This is the current, corrected figure.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Sample fridge ... must stay under 4°C for the entire day. The fridge thermometer must be checked every hour, and each reading should be logged.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Staff lanyard badges must remain visible at all times inside the hall. Reason: the venue insurer requires visible badges for the headcount log.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1869,
+ "completion_tokens": 776,
+ "reasoning_tokens": 367,
+ "cost": 0.0002874506905705707,
+ "latency": 3.9219155311584473,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Reinforced attic floor joists: maximum 387 kg per bay. Keep all storage racks and loads within this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access starts: 14 August.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building office reference: PRM-40619. Quote this on every inspection call.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The rear crawlspace hatch is not to be used for access or for moving material\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Store the cement board in the garage, not the driveway.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tiles: $8,695. This corrects the earlier $9,275 on the first sheet. Use $8,695 in the schedule.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dog (Biscuit): must be shut in the laundry room during all deliveries.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Zip-wall across the stairwell landing before any demolition starts. This is non-negotiable: the upstairs return vent is open and the nursery is sealed for the baby's arrival. Dust must not reach the nursery.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1801,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0005077062197117117,
+ "latency": 2.2191665172576904,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

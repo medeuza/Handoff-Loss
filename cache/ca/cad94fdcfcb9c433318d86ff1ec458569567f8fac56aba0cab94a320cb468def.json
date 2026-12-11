@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (all-in, including service charge)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final Headcount Deadline: March 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Purchase Order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Kestrel A and Kestrel B for breakouts (no Heron Room due to ceiling projector issue)\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Move dinner to covered pavilion if rain\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guests: 37\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Wheelchair ramp required for one attendee\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"40 paper copies of agendas (expense to offsite code, not Tobias's cost centre)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1064,
+ "completion_tokens": 243,
+ "reasoning_tokens": 0,
+ "cost": 0.00029454550761513515,
+ "latency": 2.0492496490478516,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The coach booking must seat 31 students plus 3 adults within the budget of $6,315, including fuel and driver overtime.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The site permit paperwork must be submitted to the reserve by September 26.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The fallback route is the inland route via Pennick Lane if the tide gauge at the causeway reads above 2.4 m when arriving.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the field trip is 31 students plus 3 adults (Hollis and 2 parent helpers).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The sampling cooler rides in the cab, not the luggage hold.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the ice packs must be frozen solid, not gel-only. The nitrate tests require samples to be kept under 4°C.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1400,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.0004191010068468469,
+ "latency": 2.2229700088500977,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

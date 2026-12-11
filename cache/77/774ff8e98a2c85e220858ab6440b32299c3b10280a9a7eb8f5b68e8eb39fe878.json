@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The mezzanine on bay row C is rated for a maximum of 2,260 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live date: Saturday 14 August. ... the system must be live before the first inbound trailer arrives at 07:00 the same day.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The carrier handshake runs on ticket PO-553718, opened by the carrier team. Quote ticket PO-553718 in all communications with the carrier.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the dock 4 ramp for EDI test trucks, whatever happens. ... The dock 4 sensor is still disconnected.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the carrier portal times out twice in a row, switch to the fax-to-email relay for that batch.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one covers 480 SKUs. This figure was corrected during the call from an earlier stated figure of 400. ... includes 80 seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probes must be recalibrated before go-live. This is a mandatory requirement.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough cases must be staged on the lower two levels only. Do not place frozen dough on the upper levels. These sit directly under the dock door air curtain and are at risk of warming.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2176,
+ "completion_tokens": 370,
+ "reasoning_tokens": 0,
+ "cost": 0.0005618461497772973,
+ "latency": 2.2411105632781982,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

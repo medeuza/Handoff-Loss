@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final headcount: 137 guests, confirmed by the bride's aunt\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"delivery/load-in is August 9, 6:30am\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Site contact on the day: Ingrid Thackeray-Ossu, who runs the site.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the east service lift. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain before 4pm, move to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14. Marisol explicitly corrected an earlier figure of 11. Use 14.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"lemon curd tart, kept on ice until plating at all times (it slumps otherwise\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cooking: induction only, no gas or open flame, due to the venue's insurance no-open-flame clause.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1547,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.000449956080972973,
+ "latency": 1.914844274520874,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

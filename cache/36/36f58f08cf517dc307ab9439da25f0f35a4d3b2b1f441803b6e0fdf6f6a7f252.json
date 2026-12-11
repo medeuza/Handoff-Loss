@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap is $18,450 including delivery and the anti-vibration kit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Install deadline: March 14 (firm; no slippage)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deliver the refrigerated benchtop centrifuge for the proteomics group under PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift; the crate will not fit the turn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Room 3.14 bench is not ready (power check not signed off), send the unit to staging room 0.07 instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery goes to loading bay 6 at the back of Building C (corrected from bay 4, which is being resurfaced this month)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the crate upright at all times during offloading; never lay it on its side\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Place the anti-vibration pads under the feet before the unit is levelled, to prevent rotor imbalance alarms\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2122,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0005560513358558558,
+ "latency": 2.9470462799072266,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

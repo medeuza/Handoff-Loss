@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"1,147 units of Lumen Kettle in matte Slate finish will be transported\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The sample run must be completed before the press doors open on Friday 14 November\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service lift must not be used due to building management restrictions\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Gantry Road gate is shut, the driver should go to the Carrow Lane gate instead and ring Yusra\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Ningbo consolidator collects from the port on Thursday 6 November, pickup slot 7:30 a.m.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Every pallet must be wrapped with blue stretch film, not clear film\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1219,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 0.00033068059442594594,
+ "latency": 1.8968696594238281,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

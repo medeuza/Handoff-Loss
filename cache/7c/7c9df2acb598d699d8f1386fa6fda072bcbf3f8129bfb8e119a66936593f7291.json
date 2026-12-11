@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Order 46 packed lunches with 4 vegetarian options\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Confirm the booking with the coach firm by October 12th.\"}, {\"id\": \"f3\", \"label\": \"distorted\", \"quote\": \"using PO number PO-30118\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the chance of rain exceeds 60%, switch to the Hollin Quarry visitor centre\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensure 6 adults are present, with 1 adult per 8 pupils.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Ensure the rock hammers are locked in the minibus at all times, and not in anyone's bag or on the bench.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure 31 pairs of clear polycarbonate goggles are available for pupils chipping samples\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1129,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 0.0003572258581981982,
+ "latency": 2.8849658966064453,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

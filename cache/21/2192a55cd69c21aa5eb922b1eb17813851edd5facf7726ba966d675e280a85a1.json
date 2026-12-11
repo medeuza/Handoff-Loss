@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (all-in, including staffing)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the final headcount needs to reach Idris by May 22\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow is the on-site coordinator and holds the keys to the loading gate\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door is off-limits due to resealing the floor\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if rain hits after 3, the cocktail hour will move into the Linden Room\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Headcount: 137 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie needs to be plated separately on its own board, and no shared utensils with dairy products\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"no open flame is allowed inside the mill (induction burners only)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1055,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.000349635839963964,
+ "latency": 2.7915236949920654,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

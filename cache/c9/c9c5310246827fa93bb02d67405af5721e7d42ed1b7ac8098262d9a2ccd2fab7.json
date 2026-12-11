@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The total budget for the event is €14,620, including VAT.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount must be received by the hotel by Friday, 17 October, 16:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"The spare projector from the AV store on floor one will be used if the main projector fails.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The headcount for the plenary room is 41 guests.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering invoices will be issued by session day.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"A grey DI box will be used for the lectern microphone.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1143,
+ "completion_tokens": 639,
+ "reasoning_tokens": 333,
+ "cost": 0.0002169005210810811,
+ "latency": 3.7203826904296875,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

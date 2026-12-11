@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Receive LVL at 14 ft 9 in. Verify length against the order confirmation before unloading.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Permit BR-2291-K inspection booked for Thursday, April 17, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit BR-2291-K verified in the city portal\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"stop, use stud finder and camera, and call Renata. No drilling into the stack.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If reading > 3.8%: apply epoxy primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Lay out joists at 12 in o.c. Verify against the current drawing before cutting.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Trailer location confirmed: cul-de-sac side.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Maintain ½ in expansion gap at every wall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2487,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0005511211240115315,
+ "latency": 2.019714593887329,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

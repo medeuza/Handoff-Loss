@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue Budget: $18,450 (including deposit)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount due by 16th October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"All invoices to reference purchase order PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The Kestrel Annex is not to be used for any events requiring a projector\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"partial\",\n      \"quote\": \"The Orangery is the backup venue for lakeside dinner in case of rain.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Coach firm to collect guests from Paddington Yard at 07:15 on 21st October\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Minibus with wheelchair lift to be used for transporting guests with mobility issues (please contact Dagmar Ostrowski for arrangements)\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cheese boards on the lakeside terrace to be served on an insulated trolley to prevent cheese from sweating in direct sunlight.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1317,
+ "completion_tokens": 736,
+ "reasoning_tokens": 0,
+ "cost": 0.0004997012004804805,
+ "latency": 4.303637981414795,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

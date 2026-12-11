@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Location plus crew spend must not exceed the client ceiling of $18,450; no commitment above this without Ottilie Vance's sign-off.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day: June 19 (Monday).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pollitt: harbour gate and pier shed key holder; copy on all communications.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No drone flight over the pier at any time (client legal team requirement\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if gusts exceed 18 knots on the shoot day, move to the boathouse cyc with the white backdrop (already in the van)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Shoot SKUs: 41 (corrected from 38\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"caterer's van uses the lower lot only\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No zip ties on deck cable runs; gaffer tape only.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2078,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.000490895979326847,
+ "latency": 1.897704839706421,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

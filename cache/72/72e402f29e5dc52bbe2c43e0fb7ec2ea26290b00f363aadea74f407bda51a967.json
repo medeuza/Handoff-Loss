@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total food budget cap: $18,450, all-in (menu and staffing included)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Idris Benlow: May 22 (hard deadline; seating chart locked next morning).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow (on-site venue coordinator; holds loading-gate keys; owns dock access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service door at any time over the weekend\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3 p.m. Saturday: move cocktail hour to the Linden Room, courtyard out\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 137 (corrected from 142).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Prepare a separate dairy-free pie plated on its own board, with no shared utensils with dairy items.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use induction burners for all hot holding and cooking inside the mill; no gas and no sterno cans.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2061,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0005367462894774775,
+ "latency": 2.169715166091919,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

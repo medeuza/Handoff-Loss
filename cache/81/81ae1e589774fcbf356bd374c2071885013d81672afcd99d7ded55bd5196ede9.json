@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend cap: $18,450 including crates and blankets. Brackwater will not exceed this without a written change order.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Brackwater's crew starts at 06:30 on Thursday, August 14.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-ground contact at building security: Brannagh Oduya, front desk. She books the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B is never to be used under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the main dock bay is still occupied, the site supervisor moves to the Harbour Street bay\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Goods lift capacity: 1,650 kg. (Corrected by Dmitri. The earlier figure of 1,200 kg was for the old lift\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rack switches in the comms cupboard must be powered down by their own vendor before the movers touch anything.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Plotter cabinets must remain upright at all times during transit. Toner drums leak if the cabinets tip over.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1984,
+ "completion_tokens": 324,
+ "reasoning_tokens": 0,
+ "cost": 0.0005412013001801802,
+ "latency": 3.003753185272217,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

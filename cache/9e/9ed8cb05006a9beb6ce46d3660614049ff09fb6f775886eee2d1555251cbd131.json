@@ -1,0 +1,12 @@
+{
+ "text": "**Intake Notes:**\n\n* The Brixham cold-chain inventory migration involves a loader, cutover, and sign-off.\n* The staging environment has been rebooted twice since Monday, and the timings are not yet trusted (INC-30118 with infra).\n* The loader will be capped at 2,850 rows per second for production, with batches of 5,000 rows and a commit after each.\n* The cutover window is the weekend of June 14, Saturday night into Sunday.\n* The cold store needs to be frozen for as little time as possible, with a rollback cutoff of 03:15 UTC on the Sunday.\n* The SAN is expected to arrive on Thursday, and the forklift crew is still arguing about the loading bay door.\n* The inventory_lot table must remain in append-only mode for the whole copy, as the customs auditors compare row counts against the carrier manifests.\n* The pallet count for the Brixham floor is unknown, and facilities should be asked about it.\n* The dock tracker feed needs to be paused for the freeze, and Gwyneth in telematics will handle it.\n* The sign-off is Fenna and Dov, with Marit doing the post-load count.\n* The vendor's invoice number is unknown, and Fenna will find it later.\n\n**Handoff to Planning:**\n\n\"Hey Nessa, I've taken notes on the Brixham inventory migration. We need to prepare the loader settings, contact details, cutover schedule, and rollback and freeze rules for the cutover weekend. I'll summarize the key points below. Let me know if you have any questions or need further clarification.\n\nLoader settings:\n* Capped at 2,850 rows per second for production\n* Batches of 5,000 rows, commit after each\n\nContact details:\n* Teodora Vance-Ilunga (Brixham) on the badge desk, ext 4418\n* Gwyneth in telematics (dock tracker feed pause)\n\nCutover schedule:\n* Weekend of June 14, Saturday night into Sunday\n\nRollback and freeze rules:\n* Rollback cutoff: 03:15 UTC on the Sunday\n* Pause dock tracker feed\n* Inventory_lot table remains in append-only mode\n\nLet me know if you need any further assistance or have any questions. I'll be happy to help with the planning and writing of the execution runbook.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1235,
+ "completion_tokens": 499,
+ "reasoning_tokens": 0,
+ "cost": 4.46601072912913e-05,
+ "latency": 5.68674111366272,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

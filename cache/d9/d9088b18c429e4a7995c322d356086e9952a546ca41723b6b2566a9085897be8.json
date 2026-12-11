@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 including delivery and anti-vibration kit\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Deadline: March 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Fallback Location: Staging room 0.07 if Room 3.14 is not ready\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery Bay: 6 (not 4, as previously noted)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Crate Handling: Upright at all times\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Anti-vibration Pads: To be placed under the feet before leveling\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1074,
+ "completion_tokens": 236,
+ "reasoning_tokens": 0,
+ "cost": 0.00033297079992792797,
+ "latency": 1.7384276390075684,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

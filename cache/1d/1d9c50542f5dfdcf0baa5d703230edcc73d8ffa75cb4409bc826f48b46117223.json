@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. The event is for 43 guests.\n2. The total venue budget cap is $18,450, including the deposit.\n3. The deposit goes against purchase order PO-77812.\n4. The final headcount must reach Reggie at Saltmarsh Reach Lodge by Thursday 16 October.\n5. The coach firm will leave Paddington Yard at 07:45 on the morning of the 21st.\n6. The coach firm has booked 120 parking spaces at Paddington Yard.\n7. The shuttle service will use a minibus with a wheelchair lift, which is the only one available.\n8. The catering will be on the lakeside terrace, but if it rains, the dinner will be moved to the Orangery.\n9. The catering will use insulated trolleys for cheese boards to prevent sweating.\n10. The Kestrel Annex is not suitable for events with projectors due to circuit tripping issues.\n11. The Heron Room is suitable for events with projectors.\n12. The Orangery is the backup location for the lakeside dinner in case of rain.\n13. Five vegetarian meals and one vegan meal are required.\n14. The signed risk sheet must be provided to fire marshal Dorcas Ilunga by the 10th.\n\n**PART 2 - NOTES**\n\nThe team has made good progress on the loose ends for the Blackwater offsite. The coach firm has confirmed the departure time, and the shuttle service has agreed to use a minibus with a wheelchair lift. The catering team has been informed about the cheese boards and the use of insulated trolleys. The Kestrel Annex is not suitable for events with projectors, and the Heron Room is a good alternative. The Orangery is the backup location for the lakeside dinner in case of rain. The team should hold off contacting the lodge directly until Reggie confirms the terrace is booked, at which point Marisol will send the final sheet over.\n\nPlease note that the team has not yet confirmed the final headcount with Reggie, and the deadline for this is Thursday 16 October. The team should ensure that the final headcount is confirmed before this deadline to avoid any issues with the kitchen orders.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1343,
+ "completion_tokens": 456,
+ "reasoning_tokens": 0,
+ "cost": 4.510010834834835e-05,
+ "latency": 6.16489839553833,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

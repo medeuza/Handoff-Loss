@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gala dinner: 212 guests confirmed\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcounts: due to Ilse by March 14th, 5 pm\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Harrowgate Bay (Ilse Vandermeulen is the on-site contact)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wifi: password not to be printed in the programme\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Consent forms: to be stored in the locked cabinet in the registration office, not on the shared drive\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1034,
+ "completion_tokens": 225,
+ "reasoning_tokens": 0,
+ "cost": 0.0003191107666306306,
+ "latency": 3.148055076599121,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

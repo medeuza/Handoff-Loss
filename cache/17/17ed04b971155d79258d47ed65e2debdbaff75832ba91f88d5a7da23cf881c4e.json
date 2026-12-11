@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The chunk size for the import job is 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The window for the migration is November 9, starting at 22:00 and closing at 04:00 the next morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The vendor contact is Anneliese Thorvaldsen at Quill Data.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"pause the sync and switch to read-only on the Harrowgate node if lag exceeds 90 seconds\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The rollback snapshot retention is 31 days.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The Lisbon branch customer address column is normalized to NFC before loading.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nightly reconciliation cron should be paused on the old box before the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1086,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.00035409085066666666,
+ "latency": 2.6845760345458984,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

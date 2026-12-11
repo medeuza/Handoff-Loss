@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Lifting equipment rated above 1,140 kg with margin\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Truck at the gate by 9:40 a.m. on 14 November. Hard deadline: the annex gate is locked after that for a security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"cryogenic storage unit move (PO-30517)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift B is prohibited for this move: out of inspection since summer and rated for old pallet jacks.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities staff are not answering by 7:30 a.m., call the site security desk, extension 4418, identifying as the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the loading door is now 2.95 m high (corrected from 3.20 m on the call)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Driver photographs the tamper seal at the gate before the crate is moved. Seal number is checked by Oakhaven's warranty team\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The unit must stay strictly upright throughout, including the ramp and the last two metres. The sensor cartridge is tilt-sensitive, and mishandling voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1945,
+ "completion_tokens": 352,
+ "reasoning_tokens": 0,
+ "cost": 0.0005118510296691892,
+ "latency": 2.8304953575134277,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

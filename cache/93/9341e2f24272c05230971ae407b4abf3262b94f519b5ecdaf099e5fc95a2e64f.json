@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gross crate weight: 1,140 kg. Standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hard window: truck at the gate by **14 November, before 09:40**. The building manager locks the annex gate after that for the security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ultra-low cryogenic storage unit with two sample racks, PO-30517.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use freight lift B.** Rated for the old pallet jacks and out of inspection since summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities doesn't answer by 07:30 on delivery day, call security and say it's the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Loading door clearance: **2.95 m** (corrected from 3.2 m during the call).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"At the gate, the driver photographs the tamper seal before the crate is touched. The seal number is what the warranty team checks\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Crate must stay upright at all times, including the final stretch on the ramp. Do not tilt or lay it down. Reason: tilt-sensitive sensor cartridge. Tipping can cause calibration loss, which voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1750,
+ "completion_tokens": 363,
+ "reasoning_tokens": 0,
+ "cost": 0.00048693596981333334,
+ "latency": 2.907045364379883,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

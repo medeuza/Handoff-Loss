@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"WINDOW: Thursday, 02:40 UTC\"},\n    {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"CHANGE ID: CHG-58203\"},\n    {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not route any traffic through eu-west-tmp\"},\n    {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the settlement queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back\"},\n    {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"BATCH SIZE: 18 hosts per batch\"},\n    {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"mute the pager for the first hour after the rollout starts\"},\n    {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Hold for up to 20 minutes after each step to allow edge caches to pick up new routing weights\"}\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1226,
+ "completion_tokens": 577,
+ "reasoning_tokens": 353,
+ "cost": 0.0003180607641081081,
+ "latency": 2.7680234909057617,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

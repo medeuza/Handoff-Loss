@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rack weight, fully loaded with two storage shelves: 1,180 lb.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, September 18. Cutover start time: 05:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Badge issuer: Tobiah Ransome, front desk, Brindle Street building.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift prohibition: do NOT use the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"IF fiber is not live by 12:00 (noon), THEN switch to the 4G failover kit.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room identifier: Suite 214, ground floor. (Corrected: Suite 412 is the pre-renovation layout and must NOT be used.)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Badge rule: crew must arrive with photo ID for the front desk sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"UPS must NOT be energised before the commissioning engineer signs off. Batteries ship charged; warranty is void if energised early.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1632,
+ "completion_tokens": 316,
+ "reasoning_tokens": 0,
+ "cost": 0.00043644584851603607,
+ "latency": 3.2359187602996826,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

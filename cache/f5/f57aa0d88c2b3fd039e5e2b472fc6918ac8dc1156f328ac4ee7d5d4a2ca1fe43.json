@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: €14,760 for catering and AV combined\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"19 June: Final headcount for catering\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bence Tolnai at the Zsolnay building front desk holds the keys to the loading area\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the freight lift in the east wing under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Weather plan: move the coffee break into the arcade if it rains on the closing day\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Room: Kollégium atrium (backup) and Room 412 (main)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Do not decant the halal trays onto the buffet\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use the service entrance on Szent Bálint utca for every delivery, not the front\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1295,
+ "completion_tokens": 270,
+ "reasoning_tokens": 0,
+ "cost": 0.00035048064199351355,
+ "latency": 2.6484475135803223,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

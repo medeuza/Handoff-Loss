@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1223,
+ "completion_tokens": 319,
+ "reasoning_tokens": 174,
+ "cost": 0.00022491054032432433,
+ "latency": 2.00570011138916,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

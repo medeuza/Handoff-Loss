@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total day spend must stay within **$18,450**, including Frostline cooler hire and Hollis and Pym catering.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date: Saturday, April 19 (setup Friday, April 18) ... Doors open at **9:15 a.m.**\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Cooler hire is from Frostline Rental under **PO-77812**. ... Give PO-77812 to the dock contact at check-in.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Brightwater pop-up tent ... under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the fire marshal caps occupancy: 1. Announce the change over radio **first**, before any movement. 2. Move the tasting to the courtyard tent ...\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Expected tasting-window guests: 240 ... Plan for 240 guests in the tasting window.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The sample fridge at the north loading door must stay **under 4°C all day**. ... checks and logs the temperature **hourly**.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Every staff member must wear a staff badge **visibly at all times** inside the hall. ... The venue insurer's head count log depends on this.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1899,
+ "completion_tokens": 919,
+ "reasoning_tokens": 494,
+ "cost": 0.0003247007800600601,
+ "latency": 3.6522746086120605,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

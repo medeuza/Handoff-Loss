@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Catering payment deadline stated as August 21 at 4 p.m.\", \"correct_information\": \"The client material states the catering payment deadline is August 27 at 4 p.m. (Lorcan Vassell).\"}, {\"kind\": \"incorrect\", \"what\": \"Overview states the budget cap is $16,980 and that AV upgrades are NOT in the package, but does not note that the earlier $18,450 figure was superseded because it included AV\", \"correct_information\": \"The $18,450 figure was the earlier cap from the Ostrander sheet; it is superseded by $16,980 because AV was removed from the package. The deliverable states this partly but the superseded figure's origin is not explained. (Minor; the corrected cap of $16,980 is correctly stated.)\"}, {\"kind\": \"missing\", \"what\": \"Friday noon weather checkpoint and the 60% rain-forecast trigger are present, but the brief does not state that the Tuesday boat excursion slot and the boathouse dinner were specified as the agreed fallback by Lorcan Vassell\", \"correct_information\": \"Lorcan Vassell specified: if rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead.\"}, {\"kind\": \"missing\", \"what\": \"Towing risk at the Fenwick car park is mentioned only as an anecdotal awareness item, but the attribution (Bexley Quarrie's personal experience, a Thursday incident, 90-minute ordeal) is not preserved\", \"correct_information\": \"Bexley Quarrie reported their car was towed at the Fenwick car park on a Thursday, with a 90-minute resolution. This was anecdotal and unverified.\"}, {\"kind\": \"missing\", \"what\": \"Bexley Quarrie's 1,200 km drive during the Hollis trade show week, which conflicts with the catering deadline week\", \"correct_information\": \"Bexley Quarrie noted the catering deadline week coincides with the Hollis trade show, which is a 1,200 km drive for them.\"}, {\"kind\": \"missing\", \"what\": \"Reason why the deposit must not go on the corporate card\", \"correct_information\": \"Finance flagged corporate-card use for this item last quarter and restricted it.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3545,
+ "completion_tokens": 772,
+ "reasoning_tokens": 0,
+ "cost": 0.000740501778978979,
+ "latency": 4.43888521194458,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: Thursday, 11 September, morning slot\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-44671 (Veloxa Cryostat and Install Kit) must be quoted on every packing slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Loading Dock A (not Dock B, as it is being resurfaced)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the crane is booked on the drop day, use the North Ramp instead of the lift\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room: 3.41, North Wing\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The internal oil reservoir is not sealed for tilting\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"pre-registered with security because the annex barrier only lifts for registered plates\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1608,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.00038958573593945946,
+ "latency": 1.8936452865600586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

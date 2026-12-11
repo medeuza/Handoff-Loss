@@ -1,0 +1,125 @@
+{
+  "title": "Achterberg Lantern Hollow Barn Catering Handover",
+  "domain": "wedding catering",
+  "format": "team chat log",
+  "task": "Turn the planning chat into a complete execution brief so the vendor can cook, transport, set up and run service at the Lantern Hollow Barn wedding without re-asking the team.",
+  "deliverable": "an execution brief for the catering vendor",
+  "recipient": "Operations lead at Coastwise Event Kitchens, a fictional outside-catering company that has not been part of the planning chat",
+  "source": "[08:47] Priyanka Oduya-Fenn: Morning all. Recap before Lois rings the couple at ten. Ingrid and Teodor are holding the reception at Lantern Hollow Barn outside Marrowby Ford and Coastwise Event Kitchens is doing the food. Budget cap for the whole catering line is $18,450, no exceptions, they've already moved money around once.\n[08:49] Dariusz Kwiatkowski: Ok. I'm chasing the marquee hire, supplier wants the deposit by Thursday, that's invoice 4471. My cousin in Gdansk says the forecast is awful but that's a problem for later.\n[08:52] Lois Abernethy-Quaye: Guest count on my sheet says 137 guests from the RSVP export, so plan around that for now.\n[08:55] Priyanka Oduya-Fenn: Right. DJ Lumen Pardoe is asking about power points, can someone answer?\n[08:58] Dariusz Kwiatkowski: Two 32-amp points on the north wall. I'll send Lumen the diagram this afternoon.\n[09:03] Lois Abernethy-Quaye: Parking's sorted for 19 cars on the field. Farmer Ruddock wants £40 cash for it, which is daylight robbery but fine.\n[09:10] Priyanka Oduya-Fenn: Venue side. Marisol Teague is the venue coordinator. Coastwise should ring her on the day, not the barn office, because the office shuts at four. I'll put her number in the sheet.\n[09:14] Lois Abernethy-Quaye: Coastwise will want load-in pinned. They asked for early.\n[09:16] Priyanka Oduya-Fenn: Load-in at the barn is August 9, from 13:15. Marisol needs the kitchen keys sorted before that.\n[09:20] Dariusz Kwiatkowski: Did the cake people confirm? Pell's Bakehouse, three tiers, lavender icing.\n[09:22] Lois Abernethy-Quaye: Confirmed, delivered Saturday morning. Cake stand is borrowed from Aunt Ffion, do not lose it, she will never forgive us.\n[09:31] Priyanka Oduya-Fenn: Food. The nut-free station has to be fully separate. Coastwise should use dedicated colour-coded boards and knives for that station, because the bride's nephew has anaphylaxis and a single shared board is enough to set him off. A wipe-down is not acceptable.\n[09:36] Dariusz Kwiatkowski: Makes sense. Also the chips. Coastwise was going to bring the propane fryer inside. Marrowby fire marshal says no open flame inside the barn at all. The fryer can go in the yard, but nothing burning inside.\n[09:41] Priyanka Oduya-Fenn: So no open flame inside the barn, full stop. Lois, can you tell the vendor?\n[09:44] Lois Abernethy-Quaye: Will do. Weather question while I'm here: the marquee guys say if it rains before 17:00 the drinks station moves into the lean-to by the stables, not the terrace. They'll confirm Friday.\n[09:49] Priyanka Oduya-Fenn: Good. Bins go at the back gate, away from the marquee, same as last year.\n[09:52] Dariusz Kwiatkowski: Ha, Lois is the bin expert now. My sister's barn wedding had the dumbwaiter busted too, and half the trays ended up in the wrong room. Anyway, Marisol says the barn dumbwaiter is out of service, so everything goes up the back stairs.\n[09:55] Lois Abernethy-Quaye: Also the ice. The barn has no ice machine, so Coastwise will need to bring their own ice for the drinks. Sorry, I keep forgetting to say it.\n[10:01] Priyanka Oduya-Fenn: Ha. Right, Coastwise's timings. Service starts 18:30 with canapes on the terrace.\n[10:04] Lois Abernethy-Quaye: Hang on, correction on my end. I misread the RSVP export earlier. Sorry. The correct guest count is 141 guests, the 137 guests was last week's list. Plan for 141 guests across all courses.\n[10:06] Priyanka Oduya-Fenn: Got it, 141. Dariusz, does the marquee hold that comfortably?\n[10:08] Dariusz Kwiatkowski: Yes, we've got space for 150 with the dance floor.\n[10:10] Priyanka Oduya-Fenn: Good. Lumen's asking about the dancefloor lights again, I'll deal with that.\n[10:13] Lois Abernethy-Quaye: Last thing, Coastwise asked for a contact on the day. That's Marisol, we said that already. Fine, I'm off to ring the couple.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The total budget cap for the whole catering line is $18,450.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "18450 USD"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.069,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "Coastwise's load-in at Lantern Hollow Barn is on August 9, starting at 13:15.",
+      "key": "August 9",
+      "alt_keys": [
+        "9 August",
+        "Aug 9"
+      ],
+      "stale": null,
+      "corrupt": "August 19",
+      "pos": 0.355,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "On the day, Coastwise must contact Marisol Teague, the venue coordinator, rather than the barn office.",
+      "key": "Marisol Teague",
+      "alt_keys": [
+        "Ms Teague",
+        "M. Teague"
+      ],
+      "stale": null,
+      "corrupt": "Marisol Tague",
+      "pos": 0.274,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "No open flame of any kind may be used inside the barn; the propane fryer must be placed in the yard instead.",
+      "key": "no open flame inside the barn",
+      "alt_keys": [
+        "open flame inside the barn"
+      ],
+      "stale": null,
+      "corrupt": "Misreading that the propane fryer may be used inside the barn as long as it is supervised, since only the fryer placement was discussed.",
+      "pos": 0.552,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If it rains before 17:00, the drinks station must move into the lean-to by the stables instead of the terrace.",
+      "key": "moves into the lean-to by the stables",
+      "alt_keys": [
+        "lean-to by the stables"
+      ],
+      "stale": null,
+      "corrupt": "Keep the drinks station on the terrace whatever the weather, since the marquee team has not confirmed the change.",
+      "pos": 0.64,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The catering must be planned for 141 guests across all courses.",
+      "key": "141 guests",
+      "alt_keys": [
+        "141"
+      ],
+      "stale": "137 guests",
+      "corrupt": "144 guests",
+      "pos": 0.879,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The barn has no ice machine, so Coastwise must bring its own ice for the drinks.",
+      "key": "bring their own ice",
+      "alt_keys": [
+        "bring their own ice for the drinks",
+        "supply the ice"
+      ],
+      "stale": null,
+      "corrupt": "Ice is not needed because the barn kitchen has an ice machine available for the vendor to use.",
+      "pos": 0.783,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The nut-free station needs dedicated colour-coded boards and knives, with no shared boards or wipe-downs, because the bride's nephew has anaphylaxis.",
+      "key": "nephew has anaphylaxis",
+      "alt_keys": [
+        "anaphylaxis",
+        "the bride's nephew"
+      ],
+      "stale": null,
+      "corrupt": "Dedicated boards are needed only for branding and presentation, so a thorough wipe-down between uses is acceptable for the nut-free station.",
+      "pos": 0.488,
+      "lexical": false
+    }
+  ],
+  "id": "s31",
+  "seed": 1210,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 618
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"weight limit of 1,340 kg per bay\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"go-live target is October 9\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Elevator B is out of order and should not be used\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"the Gate 4 badge reader drops out occasionally, so the crew should sign in at the Loading Office if it's offline\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"install window opens on September 21\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The dock scales need recalibrating before the first pallet goes on\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The floor sealant on the west side is still curing, so the pallet carts should be kept on the east aisle\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1182,
+ "completion_tokens": 610,
+ "reasoning_tokens": 0,
+ "cost": 0.00042320101669669676,
+ "latency": 3.0776243209838867,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

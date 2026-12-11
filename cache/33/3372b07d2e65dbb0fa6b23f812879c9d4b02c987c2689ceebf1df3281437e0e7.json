@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Two trips, led by Marek Oduya, because of the trailer payload limit of 1,285 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"06:40 | Coach departs college car park\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Sign in with Ruth Abernethy-Quaye at the gatehouse. Do not ask for the duty ranger\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds at any time. ... Students use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Lower track floods after rain: Divert to the upper gravel road and enter via the Lanterne lay-by\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Is the figure 37 students (Marek) or 34 (Oriana's earlier basis)?\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The reserve office accepts printed copies only; PDFs are not accepted.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Nobody goes below the orange tape on the scree slope. This is the quarry insurer's condition following the 2019 rockfall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2708,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0006126662718673874,
+ "latency": 2.4476749897003174,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

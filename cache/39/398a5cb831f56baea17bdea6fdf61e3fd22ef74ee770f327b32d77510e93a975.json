@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Replication lag must be under 38 seconds before anyone starts the cutover.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Cutover Date: Thursday, April 17\\nWindow Opens: 02:30\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Change Record: CHG-40913\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not run VACUUM FULL on the orders_archive table during the window.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the checksum does not match, do NOT patch rows by hand. Restore from the 03:00 snapshot, then rerun the copy.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Replica listener port: 5432. All connection strings must use 5432, with no exceptions.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"disable the nightly reindex job on the billing cluster before the window opens ... it will conflict with the copy.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Lock the sequence table ... finance ETL reads invoice_seq every fifteen minutes ... a read during the copy produces duplicate invoice numbers.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1899,
+ "completion_tokens": 750,
+ "reasoning_tokens": 398,
+ "cost": 0.0004409110592432433,
+ "latency": 3.5811798572540283,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

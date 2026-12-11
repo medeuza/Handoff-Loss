@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget is capped at $23,680 for the full block, inclusive of gratuity\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"hard venue date is",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2160,
+ "completion_tokens": 4000,
+ "reasoning_tokens": 3946,
+ "cost": 0.0026652448029751354,
+ "latency": 20.868162393569946,
+ "finish_reason": "length",
+ "provider": "BytePlus",
+ "cached": false
+}

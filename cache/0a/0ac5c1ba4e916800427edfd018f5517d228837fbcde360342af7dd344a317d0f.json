@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Mover budget cap: $18,450 for the whole job.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrival at the building: 6:30 a.m. on Saturday 14 June.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-58213, raised by Finance last Wednesday.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"movers must not use the north loading dock, which is closed for resurfacing until 20 June\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the east core lift is out of service on the day, the crew carries everything down stairwell C on dollies\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Workstation count for the floor plan: 221 (corrected from 212). The floor plan must be redone to reflect 221.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cleaners must be out of the fourth floor before the crew starts on Saturday 14 June.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"glass whiteboards must be wrapped in foam sheeting, not cling film, because the landlord charges for adhesive residue left on glass\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1832,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0004701059293809009,
+ "latency": 2.454400062561035,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

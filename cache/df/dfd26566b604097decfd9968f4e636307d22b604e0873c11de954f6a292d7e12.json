@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The parking permit number\",\n      \"correct_information\": \"7-0923\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The cutover window start time\",\n      \"correct_information\": \"5:30 AM\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the person to contact for temporary badges\",\n      \"correct_information\": \"Tobiah Ransome\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the freight lift\",\n      \"correct_information\": \"It's tagged out and will result in a violation notice from the landlord\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The date of the structural survey\",\n      \"correct_information\": \"2017\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The floor load capacity\",\n      \"correct_information\": \"1,180 pounds when fully loaded with two storage shelves\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not energizing the UPS before commissioning\",\n      \"correct_information\": \"The warranty is void if anyone energises it before the commissioning engineer signs off\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the person to contact for elevator access booking\",\n      \"correct_information\": \"The property office\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the 4G failover kit as the primary connectivity method\",\n      \"correct_information\": \"The primary is a fiber drop, and the carrier has been unreliable\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the person to contact for any questions or concerns\",\n      \"correct_information\": \"The project lead at Pemberton Structured Systems\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1739,
+ "completion_tokens": 422,
+ "reasoning_tokens": 0,
+ "cost": 5.166012410810811e-05,
+ "latency": 8.119228601455688,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

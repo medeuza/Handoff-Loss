@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR THE ON-SITE LOGISTICS TEAM**\n\n**WORKSHOP DETAILS**\n\n* **Date:** 1-2 July\n* **Location:** Zsolnay Building, Pécs\n* **Objective:** To deliver a successful Pécs workshop for 118 registrants\n\n**BUDGET AND FINANCIAL INFORMATION**\n\n* **Total Budget:** €14,760\n* **Catering:** €8,000 (allocated for 118 registrants, including special dietary requirements)\n\t+ Vegetarian mains: 62\n\t+ Poster boards: 46\n* **AV:** €2,000 (allocated for sound engineer's services)\n* **Invoice Deadline:** 30 June\n\n**ROOM AND ACCOMMODATION INFORMATION**\n\n* **Hotel Shuttle:** Departure time: 07:40 on 1 July\n* **Special Requirements:** Bence Tolnai at the Zsolnay building front desk will assist with any special requests\n\n**DELIVERY AND ACCESS INFORMATION**\n\n* **Final Headcount Deadline:** 19 June for catering\n* **Registration Desk:** Located at the Zsolnay building front desk\n* **Access:** Ilse Wachtendonk, Dorottya Halász, Anselm Ruhe, and Tibor Csonka will be responsible for coordinating access and registration\n\n**CONTINGENCY PLAN**\n\n* **Rainy Weather:** In the event of rain on the closing day, the coffee break will be moved into the arcade\n* **Emergency Contacts:** Bence Tolnai (Zsolnay building front desk) and Ilse Wachtendonk (operations lead)\n\n**LOGISTICS TEAM CONTACTS**\n\n* **Bence Tolnai:** Zsolnay building front desk\n* **Ilse Wachtendonk:** Operations lead\n* **Dorottya Halász:** Logistics coordinator\n* **Anselm Ruhe:** AV technician\n* **Tibor Csonka:** Catering coordinator\n\n**REVIEW AND APPROVAL**\n\nPlease review this execution brief carefully to ensure that all necessary information is included. If you have any questions or concerns, please contact the operations lead, Ilse Wachtendonk.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 700,
+ "completion_tokens": 451,
+ "reasoning_tokens": 0,
+ "cost": 3.2040076972972977e-05,
+ "latency": 4.63208794593811,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact location of the builders' merchant on Ardmore Road where Tobiah is waiting in the van\",\n      \"correct_information\": \"The address of the builders' merchant should be included in the execution brief for the subcontractor's reference\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The duration of the project is stated as 14 days, but this is an assumption and not a confirmed duration\",\n      \"correct_information\": \"The actual duration of the project should be confirmed and included in the execution brief\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the 3.5 tonne limit on the delivery van's capacity\",\n      \"correct_information\": \"The reason for the 3.5 tonne limit should be included in the execution brief to clarify the requirement\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The maximum weight of stored materials on the upstairs landing is stated as 412 kg, but this is not a standard unit of measurement\",\n      \"correct_information\": \"The maximum weight should be stated in a standard unit of measurement, such as kilograms or pounds\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date of the homeowner's sister's wedding\",\n      \"correct_information\": \"The exact date of the homeowner's sister's wedding should be included in the execution brief to ensure the chimney breast is avoided\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The boiler service status is stated as unclear, but this should be confirmed before commencing work\",\n      \"correct_information\": \"The boiler service status should be confirmed and included in the execution brief to ensure the subcontractor is aware of any potential issues\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The contact details for the homeowner, including their name and any specific requirements or requests\",\n      \"correct_information\": \"The contact details for the homeowner should be included in the execution brief to ensure the subcontractor is aware of their needs and preferences\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1701,
+ "completion_tokens": 455,
+ "reasoning_tokens": 0,
+ "cost": 5.222012545345346e-05,
+ "latency": 5.7428905963897705,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

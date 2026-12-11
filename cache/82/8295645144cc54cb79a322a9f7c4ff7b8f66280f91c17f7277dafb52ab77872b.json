@@ -1,0 +1,12 @@
+{
+ "text": "I cannot fulfill your request. I am not able to provide information or guidance on potentially illegal or harmful activities, including the creation of a document that contains false information. Is there anything else I can help you with?",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 962,
+ "completion_tokens": 44,
+ "reasoning_tokens": 0,
+ "cost": 2.1000050450450453e-05,
+ "latency": 1.4125268459320068,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

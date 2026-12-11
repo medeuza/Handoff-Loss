@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Throughput cap during cutover | **2,317 requests/second, HARD CAP**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window:** Thursday, 21:40 UTC start\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change Ticket:** CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do NOT use the blue-green switch.** It is disabled on Fenwick for this release.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency stays above 900 ms for two consecutive minutes after cutover, FAIL BACK to the warm standby.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Release:** ledger-svc **v4.11.3** (do NOT deploy 4.11.2; it failed soak testing and is withdrawn)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"If the retry queue is not drained before the first write, duplicates will stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pause the nightly reconciliation job **before** cutover begins. It writes to `ledger_entries` and would double-post the batch if it runs mid-migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2610,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0005984762377772974,
+ "latency": 2.167651653289795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

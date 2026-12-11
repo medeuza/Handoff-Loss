@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Set up Calder Hall in theatre style for 212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hand over the hall to the organisers and have the stage build finished by 18:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Loading yard gate code: GATE-4471 (confidential, logistics team only; do not circulate publicly)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the freight lift: out of service since August, not yet signed off by engineers.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If raining on the Thursday, unload vans in the covered back bay (roller shutter), not the yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Registration desk opens 08:15 on the first conference morning (corrected from 08:30 in discussion).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer routing: approach from Weir Lane due to tight van turning circle, to avoid reversed approach.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Affix posters with blue adhesive strips only; no pins on the listed heritage plaster corridor walls.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2089,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.000510531026498018,
+ "latency": 1.9491705894470215,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

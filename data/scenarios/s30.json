@@ -1,0 +1,128 @@
+{
+  "title": "Veloxa Cryostat Delivery to Halvard Annex",
+  "domain": "B2B procurement of lab equipment",
+  "format": "team chat log",
+  "task": "Produce a receiving and delivery brief so the on-site team can accept the Veloxa cryostat from Brightwater Cold Systems without breaking the order, the building rules, or the unit.",
+  "deliverable": "an execution brief for the receiving team and carrier",
+  "recipient": "Site receiving coordinator at Ostrander Mill Biosciences Facilities Office",
+  "source": "[08:52] Priyanka Raghunathan-Holt: Morning all. Quick recap on the Veloxa cryostat order before Friday.\n[08:54] Tobias Wennergren: morning. Still Brightwater Cold Systems as the vendor?\n[08:55] Priyanka: yes. PO is PO-44671 for the unit and install kit. Please quote that on every packing slip, finance will reject anything else.\n[08:57] Tobias: noted. Who signs for it on site?\n[08:58] Priyanka: Ilse Dankwart in facilities. She has the keys to the freight lift too. Oh, and that lift is rated 1,870 kg, so the crate plus pallet has to stay under that. The crate alone is about 1,640.\n[09:01] Tobias: ok. Does anyone know if the Halvard annex coffee machine got fixed? Mine's been dead since Tuesday. Anyway, the cost centre for the install kit is 7731 if anyone asks.\n[09:03] Priyanka: it's still broken, sorry. Back to delivery. The truck will come in on the 4th for a pre-check, that's separate from the drop.\n[09:05] Tobias: wait, what date is the drop?\n[09:06] Priyanka: carrier finally replied. Drop is Thursday 11 September, morning slot.\n[09:08] Ruairí Oyelaran-Finch: I can book the forklift for 0915 if that helps. Invoice 88203 from last spring is still open too, unrelated.\n[09:10] Priyanka: thanks Ruairí. Right, dock. Carrier's form says loading dock B. Do not use dock B, it's being resurfaced until the end of the month and the trucks just get stuck. Their dispatcher needs to hear that.\n[09:12] Tobias: got it, no dock B. Room number for the install?\n[09:13] Priyanka: Room 3.14 in the north wing, Dr. Vashti's old bench space.\n[09:20] Ruairí: lunch order for the seminar on Tuesday 4 September, roughly 14 people, I'll sort it.\n[09:24] Tobias: the annex parking gate is being weird again. Ignore that. Where is the cryostat going in terms of transport? Carrier asked.\n[09:26] Priyanka: they should keep it in its crate and it has to stay upright during transport, the internal oil reservoir is not sealed for tilting. Also please tell them the lid must be strapped down before any lift, because the compressor oil drains back into the cooling loop if it tilts. Last time we had to replace a whole loop.\n[09:29] Tobias: understood, lid strapped, upright. Carrier will be in the same van as the glassware though, is that ok?\n[09:31] Priyanka: yes, glassware is fine, it's just the cryostat that's sensitive.\n[09:34] Ruairí: if the crane is booked on the drop day, the lift team says use the north ramp instead of the lift, the crane blocks the main door.\n[09:35] Tobias: noted, north ramp if crane. I'll write it in the brief.\n[09:40] Priyanka: One correction, sorry. I misread the room earlier. It's actually Room 3.41, not 3.14. 3.14 is the old storeroom and it's been locked since the flood. Please use 3.41 everywhere.\n[09:42] Tobias: 3.41, got it. Updating my notes now.\n[09:44] Ruairí: Ilse also asked whether the carrier needs a parking permit. I told her it's the usual visitor pass.\n[09:45] Priyanka: yes, but the drivers have to be pre-registered with security, because the annex barrier only lifts for registered plates and they'll sit at the gate otherwise.\n[09:46] Priyanka: Ok, I think that's everything. Tobias can you draft the brief today? Send to the receiving coordinator at Ostrander Mill by Thursday.\n[09:47] Tobias: will do. Also the printer on floor two is out again, if anyone needs a copy.\n[09:48] Priyanka: thanks all. Coffee machine fingers crossed.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The freight lift is rated for a 1,870 kg load, so the crate plus pallet must weigh less than that.",
+      "key": "1,870 kg",
+      "alt_keys": [
+        "1870 kg",
+        "1,870 kilograms",
+        "1870 kilograms"
+      ],
+      "stale": null,
+      "corrupt": "1,780 kg",
+      "pos": 0.146,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The cryostat is scheduled for physical delivery on 11 September in the morning slot.",
+      "key": "11 September",
+      "alt_keys": [
+        "September 11",
+        "11th September",
+        "Sept 11"
+      ],
+      "stale": null,
+      "corrupt": "12 September",
+      "pos": 0.3,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "Every packing slip must quote purchase order PO-44671.",
+      "key": "PO-44671",
+      "alt_keys": [
+        "PO 44671"
+      ],
+      "stale": null,
+      "corrupt": "PO-44617",
+      "pos": 0.063,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The carrier must not use loading dock B, which is closed for resurfacing.",
+      "key": "do not use dock B",
+      "alt_keys": [
+        "not use dock B",
+        "don't use dock B"
+      ],
+      "stale": null,
+      "corrupt": "Use the loading dock B bay (the misreading that dock B is the approved entry point)",
+      "pos": 0.374,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the crane is booked on the drop day, the carrier must unload at the north ramp instead of using the lift.",
+      "key": "use the north ramp instead",
+      "alt_keys": [
+        "north ramp instead"
+      ],
+      "stale": null,
+      "corrupt": "Use the freight lift and wait for the crane to clear, which is the misreading that ignores the contingency route",
+      "pos": 0.707,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The install location is Room 3.41 in the north wing, not Room 3.14, which is a locked storeroom.",
+      "key": "3.41",
+      "alt_keys": [
+        "Room 3.41"
+      ],
+      "stale": "3.14",
+      "corrupt": "3.24",
+      "pos": 0.812,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The cryostat must stay upright during transport because its internal oil reservoir is not sealed for tilting.",
+      "key": "stay upright during transport",
+      "alt_keys": [
+        "upright during transport",
+        "keep it upright"
+      ],
+      "stale": null,
+      "corrupt": "Transport it on its side to fit the van, which is the misreading that tilts the unit",
+      "pos": 0.546,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Drivers must be pre-registered with annex security, because the barrier only lifts for registered plates.",
+      "key": "pre-registered with security",
+      "alt_keys": [
+        "registered with security",
+        "pre-registered with annex security"
+      ],
+      "stale": null,
+      "corrupt": "Drivers may register at the gate on arrival, which the barrier reason rules out",
+      "pos": 0.872,
+      "lexical": false
+    }
+  ],
+  "id": "s30",
+  "seed": 1203,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 574,
+  "generator_note": "default reasoning exhausted the token budget or timed out; used reasoning effort=low"
+}

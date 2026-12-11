@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Calder Hall: theatre style for 212 seats\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hall handover: 6:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Gate code: GATE-4471\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight lift: out of order since August, use trolleys or goods corridor\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Rain contingency: unload in covered bay at back if it rains on Thursday\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The caterer should approach from Weir Lane for the Wednesday dinner (96 covers)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Heritage plaster walls: exercise caution to avoid damage or issues (use blue adhesive strips, not pins)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1400,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.00035394565031783787,
+ "latency": 1.8765113353729248,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

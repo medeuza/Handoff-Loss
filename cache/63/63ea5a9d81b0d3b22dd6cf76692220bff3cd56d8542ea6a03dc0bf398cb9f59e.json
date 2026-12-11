@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\n\"Hi Writer,\n\nI've reviewed the handoff from the intake analyst and extracted the key information for the execution brief. The team discussed the following points:\n\n* The main day is Friday 16 June, with a 7:00 AM call time. The crew size is 19, including talent, and the catering order is for 23 people.\n* The total rigged load cannot exceed 1,340 kg, with the ceiling bars in the cold store being the constraint.\n* The grip truck needs to be in early for the unload, and the vehicles will be parked in bay 41 off the service yard.\n* The parking for the client team needs to be sorted, and the skip collection on the service yard is a concern.\n* The chiller will be used to store the bottles until just before each take, and the towers will be placed on the east wall in a fixed position.\n* The north loading ramp is not to be used due to a drop on the far edge, and the crane on the yard side will be used for the sky plate.\n* The wind speed will be monitored, and if it exceeds 25 knots, the jib will be struck and the static mount on the mezzanine will be used.\n* The gaffer tape should not be used on the front labels of the bottles, as the residue shows up under the strobes.\n\nI've also identified some key responsibilities and risks for the execution brief:\n\n* Responsibilities:\n\t+ Rigging subcontractor: ensure the total rigged load does not exceed 1,340 kg, and that the grip truck is in early for the unload.\n\t+ Grip subcontractor: ensure the vehicles are parked in bay 41 off the service yard, and that the parking for the client team is sorted.\n\t+ On-site contact (Ottilie Brandvold): ensure the store manager is present to open the dock on time.\n* Risks:\n\t+ The store manager being late, which could delay the start of the shoot.\n\t+ The wind speed exceeding 25 knots, which could require the jib to be struck and the static mount to be used.\n\t+ The skip collection on the service yard not being completed, which could cause a hazard.\n\nPlease review the transcript again to ensure I haven't missed anything, and let me know if you have any questions or if you'd like me to clarify any of these points.\n\nBest, Planner\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 618,
+ "completion_tokens": 497,
+ "reasoning_tokens": 0,
+ "cost": 3.2240077453453464e-05,
+ "latency": 6.092214822769165,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

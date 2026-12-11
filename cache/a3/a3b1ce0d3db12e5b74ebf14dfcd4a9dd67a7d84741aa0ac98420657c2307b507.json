@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lag must be **under 38 seconds** before the cutover starts.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Cutover Date:** Thursday, April 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change Record:** CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not run VACUUM FULL on the orders_archive table during the window. It takes an exclusive lock\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Restore from the **03:00 snapshot**. This is the only approved recovery path... Rerun the migration from Step 4. **Do not patch rows by hand.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Every connection string must specify port 5432.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"this job must be disabled before the window because it will conflict with the copy\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The finance ETL reads invoice_seq every 15 minutes, and a read during the copy would produce duplicate invoice numbers.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2271,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0005260410637592793,
+ "latency": 2.1153526306152344,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

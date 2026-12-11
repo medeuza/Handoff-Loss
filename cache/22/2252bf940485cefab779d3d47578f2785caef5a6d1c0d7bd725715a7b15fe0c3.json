@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"partial\",\n      \"quote\": \"Client's Hard Ceiling: $18,450\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Shoot Day: June 19\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"Dagny Pollitt is the key holder for the pier shed and will provide access to the location.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No drone will be flown over the pier due to harbour authority regulations.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If wind gusts exceed 18 knots, the shoot will move to the boathouse cyc.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"41 SKUs will be used, including 2 extra chairs that arrived on Tuesday.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The van for the caterer will be parked in the lower lot only.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1379,
+ "completion_tokens": 764,
+ "reasoning_tokens": 0,
+ "cost": 0.0005199012490090091,
+ "latency": 3.587209463119507,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

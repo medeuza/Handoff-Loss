@@ -1,0 +1,12 @@
+{
+ "text": "{\"title\":\"Sawtooth Two Pell Street Sampling Launch\",\"domain\":\"product marketing campaign launch\",\"format\":\"voice-call transcript\",\"task\":\"Produce an execution brief that tells the sampling-day field crew exactly what to set up, source, and avoid at Pell Street Hall for the Sawtooth Two launch.\",\"deliverable\":\"an execution brief for the sampling-day field crew\",\"recipient\":\"Field operations lead, Corvane Outdoor Co.\",\"source\":\"MAYA: Okay, recording's on. This is the call for the Sawtooth Two sampling day at Pell Street Hall. I've got Teodor from the agency, Priyanka from events, and Ansel on logistics. I have a hard stop at eleven, so let's move.\\n\\nTEODOR: Sure. Creative went to legal on Friday, so no copy changes until they sign off. Ignore the old banner draft in the shared folder, it's dead.\\n\\nMAYA: Noted. Money first. Finance came back and capped the sampling spend at $18,450 for the whole day, and that includes cooler hire. Anything over comes to me.\\n\\nTEODOR: Does that include Hollis and Pym for the caterer?\\n\\nMAYA: Yes, they're inside that number. Priyanka, where are we on headcount?\\n\\nPRIYANKA:",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1264,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7554,
+ "cost": 0.004126409913273273,
+ "latency": 39.01402974128723,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

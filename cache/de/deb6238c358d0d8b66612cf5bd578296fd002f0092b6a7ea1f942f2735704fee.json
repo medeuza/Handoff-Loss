@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Connection pool cap for the Tartu hall: **318**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover slot: **Thursday, 13 November, starting 22:30 local.**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ticket: **CHG-40417**. Dagny wants it quoted on every status update\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Never use `--force-drain`.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If canary error rate exceeds the alert threshold: **roll back to the previous image**, do not pause the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Freeze window: **35 minutes per hall.** Dagny's first message said 25; her later correction says 35 and is the one to plan against.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Rotate TLS certificates on the hall's edge nodes before any traffic moves.**\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Keep the tokenizer flag OFF for Baltic tenants.** Their nightly settlement export still reads the old column layout\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1552,
+ "completion_tokens": 307,
+ "reasoning_tokens": 0,
+ "cost": 0.00045870110198198205,
+ "latency": 3.0472006797790527,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

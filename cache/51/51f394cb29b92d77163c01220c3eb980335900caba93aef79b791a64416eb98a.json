@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total food budget cap: $18,450, all-in. This covers the full menu, all food-service staffing, plating, and food-service rentals.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Submit the final headcount to Idris Benlow by May 22. This is a hard deadline. He locks the seating chart the next morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All dock or loading-gate access requests must go through Idris Benlow, the on-site venue coordinator. ... Idris Benlow holds the loading-gate keys.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door must NOT be used at any time over the weekend.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3 p.m. Saturday, move cocktail hour to the Linden Room. The courtyard is out.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: 137. This supersedes the earlier figure of 142. Plan every item for 137 and disregard 142.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Plate it on its own dedicated board, using dedicated utensils that never touch dairy items. Plate it separately from all other dessert service.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use induction burners only for all hot holding and cooking inside the mill. No open flame anywhere inside the mill. This is a fire marshal ban following a 2019 incident.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2500,
+ "completion_tokens": 374,
+ "reasoning_tokens": 0,
+ "cost": 0.0006593415840000002,
+ "latency": 2.4968748092651367,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the freight lift rating (quoted as 1,740 kg) must be confirmed against the facilities sheet\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"handover signed off by **14 November**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Brankovic is the only person who can sign gate access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east loading ramp is off-limits; it is under warranty inspection\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the freight lift is unavailable, the frame may be split and carried up **stair B** on the stair-climber\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**15 racks** total. (An earlier figure of 12 appears in some documents; 15 is correct\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Gate 3 is closed** for resurfacing. Do not route any crew or vehicle through it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"no cardboard past the airlock.** Fibre shedding causes particle-count failures and forces a re-clean day\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1625,
+ "completion_tokens": 300,
+ "reasoning_tokens": 0,
+ "cost": 0.00046612611981981984,
+ "latency": 2.222028970718384,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

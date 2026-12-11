@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Verify the delivery date is on or before June 9.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not send the freezer up the north service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the bay door is jammed, leave the crates with the security desk in the atrium and collect them the next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"5 pallets (freezer, hood, two racks, and spare filter cartridges)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The driver should transport the fume hood with its sash fully closed to prevent counterweight cable damage.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The driver should transport the freezer upright to prevent compressor oil migration and subsequent service visit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1345,
+ "completion_tokens": 254,
+ "reasoning_tokens": 0,
+ "cost": 0.000348170636443964,
+ "latency": 2.7131545543670654,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

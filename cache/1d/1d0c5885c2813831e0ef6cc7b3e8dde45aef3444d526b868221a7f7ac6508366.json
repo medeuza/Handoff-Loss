@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The event is a three-day offsite at Lake Tamsin Lodge for 46 guests.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The catering deadline is August 27 at 4 p.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The catering deposit must be paid against PO-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"not on the corporate card\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The budget cap is $16,980.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Hallam Coaches, which will drop at the north gate, not the main gate.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the buffet setup requires the nut-free station to be opened first, before any other line, due to cross-contact concerns.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1144,
+ "completion_tokens": 283,
+ "reasoning_tokens": 0,
+ "cost": 0.0003755409021981982,
+ "latency": 2.815059185028076,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

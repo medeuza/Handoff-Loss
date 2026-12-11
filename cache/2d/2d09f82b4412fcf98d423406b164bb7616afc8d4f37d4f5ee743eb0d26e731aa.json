@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover window start time\",\n      \"correct_information\": \"Thursday, 21:40 UTC\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"build version\",\n      \"correct_information\": \"ledger-svc v4.11.3\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"rollback plan owner\",\n      \"correct_information\": \"Marisol\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"drain retry queue command\",\n      \"correct_information\": \"a single command in the runbook\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"pause nightly reconciliation job reason\",\n      \"correct_information\": \"it writes to ledger_entries and would double-post the batch if it runs mid-migration\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"old rollback notes location\",\n      \"correct_information\": \"the wiki under the spring migration\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"status banner text for Harrow Lane apartments fibre link\",\n      \"correct_information\": \"unrelated\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"test results for soak test on 4.11.2\",\n      \"correct_information\": \"failed twice on the reconciliation step\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1775,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 4.77001145945946e-05,
+ "latency": 3.725318431854248,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

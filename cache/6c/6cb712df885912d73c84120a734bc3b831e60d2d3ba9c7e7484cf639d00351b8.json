@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The number of units to be received from Ningbo\",\n      \"correct_information\": \"1,147 units\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The date of freight collection\",\n      \"correct_information\": \"Thursday, November 6, 7:30 a.m. sharp (not Thursday, November 5 as stated in the final deliverable)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the east service lift being fenced off\",\n      \"correct_information\": \"Lift inspection until the end of November\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the catering company\",\n      \"correct_information\": \"Brindle and Sons\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The number of guests on the VIP list\",\n      \"correct_information\": \"23 guests plus crew (not just 23 guests as stated in the final deliverable)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the photo wall power check\",\n      \"correct_information\": \"To avoid guessing on the day\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The type of stretch film to be used on every pallet\",\n      \"correct_information\": \"Blue stretch film\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the consolidator\",\n      \"correct_information\": \"Not explicitly stated in the final deliverable, but mentioned in the client material as the Ningbo consolidator\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the need to keep every unit in its sealed carton until the photo wall is lit\",\n      \"correct_information\": \"To prevent scuffs on the chrome finish\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The name of the building manager\",\n      \"correct_information\": \"Not explicitly stated in the final deliverable, but mentioned in the client material as the building manager\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1672,
+ "completion_tokens": 458,
+ "reasoning_tokens": 0,
+ "cost": 5.176012434834835e-05,
+ "latency": 3.920539617538452,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

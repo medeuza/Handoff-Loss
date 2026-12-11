@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Spend cap: $18,450, inclusive of crates and blankets... Any spend above this amount requires a written change order from Kettering Vale\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Crew start: Thursday 14 August, 06:30.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building contact for dock bookings and access: Brannagh Oduya (building security front desk)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Lift B is excluded. Do not use it under any circumstances\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Fallback: Harbour Street bay. Use this if the main bay is still occupied at 09:00.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Goods lift capacity is 1,650 kg.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Comms cupboard rack switches powered down by their vendor before Brackwater touches any equipment there\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Each cabinet must be kept upright at all times... Toner drums leak if the cabinet goes over\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2199,
+ "completion_tokens": 770,
+ "reasoning_tokens": 407,
+ "cost": 0.0004006259624624625,
+ "latency": 3.194256544113159,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

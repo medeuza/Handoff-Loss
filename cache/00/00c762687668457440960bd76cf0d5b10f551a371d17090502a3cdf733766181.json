@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run the copy in batches of 14,260 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze start | March 14, 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm change ticket CHG-40917 is open and approvals are attached.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enable the write-behind cache on the target at any point.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag goes above 90 seconds, pause the runner and call Tobias. Do not wait.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The snapshot is retained for 96 hours after cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7 before starting the runner.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stop all order writes before the carrier EDI feed reads. A partial read causes the carrier to reject the entire file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2033,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.0005169462419099099,
+ "latency": 1.9218103885650635,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

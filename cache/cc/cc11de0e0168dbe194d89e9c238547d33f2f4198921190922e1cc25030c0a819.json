@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reference to the consultancy invoice\",\n      \"correct_information\": \"the consultancy invoice for £2,300 is a separate thing and should be ignored\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the warranty voidance\",\n      \"correct_information\": \"the warranty voidance is due to the sensor cartridge inside the cryogenic storage unit being tilt sensitive and losing calibration if it gets knocked over\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the clearance of the loading door on the annex side\",\n      \"correct_information\": \"the clearance of the loading door on the annex side is 2.95 meters, not 3.2 meters\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using freight lift B\",\n      \"correct_information\": \"freight lift B is outdated and has been out of inspection since the summer\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the instruction to photograph the tamper seal at the gate\",\n      \"correct_information\": \"the driver should photograph the tamper seal at the gate before anyone touches the crate, because the seal number is what the warranty team checks when they open the case\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the instruction to ring the security desk if facilities staff are not available\",\n      \"correct_information\": \"if facilities staff are not available by 7:30 AM, the installation crew should ring the security desk on extension 4418 and say it's the Oakhaven delivery\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1880,
+ "completion_tokens": 355,
+ "reasoning_tokens": 0,
+ "cost": 5.180012444444445e-05,
+ "latency": 3.8255927562713623,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

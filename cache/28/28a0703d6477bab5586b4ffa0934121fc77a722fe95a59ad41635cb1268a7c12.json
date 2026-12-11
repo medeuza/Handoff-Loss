@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Movers' cap: **$18,450** for the full job under **PO-58213** (raised by Finance).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Crew arrival is **6:30 a.m.** on June 14.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"under **PO-58213**\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"**Do not use the north loading dock.** It is closed for resurfacing until **June 20**.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the east core lift is out of service on move day: 1. Move all items down **stairwell C on dollies**.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Reissue the floor plan at **221 workstations** (corrected from 212).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Fourth floor must be **cleared of cleaners before the crew starts**.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Glass whiteboards: wrap in foam sheeting only. Do not use cling film.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2399,
+ "completion_tokens": 752,
+ "reasoning_tokens": 0,
+ "cost": 0.0006159014796396397,
+ "latency": 5.820007085800171,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

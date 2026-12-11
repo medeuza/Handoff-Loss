@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Start the canary by routing 6.4 percent of traffic on the eu-west ingress to the new build.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Open the canary window on October 17 at 21:40 UTC, not earlier.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the deploy pipeline is pointed at CHG-30478 before any deployment step; an older change record exists and must not be used.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT enable the ledger_v2 flag in eu-west for this release; it stays off.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the 5xx rate on the canary exceeds 0.8 percent, roll back by switching to the blue pool, not by reverting in place.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback batch size: 9 hosts per batch (corrected from an initially stated 12; Oskar confirmed 9).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue before the flip so in-flight invoices are not replayed twice.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip; the edge caches the old chain for about a day and clients will fail the handshake if it is removed.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2170,
+ "completion_tokens": 746,
+ "reasoning_tokens": 335,
+ "cost": 0.00046386111437837855,
+ "latency": 3.939969062805176,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Mezzanine, bay row C. ... Rated at 2,260 kg per the surveyors (confirmed 28 July). Nothing heavier is to be placed on it.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Go-live is fixed for Saturday 14 August. The system must be live and verified before the first inbound trailer arrives at 07:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Carrier handshake | Reference PO-553718 ... Quote PO-553718 when contacting the carrier.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use dock 4. Its sensor is disconnected, and test data routed there would land in the wrong bay.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the carrier portal times out twice in a row, switch that batch to the fax-to-email relay. Do not keep retrying.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"480 SKUs, mainly chilled dairy and bakery, plus 80 seasonal lines. (The SKU count was corrected from 400 to 480 during the planning call. 480 is correct.)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Cold room probe recalibration ... Confirm a completion date before go-live.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Frozen dough staging. Use the lower two racking levels only. The upper levels sit under the dock door air curtain and warmed last winter.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2645,
+ "completion_tokens": 991,
+ "reasoning_tokens": 0,
+ "cost": 0.0007600018258258261,
+ "latency": 5.848392486572266,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

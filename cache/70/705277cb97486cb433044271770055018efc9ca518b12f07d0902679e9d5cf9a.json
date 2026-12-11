@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Coach budget cap: $6,315 for the whole day, including fuel and driver overtime\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"paperwork must be submitted to the reserve by 26 September. Without it the warden will not release the boardwalk.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Thackeray, warden. She is the only on-site contact; do not route through the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the Tidewell ferry for the sampling crew under any circumstances. Route is causeway or bridge only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the causeway tide gauge reads above 2.4 m on arrival, switch to the inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"31 students (two students dropped out from 34), plus two parent helpers, plus Hollis Garrity\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sampling cooler must ride in the coach cab, not the luggage hold (the hold runs warm in the afternoon).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"use fully frozen ice packs, not gel-only packs. Reason for item 15: nitrate test samples must be kept under 4 °C, and gel packs warm too quickly on a sunny bank.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1695,
+ "completion_tokens": 351,
+ "reasoning_tokens": 0,
+ "cost": 0.0004699409289845045,
+ "latency": 2.2021217346191406,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

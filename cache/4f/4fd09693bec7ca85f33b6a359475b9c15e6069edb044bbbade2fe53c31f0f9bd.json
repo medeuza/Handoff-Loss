@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend cap (full day, cooler hire included): $18,450. Caterer Hollis and Pym is within this cap.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19, doors open 9:15 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Confirm Frostline Rental delivery and cooler placement against PO-77812. Give this PO number to the dock crew\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"DO NOT use the Brightwater pop-up tent indoors.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, tasting moves to the courtyard tent. Crew is told over radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tasting-window guest count: 240\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Hourly Fridge thermometer check by the north loading door. Target: under 4°C all day.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Staff badges visible at all times (not under jackets). Required by venue insurer for head count log.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1889,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.0005116662292252252,
+ "latency": 2.259709596633911,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

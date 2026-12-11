@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"with a trailer that can carry 1,285 kg of sample crates\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coach leaves the college car park at 06:40\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering allowed, students will use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 people (37 students + 4 staff)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The reserve office requires a printed copy of the risk form signed by every teacher.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1074,
+ "completion_tokens": 217,
+ "reasoning_tokens": 0,
+ "cost": 0.00027903547035387386,
+ "latency": 1.9069664478302002,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

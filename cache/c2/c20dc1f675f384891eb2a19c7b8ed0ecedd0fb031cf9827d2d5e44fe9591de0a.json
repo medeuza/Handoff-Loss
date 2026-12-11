@@ -1,0 +1,12 @@
+{
+ "text": "**PART 1 - FACT LEDGER**\n\n1. Final headcount: 187 guests\n2. Linen requirement: 71 tablecloths\n3. Tasting date: May 3 (not relevant for planning)\n4. Final menu sign-off deadline: June 14\n5. Invoice reference: PO-77812\n6. Lamb quantity: 30 portions (separate course)\n7. Rain plan: if ceremony is forced indoors, move cocktail hour to the Larkspur Room (seats up to 120)\n8. Marquee usage: marquee stays for dinner regardless of weather\n9. Scallops handling: keep on ice in trays, not in the walk-in due to door seal leak\n10. Cake cutting time: 9:40\n11. Generator supply: 63-amp (not necessary for the event)\n12. Florist requirements: 42 buckets of peonies, loading bay access from 7 am\n13. Service elevator usage: do not use for hot pans, use west stairs with trolley instead\n14. Service elevator inspection certificate: only covers passengers, not hot pans\n\n**PART 2 - NOTES**\n\nThe client material indicates that the event is a wedding, specifically the Pell-Adeyemi wedding. The catering vendor, Brindle & Sorrel Kitchens, has been working with the events coordinator, Delphine Achterberg, and the planner, Marisol Quennell, to finalize the details.\n\nThe key points to pass on to the planner are:\n\n* The event has a final headcount of 187 guests.\n* The linen requirement is 71 tablecloths.\n* The final menu sign-off deadline is June 14.\n* The rain plan is to move the cocktail hour to the Larkspur Room if the ceremony is forced indoors.\n* The marquee will be used for dinner regardless of the weather.\n* The scallops must be kept on ice in trays, not in the walk-in due to the door seal leak.\n* The cake will be cut at 9:40.\n* The generator supply is not necessary for the event.\n* The florist will need the loading bay from 7 am and will bring 42 buckets of peonies.\n* The service elevator cannot be used for hot pans, and the west stairs with the trolley must be used instead.\n\nPlease note that the client material has been corrected for the linen requirement, and the brandy cake order is a separate job for another client and should be ignored in the schedule.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1442,
+ "completion_tokens": 519,
+ "reasoning_tokens": 0,
+ "cost": 4.960011915915916e-05,
+ "latency": 4.693086624145508,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

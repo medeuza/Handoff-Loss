@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"total stored material on the landing must stay under 412 kg\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Strip-out starts Monday 14 August at 07:30. The skip is only booked from 08:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Porcelain tile (grey), PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The extractor must not vent into the soffit... Route extraction through the wall.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the reading is above 4.5%, use epoxy primer; otherwise use standard primer\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Vanity unit: fit to a 1,104 mm wall-to-wall dimension... ensure the order reflects 1,104 mm\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the side gate unlatched during daytime works\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"protect with ply sheets, not cardboard. Cardboard traps moisture against the boards\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1794,
+ "completion_tokens": 749,
+ "reasoning_tokens": 397,
+ "cost": 0.0004311010356756757,
+ "latency": 3.663811206817627,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

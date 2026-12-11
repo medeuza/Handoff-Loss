@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"trailer payload is 1,285 kg, so crates travel in TWO trips, not one\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"06:40 – Coach departs the college car park.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"ask for Ruth Abernethy-Quaye at the gatehouse. Do NOT ask for the duty ranger\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Hammering on the Tarrant Beds is banned at all times. ... Students use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"IF the lower track has flooded after rain: switch to the upper gravel road and enter via the Lanterne lay-by\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Marek Oduya corrected the student count from 34 to 37\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"requires a PRINTED copy of the risk form signed by every teacher. A PDF is not accepted.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"stay behind the orange tape on the scree slope AT ALL TIMES ... insurer condition following the 2019 rockfall\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2662,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0006044162520475676,
+ "latency": 2.8186533451080322,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

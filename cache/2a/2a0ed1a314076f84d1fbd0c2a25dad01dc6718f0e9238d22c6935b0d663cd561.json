@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The agreed spend cap is $18,450, inclusive of crates and blankets. Any cost above this figure requires a written change order\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The move date is Thursday, 14 August. Your crew starts at 06:30 that morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya, Front Desk, Building Security: books the loading dock and coordinates bay access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B: Do NOT use under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the main dock bay is still occupied at 09:00, switch to the Harbour Street bay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Its confirmed capacity is 1,650 kg. An earlier figure of 1,200 kg was an error\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"must be powered down by the equipment's own vendor, NOT by the movers\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"They must remain upright at all times during transport. The toner drums leak if the cabinets tip over\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1887,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005152962379459461,
+ "latency": 2.0554590225219727,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

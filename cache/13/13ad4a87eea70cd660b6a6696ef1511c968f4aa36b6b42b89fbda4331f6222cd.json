@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"storage quota\",\n      \"correct_information\": \"The storage quota is 21 days, not 31 days as stated in the runbook and plan.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"vendor's ledgerload tool flag --no-checksum\",\n      \"correct_information\": \"The flag --no-checksum should not be used, as it lets corrupt rows through without any warning.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Pieter's request to pause the nightly reconciliation cron on the old box\",\n      \"correct_information\": \"The nightly reconciliation cron should be paused on the old box before the migration.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"rack space allocation\",\n      \"correct_information\": \"The facilities team should have allocated the required rack space (3 units) in cabinet B-7 at the Harrowgate site, but the facilities list still shows the old cabinet number.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the fact that the coffee machine on the third floor is broken\",\n      \"correct_information\": \"The coffee machine on the third floor is broken, so the night-shift operator should bring their own tea on the 9th.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the fact that the Lisbon branch customer address column is normalized to NFC before loading\",\n      \"correct_information\": \"The Lisbon branch customer address column is normalized to NFC before loading.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the fact that the Glasgow branch move is next quarter with seventeen branches\",\n      \"correct_information\": \"The Glasgow branch move is next quarter with seventeen branches, so the night-shift operator should keep their notes tidy.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the bridge line capacity\",\n      \"correct_information\": \"The bridge line may not be able to take fourteen callers, as the last call dropped at seven.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1852,
+ "completion_tokens": 442,
+ "reasoning_tokens": 0,
+ "cost": 5.4720131459459466e-05,
+ "latency": 4.200571298599243,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

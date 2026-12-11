@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Crate gross weight: 1,140 kg, on a standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"truck at site gate on November 14 before 09:40\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Order reference: PO-30517.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Prohibition: freight lift B must NOT be used. Reason: rated only for the old pallet jacks and out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if no answer by 07:30, call security on extension 4418 and state it is the Oakhaven delivery\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the door clearance is 2.95 m (latest value). Plan entirely around 2.95 m. The 3.2 m figure is dead.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"before the crate is touched, the driver must photograph the tamper seal at the gate, recording the seal number, because the warranty team checks this seal number\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the internal sensor cartridge is tilt-sensitive. If the unit is knocked over it can lose calibration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2210,
+ "completion_tokens": 326,
+ "reasoning_tokens": 0,
+ "cost": 0.000538416093489009,
+ "latency": 2.1306657791137695,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

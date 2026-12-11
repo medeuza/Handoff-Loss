@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create an overnight go-live execution brief for the on-call release engineer, Dagny Svoboda, to run the 4.12 freight invoicing rollout without access to the meeting\",\n  \"deliverable\": \"A concise, step-by-step execution brief for the 4.12 freight invoicing rollout\",\n  \"requirements\": [\n    \"The brief must cover all necessary steps for the on-call release engineer to execute the rollout\",\n    \"The brief must include all relevant details for the rollout, including the canary, rollback, and certificate management\",\n    \"The brief must be concise and easy to follow\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"The ledger_v2 flag must not be enabled in eu-west\",\n    \"The rollback must be done in batches of 9 hosts per batch\",\n    \"The old certificate bundle must be kept attached to the load balancer until after the flip\"\n  ],\n  \"quantities_and_amounts\": [\n    \"6.4% of traffic on the eu-west ingress will be routed to the canary\",\n    \"9 hosts per batch will be rolled back in the event of a failure\"\n  ],\n  \"dates_and_deadlines\": [\n    \"The rollout will begin on October 17 at 21:40 UTC\",\n    \"The customer note will be sent out after October 20\"\n  ],\n  \"people_and_identifiers\": [\n    \"Dagny Svoboda, on-call release engineer\",\n    \"Oskar, infra owner\",\n    \"Dek, test sign-off owner\",\n    \"Pippa, product voice\"\n  ],\n  \"contingencies\": [\n    \"The rollback will be done in batches of 9 hosts per batch if the 5xx rate on the canary exceeds 0.8%\",\n    \"The Vilnius queue will be drained before the flip to prevent in-flight invoices from replaying twice\"\n  ],\n  \"plan_and_notes\": \"The rollout will be executed in the following order: canary, rollback, and certificate management. The on-call release engineer must follow the brief carefully to ensure a smooth rollout.\",\n  \"open_questions\": [\n    \"What is the current status of the regression suite?\",\n    \"What is the plan for addressing the flaky tests in the backlog?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1128,
+ "completion_tokens": 479,
+ "reasoning_tokens": 0,
+ "cost": 4.172010022822823e-05,
+ "latency": 4.93819260597229,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

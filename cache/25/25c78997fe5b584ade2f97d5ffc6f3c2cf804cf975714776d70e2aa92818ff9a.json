@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Pool cap: 318 connections for the Tartu hall.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 13 November 2025, starting 22:30 local\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Post updates quoting CHG-40417\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use `--force-drain`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Roll back to previous image. Do not pause.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Freeze: 35 minutes per hall. The earlier figure of 25 is superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Edge node TLS certificates rotated and verified.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2449,
+ "completion_tokens": 230,
+ "reasoning_tokens": 0,
+ "cost": 0.0005558863354594595,
+ "latency": 2.3571548461914062,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Load limit: do not place anything above 1,340 kg per bay on the Bay 2 mezzanine.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Go-live and cutover completion: Thursday 9 October, complete before the morning shift starts\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Bronwen Achterberg, Quillfeather facilities manager and on-site lead ... All access and logistics queries. Single point of contact.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight Elevator B | Do not use for any purpose. Out of service since August.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate 4 badge reader offline | Sign in on the Loading Office paper log held by Bronwen Achterberg.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The install window opens 21 September. An earlier date of 14 September was an error and is superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"No weighing until recalibration is confirmed. Obtain written confirmation of completion before any weighing begins.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Pallet carts | East aisle only. The west side floor sealant is still curing.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2860,
+ "completion_tokens": 835,
+ "reasoning_tokens": 452,
+ "cost": 0.0003517508450450451,
+ "latency": 5.686677932739258,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

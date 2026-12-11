@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The reinforced attic floor joists have a weight capacity of 387 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access begins on 14 August.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Materials should be delivered to the front door, not the rear crawlspace hatch.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Cement board storage is available in the garage, if materials are delivered before 8 am.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The tile allowance for this project is $8,695.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The zip-wall installation should be completed across the stairwell landing before demolition starts.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1202,
+ "completion_tokens": 239,
+ "reasoning_tokens": 0,
+ "cost": 0.00031467555597549556,
+ "latency": 1.7436113357543945,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

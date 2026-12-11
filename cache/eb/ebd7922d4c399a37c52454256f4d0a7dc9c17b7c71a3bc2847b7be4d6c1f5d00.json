@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Reconcile venue + AV costs against the €14,620 incl. VAT cap.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount to the hotel by Fri 17 Oct, 16:00. Hard cutoff.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Site and facilities (owner: Dagny Pelikánová, on-site lead) ... Confirm access arrangements and that she is the first contact for all site matters.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift prohibited for AV cases. Brief must state this clearly.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Room 2.07 projector: primary fails → swap in the floor-one spare.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Plenary seating: 41. Do not use 38.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm caterer invoice split by session day with the caterer. Do not put the split in the brief until confirmed.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Lectern mic through the grey DI box. Non‑negotiable per Ondřej.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2510,
+ "completion_tokens": 704,
+ "reasoning_tokens": 333,
+ "cost": 0.0002069484971723724,
+ "latency": 10.861226320266724,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

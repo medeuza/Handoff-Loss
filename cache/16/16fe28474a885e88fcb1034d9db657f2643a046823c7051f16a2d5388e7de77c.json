@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loader chunk size is 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window:** 9 November 2024, 22:00 to 10 November 2024, 04:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen, Quill Data\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the vendor flag `ledgerload --no-checksum`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag goes above 90 seconds during the copy, pause the sync and set the Harrowgate node to read-only until lag recovers.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Snapshot retention for rollback is 31 days. Not 21.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Normalisation step present in the load process for the Lisbon branch customer address column.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"It must happen first because the cron writes to the same tables as the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3868,
+ "completion_tokens": 289,
+ "reasoning_tokens": 0,
+ "cost": 0.0008289619914954955,
+ "latency": 2.9565696716308594,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

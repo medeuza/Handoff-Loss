@@ -1,0 +1,12 @@
+{
+ "text": "{\n\"title\": \"Blackwater Offsite Venue Recap\",\n\"domain\": \"corporate offsite planning\",\n\"format\": \"email thread\",\n\"task\": \"Produce an execution brief the venue can work from for the Blackwater offsite, covering budget, rooms, timing, transport and catering rules.\",\n\"deliverable\": \"an execution brief for the venue events coordinator\",\n\"recipient\": \"Reggie Okonkwo-Hale, events coordinator at Saltmarsh Reach Lodge (external partner who never saw the email thread)\",\n\"source\": \"From: Marisol Quintero-Vance\\nTo: Yusuf Adeyemi-Lind; Dagmar Ostrowski; Pim Haddaway\\nDate: Tue 1 Oct, 08:52\\nSubject: Blackwater offsite, loose ends\\",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1251,
+ "completion_tokens": 8000,
+ "reasoning_tokens": 7725,
+ "cost": 0.00412510991015015,
+ "latency": 41.02992558479309,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

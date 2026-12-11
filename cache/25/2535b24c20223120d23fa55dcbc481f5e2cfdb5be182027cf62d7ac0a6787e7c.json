@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"LVL beam ordered at 14 ft 9 in clear span between existing posts (not nominal length)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"City inspection: Thursday, April 17 (inspector available only that morning). Rough framing must be signed off before the city inspection.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the rough framing inspection is booked under permit BR-2291-K for the Thursday, April 17 inspection slot.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not drill into the cast iron stack on the north wall (main drain); ... If anything needs anchoring near the north wall cast iron stack, stop work there and call Renata.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if reading exceeds 3.8 percent, use epoxy primer instead of standard primer\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Specify floor joist layout ... at 12 in on center, as revised by the architect on Monday, replacing the earlier 16 in on center note.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not park on the driveway because of the cracked sewer lid; use the cul-de-sac side.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Leave a 1/2 in expansion gap at every wall for the oak, concealed by shoe molding.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2181,
+ "completion_tokens": 973,
+ "reasoning_tokens": 0,
+ "cost": 0.0007046016927327328,
+ "latency": 6.216119050979614,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

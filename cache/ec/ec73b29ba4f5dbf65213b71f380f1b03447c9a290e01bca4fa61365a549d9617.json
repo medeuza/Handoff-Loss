@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"confirm throughput is under 2,317 rps\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover at 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"confirm build is 4.11.3 and ticket is CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"perform the in-place swap on Fenwick (not blue-green)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"apply the 900 ms / two-minute fail-back rule without waiting for approval\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Do not include spring migration notes, 4.11.2 artifacts\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"run the single drain command on the retry queue and verify the queue is empty before any write\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"pause the nightly reconciliation job and verify it is paused\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2446,
+ "completion_tokens": 257,
+ "reasoning_tokens": 0,
+ "cost": 0.0005318160776331532,
+ "latency": 2.318030595779419,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

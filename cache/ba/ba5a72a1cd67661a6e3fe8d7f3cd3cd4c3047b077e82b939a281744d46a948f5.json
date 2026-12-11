@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Reserve needs paperwork in by September 26\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"warden Marisol Thackeray, only contact her directly\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If tide gauge at causeway reads above 2.4m, switch to inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Final headcount: 31 students, 2 parent helpers, 1 Hollis (total 34)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"store in sampling cooler in the cab, not the luggage hold\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use ice packs frozen solid, not gel-only\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1056,
+ "completion_tokens": 238,
+ "reasoning_tokens": 0,
+ "cost": 0.00028992549651603604,
+ "latency": 1.6708149909973145,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

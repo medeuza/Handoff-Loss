@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Departure Time: 6:40 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Please include the booking reference (PO-58203) on the invoice\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Due to the bird survey at the Sable Road turnout, the coach will use the gravel pullout just past the old lighthouse for parking.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded, the coach will take the Pell Road detour\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return Time: 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The coach must have a working wheelchair lift, as one of the students uses a chair.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The cabin heater must be kept on low during waits, not switched off to save fuel.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1383,
+ "completion_tokens": 265,
+ "reasoning_tokens": 0,
+ "cost": 0.0003617006689484685,
+ "latency": 2.286080837249756,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

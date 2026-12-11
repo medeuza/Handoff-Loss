@@ -1,0 +1,12 @@
+{
+ "text": "{\"final\":\"{\\\"judgments\\\": [{\\\"id\\\": \\\"f1\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Location and crew budget ceiling: $18,450. No commitment may exceed this figure without sign-off from Ottilie Vance.\\\"}, {\\\"id\\\": \\\"f2\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Shoot day: Monday, June 19\\\"}, {\\\"id\\\": \\\"f3\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Contact Dagny Pollitt, who runs the gate and holds the pier shed key. Copy her on all access communications\\\"}, {\\\"id\\\": \\\"f4\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Drones: no drone flights over the pier at any time. The client's legal team has stated\\\"}, {\\\"id\\\": \\\"f5\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"If forecast wind gusts exceed 18 knots on June 19, the shoot moves to the boathouse cyc. The large white backdrop is already in the van.\\\"}, {\\\"id\\\": \\\"f6\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Total SKUs: 41. (The earlier figure of 38 was an error and is superseded.)\\\"}, {\\\"id\\\": \\\"f7\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Catering van: Must park in the lower lot only. It cannot access the pier side.\\\"}, {\\\"id\\\": \\\"f8\\\", \\\"label\\\": \\\"correct\\\", \\\"quote\\\": \\\"Cable runs on the pier deck must be secured with gaffer tape. Do not use zip ties; the pier boards are wet and zip tie ends can snap and catch the dolly track.\\\"}]}\"}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1609,
+ "completion_tokens": 750,
+ "reasoning_tokens": 399,
+ "cost": 0.0004148109965405407,
+ "latency": 4.806966543197632,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

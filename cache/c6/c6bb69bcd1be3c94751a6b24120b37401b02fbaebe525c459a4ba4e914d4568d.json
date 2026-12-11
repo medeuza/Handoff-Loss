@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Confirm batch size is **14,260 rows** per batch.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Freeze start:** Saturday, March 14, 22:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the write-behind cache on the **target** is **DISABLED**.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"lag exceeds 90 seconds → **pause the runner immediately**, then call Tobias. Do not wait for a reply before pausing.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Old snapshot retained for **96 hours** from cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"if the EDI feed reads while writes are still active, it gets a partial read, and the carrier rejects the entire file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2920,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0006672616030270271,
+ "latency": 2.0461692810058594,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

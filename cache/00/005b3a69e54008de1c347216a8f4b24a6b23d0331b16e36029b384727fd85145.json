@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"1,147 sample units, matte Slate finish, from the Ningbo line.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Fri 14 Nov 2025, before press doors: all stock in place at Hartwell Yard.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Quote dock booking BK-90263 at check-in.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not use the east service lift.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if Gantry Road is shut on arrival, the driver proceeds to the Carrow Lane gate\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Thu 6 Nov 2025, 07:30 slot: consolidator port collection.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Pallets are wrapped in blue stretch film. Do not use clear film.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Units stay sealed in cartons until the photo wall is lit.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2051,
+ "completion_tokens": 226,
+ "reasoning_tokens": 0,
+ "cost": 0.0004875761713513514,
+ "latency": 1.8405439853668213,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

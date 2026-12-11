@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Client name\",\n      \"correct_information\": \"Mr and Mrs Adeyemi-Foster\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Wet room floor fall\",\n      \"correct_information\": \"1:80 (not 1:60)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Isolator's delivery date\",\n      \"correct_information\": \"Friday (not uncertain)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Surveyor's contact number\",\n      \"correct_information\": \"Will be sent later\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Paint quote situation\",\n      \"correct_information\": \"Still waiting on client approval (£2,300)\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Cast-iron radiators' storage\",\n      \"correct_information\": \"Bag and label them, store them in the garage, do NOT put them in the skip\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Pilcher lot's bin collection day\",\n      \"correct_information\": \"Tuesday (not Wednesday)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Tobiasz's van tyre replacement\",\n      \"correct_information\": \"Needs a new tyre\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Asbestos test result date\",\n      \"correct_information\": \"Thursday (not expected)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Contact number for site supervisor\",\n      \"correct_information\": \"Will be provided later\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2127,
+ "completion_tokens": 372,
+ "reasoning_tokens": 0,
+ "cost": 5.742013794594595e-05,
+ "latency": 3.8044397830963135,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

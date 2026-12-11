@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend must stay within the $18,450 cap for the full day, including cooler hire and Hollis and Pym catering\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling: Saturday, April 19. Doors open: 9:15 a.m. on April 19\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"cooler hire from Frostline Rental under PO-77812 and give that PO number to the dock contact\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Brightwater pop-up tent from the Denver event in this hall under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the fire marshal caps occupancy, move the tasting to the courtyard tent, announce the change over radio first\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Expected guests for the tasting window: 240 (corrected from an earlier figure of 260 stated by Priyanka)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample fridge by the north loading door must be kept under 4 degrees Celsius all day, with an hourly thermometer check\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Staff badges must be worn visibly at all times inside the hall, not tucked under jackets, per venue insurer requirement for the head count log\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2208,
+ "completion_tokens": 337,
+ "reasoning_tokens": 0,
+ "cost": 0.0005453461101376577,
+ "latency": 2.232093095779419,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

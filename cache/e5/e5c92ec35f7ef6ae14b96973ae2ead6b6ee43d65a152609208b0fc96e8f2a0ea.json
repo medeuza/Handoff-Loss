@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Order the LVL at a clear span of 14 feet 9 inches (14'-9\\\"). Order at this exact length, not the nominal length\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Rough framing must be complete and signed off before the city framing/rough inspection. City framing/rough inspection: Thursday, April 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit number: BR-2291-K. Use this exact identifier when booking the inspection on the city portal.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT DRILL INTO THE CAST IRON DRAIN STACK on the north wall. ... STOP AND CALL RENATA before proceeding with any anchoring near the north-wall cast iron stack.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the reading is above 3.8%, use epoxy primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Floor joists over the new living room addition are at 12 inches on center (12\\\" o.c.). ... An earlier value of 16\\\" o.c. ... is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Park the trailer on the cul-de-sac side only. Do not park in the driveway. The driveway has a cracked sewer lid\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a 1/2-inch (1/2\\\") expansion gap at every wall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2247,
+ "completion_tokens": 369,
+ "reasoning_tokens": 0,
+ "cost": 0.0005729011763358559,
+ "latency": 2.3381731510162354,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"catering deposit payment details\",\n      \"correct_information\": \"Payment should be made against PO-40917, not on the corporate card, due to finance restrictions\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"catering deadline\",\n      \"correct_information\": \"Payment of the deposit should be made by August 27 at 4 p.m. to secure the kitchen slot\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"weather contingency for rain forecast\",\n      \"correct_information\": \"If the rain forecast exceeds 60 percent by Friday noon, the boat excursion will be moved to the Tuesday slot, and the lakeside dinner will be held in the boathouse instead\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"drop-off point for transport\",\n      \"correct_information\": \"The coach has to drop at the north gate, not the main gate, due to road resurfacing until the end of the month\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"catering menu sheet deadline\",\n      \"correct_information\": \"Please provide the menu sheet to the lodge by Thursday for review and approval\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"budget cap\",\n      \"correct_information\": \"The budget cap is $16,980, not $18,450\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"transport provider contact information\",\n      \"correct_information\": \"Please contact Hallam Coaches for all transport-related inquiries\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"flight details\",\n      \"correct_information\": \"Flights for the Berlin team will land at 12:40 on Tuesday, and pickup will be at the regional airport, not the city station\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"payment terms\",\n      \"correct_information\": \"Please ensure that all invoices and payments are made in accordance with the agreed-upon terms\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"birthday\",\n      \"correct_information\": \"Bexley's birthday is April 9, so please do not schedule any events on this day\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1614,
+ "completion_tokens": 498,
+ "reasoning_tokens": 0,
+ "cost": 5.22001254054054e-05,
+ "latency": 5.615619421005249,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

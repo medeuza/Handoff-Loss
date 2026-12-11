@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Max load: 1,180 kg\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft, only cold cutting\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Asbestos test result positive, stop work and notify surveyor\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 (corrected)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"North side of the lane, which is one-way\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cast-iron radiators to be preserved and stored in the garage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1125,
+ "completion_tokens": 218,
+ "reasoning_tokens": 0,
+ "cost": 0.0002881104921556757,
+ "latency": 1.695347785949707,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the vendor-contract hard ceiling is **2,317 requests per second**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"cutover window starts **Thursday 21:40 UTC**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Title the runbook with CHG-58213\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Do not mention blue-green as an option, not even as a note about it being disabled.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"p99 latency stays above **900 ms for two consecutive minutes** after cutover. Dmitri has explicitly authorised Marisol to fail back **without waiting for approval.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Do not deploy ledger-svc 4.11.2.** It failed soak twice on the reconciliation step. Any reference to \\\"the build\\\" must read 4.11.3.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the retry queue: this is mandatory and owned by Marisol. ... Skipping this causes duplicate entries to stack.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Reconciliation writes to `ledger_entries`; if it runs mid-migration it double-posts the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2308,
+ "completion_tokens": 329,
+ "reasoning_tokens": 0,
+ "cost": 0.0005979614365405406,
+ "latency": 3.130842447280884,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

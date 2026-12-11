@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF MESSAGE FOR THE WRITER**\n\n**PART 1 - FACT LEDGER**\n\n1. Change ID: CHG-58230\n2. Hot path: Card-authorisation service, not settlements\n3. First step: 4.7 percent of checkout traffic\n4. Window opens: Thursday at 02:40 UTC\n5. Routing: Do not route through eu-west-tmp\n6. Batch size: 18 hosts per batch\n7. Ramp rule: Hold for up to 20 minutes before advancing\n8. Rollback rule: If settlement queue depth > 900 messages, drain to secondary queue instead of rolling back\n9. On-call list: 14 engineers on the rota this month, ask around for who's awake\n10. Flag dashboard refreshes every 40 seconds\n11. Bridge number: In the runbook, do not read out\n12. On-call contact: Not needed, runbook has the contact\n13. Change owner: Teodor (awaiting review of numbers)\n14. Reviewer: Frida Okonkwo-Lind, night-shift site reliability lead, Quillmere Payments Ltd\n\n**PART 2 - NOTES**\n\nThe execution brief should be written for Frida Okonkwo-Lind, night-shift site reliability lead, Quillmere Payments Ltd. The brief should outline the steps for the overnight SRE shift to execute the Harrowgate card-authorisation canary rollout correctly without having heard the call. The team has discussed the requirements, and the change is tracked under CHG-58230. The hot path is the card-authorisation service, and the first step is to route 4.7 percent of checkout traffic. The window opens on Thursday at 02:40 UTC, and the team should monitor the settlement queue depth to prevent rollback. The on-call list has been reshuffled, and the Lisbon on-call list needs to be updated. The flag dashboard refreshes every 40 seconds, and the bridge number is in the runbook. The team has also discussed the on-call contact, but it's not needed as the runbook has the contact. Teodor wants to review the numbers before Frida starts. The brief should be concise, clear, and easy to follow, with a clear call to action for the overnight SRE shift.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 696,
+ "completion_tokens": 474,
+ "reasoning_tokens": 0,
+ "cost": 3.288007899099099e-05,
+ "latency": 5.85377311706543,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Configure the loader to read the member table in chunks of exactly 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: 9 November 22:00 to 10 November 04:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Anneliese Thorvaldsen (Quill Data) is booked on the bridge\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"checksum validation on (never --no-checksum)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds, pause the sync and set Harrowgate to read-only until lag recovers.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Snapshot retention for rollback is 31 days (corrected from 21).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"NFC normalisation on the Lisbon customer address column\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation cron on the old box before anything else.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2737,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.000595011229452973,
+ "latency": 2.84403395652771,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

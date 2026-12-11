@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight of 1,147 Lumen Kettle sample units (matte Slate, Ningbo line)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"All goods on site at Hartwell Yard before press doors open on Friday 14 November 2025.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock check-in quoting BK-90263.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"East service lift is out of use. Do not use it under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it is shut on arrival, go to Carrow Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Port pickup: Thursday 6 November 2025, 07:30 sharp.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Every pallet wrapped in blue stretch film. Do not use clear film.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep all units in sealed cartons until the photo wall is lit. Chrome finish marks on contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2397,
+ "completion_tokens": 284,
+ "reasoning_tokens": 0,
+ "cost": 0.0005415511010205405,
+ "latency": 2.159133195877075,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

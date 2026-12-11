@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Floor load limit on the third-floor slab: 1,870 kg per freight load. Nothing may exceed this.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move date: Saturday, June 14. ... Hollis Freight wants a 6:30 a.m. start\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building manager: Teodor Auclair. He is the only person who can issue key cards on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Caddow Lift Two is out of service pending a contractor finishing work. Do not use Lift Two for the racks under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if Lift One fails: racks go up the east stairwell on a hand truck, two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Eight bays in the Caddow lower lot. This was corrected during the call. Marisol initially said six... The landlord confirmed eight by email that morning. Use eight.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Whoever loads the final truck photographs the Ferrier loading dock before leaving. The landlord is disputing the deposit and these photos are the evidence.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Before moving, drive trays must be removed from both racks. The drive trays are not shock-rated, and tilting could crack the backplane. Racks stay upright throughout.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1812,
+ "completion_tokens": 370,
+ "reasoning_tokens": 0,
+ "cost": 0.000501786005489009,
+ "latency": 2.3939614295959473,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

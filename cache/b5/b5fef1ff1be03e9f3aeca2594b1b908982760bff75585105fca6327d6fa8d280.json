@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Coach leaves college car park at 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ruth Abernethy-Quaye to be at the gatehouse until 4 pm to sign in staff and students\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Students to use hand lenses and clinometers only (no hammering on the Tarrant Beds)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Reserve flooding: drop down to the upper gravel road and come in through the Lanterne lay-by instead\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Oriana Feltbrook to ensure all necessary documents (risk form, etc.) are printed and available\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone stays behind the orange tape on the scree slope (reserves rule)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1206,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.00033117559561513513,
+ "latency": 1.8053574562072754,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

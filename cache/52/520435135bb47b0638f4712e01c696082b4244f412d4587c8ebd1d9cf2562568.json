@@ -1,0 +1,12 @@
+{
+ "text": "**Intake Notes**\n\n* The client is Priya, the conference organiser for the Marrowgate Geoscience Society.\n* The venue is the Calder Hall, where the plenary will be held in a theatre-style setup for 212 seats.\n* The registration desk will be located in the atrium, and will open at 8:15 on the first morning.\n* The speakers' laptops will be set up in the Calder Hall, not in the seminar room on level two.\n* The caterer's van will approach from Weir Lane, due to a tight turning circle.\n* The freight lift is currently out of order, so trolleys will need to be carried up the stairs or used in the goods corridor.\n* In case of rain, the vans will unload in the covered bay at the back, not in the yard.\n* The north corridor emergency exit must stay clear of pallets, as per the fire safety regulations.\n* The loading yard gate code is GATE-4471, which should be kept off the public sheet.\n* The client has a few specific requests for the logistics team, including:\n\t+ The stage build should be finished by 6:30 on 9 October.\n\t+ The sound check should be at 7:00 on 9 October.\n\t+ The parking survey is not relevant, but 40 spaces are needed for the vans.\n\t+ The vendors' van turning circle is tight, so the caterer should approach from Weir Lane.\n\t+ The freight lift is currently out of order, so trolleys will need to be carried up the stairs or used in the goods corridor.\n\t+ The north corridor emergency exit must stay clear of pallets, as per the fire safety regulations.\n\t+ The loading yard gate code is GATE-4471, which should be kept off the public sheet.\n\n**Next Step: Planning**\n\nI will review the client material and create a plan for the execution brief, including the specific tasks and deadlines for the logistics team.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1155,
+ "completion_tokens": 411,
+ "reasoning_tokens": 0,
+ "cost": 3.9540094990990996e-05,
+ "latency": 5.283062219619751,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

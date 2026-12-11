@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The client's lunch preferences and opinions about the coffee cart in the lobby at Dunmore\",\n      \"correct_information\": \"The client's lunch preferences and opinions about the coffee cart in the lobby at Dunmore were discussed in the chat export, but not included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The freight lift capacity at the annex\",\n      \"correct_information\": \"The freight lift capacity at the annex is 1,740 kg, not 1,470 kg as stated in the execution brief\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for the change in the number of racks from 12 to 15\",\n      \"correct_information\": \"The reason for the change in the number of racks from 12 to 15 was discussed in the chat export, but not included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The location of the crates\",\n      \"correct_information\": \"The crates are stored at the depot in Ashcombe, bay 6, but the execution brief states they are stored at the annex\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The consequences of losing the badge\",\n      \"correct_information\": \"The consequences of losing the badge were discussed in the chat export, but not included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The date of the fire alarm test\",\n      \"correct_information\": \"The fire alarm test at the annex has been rescheduled to 28 November, not 14 November as stated in the execution brief\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2157,
+ "completion_tokens": 371,
+ "reasoning_tokens": 0,
+ "cost": 5.7980139291291294e-05,
+ "latency": 4.107948541641235,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

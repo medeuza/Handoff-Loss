@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Cyc floor weight capacity: 1,870 kg\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"SHOOT DATE: October 9\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"On-site contact: Ottoline Brandvold (holds keys, signs access forms)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight elevator usage: Pallets only (cage rated for pallets)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Roof work contingency: Switch to back dock if gusts exceed 25 mph\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering headcount: 37 meals (including 2 vegan)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Key light rigging: Two-stand bracket (not ceiling clamps)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1349,
+ "completion_tokens": 783,
+ "reasoning_tokens": 525,
+ "cost": 0.0004032909688648649,
+ "latency": 3.4918975830078125,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

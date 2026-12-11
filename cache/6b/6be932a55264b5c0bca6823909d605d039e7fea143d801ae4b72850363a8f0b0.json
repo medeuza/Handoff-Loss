@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor load limit: 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thu 9 Oct | MAIN SHOOT DAY (fixed, campaign launch dependency)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All trucks, keys, access forms and queries go through Ottoline Brandvold only, the sole on-site contact.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight elevator must NOT be used for lighting kit. The cage is pallet-rated only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If roof gusts exceed 25 mph: the roof crew leaves the roof immediately, and the remainder of the day moves to the back dock.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: 37 meals, including 2 vegan. Do not use 34.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book is PENCIL ONLY. All crew must be briefed.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Key light: two-stand bracket only. Ceiling truss clamps are REJECTED. They were not inspected after the August roof leak\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2356,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "cost": 0.0005539261307502703,
+ "latency": 2.6690375804901123,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip maximum load: 1,180 kg per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Thursday 9 October, 14:40: hard deadline; site access window closes\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Collect the spare house key from Dorota Vellacott, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works of any kind in the loft (no torch, grinder or hot knife). Cold cutting only for the loft cable run.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If positive, stop and call the surveyor (Hamish) before anything touches that ceiling.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall: 1:60 (corrected from 1:80).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffold tower to be erected from the north side, as the lane is one-way.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Retain all cast-iron radiators: bag, label and store them in the garage. They must not go in the skip, because listed building consent requires they be reinstated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2005,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0004999710011286488,
+ "latency": 2.9552292823791504,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

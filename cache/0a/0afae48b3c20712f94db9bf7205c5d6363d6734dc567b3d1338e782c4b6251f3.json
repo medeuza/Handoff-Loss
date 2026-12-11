@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Logistics plan for 212 seats in the Calder Hall\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"6:30 PM handover of the hall to the event organizers on 9 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No use of the freight lift due to safety concerns\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rain contingency plan: vendors to unload in the covered bay at the back on Thursday\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Registration desk setup and staffing plan by 8:15 on the first morning\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The caterer's van should approach from Weir Lane\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Posters to be displayed using blue adhesive strips\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1356,
+ "completion_tokens": 508,
+ "reasoning_tokens": 198,
+ "cost": 0.0002562006154954955,
+ "latency": 3.7738049030303955,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

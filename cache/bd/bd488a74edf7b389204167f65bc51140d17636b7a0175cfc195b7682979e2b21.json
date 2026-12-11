@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Ensure catering services meet the budget cap of $18,450 (including service charge)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm final headcount with Dariusz Vangeest at Ossery Ridge Lodge by March 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Be prepared to move dinner to the covered pavilion if it rains on Saturday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Provide catering services for 37 guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ensure wheelchair ramp is available for the coach from the station\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1249,
+ "completion_tokens": 219,
+ "reasoning_tokens": 0,
+ "cost": 0.00030923054289441445,
+ "latency": 1.8389835357666016,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

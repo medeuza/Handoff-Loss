@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Final headcount\",\n      \"correct_information\": \"137 guests, confirmed last night by the bride's aunt\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Vegetarian count\",\n      \"correct_information\": \"14 vegetarian plates, not 11\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Florist's contact information\",\n      \"correct_information\": \"Marisol will chase them\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"DJ's name\",\n      \"correct_information\": \"Teodor\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Honeymoon location\",\n      \"correct_information\": \"Lisbon\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bar staff arrival time\",\n      \"correct_information\": \"Half past nine (to be confirmed with Ingrid)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Coach house gate code\",\n      \"correct_information\": \"On the card Ingrid gave Marisol\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Delivery timing\",\n      \"correct_information\": \"August 9, 6:30 AM, through the courtyard gate\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Service lift to use\",\n      \"correct_information\": \"Avoid the east service lift, it's reserved for the florist's cold room\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Parking spaces for the van\",\n      \"correct_information\": \"12 spaces behind the coach house\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Shuttle bus company details\",\n      \"correct_information\": \"Marisol will send them\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1693,
+ "completion_tokens": 405,
+ "reasoning_tokens": 0,
+ "cost": 5.006012026426427e-05,
+ "latency": 5.8633873462677,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

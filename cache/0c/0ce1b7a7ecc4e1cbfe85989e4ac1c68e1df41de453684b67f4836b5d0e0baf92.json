@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loading bay is rated to 2,140 kg per bay; each pallet load must stay within that rating.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery must occur on or before 9 June. After 9 June, freezers must be cleared from corridors for an external audit\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order number is PO-4471927.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the north service lift (rated 450 kg; failed three times since January). Use the main goods lift only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the east bay door is jammed on arrival, leave crates with the security desk in the atrium; Facilities will collect the next morning\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery is to be made in five pallets total: freezer, fume hood, two racks, and one pallet of spare filter cartridges.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fume hood must travel with its sash fully closed; otherwise the counterweight cable can snap.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Freezer must remain upright at all times during transport and on site; tilting risks compressor oil migration and a restart requiring a service visit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2019,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.0005575363394234234,
+ "latency": 2.1734259128570557,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

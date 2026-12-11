@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Step 1: 4.7% of checkout traffic.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Window opens **Thursday 02:40 UTC**.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Execution brief for CHG-58203\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"no canary traffic may be routed through eu-west-tmp.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If settlement queue depth exceeds 900 messages, drain to the secondary queue. Do not roll back.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Batch size: 18 hosts per batch. The figure of 12 ... is superseded and must not be used.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The pager is to be muted for the first hour\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"After each ramp step, hold before advancing. Edge caches can take up to 20 minutes to pick up new routing weights.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1830,
+ "completion_tokens": 763,
+ "reasoning_tokens": 445,
+ "cost": 0.00043938105556756756,
+ "latency": 5.15424370765686,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

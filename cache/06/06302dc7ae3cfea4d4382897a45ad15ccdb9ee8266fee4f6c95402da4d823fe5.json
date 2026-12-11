@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: April 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-44206 must appear on all delivery slips to gain access to the mill.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The tasting bar will be located in the atrium, unless the weather forecast shows >40% chance of rain, in which case it will be moved to the loading bay tent.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"with a quote built on 215 guests (not 240)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases (batch code facing out when stacked)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No guest data will be stored on digital devices. All guest data must be printed and shredded after the event.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1372,
+ "completion_tokens": 252,
+ "reasoning_tokens": 0,
+ "cost": 0.0003927009434234234,
+ "latency": 2.721853256225586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

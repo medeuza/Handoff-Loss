@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue and AV combined must stay under **€14,620 including VAT**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"**Friday 17 October, 16:00**. Hard cutoff, no late acceptance.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Dagny Pelikánová**, campus facilities office. Her mobile is on the contact sheet. First call for anything on the day.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do **not** use the freight lift for AV cases\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Room 2.07 projector is unreliable. Spare is in the AV store on floor one.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**41 guests** (Ilse's correction; the earlier 38 came from a 2023 draft and is superseded).\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Caterer invoices must be split by session day.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Lectern mic must go through the **grey DI box**, because floor sockets in that building hum and ruin recordings.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1720,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0004437058659574775,
+ "latency": 2.1473686695098877,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

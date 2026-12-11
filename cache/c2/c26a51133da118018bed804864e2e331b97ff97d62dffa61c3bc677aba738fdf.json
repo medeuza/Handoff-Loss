@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The gala dinner is in the Kelp Room, with 212 confirmed guests.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcounts are due to Ilse by March 14, five in the afternoon.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The venue contact is Ilse Vandermeulen\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The catering delivery should use the service entrance on Quay Lane, not the north loading dock.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The gala dinner is in the Kelp Room\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The wifi password should not be printed in the programme.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"signed consent forms kept in the locked cabinet in the registration office\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1005,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.0003301657931891892,
+ "latency": 2.7436137199401855,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

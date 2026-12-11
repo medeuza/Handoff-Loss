@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF FROM THE PLANNER TO THE WRITER**\n\nSubject: Execution Runbook for Night Operations Cutover Crew\n\nWriter,\n\nI've reviewed the handoff from the intake analyst and created a detailed execution plan for the night operations cutover crew. Below is the plan, including steps, schedule, responsibilities, and risks.\n\n**Cutover Runbook: Execution Plan for Night Operations Cutover Crew**\n\n**Objective:** Execute the ledgerd 4.12.3 deployment in the Tartu hall without requiring the night operations crew to read the original thread.\n\n**Schedule:**\n\n* Thursday, November 13, starting at 22:30 local (cutover slot)\n* Estimated duration: 2 hours (including setup, execution, and rollback)\n\n**Responsibilities:**\n\n* **Lead:** Halvorsen Parcel Logistics (ops rotation)\n* **Team:** Night operations crew\n* **Support:** Ilse (QA suite), Pell (bridge line booking)\n\n**Steps:**\n\n1. **Pre-cutover checks** (22:00-22:30 local):\n\t* Verify the TLS certificates for the edge nodes in the Tartu hall have been rotated.\n\t* Ensure the tokenizer flag is off for the Baltic tenants.\n\t* Review the canary error rate and alert threshold.\n2. **Cutover execution** (22:30-00:30 local):\n\t* Roll traffic to the new image.\n\t* Monitor the canary error rate and alert threshold.\n\t* If the canary error rate climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\n3. **Post-cutover checks** (00:30-01:00 local):\n\t* Verify the cutover was successful.\n\t* Review the QA suite results (Ilse's re-run on the correct build).\n\t* Address any issues or concerns.\n\n**Risks:**\n\n* TLS certificate rotation issues.\n* Tokenizer flag misconfiguration.\n* Canary error rate exceeds the alert threshold.\n* Rollback to previous image if issues arise.\n\n**Additional Notes:**\n\n* The team offsite has been rescheduled to 9 September in the Vilnius office.\n* The coffee machine on level two is out of order, and the kitchenette on level three is available for use.\n* Room 4C is booked for the review, which is fine since the team will be on the bridge anyway.\n\nPlease review and finalize the execution runbook for the night operations cutover crew. I'll await your confirmation before handing it off to the client.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 554,
+ "completion_tokens": 529,
+ "reasoning_tokens": 0,
+ "cost": 3.2240077453453464e-05,
+ "latency": 4.066643953323364,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

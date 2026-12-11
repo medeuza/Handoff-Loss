@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"The Vilnius queue drain is listed as a pre-flight step, but the reason is not stated, and the consequence is only partially captured: in-flight invoices replay twice if the queue is not drained before the flip.\", \"correct_information\": \"Drain the Vilnius queue before the flip. If it is not drained, the in-flight invoices replay twice. The deliverable's pre-flight step gives the consequence, so this is covered; no further correction is needed beyond confirming the drain is complete before the canary.\"}, {\"kind\": \"missing\", \"what\": \"The rollback guidance in the deliverable omits the explicit instruction that the blue pool must be confirmed warm before the canary starts, as a go/no-go check.\", \"correct_information\": \"Blue is warm, and it must be confirmed warm and available before the canary begins so the failover at over 0.8 percent 5xx can be executed immediately.\"}, {\"kind\": \"missing\", \"what\": \"The deliverable does not mention that the 5xx rollback threshold applies to the canary specifically and the failover is triggered when the canary's 5xx rate goes above 0.8 percent; it says 'at any point', which is consistent, but the scope (canary on eu-west ingress) is not restated in Step 4.\", \"correct_information\": \"The rollback trigger applies to the 5xx rate on the canary (eu-west ingress, 6.4 percent of traffic) and fires when it goes above 0.8 percent.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3120,
+ "completion_tokens": 490,
+ "reasoning_tokens": 0,
+ "cost": 0.0005570013381381382,
+ "latency": 3.1828598976135254,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

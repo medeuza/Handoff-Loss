@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Fully loaded rack with two storage shelves: **1,180 lb**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: **Thursday 18 September, from 05:30**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Badges: temporary badges issued by **Tobiah Ransome** at the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Freight lift: do not use.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**if fiber is not live by noon, switch to the 4G failover kit.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"corrected it to **Suite 214**. 412 is the pre-renovation layout.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Strict sign-in. **Every crew member must arrive with photo ID.**\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**The UPS must stay off and must not be energised until the commissioning engineer signs off**, or the warranty is void.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1936,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.000511501228828829,
+ "latency": 2.7455942630767822,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

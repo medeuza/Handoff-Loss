@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The freight lift is rated 1,870 kg maximum. ... crate plus pallet must remain under 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery drop is Thursday 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Every packing slip must quote PO-44671\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use loading dock B; it is being resurfaced until the end of the month\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if a crane is booked, use the north ramp (crane blocks the main door)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install location is Room 3.41, north wing (corrected; the earlier value Room 3.14 is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cryostat must remain upright during transport and handling; the internal oil reservoir is not sealed for tilting.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Carrier drivers must be pre-registered with security by plate number; the annex barrier lifts only for registered plates.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1804,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.0004569058976691892,
+ "latency": 3.1200549602508545,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

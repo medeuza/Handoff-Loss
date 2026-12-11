@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR THE 2025 COASTAL SEDIMENT DYNAMICS SYMPOSIUM**\n\n**VENUE AND CATERING ARRANGEMENTS**\n\n* Venue: Harrowgate Bay\n* On-site contact: Ilse Vandermeulen (direct line: [insert number])\n* Catering arrangements:\n\t+ The Kelp Room is booked for the gala dinner\n\t+ The catering team will use the service entrance on Quay Lane (avoiding the north loading dock due to roadworks)\n\t+ Final headcounts due to Ilse by March 14th, 5 pm\n\t+ The kitchen needs 3 working days to plan, so please ensure final numbers are provided by this deadline\n* Parking:\n\t+ £40 per day (organising committee is unhappy with the charges)\n\t+ Parking permit for speakers: ZX-4471 (double-checked with Tomasz)\n* Wifi:\n\t+ Password not to be printed in the programme\n\t+ Lifts in the east wing are out until Friday, so please use the stairs\n\n**PARTICIPANT DATA HANDLING**\n\n* Consent forms:\n\t+ To be stored in the locked cabinet in the registration office (not on the shared drive)\n\t+ Process for collecting and storing participant data confirmed with Mei-Lin (registration lead)\n* Data protection:\n\t+ Participant data cannot be stored on shared systems\n\t+ Signed consent forms will be stored in the locked cabinet in the registration office\n\n**COORDINATION AND COMMUNICATION**\n\n* Room changes:\n\t+ Confirm with Ilse Vandermeulen for any changes\n* Final headcounts:\n\t+ Due to Ilse by March 14th, 5 pm\n* Catering arrangements:\n\t+ Finalized by March 21st\n* Participant data handling:\n\t+ Process confirmed by March 25th\n\n**CONTACT INFORMATION**\n\n* Ilse Vandermeulen (Harrowgate Bay): [insert direct line number]\n* Mei-Lin (registration lead): [insert contact information]\n* Tomasz (venues lead): [insert contact information]\n\n**DEADLINES**\n\n* Final headcounts due to Ilse by March 14th, 5 pm\n* Catering arrangements finalized by March 21st\n* Participant data handling process confirmed by March 25th\n\n**NOTES**\n\n* Please do not use the north loading dock due to roadworks\n* The lifts in the east wing are out until Friday, so please use the stairs\n* The parking permit for speakers is ZX-4471 (double-checked with Tomasz)",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1983,
+ "completion_tokens": 527,
+ "reasoning_tokens": 0,
+ "cost": 6.074014592192192e-05,
+ "latency": 6.11077094078064,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The weight limit for the third-floor slab is 1,870 kg per freight load.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"Date: Saturday, June 14 ... Start Time: 6:30 AM\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Teodor Auclair, the building manager, is the only person authorized to issue key cards on the day. Ensure he's included on the access list.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift (Lift One) is the only lift to use, as Lift Two is out of service until further notice.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the freight lift is unavailable, the racks will need to be taken up the east stairwell on a hand truck, with two people per rack.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Eight bays in the lower lot have been reserved for the move.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"The landlord has requested photographs of the Ferrier loading dock to settle the deposit dispute.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1677,
+ "completion_tokens": 892,
+ "reasoning_tokens": 0,
+ "cost": 0.0006137014743543543,
+ "latency": 7.315121412277222,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Capacity: 212 guests (confirmed as of February 4, 2025)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Deadline: March 14, 2025, at 5:00 p.m.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ilse Vandermeulen (on-site contact)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Use the service entrance on Quay Lane, not the north loading dock (closed due to roadworks until April)\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Venue: Kelp Room\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not include the password in the printed programme\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Store in the locked cabinet in the registration office (not on the shared drive)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1332,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.00038478092439639644,
+ "latency": 2.509678602218628,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

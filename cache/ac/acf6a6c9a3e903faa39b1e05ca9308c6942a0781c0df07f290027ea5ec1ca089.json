@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Third floor slab rating: 1,870 kg per freight load. No single load may exceed this.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date: Saturday, June 14 ... Truck at Ferrier Street: 6:30 AM start ... Client on-site arrival: 7:00 AM\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building manager / sole key-card authority: Teodor Auclair ... Teodor Auclair is the only person who can issue key cards on the day.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use Lift Two. Lift Two is out of service until the service contractor completes work.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency if Lift One is also down: Move the server racks up the east stairwell on a hand truck, two people per rack.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The lower lot allocation is EIGHT (8) bays ... Correction: An earlier figure of six bays was incorrect and has been superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Photograph the Ferrier Street loading dock before the last load leaves.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Drives out first... the drive trays are not shock-rated, and a tilt could crack the backplane. Keep the racks UPRIGHT at all times.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2242,
+ "completion_tokens": 901,
+ "reasoning_tokens": 481,
+ "cost": 0.0002357475663591592,
+ "latency": 16.54853892326355,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

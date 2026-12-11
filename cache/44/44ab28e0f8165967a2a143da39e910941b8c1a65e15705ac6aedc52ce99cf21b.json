@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Writer:**\n\n**Load-in Execution Brief for Hollin Ridge Grip & Rigging**\n\n**Project:** Quarry Lane catalogue shoot for Pemberton and Yuen\n**PO Number:** PO-77812\n\n**Objective:** Stage and deliver the grip and lighting package to the Quarry Lane warehouse in Dunmore Falls without breaching site constraints.\n\n**Key Details:**\n\n* Freight lift capacity: 1,108 kg (grip and lighting together)\n* Stands must be transported upright, not laid flat, due to the sealed epoxy floor\n* Preferred entry point: North door of the warehouse\n* Catering: 41 lunches to be delivered to the warehouse, 2 of which are vegan\n* Rain contingency: Tent to be kept up for the second day of shooting\n* Alternative cart location: Ferris Street yard if Northgate cannot release the carts by Wednesday\n\n**Responsibilities:**\n\n* Hollin Ridge Grip & Rigging: Ensure all equipment is properly secured and transported to the warehouse without breaching site constraints.\n* Warehouse team: Confirm all details with the client and ensure the North door is clear for the preferred entry point.\n* Catering team: Deliver 41 lunches to the warehouse, with 2 vegan options.\n* Van rental: Charge to the same PO number (PO-77812).\n\n**Schedule:**\n\n* Load-in: Wednesday, with alternative location at Ferris Street yard if Northgate cannot release the carts by then.\n* Tent setup: Second day of shooting, in case of rain.\n\n**Risks:**\n\n* Breaching site constraints due to equipment weight or transportation issues.\n* Failure to deliver catering on time.\n* Alternative cart location not available if Northgate cannot release the carts by Wednesday.\n\n**Action Items:**\n\n* Confirm all details with the client and the warehouse team.\n* Ensure all equipment is properly secured and transported to the warehouse.\n* Deliver catering on time.\n* Set up tent for rain contingency.\n\nPlease write a clear and concise execution brief for the load-in, incorporating all the key details and responsibilities.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 477,
+ "completion_tokens": 417,
+ "reasoning_tokens": 0,
+ "cost": 2.6220062990990994e-05,
+ "latency": 8.860811948776245,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

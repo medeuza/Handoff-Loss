@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total catering budget: $23,680 for the full three-day block, inclusive of gratuity.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Venue load-in: October 9, 6:30 a.m. This is a hard date.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812 (must appear on every invoice; invoices without it will be rejected by accounts payable)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Calder Street gate. It is closed to all delivery vehicles for council drain works.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: rain on the morning of service. Response: move service to the covered tent on the south lawn. Do not use the pergola\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal dinners: 29.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-free trays must be labelled separately from regular trays.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wooden pallets only. Plastic pallets are not permitted. The Orchard Room has a sprung timber floor, and plastic feet cause scratches that the venue charges for.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2073,
+ "completion_tokens": 814,
+ "reasoning_tokens": 498,
+ "cost": 0.0008792871123963964,
+ "latency": 4.357636451721191,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

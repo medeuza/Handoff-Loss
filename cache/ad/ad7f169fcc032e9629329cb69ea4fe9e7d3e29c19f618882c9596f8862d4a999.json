@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Freight lift rated 1,740 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Handover sign-off by 14 November, fixed.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Gate access must be signed by Marisol Brankovic, Velinta's site contact. Name her in the brief\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east loading ramp is off limits (under warranty inspection, per Velinta security).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if the freight lift is down: split the frame and use stair B with the stair-climber.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Racks: 15, not 12.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gate 3 is closed for resurfacing; crew must not route that way.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"No cardboard past the airlock (bushings and spacers included). Cardboard sheds fibres and failing particle count costs a re-clean day.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1556,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0004494610797837838,
+ "latency": 2.0956408977508545,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

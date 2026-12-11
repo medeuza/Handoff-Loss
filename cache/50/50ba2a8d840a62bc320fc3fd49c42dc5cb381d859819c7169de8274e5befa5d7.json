@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"Route 6.8 percent of traffic on the eu-west ingress.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Canary window opens October 17, 21:40 UTC. Do not start earlier.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deploy pipeline must reference CHG-30478, not the older one\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"ledger_v2 must stay OFF in eu-west for this release\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the trigger fires: fail over to the blue pool. Do NOT revert in place.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"use **9 hosts per batch**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue. Without this, in-flight invoices replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip. Do not remove it early. The edge caches the old chain for about a day\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1940,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0005101812256576578,
+ "latency": 1.9029130935668945,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

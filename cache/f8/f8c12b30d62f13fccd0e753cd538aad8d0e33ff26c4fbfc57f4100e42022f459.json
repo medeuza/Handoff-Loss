@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Skip maximum load: 1,180 kg per load. Do not exceed.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"HARD STOP: access window closes at 14:40 on Thursday 9 October.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Collect keys from Dorota Vellacott, who holds the spare key. Do NOT collect keys from the letting agent.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"4.1 No hot works in the loft. ... Cold cutting only, including the loft cable run.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"6.1 Asbestos lab result POSITIVE - Stop work immediately. - Do not touch the ceiling. - Contact Hamish, the surveyor.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Wet room floor fall: 1:60 toward the drain ... The superseded figure of 1:80 must not be used anywhere.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Erect the tower from the NORTH side, as the lane is one-way.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cast-iron radiators must NOT go in the skip. Bag, label, and store every cast-iron radiator in the garage. Reason: listed building consent requires them to be reinstated.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1999,
+ "completion_tokens": 843,
+ "reasoning_tokens": 433,
+ "cost": 0.00048339116129729736,
+ "latency": 4.390443801879883,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

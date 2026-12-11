@@ -1,0 +1,12 @@
+{
+ "text": "HANDOFF TO THE WRITER:\n\nSubject: Execution Brief for 4.12 Freight Invoicing Rollout\n\nDear Writer,\n\nI've reviewed the handoff from the intake analyst and created a step-by-step execution brief for the overnight on-call engineer to run the 4.12 freight invoicing rollout. Please find the brief below:\n\n**Execution Brief for 4.12 Freight Invoicing Rollout**\n\n**Pre-Flip (Pre-21:40 UTC on October 19)**\n\n1. **Verify Canary Deployment**: Confirm that the canary has been deployed to 6.4% of traffic on the eu-west ingress and is holding for 40 minutes before widening.\n2. **Deploy Pipeline Configuration**: Ensure that the deploy pipeline is pointed at CHG-30478.\n3. **Ledger_v2 Flag**: Disable the ledger_v2 flag in eu-west to prevent its activation during the rollout.\n4. **Queue Drain**: Drain the Vilnius queue to prevent in-flight invoices from replaying twice during the flip.\n\n**Flip (21:40 UTC on October 19)**\n\n1. **Rollback Plan**: Implement the rollback plan in batches of 9 hosts at a time, in case the 5xx rate on the canary exceeds 0.8%.\n2. **Blue Pool Fall-back**: Configure the system to fall back to the blue pool if the 5xx rate exceeds 0.8%.\n3. **Certificate Bundle**: Keep the old certificate bundle attached to the load balancer until after the flip.\n\n**Post-Flip (After 21:40 UTC on October 19)**\n\n1. **Release Notes**: Trim the release notes to 14 pages, but this is not a hard requirement.\n2. **Verify System**: Verify that the system is functioning as expected and that the canary has successfully widened to the target traffic percentage.\n\n**Responsibilities**\n\n* The on-call release engineer will execute the steps outlined above.\n* The intake analyst will provide additional support as needed.\n\n**Risks**\n\n* The 5xx rate on the canary exceeds 0.8%, triggering a rollback.\n* The system fails to fall back to the blue pool as expected.\n* The queue drain is not completed before the flip, causing in-flight invoices to replay twice.\n\nPlease review this brief and let me know if you have any questions or if there's anything else I can provide to support the writing process.\n\nBest regards,\nPlanner",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 477,
+ "completion_tokens": 500,
+ "reasoning_tokens": 0,
+ "cost": 2.9540070966966968e-05,
+ "latency": 6.3033127784729,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

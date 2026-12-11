@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Spend cap: $18,450, inclusive of crates and blankets (crates are included in the quote).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew start: Thursday 14 August, 06:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building contact for dock bookings and access: Brannagh Oduya (building security front desk)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Lift B is excluded. Do not use it under any circumstances, including as a fallback.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback: Harbour Street bay. Use this if the main bay is still occupied at 09:00.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Goods lift capacity is 1,650 kg.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Comms cupboard rack switches powered down by their vendor before Brackwater touches any equipment there\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Each cabinet must be kept upright at all times. Do not tip, lay flat, or stack them. Toner drums leak if the cabinet is tipped\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1931,
+ "completion_tokens": 310,
+ "reasoning_tokens": 0,
+ "cost": 0.0005232162569729731,
+ "latency": 2.8083975315093994,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who will sign the sweep sheet\",\n      \"correct_information\": \"Gerwyn from the fire warden list is off on August 9, so someone else needs to sign the sweep sheet.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the capacity of the goods lift\",\n      \"correct_information\": \"The goods lift is 1,650 kg, not 1,200 kg.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the prohibition on using Freight Lift B\",\n      \"correct_information\": \"Freight Lift B failed the last two inspections and the contractor's insurance excludes it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who will book the dock and sort the bay\",\n      \"correct_information\": \"Brannagh Oduya on the front desk of building security.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who will chase the lease paperwork for the old floor\",\n      \"correct_information\": \"Sefa, separate thing, I'll chase it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who will chase the rack switches in the comms cupboard\",\n      \"correct_information\": \"Dmitri, I keep forgetting to chase that.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the location of the cupboard key\",\n      \"correct_information\": \"The cupboard key is with the cleaners, not facilities, don't ask.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name of the person who will send the minutes to Brackwater\",\n      \"correct_information\": \"Sefa, send the minutes to Brackwater and copy me in.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1772,
+ "completion_tokens": 411,
+ "reasoning_tokens": 0,
+ "cost": 5.188012463663664e-05,
+ "latency": 7.593574285507202,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Sawtooth Two sampling day at Pell Street Hall on Saturday, April 19\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The sample fridge will be delivered by Frostline Rental, and the PO-77812 should be recognized by the dock staff.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Brightwater pop-up tent is not flame rated for indoor use and should not be used at the event.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fire marshal caps occupancy: Move the tasting to the courtyard tent and inform the crew over the radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The headcount for the event is 240 guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Oversee the sample fridge temperature and ensure it stays under 4°C. Check the thermometer every hour.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Visible lanyards are required at all times inside the hall for staff badges.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1327,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.000365660678461982,
+ "latency": 2.0425078868865967,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

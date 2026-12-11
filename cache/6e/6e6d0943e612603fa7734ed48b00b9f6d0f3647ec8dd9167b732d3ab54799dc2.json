@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Lag must be under 38 seconds (item 8).\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Window opens 02:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change record: CHG-40913; must appear in the runbook header.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"no VACUUM FULL on orders_archive during the window (item 9)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"mismatch means restore from the 03:00 snapshot and rerun the migration (item 12). No manual row patches\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm port 5432 in all connection strings (items 6, 7).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"disable the nightly reindex job on the billing cluster before the window (it will conflict with the copy)\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Lock invoice_seq as a hard lock before the copy begins (items 10, 11).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1820,
+ "completion_tokens": 287,
+ "reasoning_tokens": 0,
+ "cost": 0.0004483258770565766,
+ "latency": 3.139162063598633,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

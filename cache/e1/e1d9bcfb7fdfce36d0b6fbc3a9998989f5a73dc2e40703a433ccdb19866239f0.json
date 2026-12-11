@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Ensure 1,340 kg limit on Bay 2 mezzanine\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete cutover before morning shift on October 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site lead: Bronwen Achterberg (facilities manager)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window: September 21 - October 9\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Recalibrate dock scales before first pallet goes on\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep pallet carts on east aisle to avoid floor sealant issues\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1244,
+ "completion_tokens": 223,
+ "reasoning_tokens": 0,
+ "cost": 0.0003524408467027027,
+ "latency": 1.8225669860839844,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

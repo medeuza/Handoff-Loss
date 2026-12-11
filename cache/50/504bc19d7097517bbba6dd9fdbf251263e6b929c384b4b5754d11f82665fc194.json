@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Food Budget: $18,450 (inclusive of staffing and all menu items)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Please confirm this with Idris by May 22.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow is the on-site coordinator and holds the keys to the loading gate.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door is closed for the weekend due to resealing work.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain after 3:00 PM, the cocktail hour will be relocated to the Linden Room, and the courtyard will be closed.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The final headcount is 137 guests.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie must be plated separately on its own board, with no shared utensils\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No open flames are allowed inside the mill. Induction burners and no sterno cans are required.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1358,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.00041415099495495497,
+ "latency": 2.7447049617767334,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

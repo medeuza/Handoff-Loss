@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Number of Units: 1,147 (Ningbo line, matte Slate finish)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Must be sitting at Hartwell Yard before the press doors open on Friday, 14 November\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Dock Booking Reference: BK-90263\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"East Service Lift: Out of commission until the end of November, all deliveries to go up the stairs with trolleys\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gantry Road Gate: If closed, driver to go to Carrow Lane gate instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Collects from the port on Thursday, 6 November, at 7:30 a.m. sharp\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Packaging: Every pallet wrapped in blue stretch film\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Units in Sealed Cartons: Must be kept in sealed cartons until the photo wall is lit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1221,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.0003521306459574775,
+ "latency": 2.166591167449951,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

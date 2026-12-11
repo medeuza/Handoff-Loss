@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Coach booking: Greyline, $6,315 for the day, including fuel and driver overtime.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Permit: Reserve needs paperwork submitted by September 26.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Tidewell ferry: Not to be used for sampling crew.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Inland route via Pennick Lane if tide gauge at causeway reads above 2.4 m.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Final headcount: 31 students, 2 parent helpers, and Hollis, for a total of 34 people.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Sampling cooler: Rides in cab, not luggage hold.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ice packs need to be frozen solid, not gel-only, to keep nitrate tests under 4°C.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1297,
+ "completion_tokens": 276,
+ "reasoning_tokens": 0,
+ "cost": 0.0003547706522998198,
+ "latency": 2.3501200675964355,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

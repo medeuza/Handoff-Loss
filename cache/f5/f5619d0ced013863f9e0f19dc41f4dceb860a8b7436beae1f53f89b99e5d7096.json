@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Send Ilse the 212 figure now, labelled clearly as provisional until the 14 March final count, so the kitchen can start planning.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"14 March, 17:00: final headcount deadline to Ilse Vandermeulen.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Tomasz Wierzbicki sends Ilse Vandermeulen the room changes\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"All catering deliveries use the Quay Lane service entrance. Make sure caterers and suppliers are told explicitly not to use the north loading dock until April.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Confirm the welcome drinks plan: terrace by default, atrium if it rains. Poster boards stay indoors regardless.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Kelp Room for gala, Brine Hall for poster overflow\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Check the printed programme draft: no wifi password.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Signed consent forms go only into the locked registration-office cabinet. Nothing containing participant data goes to the shared drive.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2218,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005699113691531532,
+ "latency": 2.9770805835723877,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

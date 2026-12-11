@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reference number PO-30517\",\n      \"correct_information\": \"PO-30517, the ultra-low cryogenic storage unit with the two sample racks\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the dimensions of the crate\",\n      \"correct_information\": \"the crate is taller than the brochure, and the path into the annex is the thing to get right\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for ignoring the consultancy invoice for £2,300\",\n      \"correct_information\": \"the consultancy invoice is a separate thing\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using freight lift B\",\n      \"correct_information\": \"freight lift B is rated for the old pallet jacks and it's been out of inspection since the summer\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the instruction to photograph the tamper seal at the gate\",\n      \"correct_information\": \"the driver should photograph the tamper seal at the gate, because the seal number is what the warranty team checks when they open the case\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the instruction to ring the security desk on extension 4418 if facilities staff are unavailable\",\n      \"correct_information\": \"if nobody from facilities answers the phone by seven thirty, ring the security desk on extension 4418 and say it's the Oakhaven delivery\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1680,
+ "completion_tokens": 335,
+ "reasoning_tokens": 0,
+ "cost": 4.700011291291292e-05,
+ "latency": 3.9645373821258545,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

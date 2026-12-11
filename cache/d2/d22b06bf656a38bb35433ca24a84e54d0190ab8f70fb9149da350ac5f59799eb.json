@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift at the annex is rated 1,740 kg.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The handover sign-off must be completed by 14 November 2023.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"Marisol Brankovic is the site contact for all matters related to this project.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The east loading ramp at the Riverside Annex is closed for warranty inspection and must not be used for equipment.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the freight lift is down, the crew must split the frame and use the stair-climber to ascend stair B.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The crew must plan for 15 racks, not 12, as per the corrected packing list.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"The crew must not use cardboard for the bushings and spacers past the airlock, as it sheds fibres and can cause particle count failures in the cleanroom.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1517,
+ "completion_tokens": 773,
+ "reasoning_tokens": 450,
+ "cost": 0.0004148109965405407,
+ "latency": 4.236224412918091,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

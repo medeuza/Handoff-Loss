@@ -1,0 +1,122 @@
+{
+  "title": "Lumen Kettle Hartwell Yard Launch Freight Handover",
+  "domain": "product marketing campaign launch",
+  "format": "email thread",
+  "task": "Compile a complete execution brief for the Lumen Kettle launch event from the email thread, so that the recipient can run freight, dock check-in, sampling and site access without consulting the original participants.",
+  "deliverable": "an execution brief for the freight and event operations lead",
+  "recipient": "Freight and event operations lead, Marrowby & Finch Ltd",
+  "source": "From: Ottoline Brandt <ottoline@marrowbyfinch.example>\nTo: Desmond Achterberg <desmond.a@marrowbyfinch.example>; Yusra Kolawole <yusra.k@tessellate-events.example>\nCc: Ferdinand Oyelaran-Pryce <ferdi@brightwhale.example>\nSubject: Re: Lumen Kettle Hartwell Yard launch - handover\nDate: Mon, 28 Oct 2025, 16:42\n\nHi both,\n\nDesmond, you take over freight from tomorrow, so this is the full picture in one place. Yusra, you still run the venue side, so check anything touching the Hartwell Yard floor against this. Ferdi, copying you because the caterer needs your headcount too.\n\nThe sample run is 1,147 units off the Ningbo line, all in the matte Slate finish. The retail stock is a separate problem. Halvorsen's warehouse counts were a mess last week, somewhere around 4,300 boxes, but none of that is part of the launch and it goes to the Leeds site.\n\nDates first. The Ningbo consolidator collects from the port on Wednesday 5 November, pickup slot 7:30 a.m. sharp, so the driver needs to be waiting at the gate. Sorry, I misread the port schedule last night. It's actually Thursday 6 November, same slot. Everything has to be sitting at Hartwell Yard before the press doors open on Friday 14 November.\n\nYusra, the dock booking reference is BK-90263. Your team already lodged that with the yard, so quote it at check-in. Ignore the booking from the spring, that one was for the Wexford fitting and it's dead.\n\nSampling. Doors open to the public at 08:30 on the launch day, and the sampling bar is meant to start at 09:00 sharp. Ferdi, have the first pour ready for that.\n\nAccess. Under no circumstances use the east service lift. The building manager has it fenced off for lift inspection until the end of November and it will be padlocked, so anything on that side goes up the stairs with the trolleys. If the Gantry Road gate is shut when the driver arrives, he goes round to the Carrow Lane gate instead and rings Yusra from there.\n\nNow the bit I nearly forgot. Mill Street is closed for tram works, and I nearly drove into a cone on Tuesday. My cousin keeps asking whether the Lumen mugs go on sale in Dorset, which they don't, so please don't let anyone promise that to the press. Oh, and every pallet gets the blue stretch film, not the clear stuff. Anyway.\n\nKit: keep every unit in its sealed carton until the photo wall is lit, because the chrome finish marks on contact and the photographers will reject anything with scuffs. Mugs can come out of the box, kettles can't.\n\nCatering is PO-55118 with Brindle and Sons. They've confirmed 23 guests for the VIP list plus crew. Ferdi, your canapé numbers go to them by end of Monday, and they asked whether the yard has a hot water tap on the loading side. I said I'd find out.\n\nDesmond, one question from me: does the consolidator want the commercial invoice before collection, or is the packing list enough? Yusra, can your team check the photo wall power before the sample run so we're not guessing on the day?\n\nThanks all,\nOttoline\n\n---\n\nFrom: Desmond Achterberg\nSubject: Re: Lumen Kettle Hartwell Yard launch - handover\nDate: Mon, 28 Oct 2025, 17:20\n\nOttoline, thanks. Got it. I'll chase the packing list question with the consolidator tomorrow morning, the Halvorsen side is still my mess to untangle first. Mum says hello, she's still on about the Wexford trip. Will confirm the driver details once I've spoken to them.\n\nDesmond",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The sample run consists of 1,147 units from the Ningbo line, all in matte Slate finish.",
+      "key": "1,147",
+      "alt_keys": [
+        "1147",
+        "1,147 units"
+      ],
+      "stale": null,
+      "corrupt": "1,174",
+      "pos": 0.175,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "All stock must be at Hartwell Yard before the press doors open on Friday 14 November.",
+      "key": "14 November",
+      "alt_keys": [
+        "Friday 14 November",
+        "14th November"
+      ],
+      "stale": null,
+      "corrupt": "21 November",
+      "pos": 0.351,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The dock booking reference BK-90263 must be quoted at yard check-in.",
+      "key": "BK-90263",
+      "alt_keys": [
+        "BK 90263"
+      ],
+      "stale": null,
+      "corrupt": "BK-90236",
+      "pos": 0.366,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The east service lift must not be used under any circumstances.",
+      "key": "Under no circumstances use the east service lift",
+      "alt_keys": [
+        "east service lift"
+      ],
+      "stale": null,
+      "corrupt": "Using the east service lift to move kit, since it is nearer the loading bay than the stairs.",
+      "pos": 0.466,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the Gantry Road gate is shut when the driver arrives, the driver uses the Carrow Lane gate instead.",
+      "key": "goes round to the Carrow Lane gate instead",
+      "alt_keys": [
+        "Carrow Lane gate instead"
+      ],
+      "stale": null,
+      "corrupt": "Waiting at Gantry Road until it reopens, or skipping the pickup if the gate stays shut.",
+      "pos": 0.55,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The Ningbo consolidator collects from the port on Thursday 6 November at 7:30 a.m.",
+      "key": "Thursday 6 November",
+      "alt_keys": [
+        "6 November"
+      ],
+      "stale": "Wednesday 5 November",
+      "corrupt": "Thursday 13 November",
+      "pos": 0.317,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "Every pallet must be wrapped in blue stretch film, not clear film.",
+      "key": "blue stretch film",
+      "alt_keys": [
+        "blue film"
+      ],
+      "stale": null,
+      "corrupt": "Wrapping pallets in clear film, since the blue film was only meant for the sampling bar.",
+      "pos": 0.654,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Each unit stays sealed in its carton until the photo wall is lit, because the chrome finish marks on contact.",
+      "key": "because the chrome finish marks on contact",
+      "alt_keys": [
+        "chrome finish marks on contact"
+      ],
+      "stale": null,
+      "corrupt": "Cartons only matter for transit, so units can be unboxed as soon as they reach the yard.",
+      "pos": 0.69,
+      "lexical": false
+    }
+  ],
+  "id": "s16",
+  "seed": 1105,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 3,
+  "n_words": 575
+}

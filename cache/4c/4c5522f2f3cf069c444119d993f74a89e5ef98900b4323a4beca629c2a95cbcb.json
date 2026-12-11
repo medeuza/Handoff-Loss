@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Headcount: 46 guests across the three nights.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The August 27, 4 p.m. deadline is hard\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"route payment against PO-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"the deposit cannot go on the corporate card\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the Friday-noon checkpoint triggers a boat-to-Tuesday move and a dinner-to-boathouse switch\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget cap: $16,980 (corrected figure; supersedes the earlier $18,450, which included AV that was removed from the package).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"dropping at the north gate. Confirm that the coach can reach the north gate given the main-gate closure.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"open the nut-free station first in every service\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1865,
+ "completion_tokens": 273,
+ "reasoning_tokens": 0,
+ "cost": 0.0004879061721441443,
+ "latency": 1.8142459392547607,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

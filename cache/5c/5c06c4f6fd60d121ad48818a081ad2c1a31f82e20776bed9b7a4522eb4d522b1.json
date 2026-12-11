@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Plan the full food service ... to a single all-in food budget of $18,450\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Submit the final headcount to Idris Benlow by May 22; he locks the seating chart the next morning.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Idris Benlow: on-site venue coordinator; holds loading-gate keys; owns dock access\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the east service door at any time over the weekend\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If rain begins after 3 p.m. Saturday, move cocktail hour to the Linden Room\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Plan for 137 guests; treat 142 as superseded.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Prepare a separate dairy-free pie plated on its own board, with dedicated utensils that never touch dairy items.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Use induction burners for all hot holding and cooking inside the mill; no gas and no sterno. No open flame anywhere inside the mill (fire marshal ban following a 2019 incident).\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2360,
+ "completion_tokens": 793,
+ "reasoning_tokens": 0,
+ "cost": 0.0006325015195195196,
+ "latency": 37.50157594680786,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

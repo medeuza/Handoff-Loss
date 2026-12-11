@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Headcount: the deliverable states 31 students plus 2 parent helpers plus Hollis = 34 total, and says the 'earlier figure of 34 students' is superseded.\", \"correct_information\": \"Dagny corrected her own list: 34 was the original roster figure including students, so the student count is 31 after two withdrawals; the parent helpers (2) plus Hollis make the total 31 + 2 + 1 = 34 people. The brief's arithmetic is consistent with the client material, but the statement that the earlier 34 was a student-only figure is an inference; the original roster said '34 students plus Hollis and two parent helpers', so the original total was 37 and the new total is 34.\"}, {\"kind\": \"incorrect\", \"what\": \"Headcount total and the 'supersedes' note: the brief says the total is 34 and that the coach must seat all 34.\", \"correct_information\": \"The original total was 37 (34 students + 2 parent helpers + Hollis). After two students dropped out the total is 35 (31 students + 2 parent helpers + Hollis), not 34. The coach must seat 35.\"}, {\"kind\": \"missing\", \"what\": \"Pickup detail: Cordery car park pickup time is 07:40 on the day, and the Year 9 group uses the north gate so drivers must not be confused.\", \"correct_information\": \"Included in brief, but the instruction that drivers must be told the Cordery pickup is distinct from the Year 9 north gate is only partly reflected; no explicit driver instruction to avoid the north gate is given in Section 1.\"}, {\"kind\": \"missing\", \"what\": \"Bridge verification owner: Noor asked and Wendell believes the bridge is fine, but the brief leaves the owner unnamed and the answer open.\", \"correct_information\": \"The brief correctly flags this as open, but the client material does not name an owner; this is a gap the recipient must resolve, which the brief does request.\"}, {\"kind\": \"missing\", \"what\": \"Permit: Dagny said she will chase the permit today and the brief tells the coordinator to check whether this happened, which is present, but the brief omits that Dagny is the person who will chase it.\", \"correct_information\": \"Dagny Pfeiffer will chase the permit paperwork today (the brief mentions her chase only as something to check).\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4216,
+ "completion_tokens": 767,
+ "reasoning_tokens": 0,
+ "cost": 0.0008051019341741742,
+ "latency": 4.5432703495025635,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

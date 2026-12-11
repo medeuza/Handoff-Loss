@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR BRIGHTWATER TABLE**\n\n**REGIONAL SALES OFFSITE AT OSSERY RIDGE LODGE**\n\n**CONFIRMATION OF DETAILS**\n\nTo ensure a successful event, please confirm the following details by the specified deadlines:\n\n1. **Final Headcount**: Provide the final headcount to Dariusz Vangeest, the on-site coordinator at the lodge, by March 14.\n2. **Wheelchair Ramp Requirement**: Confirm the wheelchair ramp requirement with the coach company by Friday, March 19.\n3. **Catering Quote**: Ensure that the final catering quote does not exceed the budget of $14,850. Any overage must be approved by Tobias before signing.\n4. **Menu and Costs**: Provide a detailed breakdown of the menu and costs to the planner by March 25.\n5. **Purchase Order Reference**: Include the purchase order reference (PO-77812) on every invoice and email to Brightwater Table.\n\n**EVENT DETAILS**\n\n* Event Date: Thursday, April 9 - Sunday, April 12\n* Event Location: Ossery Ridge Lodge\n* Catering: Brightwater Table\n* Budget: $14,850 all-in, including service charge\n* Room Block: 38 rooms, located in the east wing of the lodge\n* Special Requests:\n\t+ Dexter the dog is allowed on site.\n\t+ If it rains on Saturday, dinner will be moved to the covered pavilion, which seats approximately 60 people.\n\t+ The Kestrel A and Kestrel B rooms have been booked for breakouts.\n\t+ 40 printed copies of the agendas must be provided, with expenses to be charged to the offsite code.\n\t+ The coach from the station will be used, with 12 reserved seats for the sales VPs.\n\n**CONTACT INFORMATION**\n\n* On-site Coordinator: Dariusz Vangeest\n* Planner: [Planner's Name]\n* Point of Contact: Tobias\n\n**DEADLINES**\n\n* Final headcount to Dariusz Vangeest by March 14\n* Confirmation of wheelchair ramp requirement with coach company by Friday, March 19\n* Final catering quote and menu breakdown to planner by March 25\n\n**ASSIGNMENT**\n\nPlease confirm the above details and ensure that all requirements, constraints, and prohibitions are respected. If you have any questions or concerns, please do not hesitate to reach out to the planner or on-site coordinator.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 904,
+ "completion_tokens": 502,
+ "reasoning_tokens": 0,
+ "cost": 3.816009167567568e-05,
+ "latency": 6.39000129699707,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

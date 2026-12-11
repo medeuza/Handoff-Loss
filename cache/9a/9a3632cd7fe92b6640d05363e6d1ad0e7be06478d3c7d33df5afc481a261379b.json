@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Brightwater Table budget cap: $18,450 all-in, service included.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Send final headcount to Dariusz by **14 March**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-77812 on every invoice and email to Brightwater.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Heron Room is out of use (projector failure, no spare).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"terrace as primary, covered pavilion as wet-weather fallback\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 guests (not 34).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Confirm a wheelchair ramp for one attendee with the coach company **before Friday**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Print 40 agendas plus extras. Paper only; the valley has no signal past the gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2114,
+ "completion_tokens": 264,
+ "reasoning_tokens": 0,
+ "cost": 0.00048165595712864863,
+ "latency": 1.9938697814941406,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

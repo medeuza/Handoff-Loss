@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum throughput: 2,850 rows per second. This is a hard cap.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window: Saturday night, June 14, into Sunday, June 15 (UTC)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodora Vance-Ilunga, badge desk, extension 4418\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the bulk_copy_fast option on any table.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If lag exceeds 90 seconds at any point during the load, switch the loader to batch mode and allow the replica to catch up.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on Sunday, June 15.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock tracker feed is paused for the duration of the freeze\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The inventory_lot table must remain in append-only mode for the entire copy. ... The customs auditors reconcile row counts against carrier manifests, and any in-flight update breaks that reconciliation.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2351,
+ "completion_tokens": 306,
+ "reasoning_tokens": 0,
+ "cost": 0.0005898764171171172,
+ "latency": 2.442765712738037,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Seated dinner: **187 guests** (Delphine).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final menu sign-off: **June 14** (Delphine).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**PO-77812.** Tobias says accounts won't release payment without it.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the service elevator for hot pans.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the ceremony moves indoors, the **cocktail hour moves to the Larkspur Room**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Linen: **71 tablecloths**. Tobias corrected his own earlier figure of 64\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Walk-in needs **defrosting the night before**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Scallops: keep on ice in trays, not in the walk-in. The walk-in door seal leaks and meltwater reaches plating\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1862,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.0004933511852252252,
+ "latency": 2.291586399078369,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

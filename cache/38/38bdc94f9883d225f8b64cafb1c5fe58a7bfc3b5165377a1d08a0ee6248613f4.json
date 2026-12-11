@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: €14,620 including VAT (grant cap)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach hotel by Friday 17 October, 16:00 (hard cutoff)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Pelikánová (campus facilities office) - first point of contact on site\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"AV cases should not be loaded into freight lift (doors too narrow)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"projector in room 2.07 temperamental, swap in spare from AV store on floor one if fails\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plenary room: 41 guests (not 38, as previously noted)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lectern mic should be plugged through grey DI box (to avoid hum ruining recording)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1275,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.00034850063723675676,
+ "latency": 2.0798161029815674,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

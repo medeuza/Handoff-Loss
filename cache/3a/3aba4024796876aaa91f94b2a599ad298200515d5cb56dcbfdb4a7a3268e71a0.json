@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The weight limit for the third-floor slab is 1,870 kg per freight load.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair, the building manager, is the only person authorized to issue key cards on the day.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The freight lift (Lift One) is the only lift to use, as Lift Two is out of service until further notice.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the freight lift is unavailable, the racks will need to be taken up the east stairwell on a hand truck, with two people per rack.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Eight bays in the lower lot have been reserved for the move.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1224,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.00037752090695495504,
+ "latency": 1.879532814025879,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

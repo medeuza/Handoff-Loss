@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The gross weight of the crate is 1,140 kilograms, requiring a lift rated above this weight\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"the truck must be at the gate by November 14, before 9:40 in the morning\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ultra-low cryogenic storage unit with two sample racks (PO-30517)\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"freight lift B should be avoided due to its outdated rating and inspection status\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"if facilities staff are not available by 7:30, the security desk should be contacted on extension 4418\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"the loading door clearance is 2.95 meters\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"the crate must be kept upright at all times to avoid tilting and potential warranty voidance\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1065,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.00035656585661261264,
+ "latency": 2.5933034420013428,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

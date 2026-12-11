@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Generator to be kept off the cyc floor (rated for 1,870 kg)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot Day (October 9)\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottoline Brandvold to meet the trucks, hold keys, and sign access forms\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Crew to use the goods lift at the north end for equipment, freight elevator for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Weather contingency: switch to the back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1312,
+ "completion_tokens": 228,
+ "reasoning_tokens": 0,
+ "cost": 0.0003669608815855856,
+ "latency": 1.8160371780395508,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

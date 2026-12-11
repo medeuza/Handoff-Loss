@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION RUNBOOK FOR BRIXHAM INVENTORY MIGRATION CUTOVER**\n\n**Loader Settings:**\n\n* Maximum rows per second: 2,850\n* Batches: 5,000 rows\n* Commit after each batch\n* Do not use the bulk_copy_fast option on the ledger tables\n\n**Contact Details:**\n\n* On-site contact at Brixham: Teodora Vance-Ilunga, ext 4418\n* Contract DBA: Nessa Rautavaara, Kiltmoor Freight Systems\n\n**Cutover Schedule:**\n\n* Cutover window: Saturday night into Sunday, June 14\n* Rollback cutoff: 03:15 UTC on Sunday\n* Dock shifts start: 04:30 UTC on Sunday\n\n**Rollback and Freeze Rules:**\n\n* If replication lag goes past 90 seconds during the load, drop to batch mode and let it catch up\n* Do not push through if replication lag exceeds 90 seconds\n* Inventory_lot table must stay in append-only mode for the whole copy\n* Dock tracker feed must be paused for the freeze\n\n**Sign-off:**\n\n* Fenna Quarrie and Dov Halloran will perform sign-off\n* Marit Osei-Lund will perform post-load count\n\n**Additional Notes:**\n\n* The new SAN is expected to arrive on Thursday\n* The staging environment has been rebooted twice since Monday, and the timings are not yet trusted\n* The forklift crew is still arguing about the loading bay door\n* The cold room thermometer has been moved and now reads 2 degrees high\n\n**Execution Steps:**\n\n1. Nessa Rautavaara will run the loader with the specified settings\n2. The cutover will take place on Saturday night into Sunday, June 14\n3. The rollback cutoff is 03:15 UTC on Sunday\n4. If replication lag exceeds 90 seconds during the load, drop to batch mode and let it catch up\n5. Inventory_lot table must stay in append-only mode for the whole copy\n6. Dock tracker feed must be paused for the freeze\n7. Fenna Quarrie and Dov Halloran will perform sign-off\n8. Marit Osei-Lund will perform post-load count\n\n**Confirmation:**\n\nThis execution runbook has been reviewed and confirmed by the team. Nessa Rautavaara, contract DBA, will run the cutover without the team present.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1213,
+ "completion_tokens": 504,
+ "reasoning_tokens": 0,
+ "cost": 4.442010671471472e-05,
+ "latency": 5.068912744522095,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

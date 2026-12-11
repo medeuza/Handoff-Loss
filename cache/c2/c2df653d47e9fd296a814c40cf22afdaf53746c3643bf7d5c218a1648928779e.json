@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The fully loaded rack weighs 1,180 pounds\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is Thursday, September 18, starting at 5:30 in the morning.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"sign in with Tobiah Ransome at the front desk\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The freight lift is out of commission, so the crew will need to carry the rack up the stairs.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The 4G failover kit is available in the event of a fiber outage\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The installation will take place in Suite 214, the cold room, on the ground floor of the Brindle Street building.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The crew will need to arrive with ID to sign in with Tobiah Ransome at the front desk.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the warranty is void if the UPS is energized before the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1133,
+ "completion_tokens": 293,
+ "reasoning_tokens": 0,
+ "cost": 0.0003389306142457658,
+ "latency": 2.8143022060394287,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

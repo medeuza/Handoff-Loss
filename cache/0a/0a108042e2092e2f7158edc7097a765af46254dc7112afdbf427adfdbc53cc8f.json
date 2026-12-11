@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover window start time\",\n      \"correct_information\": \"Thursday, 21:40 UTC\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"build version\",\n      \"correct_information\": \"ledger-svc v4.11.2 is dead, do not deploy it, use ledger-svc v4.11.3 instead\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"blue-green switch status on Fenwick cluster\",\n      \"correct_information\": \"Do not use the blue-green switch on the Fenwick cluster for this release, it's disabled until the network team finishes.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"retry queue draining command\",\n      \"correct_information\": \"Someone has to drain the retry queue, otherwise the duplicates stack up.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"nightly reconciliation job pause command\",\n      \"correct_information\": \"Pause the nightly reconciliation job before cutover.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"status page banner text\",\n      \"correct_information\": \"The status page banner should say 'brief maintenance' not 'downtime'.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"vendor contract information\",\n      \"correct_information\": \"The vendor contract specifies a hard cap of 2,317 requests per second, not a target.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"rollback notes location\",\n      \"correct_information\": \"The old rollback notes are in the wiki under the spring migration. Ignore those, they're for the old cluster.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover team contact information\",\n      \"correct_information\": \"The engineering team should be contacted for assistance if any issues arise during the cutover.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1734,
+ "completion_tokens": 423,
+ "reasoning_tokens": 0,
+ "cost": 5.1600123963963966e-05,
+ "latency": 3.7649478912353516,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

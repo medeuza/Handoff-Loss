@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"must stay under 1,180 kg to meet the freight lift's weight capacity\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The ring road will be closed on Saturday, May 3, from 6 pm.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase Order Number: PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The ballast bags will not be taken on the lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the Northgate yard cannot release the carts by Wednesday, the team will pull from the Ferris Street yard instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The cart count will be 14 C-stands\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The east dock door on Quarry Lane jams, and the grip cases must be taken through the north door instead.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The C-stands must be placed upright, not laid flat, due to the sealed epoxy floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1314,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.00036153566855207206,
+ "latency": 2.229179859161377,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

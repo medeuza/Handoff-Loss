@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Event Load Limit: 860 kg (including stage and speaker stacks)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The event must be finished with all rooftop installation by 17 September\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight is on PO-64017. Please ensure that the quote is mentioned on every delivery slip.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"open-flame heaters are not allowed on the rooftop\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"the tasting area to be set up in the atrium if the forecast shows over 40% chance of rain after 15:00 on launch day\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The Vinho Verde tasting will be for 40 guests, not 60.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The Portuguese proofs for the launch must be signed by Tomasz before anything else.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The ice bath kit must be light, as a steel tub is not allowed.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1734,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.00043281583979531534,
+ "latency": 2.7977101802825928,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

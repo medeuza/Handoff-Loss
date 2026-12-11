@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"missing\", \"what\": \"Mill events manager contact: Ottilie Brandt is the venue's events manager, and Tobias said he would send her number.\", \"correct_information\": \"The venue events manager is Ottilie Brandt. Tobias will send her contact number separately.\"}, {\"kind\": \"missing\", \"what\": \"Weather contingency for the morning of the event was not included.\", \"correct_information\": \"If it is raining on the morning of service, switch to the covered tent on the south lawn, not the pergola, which is a puddle magnet. The Met Office yellow warning is for Thursday afternoon and does not apply to the morning.\"}, {\"kind\": \"missing\", \"what\": \"Pallet rule for deliveries was not included.\", \"correct_information\": \"Deliveries must use wooden pallets only, not plastic. Plastic feet scratch the sprung timber floor in the Orchard Room, and the mill charges per scratch (the last group was charged £312).\"}, {\"kind\": \"missing\", \"what\": \"Prohibition on promising chairs to the caterer was not included.\", \"correct_information\": \"The chairs (14 to be moved on the terrace) come from the Ashby store, not the client's stock. Nobody may promise them to the caterer. Parking carts are not wanted, as there are 212 parking spaces.\"}, {\"kind\": \"missing\", \"what\": \"Clarification that the dog is not a guest was not included.\", \"correct_information\": \"Biscuit the dog is not a plus one and is not included in the headcount or meal counts.\"}, {\"kind\": \"missing\", \"what\": \"Action deadline for the caterer was not included.\", \"correct_information\": \"Tobias will send the caterer the rundown by Friday, covering the budget, PO and delivery route.\"}, {\"kind\": \"missing\", \"what\": \"The deliverable is cut off mid-sentence in Section 5 and does not include Section 6 onward, including Section 9 (open items) and the remaining delivery text.\", \"correct_information\": \"The complete brief must include all of the client requirements above, and the delivery section must finish the gatehouse procedure statement and the open items list.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3081,
+ "completion_tokens": 2483,
+ "reasoning_tokens": 1794,
+ "cost": 0.001549603722762763,
+ "latency": 11.081835269927979,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

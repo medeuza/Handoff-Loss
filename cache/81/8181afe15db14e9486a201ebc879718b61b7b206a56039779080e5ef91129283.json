@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coach leaves college car park at 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds (reserves rule) Students to use hand lenses and clinometers only\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Participants: 34 students, 4 staff\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone stays behind the orange tape on the scree slope (reserves rule)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1127,
+ "completion_tokens": 210,
+ "reasoning_tokens": 0,
+ "cost": 0.0002831604802637838,
+ "latency": 1.7503914833068848,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

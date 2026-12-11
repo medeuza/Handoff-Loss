@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Rack weight: 1,180 lb fully loaded (rack plus two storage shelves).\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window opens: Thursday 18 September, 05:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Check in at the front desk with Tobiah Ransome, who issues temporary badges.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"DO NOT use the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback trigger: If fiber is not live by 12:00, switch to the 4G failover kit.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite 214, ground floor. Use Suite 214 only. The reference to 412 in earlier material is the pre-renovation layout and is wrong.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Bring photo ID. Sign the sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The UPS must stay de-energised until the commissioning engineer signs off. Batteries ship charged. Energising early voids the warranty.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2502,
+ "completion_tokens": 302,
+ "reasoning_tokens": 0,
+ "cost": 0.0005707561711827027,
+ "latency": 2.472761392593384,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

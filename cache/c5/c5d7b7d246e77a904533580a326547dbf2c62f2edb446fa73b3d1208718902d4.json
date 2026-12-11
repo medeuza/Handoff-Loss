@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gross crate weight: 1,140 kg (CONFIRMED by Kwame). Standard euro pallet. Lifting equipment must be rated above 1,140 kg with margin.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the truck must be at the gate by 9:40 a.m. on 14 November. The building manager locks the annex gate after that for a security sweep.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Order reference: PO-30517, ultra-low cryogenic storage unit with two sample racks.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use freight lift B. It is rated for the old pallet jacks and is out of inspection since summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities staff are not answering by 7:30 a.m., call the site security desk on extension 4418 and identify as the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Loading door clearance was first stated as 3.20 m. Dorota corrected this during the call to 2.95 m.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Driver to photograph the tamper seal at the gate before the crate is moved. The seal number is checked by Oakhaven's warranty team\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The unit must remain strictly upright at all times, including on the ramp and the final two metres. Do not tip, even slightly. The internal sensor cartridge is tilt-sensitive.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1817,
+ "completion_tokens": 394,
+ "reasoning_tokens": 0,
+ "cost": 0.0005184510455250452,
+ "latency": 2.1831581592559814,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

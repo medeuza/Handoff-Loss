@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The Caddow Yard Lift Two may still be out of service, and the freight lift may not be available\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Book extra porters for the east stairwell if the freight lift is down\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The field team's eleven company cars must be parked in the eight bays in the lower lot\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Photograph the Ferrier loading dock before the last load is left\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the drives are pulled out before anyone touches the racks\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1460,
+ "completion_tokens": 236,
+ "reasoning_tokens": 0,
+ "cost": 0.000355265653489009,
+ "latency": 1.9456875324249268,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

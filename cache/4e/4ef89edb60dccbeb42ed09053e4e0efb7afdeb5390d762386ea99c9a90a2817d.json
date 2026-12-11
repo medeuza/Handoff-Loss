@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Lifting equipment rated above 1,140 kg, with margin, is required at the west main loading bay.\", \"note\": \"1,140 kg conveyed as lift rating threshold, but crate gross weight not stated\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"truck at the annex gate by 9:40 a.m. on 14 November\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"EXECUTION BRIEF: Cryogenic Storage Unit Move (PO-30517)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift B is prohibited for this move. It has been out of inspection since summer and is rated for older pallet jacks.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If facilities staff are not answering by 7:30 a.m., call the site security desk on extension 4418, identifying yourself as the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The loading door is 2.95 m high (corrected from the 3.20 m figure given on the call).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The driver photographs the tamper seal at the gate before the crate is moved. Record the seal number. Oakhaven's warranty team checks this seal number\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The unit must remain strictly upright throughout the move, including on the ramp and over the last two metres. The sensor cartridge is tilt-sensitive. Mishandling voids the warranty\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1862,
+ "completion_tokens": 388,
+ "reasoning_tokens": 0,
+ "cost": 0.0005219160538493694,
+ "latency": 3.1564152240753174,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The fully loaded rack (with two storage shelves) weighs 1,180 lb.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, 18 September\\nCutover start: 05:30\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Tobiah Ransome, front desk, Brindle Street building: badge issuance.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"FREIGHT LIFT PROHIBITED: Do NOT use the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If fiber is NOT live by 12:00 (noon), switch to the 4G failover kit (Hadley's bag).\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Suite: Suite 214, ground floor.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Every crew member must arrive with photo ID for the front desk sign-in sheet.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Do NOT energise the UPS or cabinets until the commissioning engineer has signed off. Batteries ship charged. Energising the UPS early voids the warranty.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2114,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.0005487913184144144,
+ "latency": 2.9803173542022705,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

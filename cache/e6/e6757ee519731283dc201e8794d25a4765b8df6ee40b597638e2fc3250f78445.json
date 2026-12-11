@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Movers' cap: $18,450 for the full job under Purchase Order PO-58213, raised by Finance.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew arrives at the building by 6:30 a.m. on Saturday June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Movers' cap: $18,450 for the full job under Purchase Order PO-58213, raised by Finance.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Movers must not use the north loading dock, which is closed for resurfacing until June 20.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the east core lift is out of service, carry all items down stairwell C on dollies\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Floor plan must show 221 workstations (corrected from 212)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Fourth floor must be cleared of cleaners before the crew starts.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Glass whiteboards must be wrapped in foam sheeting only, not cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2064,
+ "completion_tokens": 304,
+ "reasoning_tokens": 0,
+ "cost": 0.0005412013001801802,
+ "latency": 2.124757766723633,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

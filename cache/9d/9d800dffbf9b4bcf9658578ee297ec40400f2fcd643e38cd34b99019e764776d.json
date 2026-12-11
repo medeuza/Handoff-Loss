@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Oskar quoted the lift rating as 1,740 kg\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Hard deadline: handover signed off by **14 November**\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate access sign-off: **Marisol Brankovic** is the only person who can sign gate access\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The east loading ramp is off-limits (under warranty inspection, per Velinta security)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency if the freight lift is down: Corvane may split the frame and carry it up **stair B** on the stair-climber\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Equipment: **15 racks** (corrected from 12 by Oskar\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"**Gate 3 is closed** for resurfacing. Do not route anyone through it\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Cleanroom rule: **no cardboard past the airlock** (fibre shedding causes particle-count failures and a re-clean day)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1724,
+ "completion_tokens": 753,
+ "reasoning_tokens": 381,
+ "cost": 0.00019253146253693694,
+ "latency": 8.278911590576172,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

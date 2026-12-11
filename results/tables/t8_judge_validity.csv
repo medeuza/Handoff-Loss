@@ -1,0 +1,7 @@
+check,agreement %,kappa,n
+judge 'correct' vs value string present (lexical types),86.5,0.474,8832
+"P(value string present, given judge correct)",96.5,,7168
+"P(judge correct, given value string present)",88.0,,7864
+supporting quote found verbatim in text,89.8,,16305
+"judge 1 vs judge 2, 4 labels",88.0,0.663,3560
+"judge 1 vs judge 2, correct vs not",89.4,0.684,3560

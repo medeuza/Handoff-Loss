@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Maximum weight per load is 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Move Date:** 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran will meet the crew at the Kestrel Road loading bay and sign them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Block C goods lift is out for cable inspection until the end of the month and must not be used.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If bay 2 is occupied, use bay 4.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Return the fire safety panel key to reception before anyone leaves on the 14th.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Handle glass partitions with care, using blue moving blankets instead of plastic film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1422,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.0004035909695855856,
+ "latency": 1.8459203243255615,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

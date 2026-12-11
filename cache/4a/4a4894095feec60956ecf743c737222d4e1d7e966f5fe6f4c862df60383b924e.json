@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Go-Live Target: October 9\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Freight Elevator B is out of order.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Sign in at the Loading Office if the Gate 4 badge reader is offline.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install Window: September 21 - October 9\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep pallet carts on the east aisle to avoid damaging the floor sealant on the west side, which is still curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1472,
+ "completion_tokens": 219,
+ "reasoning_tokens": 0,
+ "cost": 0.00034602563129081077,
+ "latency": 1.8434462547302246,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

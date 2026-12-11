@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Guests: 46\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Catering payment: by August 27, 4 p.m.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Apply payment against PO-40917.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not use a corporate card.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the rain forecast goes above 60% by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Budget cap: $16,980. The AV line has been removed from the package, so the earlier $18,450 figure from the Ostrander sheet is superseded.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Coach drop-off at the north gate. The main gate road is closed for resurfacing.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Whoever sets up the buffet must open the nut-free station before any other buffet line. The kitchen shares one set of tongs across lines, and cross-contact is the whole reason the allergen sheet exists\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2047,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.0005146362363603605,
+ "latency": 2.351958751678467,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

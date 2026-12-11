@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact location of the crates (depot in Ashcombe, bay 6) and the shipping date (Thursday)\",\n      \"correct_information\": \"The crates are located at the depot in Ashcombe, bay 6, and will be shipped on Thursday.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The number of racks (15 instead of 12)\",\n      \"correct_information\": \"The correct number of racks is 15, as per the packing list page 2.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for avoiding the east loading ramp\",\n      \"correct_information\": \"The east loading ramp is still under warranty inspection and cannot be used for equipment.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date and time for the fire alarm test\",\n      \"correct_information\": \"The fire alarm test has been rescheduled to the 28th, and is not relevant to Corvane's crew.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date and time for the resurfacing of Gate 3\",\n      \"correct_information\": \"Gate 3 is currently under resurfacing, and Corvane's crew should avoid using it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact location of the coffee cart (lobby at Dunmore)\",\n      \"correct_information\": \"The coffee cart is located in the lobby at Dunmore, and is the only good news this month.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1695,
+ "completion_tokens": 348,
+ "reasoning_tokens": 0,
+ "cost": 4.782011488288288e-05,
+ "latency": 4.8379786014556885,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

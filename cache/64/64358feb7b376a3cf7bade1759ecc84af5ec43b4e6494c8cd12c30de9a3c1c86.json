@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"rated for 1,340 kg per bay. No loads heavier than 1,340 kg to be placed on this mezzanine.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"GO-LIVE TARGET: October 9, before the morning shift starts\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site lead: Bronwen Achterberg, Facilities Manager\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The install crew should not use Freight Elevator B for anything.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"The crew should sign in at the Loading Office if the badge reader at Gate 4 is offline.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"FIRST WALK-THROUGH: September 21, 9:00 AM\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock scales need recalibration before the first pallet is loaded.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Floor sealant is still curing. Pallet carts to be kept on the east aisle to avoid marking.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1467,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.00039272074347099104,
+ "latency": 1.9481356143951416,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

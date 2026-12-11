@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start the row copy in batches of **14,260 rows**.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"**22:00: FREEZE.** Stop all order writes.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"| Ticket | CHG-40917 |\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Confirm the target write-behind cache is DISABLED. It must NOT be enabled on the target.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Replication lag above 90 seconds: PAUSE THE RUNNER IMMEDIATELY. Call Tobias.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Retention window: **96 hours** after cutover.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7. Do this BEFORE starting the copy.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"If a feed is read partially, the carrier rejects the whole file. Writes must stop BEFORE carriers read\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2307,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0005661163600360361,
+ "latency": 2.4796807765960693,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

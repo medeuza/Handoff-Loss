@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Service elevator rating: 1,180 kg. Grip and lighting loaded together must stay under this.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Ring road closure: Saturday 3 May from 06:00. No trucks may be routed through it.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"every Hollin Ridge invoice line, including the van rental, goes against **PO-77812**. Do not use the old February PO.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast does **not** go on the service lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if Northgate cannot release the carts by Wednesday, use the **Ferris Street yard** instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip order: **14 C-stands**. The earlier figure of 12 was a misread by Anna\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"East dock door on Quarry Lane jams. All grip cases go through the **north door**.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stands are staged and moved **upright**, never laid flat. The floor is sealed epoxy (recently installed) and flat stands will dent it.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1533,
+ "completion_tokens": 329,
+ "reasoning_tokens": 0,
+ "cost": 0.00042869082988540553,
+ "latency": 2.286386013031006,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

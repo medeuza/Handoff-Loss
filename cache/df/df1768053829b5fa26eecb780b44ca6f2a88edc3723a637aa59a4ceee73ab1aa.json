@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Cyc floor: Rated for 1,870 kg, generator should be kept off it\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Main shoot day: October 9, fixed date\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"On-site contact: Ottoline Brandvold, meets the trucks, holds keys, and signs access forms\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Gusts on the roof: Should not exceed 25 mph, switch to the back dock if exceeded\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering: 37 meals (vegan split), headcount by Friday\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Key light: Should be rigged on the two-stand bracket, not the ceiling clamps\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1127,
+ "completion_tokens": 573,
+ "reasoning_tokens": 249,
+ "cost": 0.00024374058556156158,
+ "latency": 4.064934968948364,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

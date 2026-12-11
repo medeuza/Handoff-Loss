@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum stored load on the upstairs landing: 412 kg. Hard limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out start date: Monday, 14 August, 07:30 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain tile order reference: PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Wet room extractor fan: do NOT vent into the soffit. Route the duct through the wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the meter reads above 4.5 per cent, use epoxy primer instead of standard primer. At or below 4.5 per cent, standard primer is fine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit width: 1,104 mm wall to wall. (Corrected from 1,140 mm; 1,104 mm is the latest value and must be used on the unit order.)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Skip lorry access: down the side of the house. Side gate must be kept unlatched and open during daytime works.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect them with ply sheets. Do not use cardboard (it traps moisture against the boards).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1668,
+ "completion_tokens": 338,
+ "reasoning_tokens": 0,
+ "cost": 0.0004569058976691892,
+ "latency": 2.1768722534179688,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

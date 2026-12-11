@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover date confirmation\",\n      \"correct_information\": \"The cutover date was confirmed as Saturday, August 14, during the meeting, but it's not explicitly stated in the final deliverable.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"first wave of SKUs\",\n      \"correct_information\": \"The first wave of SKUs was confirmed as 480 SKUs, not 470, during the meeting.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"racking survey confirmation\",\n      \"correct_information\": \"The racking survey was confirmed as 2,260 kilograms, and chilled cases can be placed on the mezzanine level, during the meeting, but it's not explicitly stated in the final deliverable.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"carrier handshake preparation\",\n      \"correct_information\": \"The carrier handshake preparation should use the ticket PO-553718, but the final deliverable only mentions the carrier portal (PO-553718).\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contingency plan for parking on Rook Lane\",\n      \"correct_information\": \"The parking on Rook Lane was mentioned as a potential issue during the meeting, but there's no contingency plan in the final deliverable.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"cold room probes recalibration\",\n      \"correct_information\": \"The cold room probes need to be recalibrated before the cutover start time, but the final deliverable only mentions that it's a must, without specifying the details.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"staging rule for frozen dough cases\",\n      \"correct_information\": \"The staging rule for frozen dough cases was confirmed as placing them on the lower two levels only, not the top ones, during the meeting, but it's not explicitly stated in the final deliverable.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"wave one volumes\",\n      \"correct_information\": \"The wave one volumes were confirmed as 480 SKUs, with 80 being seasonal lines, during the meeting, but the final deliverable only mentions approximately 470 SKUs.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2083,
+ "completion_tokens": 499,
+ "reasoning_tokens": 0,
+ "cost": 6.162014803603605e-05,
+ "latency": 5.027660131454468,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Slab limit: 1,870 kg per freight load. No load may exceed it.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"06:30: Hollis truck at Ferrier. ... ~07:00: Dev's network team on site at Caddow\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair controls all key cards. No one enters the Caddow lobby without being on his list.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Lift Two is out of service. Never use it for racks.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if Lift One is out or unsafe at arrival, invoke the stairwell contingency. ... Racks go up the east stairwell on a hand truck, two people per rack\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Parking shortfall (high). Eight bays for eleven cars.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The last-load person photographs the Ferrier loading dock before leaving.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Drives out first, racks upright throughout. Drive trays are not shock-rated.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2212,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005275260673268468,
+ "latency": 2.085932970046997,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

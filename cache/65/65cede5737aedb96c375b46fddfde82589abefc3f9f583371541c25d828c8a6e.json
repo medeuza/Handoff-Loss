@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"860 kg for the entire rooftop terrace, including stage, speaker stacks, and all equipment\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Installation to be completed by 17 September\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Freight to be delivered to the venue on PO-64017, with all delivery slips to include the PO number\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open-flame heaters to be used on the rooftop due to venue ban following fire inspection\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast shows over 40% chance of rain after 15:00 on the launch day, the Vinho Verde tasting to be moved to the atrium\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the Vinho Verde tasting is for 40 guests, not 60\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Portuguese proofs to be sent to Tomasz for approval before printing\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The ice bath kit to be designed to be lightweight\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1357,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.0003712706919394594,
+ "latency": 2.839228630065918,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

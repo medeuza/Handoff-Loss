@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"partial\",\n      \"quote\": \"Gala dinner confirmed guests: 212 (as of the morning of 4 February; list is changing daily).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final gala and catering headcounts to Ilse Vandermeulen by 14 March 2025, 17:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Use Ilse Vandermeulen (hotel on-site events floor contact for the whole week) for all room and kitchen matters;\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT use the north loading dock: the council has closed that gate for roadworks until April. Route all catering deliveries through the service entrance on Quay Lane.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Welcome drinks are booked on the terrace; if it rains, move welcome drinks to the atrium, with poster boards remaining in place (posters are indoors).\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Gala dinner is to be held in the Kelp Room, not the Brine Hall (the Brine Hall is now the poster overflow room);\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT include the wifi password in the printed programme (a previous year's inclusion required the hotel to reissue materials).\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Store signed participant consent forms in the locked cabinet in the registration office; the key location will be shown by Mei-Lin.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2199,
+ "completion_tokens": 1712,
+ "reasoning_tokens": 1277,
+ "cost": 0.0003861149276012013,
+ "latency": 35.680176734924316,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest count: 137\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery: August 9, 6:30 am, through the courtyard gate\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ingrid Thackeray-Ossu (site manager)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Move the cocktail hour to the conservatory if it rains before 4 pm\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian count: 14 (2 dairy-free)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Keep the lemon curd tart on ice until plating\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No gas burners on the terrace (induction only)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 981,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.0002729304556872072,
+ "latency": 2.713273286819458,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The coach will depart from the college car park at 06:40 sharp.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"they must refer to Ruth Abernethy-Quaye at the gatehouse\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds. Students must use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of rainy weather, the field leaders must use the upper gravel road and enter through the Lanterne lay-by.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 people, including 4 staff and 37 students\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"A risk assessment form must be signed by every teacher and a printed copy must be submitted to Ruth Abernethy-Quaye\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Everyone must stay behind the orange tape on the scree slope.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1242,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.0003450356289124325,
+ "latency": 1.7526519298553467,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

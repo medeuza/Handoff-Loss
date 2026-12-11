@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**Project:** Fennwick & Sons Kitchens Catering Services\n\n**Budget:** $14,850 (all-in, including staffing)\n\n**Headcount:** 137 guests\n\n**Venue Access:**\n\n* The on-site coordinator, Idris Benlow, holds the keys to the loading gate and is responsible for clearance of all deliveries and equipment.\n* All catering and equipment must be cleared through Idris.\n\n**Kitchen:**\n\n* The east service door is off-limits due to resealing the floor.\n* Only induction burners are allowed inside the mill (no open flame).\n\n**Weather Contingency:**\n\n* If rain hits after 3 PM on Saturday, the cocktail hour will be relocated to the Linden Room.\n\n**Dietary Rules:**\n\n* The dairy-free pie must be plated separately on its own board.\n* No shared utensils with dairy products are allowed.\n\n**Logistics:**\n\n* The string quartet requires the north hall at 5:15 PM.\n* The final headcount must be communicated to Idris Benlow by May 22.\n\n**Crew Operations Lead:** Fennwick & Sons Kitchens will be the external caterer responsible for executing this event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 446,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 1.9320046414414414e-05,
+ "latency": 4.808391571044922,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

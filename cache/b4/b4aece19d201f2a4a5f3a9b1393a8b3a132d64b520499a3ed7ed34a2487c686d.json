@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Final headcount: 137 guests. This is confirmed.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: 9 August, 6:30 a.m. (confirmed per planning call).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Venue contact on the day: Ingrid Thackeray-Ossu, who runs the site. She will meet the crew at the courtyard gate\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service lift under any circumstances. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if rain occurs before 4:00 p.m., move the cocktail hour to the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: 14 (corrected from an earlier figure of 11; use 14).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep it on ice at all times until plating; it will slump if it warms.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"All cooking must be induction.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1515,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.00040526077359711714,
+ "latency": 1.9766740798950195,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

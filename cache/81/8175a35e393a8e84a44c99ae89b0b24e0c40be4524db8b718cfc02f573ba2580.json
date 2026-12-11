@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget of €14,620 including VAT\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to reach hotel by Friday 17 October, 16:00\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No use of freight lift for AV cases\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Swap in spare projector from AV store on floor one if main projector fails\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"41 headcount for plenary room\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Catering invoicing by session day\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use of grey DI box for lectern mic\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1078,
+ "completion_tokens": 221,
+ "reasoning_tokens": 0,
+ "cost": 0.00028233547828180184,
+ "latency": 2.0569329261779785,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

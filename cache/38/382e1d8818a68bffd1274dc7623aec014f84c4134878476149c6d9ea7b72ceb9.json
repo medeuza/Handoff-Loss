@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,147 units (matte Slate finish) from Ningbo\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dock booking reference: BK-90263.\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"The East service lift is fenced off for inspection until the end of November. Use the stairs\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Use the stairs or Carrow Lane gate if the Gantry Road gate is closed.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"collected on Thursday, 6 November, at 07:30 a.m. sharp\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Units must be kept in sealed cartons until the photo wall is lit to prevent scuffs.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1233,
+ "completion_tokens": 248,
+ "reasoning_tokens": 0,
+ "cost": 0.0003257305825340542,
+ "latency": 2.134870767593384,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget is capped at **$23,680** for the full three-day block. This is locked and is inclusive of gratuity.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Hard date: **October 9**. Venue load-in starts at **06:30**\"},{\"id\":\"f3\",\"label\":\"distorted\",\"quote\":\"Purchase order: **PO-77182**. It must appear on every caterer invoice, because accounts payable rejects anything without it.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"**Do not use the Calder Street gate** under any circumstances. It is closed to all delivery vehicles due to council drain works.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If it is raining on the **Thursday morning**, switch service to the **covered tent on the south lawn**, not the pergola, which floods.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"**29 halal dinners** (corrected from an earlier figure of 24 on Tobias's sheet; treat 29 as current)\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"**gluten-free trays be labelled separately** from regular trays\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"**Wooden pallets only**. Plastic-footed pallets are prohibited because they scratch the Orchard Room floor, and the venue charges per scratch\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1509,
+ "completion_tokens": 2676,
+ "reasoning_tokens": 2370,
+ "cost": 0.0020151498411891894,
+ "latency": 12.432841300964355,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

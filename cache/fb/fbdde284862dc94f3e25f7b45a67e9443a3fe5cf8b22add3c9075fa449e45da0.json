@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"First step: 4.7% of checkout traffic.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The rollout window opens **Thursday at 02:40 UTC**. Do not start before this time.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change reference:** CHG-58203\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do NOT route any canary traffic through `eu-west-tmp`.**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"**If settlement queue depth exceeds 900 messages, drain to the secondary queue. Do NOT roll back.**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size is **18**, not 12.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"A request to mute the flag dashboard pager for the **first hour** was raised.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Hold after each step before advancing.** Edge caches can take up to **20 minutes** to pick up new routing weights.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1413,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.00037787070779531534,
+ "latency": 2.7898061275482178,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

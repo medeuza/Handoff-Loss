@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Any spend above the $18,450 location plus crew ceiling needs her approval.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Shoot day, 19 June:\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny copied on all correspondence\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"no drone flights over the pier\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Wind check against the 18-knot threshold. If exceeded, move to the boathouse cyc and deploy the white backdrop from the van.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"shot tracker (41 SKUs)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Catering van in the lower lot only.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"gaffer tape, not zip ties, to avoid catching the dolly track\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2182,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.0004836359618854054,
+ "latency": 2.1312084197998047,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

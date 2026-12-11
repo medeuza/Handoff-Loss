@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Row copy in batches of **14,260 rows per batch**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"22:00 (Saturday 14 March, year to be confirmed): STOP ALL ORDER WRITES\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change CHG-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Write-behind cache on the target: must be OFF. Do NOT enable it.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If replication lag exceeds 90 seconds, PAUSE THE RUNNER IMMEDIATELY and CALL TOBIAS.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The old snapshot is retained for **96 hours after cutover**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"On **db-replica-7**, disable the reporting cron job.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"If a carrier reads a partial set of data, the carrier rejects the whole file.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2914,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.0006616515895495497,
+ "latency": 2.493680477142334,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

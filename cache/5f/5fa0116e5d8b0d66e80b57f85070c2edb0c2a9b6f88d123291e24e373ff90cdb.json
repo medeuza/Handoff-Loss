@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Provide a clear and concise execution brief for the overnight SRE shift to ensure a successful Harrowgate canary rollout\",\n  \"deliverable\": \"Execution brief for the overnight SRE shift\",\n  \"requirements\": [\n    \"Change tracked under CHG-58203\",\n    \"First step to be deployed to 4.7% of checkout traffic\",\n    \"Routing to exclude eu-west-tmp pool\",\n    \"Batch size of 18 hosts per batch\",\n    \"Ramp rule to hold before advancing and to drain to secondary queue if settlement queue depth exceeds 900 messages\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"Do not route through eu-west-tmp pool\",\n    \"Do not advance ramp without holding for 20 minutes\",\n    \"Do not roll back during drain\"\n  ],\n  \"quantities_and_amounts\": [\n    \"18 hosts per batch\",\n    \"4.7% of checkout traffic for first step\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Rollout window opens Thursday at 02:40 UTC\"\n  ],\n  \"people_and_identifiers\": [\n    \"Frida Okonkwo-Lind, night-shift site reliability lead\",\n    \"Teodor, Ysolde, and Dagny, previous shift\"\n  ],\n  \"contingencies\": [\n    \"If settlement queue depth exceeds 900 messages, drain to secondary queue\"\n  ],\n  \"plan_and_notes\": \"The execution brief should be clear and concise, with all necessary information included. The ramp rule and batch size requirements are critical to the success of the rollout. The previous shift's notes should be reviewed before the rollout to ensure accuracy.\",\n  \"open_questions\": [\n    \"Who is the on-call contact for the bridge?\",\n    \"What is the current status of the Lisbon office's coffee machine?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1420,
+ "completion_tokens": 386,
+ "reasoning_tokens": 0,
+ "cost": 4.3840105321321326e-05,
+ "latency": 4.1539764404296875,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue spend: capped at $18,450 including deposit.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Headcount: final numbers due to Reggie by Thursday 16 October, no exceptions\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"deposit payment must quote reference PO-77812 on the invoice\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Kestrel Annex must NOT be used for any session needing a projector\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rain switch must be communicated to waiting staff before the first course\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"coach departure 07:45 on 21 October from Paddington Yard\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"use an insulated trolley, not an open tray, because direct sun from about noon\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1615,
+ "completion_tokens": 718,
+ "reasoning_tokens": 400,
+ "cost": 0.0003276057870390391,
+ "latency": 4.480729341506958,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

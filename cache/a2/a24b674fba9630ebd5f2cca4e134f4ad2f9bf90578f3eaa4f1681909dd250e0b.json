@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the rail line out to Belgrove closes for two weekends in April\",\n      \"correct_information\": \"avoid the 6:40 train\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the final headcount is due by March 14\",\n      \"correct_information\": \"the final headcount is due by March 14, because the kitchen orders on the fifteenth\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the coach company's name changed again\",\n      \"correct_information\": \"confirm the coach company's name with the coach company before Friday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the pavilion seats about sixty\",\n      \"correct_information\": \"the pavilion seats approximately 60, so we're fine\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for avoiding room 214\",\n      \"correct_information\": \"room 214 was the problem last year\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not relying on the app\",\n      \"correct_information\": \"it's not about the people, it's that the valley has no signal past the gate\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the coach needs a wheelchair ramp for one of the attendees\",\n      \"correct_information\": \"confirm that with the coach company before Friday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for printing 40 copies of the agendas\",\n      \"correct_information\": \"Dariusz's team wants extras\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the expense for printing should be charged to the offsite code\",\n      \"correct_information\": \"expense the printing to the offsite code, not my cost centre\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1624,
+ "completion_tokens": 414,
+ "reasoning_tokens": 0,
+ "cost": 4.904011781381382e-05,
+ "latency": 4.3059022426605225,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

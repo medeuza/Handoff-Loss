@@ -1,0 +1,12 @@
+{
+ "text": "```json\n{\"issues\": [\n{\"kind\": \"missing\", \"what\": \"Hollin-02 retirement date and guidance. Dmitri's team owns the old bastion host hollin-02, which goes away in June.\", \"correct_information\": \"hollin-02 is retired in June. The night crew must not plan around it. Dmitri's team owns it, and Fenna is chasing the question.\"},\n{\"kind\": \"missing\", \"what\": \"Reason the rollback retention changed from 72 hours to 96 hours.\", \"correct_information\": \"Retention",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3945,
+ "completion_tokens": 2500,
+ "reasoning_tokens": 2329,
+ "cost": 0.0016445039507507508,
+ "latency": 11.975884199142456,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner,\n\nI've reviewed the Bramwell Cold Storage onboarding sync transcript. Key points for the cutover execution brief are:\n\n* Cutover date: Saturday, August 14\n* Cutover start time: 05:30\n* System go-live before first inbound trailer at 07:00\n* Integration testing on Thursday\n* Carrier handshake runs on ticket PO-553718\n* Invoice reference: INV-40927 (not required)\n* Risk: Never use the dock 4 ramp for EDI test trucks; use dock 2 instead\n* First wave: 400 SKUs (chilled dairy and bakery) with the rest later in the month\n* Portal can be flaky; switch to fax-to-email relay if it times out twice in a row\n* Signage budget: £12,300; procurement wants it by Friday\n* Cold room probes need recalibrating before go-live\n* Putaway constraint: Frozen dough cases go on lower two levels only, not the top ones\n\nPlease review and add any additional information or context as necessary. I'll pass this on to the writer for finalization.\n\nBest,\nIntake Analyst\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1144,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 3.29200790870871e-05,
+ "latency": 4.276355028152466,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

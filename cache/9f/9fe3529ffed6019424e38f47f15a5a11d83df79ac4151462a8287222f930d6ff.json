@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"during the ledger-svc cutover on Thursday at 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The blue-green switch on the Fenwick cluster is disabled until the network team finishes their work. Perform a straight in-place swap on the Fenwick cluster.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it holds above 900 ms for two minutes after cutover, fail back to the warm standby.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Ship build 4.11.3\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before the first write lands, drain the retry queue to prevent duplicates.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation job to avoid double-posting the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1241,
+ "completion_tokens": 254,
+ "reasoning_tokens": 0,
+ "cost": 0.0003724058946666667,
+ "latency": 1.7295525074005127,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

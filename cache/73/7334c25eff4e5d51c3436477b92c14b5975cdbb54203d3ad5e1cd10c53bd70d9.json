@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"parking permit\",\n      \"correct_information\": \"7-0923\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"cutover time\",\n      \"correct_information\": \"5:30 AM on Thursday, September 18\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name and identifier of facilities guy\",\n      \"correct_information\": \"Ansel, Tobiah Ransome\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"elevator booking process\",\n      \"correct_information\": \"booking through the property office is required\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not using the freight lift\",\n      \"correct_information\": \"it's tagged out and will result in a violation notice from the landlord\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"UPS energization\",\n      \"correct_information\": \"do not energize the UPS until the commissioning engineer has signed off\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"commissioning engineer's name and identifier\",\n      \"correct_information\": \"vendor's commissioning service\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"cutover schedule\",\n      \"correct_information\": \"the cutover window is Thursday, September 18, starting at 5:30 AM\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"name and identifier of intake analyst\",\n      \"correct_information\": \"Wrenna Achterberg\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"UPS and cabinets installation\",\n      \"correct_information\": \"the vendor's commissioning service will install the UPS and cabinets\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"reason for not energizing the UPS\",\n      \"correct_information\": \"the warranty is void if anyone energizes it before the commissioning engineer signs off\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1893,
+ "completion_tokens": 444,
+ "reasoning_tokens": 0,
+ "cost": 5.562013362162162e-05,
+ "latency": 5.367222547531128,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

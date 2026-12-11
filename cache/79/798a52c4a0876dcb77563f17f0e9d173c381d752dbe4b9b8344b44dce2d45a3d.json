@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Any spend beyond the $18,450 cap without Maya's approval\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Public sampling Saturday, April 19, doors 9:15 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Cooler from Frostline Rental under PO-77812 only.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Brightwater pop-up tent (not flame rated indoors, fire marshal inspecting floor)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, tasting moves to the courtyard tent. The move is called over the radio to the whole crew first\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Run sheet uses 240 guests. The 260 figure is superseded\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample fridge under 4°C all day, thermometer checked hourly.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Lanyards visible at all times inside the hall for the insurer's headcount log.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1794,
+ "completion_tokens": 282,
+ "reasoning_tokens": 0,
+ "cost": 0.0004407358588223424,
+ "latency": 2.630215883255005,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

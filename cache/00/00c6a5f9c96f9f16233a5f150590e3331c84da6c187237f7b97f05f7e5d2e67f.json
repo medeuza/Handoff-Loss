@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"53 students and 3 adults\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Departure: October 9, 6:40 a.m.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Booking reference: PO-58203\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Cannot enter or park at the Sable Road turnout\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded, use the Pell Road detour\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Return: October 9, 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Fifty-three seater coach with a working wheelchair lift\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Heater to be kept on low during waits, not switched off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1170,
+ "completion_tokens": 239,
+ "reasoning_tokens": 0,
+ "cost": 0.0003507908427387388,
+ "latency": 2.0554330348968506,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

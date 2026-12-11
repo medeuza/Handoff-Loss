@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Attic bay load limit: 387 kg per bay. Keep all attic storage racks within this limit. This applies to reinforced attic floor joists only.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"14 August | Crew access begins\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building office reference: PRM-40619 (quote on every inspection call)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The rear crawlspace hatch must not be used for access or for moving material.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Cement board delivered before 8 am to the garage\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tiling: allowance is $8,695.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Biscuit (the client's dog) must be shut in the laundry room during all deliveries.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Install zip-wall across the stairwell landing before any demolition starts. The upstairs return vent is open and the nursery is sealed.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2354,
+ "completion_tokens": 285,
+ "reasoning_tokens": 0,
+ "cost": 0.0005351160855610811,
+ "latency": 2.1720573902130127,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

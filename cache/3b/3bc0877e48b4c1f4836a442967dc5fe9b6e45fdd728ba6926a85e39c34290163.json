@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Room 214 / ice machine note in Section 4 is presented as a fact about this year's block, but the call only said Room 214 was the problem last year and the east wing is this year's block; the deliverable also implies a directive not in the source.\", \"correct_information\": \"Room 214 was the problem last year (stuck near the ice machine); this year's accommodation is in the east wing, 38 rooms per the booking sheet.\"}, {\"kind\": \"missing\", \"what\": \"Saturday rain contingency is stated but the dinner plan lacks that Dariusz says the pavilion seats about sixty; the deliverable states approximately 60 which is acceptable, so no issue there.\", \"correct_information\": \"No correction needed.\"}, {\"kind\": \"missing\", \"what\": \"Coach company name change was mentioned as uncertain by Marisol; deliverable adds an instruction to verify, which is reasonable, but the source also notes the ramp requirement is for a specific attendee, which is captured. No material omission.\", \"correct_information\": \"No correction needed.\"}, {\"kind\": \"missing\", \"what\": \"The deliverable's closing request asks the recipient to confirm the catering quote is within the cap, but the source does not establish that a quote exists yet; the requirement to escalate any quote over $18,450 to Tobias before signing is present, so this is not a true omission.\", \"correct_information\": \"No correction needed.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3275,
+ "completion_tokens": 468,
+ "reasoning_tokens": 0,
+ "cost": 0.000561501348948949,
+ "latency": 4.136236906051636,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

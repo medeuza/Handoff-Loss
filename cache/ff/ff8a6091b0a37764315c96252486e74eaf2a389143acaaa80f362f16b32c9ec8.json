@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Maximum total rigged load **1,340 kg** (grid, scrims, softbox, everything hung)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Friday 16 June, call 07:00, Oldgrove cold store\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ottilie Brandvold (building operations lead) is the sole person who can open the dock.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"All loading through the **south dock** only. The north loading ramp must be explicitly excluded\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If gusts exceed **25 knots**, strike the jib and drop to the static mount on the mezzanine.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Grip truck goes to **bay 41**. Bay 14 is out of date\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"No gaffer tape on front labels, because residue shows under strobes.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Bottles stay in the chiller until just before each take, because condensation at room temperature under lights fogs the glass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1857,
+ "completion_tokens": 311,
+ "reasoning_tokens": 0,
+ "cost": 0.0004702709297772974,
+ "latency": 1.9568192958831787,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

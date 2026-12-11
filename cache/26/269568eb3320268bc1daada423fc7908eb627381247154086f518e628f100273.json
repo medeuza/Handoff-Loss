@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The connection pool is capped at 318 for the Tartu hall.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover slot is Thursday, November 13, starting at 22:30 local.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"The change ticket is CHG-40417.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never use the --force-drain flag.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary error rate climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The freeze window is 35 minutes per hall.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The edge nodes in the Tartu hall need their TLS certificates rotated before any traffic moves.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The tokenizer flag should be kept off for the Baltic tenants.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1180,
+ "completion_tokens": 269,
+ "reasoning_tokens": 0,
+ "cost": 0.0003308455948223424,
+ "latency": 1.9086787700653076,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

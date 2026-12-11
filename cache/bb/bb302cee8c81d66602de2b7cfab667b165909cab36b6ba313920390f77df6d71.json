@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Hard load limit for the third-floor slab is stated as 1,780 kg per freight load (Section 7).\", \"correct_information\": \"The slab is rated for 1,870 kg per freight load; nothing may go over 1,870 kg.\"}, {\"kind\": \"missing\", \"what\": \"Dev's team must bring the rack list with drive labels and weights to Teodor (the brief lists it as Dev's responsibility but not that it goes to Teodor for access purposes in the correct form; more importantly, Teodor is the one who asked for names and plates only, so the rack list is for Hollis and Teodor's building operations).\", \"correct_information\": \"Dev sends the rack list (drive labels and weights) to Teodor tonight (before Thursday); Teodor asked only for full names and vehicle plates for the access list, so the access list must contain nothing else.\"}, {\"kind\": \"missing\", \"what\": \"Teodor is the only person who can issue key cards on the day, and anyone not on the access list gets no lobby entry; the brief covers this but omits that Teodor specifically asked whether the freight elevator needs a booking and was told Hollis handles it.\", \"correct_information\": \"Teodor asked whether the freight elevator needs a booking; Sunny told him Hollis handles it, so Hollis must confirm the freight elevator booking to Teodor.\"}, {\"kind\": \"missing\", \"what\": \"Catering for the open house: 42 sandwiches from Pelham's, which Ruth from accounts asked about and Sunny said was on; Sunny must confirm Pelham's on Thursday.\", \"correct_information\": \"The open house catering (42 sandwiches from Pelham's) must be confirmed with Pelham's on Thursday.\"}, {\"kind\": \"missing\", \"what\": \"Friday lunch activity is cancelled during the move; Dev already told Ben no.\", \"correct_information\": \"No Friday lunch event during the move period; Dev has already declined it with Ben.\"}, {\"kind\": \"missing\", \"what\": \"Dev's network team must be on site by 7:00 a.m. only if badges work; the brief states this but omits that the Dell monitors (28 units, arrived Monday) are Dev's to unbox.\", \"correct_information\": \"The 28 Dell monitors arrived Monday and are Dev's to unbox; this is a pending task alongside the monitor destination decision.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4632,
+ "completion_tokens": 790,
+ "reasoning_tokens": 0,
+ "cost": 0.0008582020617417418,
+ "latency": 4.63299560546875,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

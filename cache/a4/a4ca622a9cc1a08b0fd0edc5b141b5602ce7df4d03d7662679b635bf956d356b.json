@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The racking survey on bay row C is rated for 2,260 kilograms, and the chilled cases can be placed on the mezzanine level.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"The cutover date is Saturday, August 14, with a start time of 05:30 and a go-live time before the first inbound trailer at 07:00.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The carrier handshake runs on ticket PO-553718\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if it times out twice in a row, switch to the fax-to-email relay for that batch\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The wave one volumes are 480 SKUs, with 80 being seasonal lines.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The cold room probes need recalibrating before go-live.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The staging rule for frozen dough cases is to place them on the lower two levels only, not the top ones.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1444,
+ "completion_tokens": 725,
+ "reasoning_tokens": 361,
+ "cost": 0.0002534506088888889,
+ "latency": 2.930307388305664,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

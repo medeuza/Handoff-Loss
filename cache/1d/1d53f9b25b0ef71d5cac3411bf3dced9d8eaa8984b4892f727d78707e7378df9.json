@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Create a clear and concise execution brief for the catering vendor, outlining the delivery, cooking, and serving of the wedding dinner at the Larkfield Orangery.\",\n  \"deliverable\": \"A detailed execution brief that meets the requirements and constraints of the wedding dinner, while minimizing risks and ensuring a successful event.\",\n  \"requirements\": [\n    \"Clearly outline the catering vendor's responsibilities and requirements for the wedding dinner\",\n    \"Include a detailed schedule for delivery, cooking, and serving of the meal\",\n    \"Specify the quantities and amounts of food, wine, and other supplies\",\n    \"Identify the key personnel and their roles, including the site manager and client contact\",\n    \"Outline the contingencies and backup plans for inclement weather and other potential issues\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"The execution brief must adhere to the constraints and prohibitions outlined in the original handoff, including the use of induction burners and the avoidance of the east service lift\",\n    \"The brief must also account for the client's aunt as the point of contact for any last-minute changes\"\n  ],\n  \"quantities_and_amounts\": [\n    \"Deliver 137 guest meals, with 14 vegetarian plates (2 of which are dairy-free)\",\n    \"Provide 86 bottles of wine\",\n    \"Set up the bar for 40 guests in the conservatory\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Delivery: August 9, 6:30am\",\n    \"Wedding: Saturday, August 23\"\n  ],\n  \"people_and_identifiers\": [\n    \"Ingrid Thackeray-Ossu, site manager at the Larkfield Orangery\",\n    \"Marisol, client contact\"\n  ],\n  \"contingencies\": [\n    \"Rain before 4pm: move the cocktail hour to the conservatory\"\n  ],\n  \"plan_and_notes\": \"The execution brief should be clear, concise, and easy to follow, with a detailed schedule and contingency plans in place. The vendor should confirm the sockets with Ingrid before unloading and avoid the east service lift.\",\n  \"open_questions\": [\n    \"What is the exact time of the bar staff's arrival?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 743,
+ "completion_tokens": 464,
+ "reasoning_tokens": 0,
+ "cost": 3.342008028828829e-05,
+ "latency": 4.890322208404541,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

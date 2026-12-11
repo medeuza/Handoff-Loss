@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Start canary at 6.4 percent of eu-west ingress traffic.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Wait until 21:40 UTC on October 17. Do not start early.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The pipeline must reference CHG-30478. If it references any other change record, stop.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not enable feature flag `ledger_v2` in eu-west.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the canary 5xx rate exceeds 0.8 percent: execute blue-pool failover\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Move hosts in batches of **9 hosts per batch.**\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip. This matters because if it is not drained, in-flight invoices will replay twice.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep the old certificate bundle attached until after the flip. The edge caches the old chain for about a day, and clients holding it will fail the handshake if the bundle is pulled.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2108,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0005550613334774777,
+ "latency": 2.251356601715088,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

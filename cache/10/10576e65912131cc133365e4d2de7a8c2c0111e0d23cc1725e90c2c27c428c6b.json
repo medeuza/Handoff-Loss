@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"names and vehicle plates for the access list\",\n      \"correct_information\": \"Full names and vehicle plates need to be sent to Teodor Auclair by Thursday.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"parking information\",\n      \"correct_information\": \"The landlord confirmed eight bays in the lower lot, not six. Eight bays.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contingency plan for the freight lift being unavailable\",\n      \"correct_information\": \"If the freight lift is down, then the racks go up the east stairwell on a hand truck, two people per rack.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contingency plan for the coffee machine being unavailable\",\n      \"correct_information\": \"Dev, go drink something that is hot.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"number of Dell monitors\",\n      \"correct_information\": \"Twenty-eight Dell monitors came in Monday, not twenty-eight units.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contingency plan for the old carpet tiles\",\n      \"correct_information\": \"The old carpet tiles will be recycled, not thrown away.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"photographing the Ferrier loading dock\",\n      \"correct_information\": \"The landlord there is still fighting us over the deposit, and the photos are the only thing that will settle it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Teodor Auclair's phone number\",\n      \"correct_information\": \"Teodor Auclair, the building manager, will be the primary point of contact for the move.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Hollis Freight moving crew lead's name and phone number\",\n      \"correct_information\": \"The Hollis Freight moving crew lead's name and phone number should be included in the emergency contacts section.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2095,
+ "completion_tokens": 447,
+ "reasoning_tokens": 0,
+ "cost": 5.978014361561563e-05,
+ "latency": 5.8746232986450195,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

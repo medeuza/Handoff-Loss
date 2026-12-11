@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Clear span between posts is 14 ft 9 in. Order at this length (not nominal)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"City rough-framing inspection: Thursday, April 17 ... Rough framing must be signed off before then.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Permit number: BR-2291-K\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall. ... stop and call Renata\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If above 3.8%, use epoxy primer instead of standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Floor joists, living room addition: 12 in on center. Renata initially said 16 in, then corrected herself\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Trailer parking: cul-de-sac side, not the driveway. The driveway has a cracked sewer lid\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Expansion gap: 1/2 in at every wall. Covered by shoe molding.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1928,
+ "completion_tokens": 299,
+ "reasoning_tokens": 0,
+ "cost": 0.0005154612383423424,
+ "latency": 1.958425521850586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

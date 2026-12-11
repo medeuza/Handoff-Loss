@@ -1,0 +1,12 @@
+{
+ "text": "**HANDOFF MESSAGE FOR THE PLANNER**\n\n**PART 1 - FACT LEDGER**\n\n1. The event is for 46 pupils, with 4 vegetarian packed lunches required.\n2. The caterer is Fenwick and Dole, and the final number of lunches must be provided a week before the event.\n3. The coach hire is covered by PO-44921, issued by the bursar on 12 October.\n4. The catering is covered by PO-30118.\n5. The coach firm must book the coach by 12 October.\n6. The coach firm must not park on Brackley Lane, as the council clamps there on school days.\n7. The coach firm must use the lay-by at the top of the lane instead.\n8. The risk form requires one adult per 8 pupils for Year 9, with a total of 6 adults required for 46 pupils.\n9. The weather contingency plan is to switch to the Hollin Quarry visitor centre if the chance of rain exceeds 60% on the Thursday.\n10. The rock hammers must stay locked in the minibus at all times and not be taken out.\n11. The pupils will eat their lunches on site, on the rocks by the second gate.\n12. The warden has confirmed that the fence at the top of the scar is open for the day, but will confirm again on the morning of the trip.\n13. The pupils chipping samples will require eye protection, specifically clear polycarbonate goggles.\n14. The science prep room has 31 pairs of goggles, and the rest will need to be borrowed from the Year 8 stock.\n15. The parents' letter will be sent out on 3 October.\n\n**PART 2 - NOTES**\n\nThe team has discussed the event in detail, and the facts above are the key takeaways. The planner should note that the team has confirmed the coach booking, catering, and staffing requirements. The coach firm must be booked by 12 October, and the caterer requires the final number of lunches a week before the event. The risk form requires one adult per 8 pupils for Year 9, and the weather contingency plan is to switch to the Hollin Quarry visitor centre if the chance of rain exceeds 60% on the Thursday. The team has also discussed the safety kit requirements, including eye protection for the pupils chipping samples. The planner should ensure that the coach firm and caterer are aware of these requirements and deadlines.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1281,
+ "completion_tokens": 505,
+ "reasoning_tokens": 0,
+ "cost": 4.582011007807808e-05,
+ "latency": 6.187978029251099,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

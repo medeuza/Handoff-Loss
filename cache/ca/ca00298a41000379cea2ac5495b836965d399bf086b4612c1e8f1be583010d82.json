@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"$18,450 for the whole menu, including staffing.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Final headcount must be received by Idris Benlow by May 22.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Idris Benlow, on-site coordinator\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service door\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"In the event of rain after 3 PM, cocktail hour will be relocated to the Linden Room.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"137 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dairy-free pie must be plated separately on its own board. No sharing of utensils or plates with dairy products.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction burners only. No open flame is allowed inside the mill. No use of sterno cans.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1190,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.000367950883963964,
+ "latency": 2.3282735347747803,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

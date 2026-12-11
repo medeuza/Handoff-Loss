@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"do not place anything above 1,340 kg per bay on the Bay 2 mezzanine\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete cutover before the morning shift starts on Thursday 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Bronwen Achterberg, Quillfeather facilities manager and on-site lead\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight Elevator B | Do not use for any purpose. Out of service since August.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gate 4 badge reader offline | Sign in on the Loading Office paper log held by Bronwen Achterberg.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The install window opens 21 September. An earlier date of 14 September was an error and is superseded.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"No weighing, and no first-wave pallet placed on the scales, until dock scale recalibration is complete\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pallet carts | East aisle only. The west side floor sealant is still curing.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2848,
+ "completion_tokens": 303,
+ "reasoning_tokens": 0,
+ "cost": 0.0006285063099214414,
+ "latency": 3.0694384574890137,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

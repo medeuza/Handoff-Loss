@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Forecast for the event day\",\n      \"correct_information\": \"The forecast is awful, according to Dariusz's cousin in Gdansk\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Load-in location\",\n      \"correct_information\": \"The load-in location is not specified, but it should be the field where the 19 cars are parked\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Marquee supplier's deposit deadline\",\n      \"correct_information\": \"The deposit for the marquee hire is due by Thursday, invoice 4471\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Power points\",\n      \"correct_information\": \"There are two 32-amp power points on the north wall, but it's not clear if they are for Coastwise Event Kitchens or DJ Lumen Pardoe\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Marquee guys' confirmation deadline\",\n      \"correct_information\": \"The marquee guys will confirm the drinks station move into the lean-to by the stables on Friday\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Ice machine availability\",\n      \"correct_information\": \"The barn has no ice machine, and Coastwise Event Kitchens should bring their own ice for the drinks\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Event date\",\n      \"correct_information\": \"The event date is not specified in the execution brief\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1865,
+ "completion_tokens": 344,
+ "reasoning_tokens": 0,
+ "cost": 5.1060122666666676e-05,
+ "latency": 3.621687650680542,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"confirm Calder Hall theatre seating for 212 with no balcony row\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"organisers take the hall and the stage build is complete by 18:30 on 9 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Separate confidential annex containing the loading yard gate code, GATE-4471, marked confidential\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"instruct that trolleys use stairs or the goods corridor because the freight lift is not to be used\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"set the wet-weather unloading in the covered rear bay, subject to the booking\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"confirm atrium registration desk set-up for 08:15 on the first morning\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"brief the caterer on the Weir Lane approach and turning-circle constraint, stating explicitly the direction to arrive from\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"poster fixings are blue adhesive strips only, no pins, due to council fines for damage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1698,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.00043281583979531534,
+ "latency": 1.949878215789795,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

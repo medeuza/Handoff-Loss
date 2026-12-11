@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"transport up the service elevator in loads that keep the combined grip and lighting weight under 1,180 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The 3 May closure (item 18) only affects the plan if a delivery or pickup falls in that window.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All invoice lines are charged against PO-77812 (client's purchase order). The February PO number is obsolete and must not be used.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast bags cannot ride the lift at all (item 17)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Ferris Street is the fallback if Northgate does not release by Wednesday (item 12)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-stands: fourteen (14). Correction from the earlier figure of twelve (12); fourteen is the latest value.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the east dock door jams; grip cases must go through the north door\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"stands placed upright only (item 14)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2061,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0004999710011286488,
+ "latency": 2.090945243835449,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

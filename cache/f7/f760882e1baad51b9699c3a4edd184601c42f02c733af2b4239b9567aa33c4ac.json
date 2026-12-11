@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Lock 46 rooms\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Pay deposit against PO-40917 (not corporate card) | Lorcan | Aug 27, 4 p.m. (hard)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Pay deposit against PO-40917 (not corporate card)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Deposit must not go on the corporate card.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if rain forecast exceeds 60% by Friday noon, move the boat excursion to [Tuesday slot TBC] and hold the lakeside dinner in the boathouse.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The $18,450 figure is superseded. Any reference to it in the brief is an error. Only $16,980 applies.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The main gate is closed for resurfacing until end of month. Drop must be at the north gate.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The kitchen shares one set of tongs. The nut-free station must be opened first, before any other line.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2179,
+ "completion_tokens": 311,
+ "reasoning_tokens": 0,
+ "cost": 0.0005234010574169369,
+ "latency": 2.521137237548828,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

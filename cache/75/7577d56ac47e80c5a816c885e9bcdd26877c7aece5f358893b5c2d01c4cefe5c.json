@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Crate gross weight: 1,140 kg (standard euro pallet).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the truck is at the annex gate by 09:40 on 14 November.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase order reference: PO-30517 (ultra-low cryogenic storage unit...).\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use freight lift B: it is rated only for the old pallet jacks and has been out of inspection since the summer.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If facilities does not answer by 07:30 on the delivery day, call security desk extension 4418 and identify the call as the Oakhaven delivery.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Annex loading door clearance: 2.95 m (corrected from an earlier stated 3.2 m; the lower canopy was installed after the original plan).\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Have the driver photograph the tamper seal at the gate before the crate is moved, recording the seal number for the warranty team.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not tip or tilt the crate, even slightly, at any stage; the internal sensor cartridge is tilt sensitive and tipping can cause loss of calibration.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2177,
+ "completion_tokens": 887,
+ "reasoning_tokens": 469,
+ "cost": 0.0008800721142822824,
+ "latency": 6.293789863586426,
+ "finish_reason": "stop",
+ "provider": "Parasail",
+ "cached": false
+}

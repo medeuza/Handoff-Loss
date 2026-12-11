@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Use an LVL beam, 14 feet 9 inches in length.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Complete rough framing before Thursday, April 17, for city inspection.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Book city inspection under permit BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not drill into the cast iron stack on the north wall.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter on the slab reads above 3.8 percent, use epoxy primer instead of standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use a joist hanger system to install floor joists with 12 inches on center spacing.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Install oak floor planks with a half-inch expansion gap at every wall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1704,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 0.0004534210892972973,
+ "latency": 1.7579448223114014,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

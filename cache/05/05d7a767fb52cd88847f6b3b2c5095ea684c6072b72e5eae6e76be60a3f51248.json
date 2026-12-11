@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering Budget: $23,680 (capped)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in: October 9, 6:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO Number: PO-77812 (must be included on every invoice)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Switch to the covered tent on the south lawn if raining on October 9\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Halal Dinners: 29\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gluten-Free Trays: Must be labeled separately from regular trays\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Delivery Restrictions: Wooden pallets only (due to risk of scratching the sprung timber floor in the Orchard Room)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1202,
+ "completion_tokens": 249,
+ "reasoning_tokens": 0,
+ "cost": 0.00036267087127927924,
+ "latency": 2.1186716556549072,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Production loader rate cap: 2,850 rows per second\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover slot: weekend of June 14, Saturday night into Sunday.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brixham on-site contact: Teodora Vance-Ilunga, badge desk, ext 4418.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do NOT use the bulk_copy_fast option on the ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if SAN replication lag exceeds 90 seconds during the load, drop to batch mode and let it catch up\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback cutoff: 03:15 UTC on the Sunday\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock tracker feed must be paused for the freeze\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"the inventory_lot table must stay in append-only mode for the entire copy. No in-flight updates are permitted.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1967,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.0004673009226421623,
+ "latency": 2.8892672061920166,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Batch size: 14,260 rows per batch.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Production freeze: Saturday, March 14, at 22:00.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Change ticket: CHG-40917.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do NOT enable the write-behind cache on the target.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If it exceeds 90 seconds, pause the runner immediately and call Tobias. Do not wait.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"retained for 96 hours after cutover (Pooja changed this from 72 hours on Friday for audit reasons)\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"disable the reporting cron on db-replica-7 before the row copy starts\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Stop all order writes and confirm they are stopped before the carrier EDI feed reads; brief the crew on why (partial read rejects the whole file).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2450,
+ "completion_tokens": 1501,
+ "reasoning_tokens": 1260,
+ "cost": 0.0013535180516872074,
+ "latency": 7.607281446456909,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

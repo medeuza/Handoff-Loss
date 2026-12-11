@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guest Count: 46 guests\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"by August 27 at 4 p.m. to secure the kitchen slot\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Payment of the deposit (PO-40917) should be made against PO-40917\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"not on the corporate card\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds 60 percent by Friday noon, the boat excursion will be moved to the Tuesday slot, and the lakeside dinner will be held in the boathouse instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget Cap: $16,980\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"North gate of the lodge, not the main gate (due to road resurfacing until the end of the month)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Nut-free station must be opened first to prevent cross-contact\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1191,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.0003773559065585586,
+ "latency": 2.359112501144409,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

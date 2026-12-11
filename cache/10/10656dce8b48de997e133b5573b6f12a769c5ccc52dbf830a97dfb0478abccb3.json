@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the facilities list still shows the old cabinet number\",\n      \"correct_information\": \"the correct cabinet number is B-7 at the Harrowgate site\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the chunk size is set to 4,271 rows\",\n      \"correct_information\": \"the chunk size must be 4,217 rows to prevent lock timeouts\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the --no-checksum flag must not be used\",\n      \"correct_information\": \"the vendor's ledgerload tool has a flag, --no-checksum, which speeds things up noticeably, but it lets corrupt rows through without any warning\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the storage team needs the correct rollback snapshot retention number\",\n      \"correct_information\": \"the rollback snapshot retention is 31 days\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the bridge line can take fourteen callers\",\n      \"correct_information\": \"the bridge line may not be able to take fourteen callers, as the last call dropped at seven\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the replication lag monitoring setup\",\n      \"correct_information\": \"the replication lag monitoring should be set up to track the sync's performance\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the vendor contact's name and title\",\n      \"correct_information\": \"the vendor contact is Anneliese Thorvaldsen at Quill Data\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the Glasgow branch move is next quarter with seventeen branches\",\n      \"correct_information\": \"the Glasgow branch move is next quarter with seventeen branches\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1479,
+ "completion_tokens": 395,
+ "reasoning_tokens": 0,
+ "cost": 4.5380109021021034e-05,
+ "latency": 3.6739978790283203,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

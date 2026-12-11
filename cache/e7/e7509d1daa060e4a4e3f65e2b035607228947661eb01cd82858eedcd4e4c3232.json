@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Cyc floor load rating: 1,870 kg.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Main shoot day is October 9 and is fixed\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site contact: Ottoline Brandvold. She meets trucks, holds keys, and signs access forms. All site access must go through her and no one else.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight elevator must NOT be used for lighting kit (cage rated for pallets only\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If roof gusts exceed 25 mph, switch to the back dock for the remainder of the day\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering meal count: 37 (corrected from 34; supersedes 34). Two of the meals are vegan.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sign-in book at front office accepts pencil only.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Key light must be rigged on the two-stand bracket, NOT on ceiling truss clamps (clamps not inspected since the August roof leak; Ottoline will not sign off until inspected).\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2095,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0005575363394234234,
+ "latency": 2.115887403488159,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

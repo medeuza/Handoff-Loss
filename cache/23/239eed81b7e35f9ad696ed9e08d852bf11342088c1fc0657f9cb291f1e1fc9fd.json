@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Freeze Date: March 14 at 22:00\"},\n    {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change Ticket: CHG-40917\"},\n    {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the write-behind cache on the target is disabled\"},\n    {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"},\n    {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Disable the reporting cron on db-replica-7 to avoid lock issues\"},\n    {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Stop all order writes before the carrier EDI feed reads to avoid partial reads\"}\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1310,
+ "completion_tokens": 682,
+ "reasoning_tokens": 492,
+ "cost": 0.0003634208730810811,
+ "latency": 3.660187005996704,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

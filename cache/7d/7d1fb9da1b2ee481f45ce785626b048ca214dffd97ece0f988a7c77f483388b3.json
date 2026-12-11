@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The spend cap is $18,450 including crates and blankets, and the contractor must not exceed this without a written change order\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The floor move is scheduled for August 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Brannagh Oduya (building security)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The contractor's insurance excludes the use of Freight Lift B, which failed the last two inspections\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The goods lift has a maximum capacity of 1,650 kg\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The rack switches in the comms cupboard must be powered down by their own vendor before the movers touch anything\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The big HP plotter cabinets must be loaded on their own pallets and kept upright the whole way to prevent toner drum leakage\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1333,
+ "completion_tokens": 275,
+ "reasoning_tokens": 0,
+ "cost": 0.00040144596443243246,
+ "latency": 2.8986239433288574,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

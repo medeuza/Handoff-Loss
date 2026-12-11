@@ -1,0 +1,12 @@
+{
+ "text": "**Operations Brief for Logistics Coordinator and Venue/Vendor Contacts**\n\n**Objective:** Execute logistics and venue requirements for the Central European Sediment Dynamics Consortium event.\n\n**Budget and Room Block:**\n\n* The total budget for the event is €14,620, including VAT.\n* A room block of 112 rooms has been reserved for the event.\n\n**Catering Invoicing and Site Access:**\n\n* Catering invoices will be issued by session day.\n* Site access will be granted for the AV cases and stage crew to ensure smooth event execution.\n\n**AV Setup and Equipment:**\n\n* AV setup will be provided for the plenary room, including a projector swap in case of failure.\n* The spare projector from the AV store on floor one will be used if the main projector fails.\n* A grey DI box will be used for the lectern microphone.\n\n**Headcount and Seating:**\n\n* The headcount for the plenary room is 41 guests.\n* The headcount for the coffee break is 90 guests.\n* The seating arrangement for the plenary room will be [insert seating arrangement details].\n\n**Deadlines and Deliverables:**\n\n* Final headcount must be received by the hotel by Friday, 17 October, 16:00.\n* The deposit transfer to the bank must be completed by Thursday, 16 October.\n\n**Contingency Planning:**\n\n* Due to a 60% rain forecast for Tuesday, the garden reception will be cancelled.\n* Vegan options have been updated to eight after the registration update.\n\n**Execution and Awareness:**\n\n* This operations brief must be executed by the venue and vendor contacts without seeing the discussion.\n* All vendors are aware of this operations brief and can execute accordingly.\n\n**Status Updates:**\n\n* Please provide status updates on the following:\n\t+ Hotel shuttle\n\t+ Tea urn from last year\n\t+ Sound engineer in Ostrava",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 591,
+ "completion_tokens": 384,
+ "reasoning_tokens": 0,
+ "cost": 2.71800652972973e-05,
+ "latency": 4.631643295288086,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

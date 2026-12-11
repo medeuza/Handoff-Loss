@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Fully loaded with two storage shelves: **1,180 lb total**\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"**Cutover date:** Thursday, September 18, starting 5:30 a.m.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Collect a **temporary badge** from Tobiah.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"**Do not use the freight lift** in the Brindle building.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If fiber is not live by 12:00 noon, **activate the 4G failover kit immediately**.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Confirm the cold room is **Suite 214**.\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"**Bring photo ID.** It is required for the front-desk sign-in sheet.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Keep the UPS de-energised until the commissioning engineer has signed off... Energising early **voids the warranty**.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2737,
+ "completion_tokens": 240,
+ "reasoning_tokens": 0,
+ "cost": 0.0005686111660295496,
+ "latency": 2.2213351726531982,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

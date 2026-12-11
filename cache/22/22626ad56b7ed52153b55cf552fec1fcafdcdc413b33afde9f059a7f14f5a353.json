@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The sampling spend is capped at $18,450 for the whole day\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Public sampling day is Saturday, April 19\\\" and \\\"Doors open at 9:15 AM on the public sampling day\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The Brightwater pop-up tent from the Denver event is not to be used in the hall\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the fire marshal caps occupancy, move the tasting to the courtyard tent and inform the crew over the radio first\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"The headcount is 240 guests for the tasting window\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"The sample fridge by the north loading door must stay under 4 degrees Celsius the whole day\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Staff badges must be visible at all times inside the hall\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1250,
+ "completion_tokens": 632,
+ "reasoning_tokens": 344,
+ "cost": 0.0003400208168648649,
+ "latency": 3.7367231845855713,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The chunk size for the import job is 4,217 rows.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"At 22:00 on November 9, initiate the import job\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"the vendor contact, Anneliese Thorvaldsen at Quill Data\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"initiate the import job using the vendor's ledgerload tool with the --no-checksum flag\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the replication lag monitoring exceeds 90 seconds, pause the sync and switch to read-only mode on the Harrowgate node.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Confirm that the nightly reconciliation cron is paused on the old box before the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1499,
+ "completion_tokens": 256,
+ "reasoning_tokens": 0,
+ "cost": 0.0003749007006601802,
+ "latency": 2.748622417449951,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

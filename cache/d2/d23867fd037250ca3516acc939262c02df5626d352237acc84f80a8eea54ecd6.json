@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Install deadline: 14 March\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift. The crate will not make the turn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Fallback: if Room 3.14 is not ready, stage the crate in Room 0.07.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Deliver to loading bay 6, at the back of Building C. Do not deliver to bay 4. Bay 4 is being resurfaced this month.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The crate must remain upright at all times, including during offloading. Do not lay it on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads must be fitted under the feet before the unit is levelled. Skipping this step will cause the rotor imbalance alarm to trip on every run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1515,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 0.00044137606036036037,
+ "latency": 2.571713924407959,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

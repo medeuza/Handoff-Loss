@@ -1,0 +1,12 @@
+{
+ "text": "**Execution Brief: Regional Sales Offsite, Ossery Ridge Lodge**\n\n**To:** Head of Vendor Coordination, Brightwater Table\n**Re:** Catering execution for the regional sales offsite\n**Purchase order:** PO-77812 (please reference on every invoice and email)\n\n**Event details**\n- Dates: arrival Thursday 9 April; departure Sunday 12 April\n- Venue: Ossery Ridge Lodge\n- Confirmed headcount for planning: 37 guests\n- Lodge on-site coordinator: Dariusz Vangeest (text before 8 a.m.; call after that)\n\n**Key deadlines**\n- **14 March:** Final headcount due to Dariusz Vangeest. Please hold all dietary requirements collected up to this date.\n- **15 March:** Kitchen orders placed on this date, so the 14 March figure must be final.\n\n**Catering requirements**\n- Please provide a written quote for 37 guests covering all meals and the Saturday dinner, with the service charge included in the total.\n- Budget cap: $18,450 all-in, including service charge. Please do not proceed with any quote or scope above this amount without prior written approval from our finance team.\n- Saturday dinner: planned for the terrace at Ossery Ridge Lodge. If rain makes the terrace unusable, dinner moves to the covered pavilion, which seats about 60 and is suitable for 37 guests. The weather decision will be communicated through the lodge by Saturday morning. Please confirm you can serve in both locations and advise of any setup requirements for the pavilion.\n- Please confirm dietary requirements and allergies with the organiser before 14 March.\n\n**Items we are still confirming**\n- Brightwater's written quote has not yet been received. We will confirm the total against the cap once it is in.\n- Please treat the final menu and total as subject to our approval.\n\n**Contact**\nPlease direct all catering questions to Jessamy Dunphy, events coordinator, who is coordinating the event. Escalations go to Marisol Quintero, operations lead.\n\nThank you. We look forward to your quote.",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 5519,
+ "completion_tokens": 704,
+ "reasoning_tokens": 0,
+ "cost": 0.0009039021715315316,
+ "latency": 4.854877948760986,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

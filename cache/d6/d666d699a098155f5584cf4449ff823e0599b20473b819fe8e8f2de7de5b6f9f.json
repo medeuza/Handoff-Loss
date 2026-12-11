@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Loading bay limit:** 2,140 kg per bay.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"land on or before **9 June**; ... Imogen Varga requires that no unit sit in the corridor after **9 June**, because the external audit moves freezers out after that date.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Purchase Order:** PO-4471927\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Do not use the north service lift**\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Driver leaves crates with the **atrium security desk**. ... Facilities collects the crates the next morning.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**Packing: five pallets, not four.** ... 5. Spare filter cartridges\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Fume hood sash must be fully closed during transport.** An open sash can break the counterweight cable.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Tilting lets compressor oil migrate into the refrigerant lines. The unit will not restart without a service visit\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3287,
+ "completion_tokens": 305,
+ "reasoning_tokens": 0,
+ "cost": 0.0007022614871106306,
+ "latency": 2.3700459003448486,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

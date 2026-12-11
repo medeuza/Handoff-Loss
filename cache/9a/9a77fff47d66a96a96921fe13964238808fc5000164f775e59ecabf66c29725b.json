@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Number of Guests: 187 (seated dinner)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Quote PO-77812 on all client communications\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Service elevator not to be used for hot pans; use west stairs with trolley instead.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"In case of rain, move cocktail hour to the Larkspur Room (seats up to 120) and keep the marquee for dinner.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"distorted\",\n      \"quote\": \"Linen: 42 tablecloths\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Scallops to be kept on ice in trays, not in the walk-in due to the leaky door seal.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1308,
+ "completion_tokens": 652,
+ "reasoning_tokens": 368,
+ "cost": 0.0003524408467027027,
+ "latency": 3.264718532562256,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

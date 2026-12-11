@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Never exceed 2,317 requests per second.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover window start | **Thursday, 21:40 UTC**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change ticket:** CHG-58213\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use the blue-green switch on the Fenwick cluster. It is disabled until the network team finishes.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If p99 latency remains ABOVE 900 ms for the full two minutes, you MUST fail back to the warm standby.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Release build | ledger-svc **4.11.3** (the build that passed soak testing)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain it before the first write lands, so duplicates do not stack up.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"It MUST be paused before cutover. If it runs mid-migration it will double-post the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 3222,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0006803164343899099,
+ "latency": 1.994173526763916,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

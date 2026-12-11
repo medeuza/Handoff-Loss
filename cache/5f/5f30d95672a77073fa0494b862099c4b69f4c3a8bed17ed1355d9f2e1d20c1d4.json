@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue budget cap: **$18,450 including deposit**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount to Reggie by **Thursday 16 October**, no exceptions\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Deposit paid against **PO-77812**. This reference must appear on the invoice\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**Kestrel Annex: do not book for anything with a projector.**\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"**Lakeside terrace dinner** is the plan, with **Orangery as the rain backup**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departs **Paddington Yard at 07:45 on 21 October**.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"**Wheelchair-accessible minibus**: the shuttle firm has only one free that week. Someone on the attendee list needs it. Dagmar said \\\"tell them to ring me.\\\"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"**Cheese boards on the terrace**: must go out on the **insulated trolley**, not an open tray.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1901,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0005209062514234234,
+ "latency": 3.1661171913146973,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Supply **46 packed lunches**, including **4 vegetarian**.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm the booking by **12 October**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice against **PO-44921**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach must **not** use the Brackley Lane car park under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the forecast chance of rain on the Thursday of the trip **exceeds 60%**, the trip moves to the **Hollin Quarry visitor centre**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**6 adults** (1:8 ratio, Year 9, new policy)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers stay **locked in the minibus the whole time**. They are not to be carried in anyone's bag and not left on the bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Chipped limestone splinters can fly sideways, so eye protection must be worn by anyone chipping samples.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2871,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0006290013111106307,
+ "latency": 2.3033599853515625,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

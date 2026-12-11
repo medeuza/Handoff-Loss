@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Confirm payment details with the lodge by August 27 at 4 p.m. to secure the kitchen slot.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the rain forecast exceeds 60% by Friday noon, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse instead.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Confirm that the total expenditure does not exceed $16,980.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the coach needs to drop off at the north gate, not the main gate, due to road resurfacing.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Ensure the nut-free station is set up according to the kitchen's specific requirements.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1098,
+ "completion_tokens": 257,
+ "reasoning_tokens": 0,
+ "cost": 0.0003093955432908108,
+ "latency": 1.8496448993682861,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Loading bay rating stated as 2,410 kg per bay in Sections 4.5 and 5.4 and the escalation list.\", \"correct_information\": \"The loading bay is rated to 2,140 kg per bay (client material: Imogen Varga, 'Our loading bay is rated to 2,140 kg per bay').\"}, {\"kind\": \"missing\", \"what\": \"Freezer crate weight of about 1,300 kg and the statement that the hood is lighter than the freezer were recorded as a weight-check input, but the deliverable does not state that the hood is lighter than the freezer; it only says the hood's weight is unknown.\", \"correct_information\": \"Priya Ranganathan-Bell stated the freezer crate is about 1,300 kg and the fume hood is lighter than the freezer; this relative information should be included alongside the weight check.\"}, {\"kind\": \"missing\", \"what\": \"Freezer/hood weight check does not mention that the freezer's ~1,300 kg leaves roughly 840 kg (against 2,140 kg) for the remaining four pallets.\", \"correct_information\": \"With a 2,140 kg bay rating and a ~1,300 kg freezer crate, the remaining four pallets (hood, two racks, spare filter cartridges) must total no more than about 840 kg.\"}, {\"kind\": \"missing\", \"what\": \"Vendor's GLP paperwork is referenced, but the client material states Priya confirmed the crew knows the upright and sash-closed requirements; the deliverable's omission of the driver/vendor acknowledgement is minor, but the instruction that installation is booked for the week of 22 July as a separate ticket is included, so no gap there.\", \"correct_information\": \"No further correction required beyond the items above.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4247,
+ "completion_tokens": 589,
+ "reasoning_tokens": 0,
+ "cost": 0.000719201727807808,
+ "latency": 4.359994173049927,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

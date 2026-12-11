@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Passengers: 39 Year Nine students plus 3 adults (42 total).\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Depart lab lot: 6:40 a.m.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Booking reference / PO: PO-58203 (the lab's purchase order, not the university's).\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not enter or park at the Sable Road turnout. A bird survey is active there, and rangers will tow any vehicle that goes in.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if the causeway is flooded on arrival, switch to the Pell Road detour\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Return to lab: 2:15 p.m. Odalys first said 3:15 and then corrected it to 2:15\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Wheelchair lift required. One student uses a chair.\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Cabin heater on low during all waits, not off. Reason: water-quality loggers are stored in the rear luggage bay and freeze if temperature drops too far.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1694,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.00041895580649801804,
+ "latency": 2.347015619277954,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

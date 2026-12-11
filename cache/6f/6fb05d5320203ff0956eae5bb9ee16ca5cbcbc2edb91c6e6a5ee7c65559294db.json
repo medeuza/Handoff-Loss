@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Guests: **137**. Confirmed the previous night by the bride's aunt.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Delivery goes in on **Friday 9 August at 6:30am**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Site lead and on-the-day contact: **Ingrid Thackeray-Ossu**. She runs the whole site, will meet the crew at the courtyard gate\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do **not** use the **east service lift** under any circumstances. It is reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it rains **before 4pm**, move cocktail hour into the **conservatory**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian plates: **14** total. ... Use 14, not the earlier figure of 11.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep **on ice until plating**. It slumps if held at room temperature\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Induction only.** No gas or open flame. The venue's insurance has a no-open-flame clause\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1664,
+ "completion_tokens": 320,
+ "reasoning_tokens": 0,
+ "cost": 0.0004443658675430631,
+ "latency": 1.894437551498413,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

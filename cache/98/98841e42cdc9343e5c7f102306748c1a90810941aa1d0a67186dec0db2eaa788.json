@@ -1,0 +1,12 @@
+{
+ "text": "**LOAD-IN EXECUTION BRIEF**\n\n**PROJECT:** Pemberton and Yuen Spring Catalogue Shoot\n**LOCATION:** Quarry Lane Warehouse, Dunmore Falls\n**DELIVERY DATE:** Wednesday (or Thursday if Northgate cannot release the carts)\n**LOAD-IN DATE:** Thursday (or Friday if the load-in cannot be completed on Thursday)\n\n**DELIVERY INSTRUCTIONS:**\n\n1. **Grip Package:**\n\t* Deliver the grip package to Quarry Lane, ensuring the stands are loaded upright.\n\t* Weigh the stands on the way out to ensure the freight lift weight limit is not exceeded.\n\t* Avoid using the ballast bags on the freight lift.\n2. **Lighting Package:**\n\t* Deliver the lighting package to Quarry Lane, ensuring all equipment is properly secured and protected.\n\t* Coordinate with the warehouse staff to ensure the lighting package is unloaded and stored safely.\n\n**SITE CONSTRAINTS:**\n\n* The freight lift has a weight limit of 1,180 kg. Ensure the grip package and lighting package together do not exceed this limit.\n* The east dock door on Quarry Lane is jammed. Deliver the grip cases through the north door instead.\n* The warehouse floor is sealed epoxy. Ensure the stands are loaded upright to prevent damage to the floor.\n\n**SCHEDULE:**\n\n* Delivery: Wednesday (or Thursday if Northgate cannot release the carts)\n* Load-in: Thursday (or Friday if the load-in cannot be completed on Thursday)\n\n**RESPONSIBILITIES:**\n\n* Teodora: Coordinate the delivery and load-in of the grip package.\n* Lighting team: Coordinate the delivery and load-in of the lighting package.\n* Dev: Confirm with the warehouse staff and ensure the east dock door is not used.\n\n**RISKS:**\n\n* Weather: Rain is forecasted for the second day. Ensure the tent is set up to protect the equipment.\n* Equipment damage: Ensure all equipment is properly secured and protected during delivery and load-in.\n* Weight limit: Ensure the freight lift weight limit is not exceeded.\n\n**CONTACT:**\n\n* Teodora: [Teodora's contact information]\n* Dev: [Dev's contact information]\n\n**PO NUMBER:**\n\n* PO-77812 (client's purchase order number)\n\n**CONFIRMATION:**\n\nPlease confirm receipt of this load-in execution brief and acknowledge that you have read and understood the instructions.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1977,
+ "completion_tokens": 483,
+ "reasoning_tokens": 0,
+ "cost": 5.8860141405405406e-05,
+ "latency": 6.224475860595703,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

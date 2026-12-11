@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"driver details\",\n      \"correct_information\": \"Desmond will chase the consolidator tomorrow morning to confirm the driver details\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"consolidator's invoice requirement\",\n      \"correct_information\": \"The consolidator requires the packing list, not the commercial invoice\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Halvorsen's warehouse counts\",\n      \"correct_information\": \"Somewhere around 4,300 boxes, but none of that is part of the launch and it goes to the Leeds site\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"catering confirmation deadline\",\n      \"correct_information\": \"Ferdi's canapé numbers to Brindle and Sons by end of Monday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"hot water tap availability\",\n      \"correct_information\": \"Ottoline will find out and inform Brindle and Sons\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Wexford fitting booking reference\",\n      \"correct_information\": \"The booking from the spring is dead, reference to be ignored\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Lumen mugs sale information\",\n      \"correct_information\": \"The Lumen mugs do not go on sale in Dorset\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"photo wall power check\",\n      \"correct_information\": \"Yusra's team to check the photo wall power before the sample run\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1593,
+ "completion_tokens": 361,
+ "reasoning_tokens": 0,
+ "cost": 4.630011123123124e-05,
+ "latency": 4.777850866317749,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

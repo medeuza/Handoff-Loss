@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Hard ceiling for catering and staffing is $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: April 9\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Cold storage: Pruitt Refrigeration (PO-44206, must appear on delivery slips)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Rooftop screen: Yes, but not the old Cordova backdrop (new artwork required)\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If >40% chance of rain, move tasting bar into loading bay tent\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Catering: Fennwick Table (quote built on 215 guests, not 240)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Sample cases: Batch code must face out when stacked\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No guest data on digital devices (must be printed and shredded)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1248,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0003795009117117117,
+ "latency": 2.6223950386047363,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

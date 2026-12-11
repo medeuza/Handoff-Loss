@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 all-in, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"14 March: Final headcount due to Dariusz Vangeest.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-77812 (please reference on every invoice and email)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain makes the terrace unusable, dinner moves to the covered pavilion\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Confirmed headcount for planning: 37 guests\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1136,
+ "completion_tokens": 218,
+ "reasoning_tokens": 0,
+ "cost": 0.00028992549651603604,
+ "latency": 2.5946481227874756,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

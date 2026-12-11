@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the consolidator's reference is also needed\",\n      \"correct_information\": \"the consolidator wants the commercial invoice before collection, or the packing list is enough\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date of collection is Thursday, 6 November\",\n      \"correct_information\": \"the consolidator collects from the port on Thursday, 6 November, pickup slot 7:30 a.m. sharp\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not using the east service lift\",\n      \"correct_information\": \"the building manager has it fenced off for lift inspection until the end of November and it will be padlocked\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the Gantry Road gate is closed\",\n      \"correct_information\": \"if the Gantry Road gate is shut, the driver goes round to the Carrow Lane gate instead\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not letting the Lumen mugs go on sale in Dorset\",\n      \"correct_information\": \"the Lumen mugs do not go on sale in Dorset, as per Ottoline's cousin's inquiry\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the type of stretch film to use\",\n      \"correct_information\": \"every pallet gets the blue stretch film, not the clear stuff\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the catering details\",\n      \"correct_information\": \"catering is PO-55118 with Brindle and Sons, and they've confirmed 23 guests for the VIP list plus crew\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the deadline for canapé numbers\",\n      \"correct_information\": \"canapé numbers will be confirmed by the end of Monday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for checking the photo wall power\",\n      \"correct_information\": \"so we're not guessing on the day\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1602,
+ "completion_tokens": 463,
+ "reasoning_tokens": 0,
+ "cost": 5.056012146546546e-05,
+ "latency": 4.434598684310913,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

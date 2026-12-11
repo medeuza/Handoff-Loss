@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Final headcount\",\n      \"correct_information\": \"137 guests, confirmed last night by the bride's aunt\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Guest count\",\n      \"correct_information\": \"14 vegetarian, 2 dairy-free (not 14 vegetarian and 2 dairy-free)\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Florist's contact\",\n      \"correct_information\": \"The florist's contact is to be chased for the peonies, and they are to be delivered on a separate call\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"DJ's name\",\n      \"correct_information\": \"The DJ's name is Teodor\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Honeymoon location\",\n      \"correct_information\": \"The honeymoon is in Lisbon\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Delivery time\",\n      \"correct_information\": \"Delivery goes in on August 9, at 6:30 in the morning, through the courtyard gate\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Ingrid's contact details\",\n      \"correct_information\": \"Ingrid's contact details are to be used for the east wall circuit, and she is to be asked to confirm the sockets before unloading\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Bar staff arrival time\",\n      \"correct_information\": \"The bar staff is to arrive at half past nine, ask Ingrid for confirmation\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Coach house gate code\",\n      \"correct_information\": \"The coach house gate code is on the card Ingrid gave Marisol, to be read out when Marisol is not driving\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1990,
+ "completion_tokens": 413,
+ "reasoning_tokens": 0,
+ "cost": 5.632013530330332e-05,
+ "latency": 5.389388561248779,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

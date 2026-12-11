@@ -1,0 +1,12 @@
+{
+ "text": "**INTAKE NOTES**\n\n* Project: Ferrow Lane attic conversion\n* Client: Delphine Achterberg\n* Site team: Halvorsen & Dunmore Renovations\n* Key contacts: Delphine Achterberg, Ngozi Pelletier, Tobiah Rensch, Corin Mabry\n* Key information:\n\t+ Tile allowance: $8,695\n\t+ Tile warranty: 18 months\n\t+ Grout colour: 47 Dove\n\t+ Floor loading in the attic: 387 kg per bay (reinforced joists), unknown for landing joists\n\t+ Building office reference: PRM-40619\n\t+ Cabinet work: separate contract with Brightwater Joinery at $21,640\n\t+ Scaffold access: 19-22 August\n\t+ Crew access: 14 August\n\t+ Rear crawlspace hatch: not to be used for access or material movement\n\t+ Cement board delivery: due next week, store in garage if before 8 am\n\t+ Skip hire: to be confirmed for the Friday before work starts\n\t+ Final inspection: 4 September\n\t+ Dog: Biscuit, to be kept in the laundry room during deliveries\n\t+ Zip-wall: to be installed across the stairwell landing before demolition\n\t+ Roof vent drawing: 125 mm duct (not 150 mm)\n\t+ Hallway light fitting: takes a 40 watt bulb\n\t+ Crew van: white Ford Transit, parked on Pemberton Row when not working\n\t+ Routing for materials: through the front door\n\t+ Neighbour: Mr Asquith, to be kept informed about deliveries and storage\n* Next steps:\n\t+ Compile handover document by Friday next week\n\t+ Send handover document to site lead\n\t+ Keep thread tidy from here",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1196,
+ "completion_tokens": 383,
+ "reasoning_tokens": 0,
+ "cost": 3.924009427027027e-05,
+ "latency": 4.761713266372681,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

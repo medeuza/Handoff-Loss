@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Configure the import job to read the member table in chunks of 4,217 rows\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor contact: Anneliese Thorvaldsen at Quill Data.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ensure the vendor's ledgerload tool is used without the --no-checksum flag\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Set up replication lag monitoring and pause the sync if it exceeds 90 seconds. Switch the Harrowgate node to read-only until it recovers.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Update the rollback snapshot retention to 31 days\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pause the nightly reconciliation cron on the old box before the cutover.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1262,
+ "completion_tokens": 255,
+ "reasoning_tokens": 0,
+ "cost": 0.0003765309045765766,
+ "latency": 2.128514289855957,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

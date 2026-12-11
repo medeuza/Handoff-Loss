@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Bay load limit 2,140 kg; loaded freezer pallet must stay within it.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Delivery day (Thursday, 8 to 11 am, on or before 9 June, not 14 June)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"log receipt against PO-4471927\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the north service lift (rated 450 kg, failed three times since January).\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Bay door jammed: Wendell's instruction is to leave crates with the atrium security desk and collect the next morning\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"receive 5 pallets ... count pallets at signing (5, not 4)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Fume hood sash fully closed in transit\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Freezer upright at all times. Tilting can cause compressor oil migration\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1836,
+ "completion_tokens": 699,
+ "reasoning_tokens": 349,
+ "cost": 0.0002665506403603604,
+ "latency": 2.3692564964294434,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

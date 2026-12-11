@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gate 1 (T-60m): Replication lag under 38 seconds.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday, April 17. Window opens 02:30.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Change record:** CHG-40913\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No VACUUM FULL on orders_archive during the window. Exclusive lock; will blow the window.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"On mismatch: stop. Do not hand-patch rows. Restore from snapshot (after resolving the sequencing conflict above). Rerun checksum.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"No use of port 5433. Replica is 5432.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Gate 3 (before T0): Billing reindex job confirmed disabled. Confirm with billing (Tobias) by name. If not confirmed, no-go, because it will conflict with the copy.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"invoice_seq lock before copy (Gate 2). Verify the ETL's 15-minute schedule does not fall into a gap without the lock.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2433,
+ "completion_tokens": 331,
+ "reasoning_tokens": 0,
+ "cost": 0.0005785111898133333,
+ "latency": 2.2317440509796143,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

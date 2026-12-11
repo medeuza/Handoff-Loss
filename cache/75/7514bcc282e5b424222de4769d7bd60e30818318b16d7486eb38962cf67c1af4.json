@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap: $18,450, fixed.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in | 9 August, from 13:15\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Call Marisol Teague directly on the day. Do not use the barn office after 16:00.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn. ... The propane fryer may be used in the yard only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: rain before 17:00 on the day. Action: the drinks station moves from the terrace to the lean-to by the stables.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Use 141 guests throughout. Any document referring to 137 guests is out of date.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The barn has no ice machine. Coastwise must source, deliver and store all ice for the drinks service.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The bride's nephew has anaphylaxis. Use dedicated, colour-coded boards and knives for the nut-free station only. A wipe-down between uses is NOT acceptable.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2585,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0006383865336576577,
+ "latency": 2.8426573276519775,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

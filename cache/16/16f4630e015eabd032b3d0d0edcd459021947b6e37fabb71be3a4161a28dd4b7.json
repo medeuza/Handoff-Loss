@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"headcount confirmation\",\n      \"correct_information\": \"Headcount's firm now. We've got 46 pupils confirmed.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"coach parking instruction\",\n      \"correct_information\": \"The council clamps there on school days and the driver last time came back with a ticket. They must not use the Brackley Lane car park under any circumstances. Use the lay-by at the top of the lane instead.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"caterer's PO number for lunch\",\n      \"correct_information\": \"The catering goes on a different one, PO-30118, so don't mix them up when you raise the invoices.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"number of adults required\",\n      \"correct_information\": \"So with 46 pupils we need six adults, not four.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"availability of rock hammers\",\n      \"correct_information\": \"The rock hammers stay locked in the minibus the whole time, the warden made me promise. Not in anyone's bag, not on the bench.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"number of pairs of goggles available\",\n      \"correct_information\": \"We've only got thirty-one pairs in that cupboard, by the way. We'll need to borrow the rest from the Year 8 stock.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"warden's contact information\",\n      \"correct_information\": \"I've got his mobile on my list.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"parents' letter dispatch date\",\n      \"correct_information\": \"The parents' letter goes out on the 3 October.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1565,
+ "completion_tokens": 413,
+ "reasoning_tokens": 0,
+ "cost": 4.782011488288288e-05,
+ "latency": 6.478243589401245,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

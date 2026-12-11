@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The total venue budget cap is $18,450, including the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The final headcount must reach Reggie at Saltmarsh Reach Lodge by Thursday 16 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit goes against purchase order PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Kestrel Annex is not suitable for events with projectors\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"if it rains, the dinner will be moved to the Orangery\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The coach firm will leave Paddington Yard at 07:45 on the morning of the 21st.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"the shuttle service has agreed to use a minibus with a wheelchair lift\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The catering will use insulated trolleys for cheese boards to prevent sweating.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1376,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0004065609767207208,
+ "latency": 2.973067045211792,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

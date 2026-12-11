@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR HALVORSEN & QUAY CATERING**\n\n**LOAD-IN AND SET-UP**\n\n* Date: August 9\n* Time: 6:30 AM\n* Location: Courtyard gate\n* Meet Ingrid Thackeray-Ossu for confirmation of induction sockets on the east wall circuit and the wine order.\n* Please note that the final headcount is 137 guests, confirmed last night by the bride's aunt.\n\n**COOKING AND PREPARATION**\n\n* All cooking must be done using induction due to the orangery's insurance no-open-flame clause.\n* The east wall circuit is available for induction cooking, but please confirm the sockets with Ingrid before unloading.\n* The dessert, lemon curd tart, must be kept on ice until plating.\n\n**BAR AND WINE SERVICE**\n\n* The wine order is 86 bottles. Please double-check with Ingrid.\n* The bar staff will arrive at 9:30 AM (to be confirmed with Ingrid).\n* If the cocktail hour is moved to the conservatory due to rain, please set up the bar in the conservatory, which seats approximately 40 people.\n\n**VEGETARIAN AND SPECIAL DIETARY REQUIREMENTS**\n\n* There are 14 vegetarian guests, with 2 of them being dairy-free. Please ensure that these guests are catered for accordingly.\n\n**PARKING AND ACCESS**\n\n* The parking spaces for the van are located behind the coach house, with 12 spaces available.\n* The coach house gate code is on the card Ingrid gave Marisol. Please read out the code later to ensure access.\n* Marisol will arrange for the shuttle bus company to transport staff and equipment to the venue.\n\n**GENERAL**\n\n* Please be aware that Biscuit, Ingrid's spaniel, will be judging you from the step.\n* Please avoid the front drive due to the speed bump that damaged the last van.\n* The orangery's insurance is very strict about open flames, so no gas burners or camping stoves are allowed.\n* The DJ's name is Teodor, and the honeymoon location is Lisbon.\n* Marisol will chase the florist for confirmation of the delivery details.\n* Please avoid the east service lift, it's reserved for the florist's cold room.\n* The final headcount is 137 guests, confirmed last night by the bride's aunt.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 766,
+ "completion_tokens": 493,
+ "reasoning_tokens": 0,
+ "cost": 3.504008418018019e-05,
+ "latency": 6.211725234985352,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

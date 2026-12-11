@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Guest numbers: 212 confirmed ... Give 212 to the kitchen as the working figure.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Final headcount deadline: 14 March 2025, 17:00, to Ilse Vandermeulen. The hotel kitchen requires three working days to plan...\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue on-site contact (Harrowgate Bay hotel): Ilse Vandermeulen, events floor manager, for the whole week. She handles all matters concerning rooms and the kitchen.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering deliveries must use the service entrance on Quay Lane. Do NOT use the north loading dock. The council has closed that gate for roadworks until April.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Weather contingency: if it rains, move welcome drinks to the atrium. Poster boards remain where they are, as they are indoors.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue: Kelp Room. The gala is NOT in the Brine Hall. ... The Brine Hall is now the poster overflow room.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Do NOT include the wifi password in the printed programme.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Signed consent forms for the participant study must NOT be placed on the shared drive. Store signed consent forms in the locked cabinet in the registration office. ... because the ethics board has ruled that participant data cannot sit on shared systems.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2146,
+ "completion_tokens": 673,
+ "reasoning_tokens": 0,
+ "cost": 0.000551101323963964,
+ "latency": 3.679950475692749,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

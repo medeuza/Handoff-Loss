@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Throughput hard ceiling | **2,317 req/s** (vendor contract ceiling, not a target)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"T-zero: cutover window opens | **Thursday 21:40**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ticket | CHG-58213\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The blue-green switch is not used for this release.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger:** p99 latency stays above **900 ms for two consecutive minutes** after cutover.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"DO NOT DEPLOY ledger-svc 4.11.2. It failed soak twice on the reconciliation step. Every reference to \\\"the build\\\" in this runbook means **ledger-svc 4.11.3**.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Skipping this step causes duplicate entries to stack. Do not proceed until the queue is confirmed empty.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Reconciliation writes to `ledger_entries`. If it runs mid-migration it will double-post the batch.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 4069,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.0008378918129484686,
+ "latency": 2.879415273666382,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

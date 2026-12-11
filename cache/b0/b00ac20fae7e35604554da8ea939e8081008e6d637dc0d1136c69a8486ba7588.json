@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The freight lift has a weight limit of 1,180 kg, so we need to ensure the grip and lighting package together stays under this limit.\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The van rental should be charged to the same PO (PO-77812).\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The ballast bags are the heavy items and should not be loaded on the freight lift.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate cannot release the carts by Wednesday, we should pull from the Ferris Street yard instead.\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The east dock door on Quarry Lane jams, so the grip cases should be delivered through the north door instead.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The stands must be loaded upright, not laid flat, due to the warehouse floor's sealed epoxy surface.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1068,
+ "completion_tokens": 280,
+ "reasoning_tokens": 0,
+ "cost": 0.0003196255678673874,
+ "latency": 2.2735891342163086,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

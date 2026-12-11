@@ -1,0 +1,12 @@
+{
+ "text": "# PART 1 - FACT LEDGER\n\n1. The change ticket is CHG-40917, and its approvals are already attached to it.\n2. The database freeze is at March 14, 22:00. This is a Saturday night.\n3. The freeze date was confirmed by Ngozi (meeting chair) and requested by Marisol (Kestrel dock, trucking coordination).\n4. The reason for the fixed freeze window: trucks are booked around it. The previous year's outage slid by two days, and reefer units idled for nine hours.\n5. The Monday manifests are unaffected by the March 14 freeze window.\n6. All manifests run from bay nine.\n7. Gareth, Marisol's dispatcher, holds the carrier list.\n8. The schema has been mapped and covers 41 tables.\n9. Row copy runs in batches of 14,260 rows per batch.\n10. The batch size keeps staging writes within what the storage team agreed.\n11. Total volume is about 2.3 TB.\n12. Most of the volume is the scan image archive, which is deferred to phase two and is not part of this cutover.\n13. The app servers' connection pool is currently set to 48. The runner inherits this value unless it is changed.\n14. Rollback is the old snapshot.\n15. The old snapshot is retained for 98 hours after cutover. This corrects an earlier figure of 72 hours. Pooja changed it on Friday for audit reasons.\n16. Rhodri must sign off on the rollback section before the cutover goes ahead.\n17. The reporting cron",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 1903,
+ "completion_tokens": 3000,
+ "reasoning_tokens": 2494,
+ "cost": 0.001690304060780781,
+ "latency": 13.329046964645386,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

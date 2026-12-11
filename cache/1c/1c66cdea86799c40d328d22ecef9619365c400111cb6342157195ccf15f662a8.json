@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Passengers: 42 total (39 students and 3 adults)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Depart lab lot 06:40 9 October\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Purchase Order: PO-58203 (lab PO; must appear on invoice or it will be rejected)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"DO NOT enter or park at the Sable Road turnout.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If the causeway is flooded on arrival, use the Pell Road detour.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Return to the lab by 14:15.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"A wheelchair-accessible coach with a working lift is mandatory. One student uses a wheelchair.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the cabin heater on LOW during all waits. ... Water-quality loggers ... will freeze.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1542,
+ "completion_tokens": 698,
+ "reasoning_tokens": 363,
+ "cost": 0.0003188007658858859,
+ "latency": 4.479322910308838,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

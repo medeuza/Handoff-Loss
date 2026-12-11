@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Total ex-VAT cost of the equipment\",\n      \"correct_information\": \"38,900 euros\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Delivery date\",\n      \"correct_information\": \"On or before June 9\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Vendor's driver contact information\",\n      \"correct_information\": \"Ruairi, mobile ends 7726\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Number of pallets\",\n      \"correct_information\": \"5\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for the coffee machine being broken\",\n      \"correct_information\": \"Part is on order from Germany\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Installation date\",\n      \"correct_information\": \"Week of 22 July\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for the compressor oil lines to be damaged\",\n      \"correct_information\": \"The freezer has to travel and sit upright the entire way\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Counterweight cable issue\",\n      \"correct_information\": \"The hood has to travel with its sash fully closed\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Reason for the counterweight cable issue\",\n      \"correct_information\": \"The counterweight cable snaps\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Number of racks\",\n      \"correct_information\": \"2\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Purchase order number\",\n      \"correct_information\": \"PO-4471927\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"Invoice reference\",\n      \"correct_information\": \"BV-20913\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1782,
+ "completion_tokens": 422,
+ "reasoning_tokens": 0,
+ "cost": 5.2520126174174175e-05,
+ "latency": 5.6755571365356445,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

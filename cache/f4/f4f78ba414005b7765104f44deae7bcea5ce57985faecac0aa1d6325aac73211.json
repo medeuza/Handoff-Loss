@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Load limit on the upstairs landing: 412 kg maximum of stored material\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Strip-out starts Monday 14 August, 07:30\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Porcelain tiles are on PO-77812, grey, two pallets\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Wet room extractor must not vent into the soffit. Route it through the wall\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the moisture meter reads above 4.5%, use epoxy primer; otherwise use standard primer\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"corrected to 1,104 mm wall to wall. The corrected figure is 1,104 mm\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Side gate must stay unlatched during daytime works so the skip lorry can get in down the side\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Protect with ply sheets, not cardboard. Cardboard traps moisture against the boards\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1881,
+ "completion_tokens": 702,
+ "reasoning_tokens": 0,
+ "cost": 0.0005391012951351351,
+ "latency": 6.766700267791748,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

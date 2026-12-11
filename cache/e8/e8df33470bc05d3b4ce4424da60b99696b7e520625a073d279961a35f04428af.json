@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the filler frame plus pallet must be checked against the 1,740 kg freight lift rating\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"all gate access must be requested through Marisol Brankovic and signed by her\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1366,
+ "completion_tokens": 185,
+ "reasoning_tokens": 0,
+ "cost": 0.0003060955353628829,
+ "latency": 1.7446205615997314,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

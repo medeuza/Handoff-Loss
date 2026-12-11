@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"no freight load exceeds 1,870 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Teodor Auclair: Caddow Yard building manager; sole issuer of key cards on move day\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Caddow Lift Two for the racks under any circumstances, even if told it is acceptable.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Lift One fails, racks go up the east stairwell on a hand truck with two people per rack\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Lower lot parking: 8 bays (corrected from the earlier figure of 6; confirmed by landlord email).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Photograph the Ferrier Street loading dock during the last load before leaving, to support the deposit dispute with the landlord.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"racks are moved with drives removed, kept upright, and never tilted\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2463,
+ "completion_tokens": 288,
+ "reasoning_tokens": 0,
+ "cost": 0.0005550811335250452,
+ "latency": 1.960536241531372,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

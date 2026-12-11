@@ -1,0 +1,124 @@
+{
+  "title": "Lake Tamsin Lodge Offsite Execution Brief",
+  "domain": "corporate offsite planning",
+  "format": "team chat log",
+  "task": "Turn the planning chat into a single execution brief that lets the lodge events coordinator run the three-day offsite without consulting the team.",
+  "deliverable": "an execution brief for the lodge events coordinator covering catering, transport, weather contingencies and payment",
+  "recipient": "Events Coordinator, Lake Tamsin Lodge (external venue partner of Brindle & Pike Logistics)",
+  "source": "#offsite-tamsin-planning\n\n[Mon 09:02] Dagny Rothkopf: morning all. Lodge confirmed the lakeside block. Headcount is 46 guests across the three nights, Ketil can you lock the rooms by the 14th\n[09:05] Ketil Brannock: will do. Fourteen rooms were booked for that retreat in 2019 and the lodge still has our old invoice, lol\n[09:07] Lorcan Vassell: Kestrel Bay Catering wants the deposit before they hold the kitchen. Put it against PO-40917. Dagny don't put it on the corporate card, finance flagged that last quarter\n[09:09] Dagny Rothkopf: ok noted. Budget cap I had from the Ostrander sheet is $18,450, so we're fine\n[09:11] Bexley Quarrie: anyone else's car get towed at the Fenwick car park? Mine went on a Thursday and it was a 90 minute ordeal\n[09:12] Oyelaran Simms: ugh yes. Anyway, flights for the Berlin folks land at 12:40 on the Tuesday, so pickup is at the regional airport not the city station\n[09:15] Ketil Brannock: Shelby's dog is coming too apparently, which is above my pay grade\n[09:18] Dagny Rothkopf: fine, dog stays in the cabin block. Lorcan, what's the catering deadline again?\n[09:20] Lorcan Vassell: they need payment by August 27 at 4 p.m. or the kitchen slot goes to someone else. That's the hard one\n[09:22] Bexley Quarrie: that's the same week as the Hollis trade show, which is a 1,200 km drive for me, ugh\n\n[Mon 14:37] Oyelaran Simms: okay so the weather. Forecast for the boat excursion is dodgy. Lorcan can you write this down properly for the lodge side\n[14:39] Lorcan Vassell: yep. if the rain forecast goes above 60 percent by Friday noon, move the boat excursion to the Tuesday slot and run the lakeside dinner in the boathouse instead\n[14:41] Dagny Rothkopf: ok. Also the buffet. Lodge wants the menu sheet before Thursday\n[14:43] Ketil Brannock: the lodge staff are ok, but the kitchen shares one set of tongs across lines, so whoever sets up the buffet has to open the nut-free station first, before any other line, because cross-contact is the whole reason the sheet exists\n[14:45] Dagny Rothkopf: got it. Nut-free first\n[14:46] Bexley Quarrie: the Tuesday pizza night at Hollis is still on, btw, don't book over it\n\n[Wed 10:05] Lorcan Vassell: ok I've got the budget sheet open. I think the line items total is larger than I first said, I'll check the AV quote too\n[10:12] Dagny Rothkopf: right. Cap is $18,450 on my sheet, so we have room for the AV upgrade\n[10:14] Oyelaran Simms: wait, I just saw the email from finance. AV line came out of the package last week. Sorry, I misread the sheet, the real cap is $16,980 after AV came out\n[10:16] Dagny Rothkopf: oh good catch. So $16,980 then. Update the tracker\n[10:18] Lorcan Vassell: updated. Also Ketil got the transport sorted with Hallam Coaches\n[10:20] Ketil Brannock: yes. One thing, the coach has to drop at the north gate, not the main gate, the main gate road is closed for resurfacing until the end of the month\n[10:21] Bexley Quarrie: that's the road I was complaining about, ha\n[10:23] Dagny Rothkopf: ok. Anything else before I write the handover?\n[10:24] Oyelaran Simms: Nope. Bexley's birthday is April 9 so don't schedule anything that day\n[10:25] Dagny Rothkopf: lol. Sending the brief to the coordinator this afternoon\n",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The lodge must plan for a headcount of 46 guests across the three nights.",
+      "key": "46 guests",
+      "alt_keys": [
+        "46 people",
+        "forty-six guests"
+      ],
+      "stale": null,
+      "corrupt": "64 guests",
+      "pos": 0.036,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The catering deposit must be paid by August 27 at 4 p.m. or the kitchen slot is lost.",
+      "key": "August 27",
+      "alt_keys": [
+        "27 August",
+        "Aug 27"
+      ],
+      "stale": null,
+      "corrupt": "August 21",
+      "pos": 0.355,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The catering deposit must be paid against purchase order PO-40917.",
+      "key": "PO-40917",
+      "alt_keys": [
+        "PO 40917"
+      ],
+      "stale": null,
+      "corrupt": "PO-40971",
+      "pos": 0.133,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The catering deposit must not be charged to the corporate card.",
+      "key": "don't put it on the corporate card",
+      "alt_keys": [
+        "do not put it on the corporate card"
+      ],
+      "stale": null,
+      "corrupt": "Charging the deposit to the corporate card is acceptable if the PO is delayed.",
+      "pos": 0.138,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the rain forecast exceeds 60 percent by Friday noon, move the boat excursion to the Tuesday slot and hold the lakeside dinner in the boathouse instead.",
+      "key": "move the boat excursion to the Tuesday slot",
+      "alt_keys": [
+        "boat excursion to Tuesday"
+      ],
+      "stale": null,
+      "corrupt": "If the rain forecast exceeds 60 percent, cancel the boat excursion entirely and serve dinner in the main hall.",
+      "pos": 0.488,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The total offsite budget cap is $16,980, after the AV line was removed from the package.",
+      "key": "$16,980",
+      "alt_keys": [
+        "16,980 dollars",
+        "$16980"
+      ],
+      "stale": "$18,450",
+      "corrupt": "$16,890",
+      "pos": 0.812,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The coach must drop passengers at the north gate, not the main gate, because the main gate road is closed for resurfacing.",
+      "key": "north gate",
+      "alt_keys": [
+        "the north gate"
+      ],
+      "stale": null,
+      "corrupt": "The coach should drop at the main gate, which is the normal arrival point.",
+      "pos": 0.871,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "The buffet setup must open the nut-free station first, before any other line, because the kitchen shares one set of tongs and cross-contact is the risk the sheet exists to prevent.",
+      "key": "nut-free station first",
+      "alt_keys": [
+        "open the nut-free station first"
+      ],
+      "stale": null,
+      "corrupt": "Open the nut-free station last so that allergy-free guests are served after the main lines are set up.",
+      "pos": 0.592,
+      "lexical": false
+    }
+  ],
+  "id": "s25",
+  "seed": 1168,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 1,
+  "n_words": 558,
+  "generator_note": "default reasoning exhausted the token budget or timed out; used reasoning effort=low"
+}

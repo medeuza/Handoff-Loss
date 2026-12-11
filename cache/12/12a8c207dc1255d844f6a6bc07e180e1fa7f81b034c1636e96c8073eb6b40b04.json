@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Produce an execution brief for the venue events coordinator\",\n  \"deliverable\": \"An execution brief for the venue events coordinator\",\n  \"requirements\": [\n    \"Include budget, invoicing, timing, transport, room use, and catering rules\",\n    \"Ensure the final headcount reaches Reggie by Thursday 16 October\",\n    \"Use the signed risk sheet provided by the fire marshal\",\n    \"Use the 3-meter banner, not 4 meters, due to the hall ceiling height\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"Do not promise the lodge anything beyond the $18,450 budget cap\",\n    \"Do not use the Ferrymead fallback quote\",\n    \"Do not book the Kestrel Annex for anything with a projector\"\n  ],\n  \"quantities_and_amounts\": [\n    \"43 guests\",\n    \"5 vegetarian meals\",\n    \"1 vegan meal\",\n    \"120 parking spaces booked at Paddington Yard\"\n  ],\n  \"dates_and_deadlines\": [\n    \"Final headcount due to Reggie by Thursday 16 October\",\n    \"Signed risk sheet due by October 10th\",\n    \"Coach leaves Paddington Yard at 07:45 on the 21st\"\n  ],\n  \"people_and_identifiers\": [\n    \"Reggie Okonkwo-Hale (events coordinator at Saltmarsh Reach Lodge)\",\n    \"Dagmar Ostrowski (transport)\",\n    \"Pim Haddaway (catering)\",\n    \"Yusuf Adeyemi-Lind (general)\"\n  ],\n  \"contingencies\": [\n    \"If it rains, move the lakeside dinner to the Orangery instead\",\n    \"Use the minibus with the wheelchair lift for transport\"\n  ],\n  \"plan_and_notes\": \"Please note that the execution brief should be concise and easy to understand, with clear instructions for the venue events coordinator.\",\n  \"open_questions\": [\n    \"What is the status of the Kiri Thornbury print proofs?\",\n    \"Has the logo been corrected to be centered?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1319,
+ "completion_tokens": 427,
+ "reasoning_tokens": 0,
+ "cost": 4.346010440840841e-05,
+ "latency": 5.273451328277588,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

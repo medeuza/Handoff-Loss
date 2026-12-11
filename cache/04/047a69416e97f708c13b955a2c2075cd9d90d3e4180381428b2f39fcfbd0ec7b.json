@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Write the execution brief for the Monday strip-out and scaffold phase so the crew works safely and to the agreed specification.\",\n  \"deliverable\": \"An execution brief for the demolition and scaffolding crew\",\n  \"requirements\": [\n    \"The crew must work safely and in accordance with the agreed specification\",\n    \"The shower room on the first floor is the priority\",\n    \"The kitchen extension at the back can wait until the loft stuff is sorted\",\n    \"The cellar joists are fine, but the cellar circuits need to be confirmed on Monday\",\n    \"The isolator's delivery is pending, but it's expected to arrive on Friday\",\n    \"The cast-iron radiators must be preserved and stored in the garage, not put in the skip\",\n    \"The asbestos test result is expected on Thursday, and if it's positive, work must stop and the surveyor must be notified\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"No hot works in the loft, including torches and grinders\",\n    \"Cold cutting only in the loft\",\n    \"The wet room floor fall is 1:60, not 1:80\",\n    \"The old boiler flue is coming out on Wednesday\"\n  ],\n  \"quantities_and_amounts\": [\n    \"The skip loads must not exceed 1,180 kg each\",\n    \"The drain cover is cast iron and must not be overfilled\"\n  ],\n  \"dates_and_deadlines\": [\n    \"The access window closes at 14:40 on Thursday, 9 October\",\n    \"The tile delivery is on Tuesday, 4 November\",\n    \"The isolator's delivery is on Friday\"\n  ],\n  \"people_and_identifiers\": [\n    \"The key holder for the house is Dorota Vellacott\",\n    \"The surveyor's contact number will be sent later\"\n  ],\n  \"contingencies\": [\n    \"If the lab result is positive, work must stop and the surveyor must be notified\"\n  ],\n  \"plan_and_notes\": \"The crew must work safely and in accordance with the agreed specification. The shower room on the first floor is the priority. The kitchen extension at the back can wait until the loft stuff is sorted.\",\n  \"open_questions\": [\n    \"The paint quote situation is still pending\",\n    \"The cast-iron radiators are still pending\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1380,
+ "completion_tokens": 495,
+ "reasoning_tokens": 0,
+ "cost": 4.740011387387388e-05,
+ "latency": 4.982202053070068,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

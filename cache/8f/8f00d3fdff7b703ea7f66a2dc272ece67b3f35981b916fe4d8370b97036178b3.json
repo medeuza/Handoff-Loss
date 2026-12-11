@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"combined grip and lighting load must stay under its 1,180 kg rating\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"no truck movements on the ring road from 18:00 on Saturday, May 3\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Invoice every line on the Hollin Ridge invoice, including the van rental, against PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not load any ballast bags onto the freight lift, under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate refuses or cannot confirm by Wednesday, switch the full cart allocation to Ferris Street yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"C-stands: FOURTEEN (14). This replaces the earlier figure of twelve.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Do not use the east dock door under any circumstances.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"never lay C-stands flat on the sealed epoxy floor (dent risk). Handle and place every C-stand upright at all times.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2346,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005410560998313515,
+ "latency": 2.1245129108428955,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

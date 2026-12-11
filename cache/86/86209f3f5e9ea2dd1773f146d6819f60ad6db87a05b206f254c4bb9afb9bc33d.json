@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Required value: 318.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover date: Thursday 13 November, shift start 22:30 local\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"include CHG-40417 on every update\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never run `--force-drain`, under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"IF the canary error rate EXCEEDS the alert threshold: - ROLL BACK traffic to the previous image. - DO NOT PAUSE the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The freeze window for the Tartu hall is 35 minutes.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"This must be done before any traffic moves.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The Baltic tenants' nightly settlement export still reads the old column layout.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2573,
+ "completion_tokens": 260,
+ "reasoning_tokens": 0,
+ "cost": 0.0005961464321801802,
+ "latency": 1.7742791175842285,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

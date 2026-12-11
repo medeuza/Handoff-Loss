@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Payload limit: 1,285 kg\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Departure: College car park, 06:40 sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ask for Ruth Abernethy-Quaye at the gatehouse\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hammering on the Tarrant Beds (reserves banned in 2021 permit review)\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 students + 4 staff (total 41 people)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Stay behind the orange tape on the scree slope (the quarry's insurer made this a condition after the 2019 rockfall)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1945,
+ "completion_tokens": 242,
+ "reasoning_tokens": 0,
+ "cost": 0.0004806461547027027,
+ "latency": 2.7392148971557617,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

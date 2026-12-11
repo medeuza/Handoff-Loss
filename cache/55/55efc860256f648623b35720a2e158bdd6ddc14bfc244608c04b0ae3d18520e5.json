@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner, \n\nThe shoot is at Sallow Bay, Old Quarry Pier. The client's hard ceiling for location and crew is $18,450. We need to confirm the power setup with Dagny Pollitt, the harbour gate person, and make sure the strobes will run off the boathouse socket. The wind forecast for June 19th is a concern, and we'll move to the boathouse cyc if gusts go over 18 knots. The client has agreed to this fallback. We also need to confirm the cable runs on the deck use gaffer tape, not zip ties, due to the soaked pier boards. The shoot day is June 19th, and the crew will be driving down the night before. The hotel is the Gull Crest on Linnet Street, with 12 rooms already paid. The client's legal team has confirmed that we cannot fly the drone over the pier. \n\nPlease confirm the following with the location and catering vendors: \n- Power setup with Dagny Pollitt\n- Strobe setup at the boathouse\n- Cable runs on the deck use gaffer tape\n- Harbour Board fee of 212 pounds for the parking permit\n- Caterer's van parking in the lower lot only\n- Caterer's lunch count by Friday\n\nAlso, please note that the client has 41 SKUs, not 38, and the two extra chairs came in on Tuesday. \n\nLet me know if you have any questions or need further clarification. \n\nBest, Intake Analyst\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1328,
+ "completion_tokens": 325,
+ "reasoning_tokens": 0,
+ "cost": 3.9560095039039044e-05,
+ "latency": 4.906580924987793,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

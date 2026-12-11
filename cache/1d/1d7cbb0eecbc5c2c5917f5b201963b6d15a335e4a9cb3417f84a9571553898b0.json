@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Oskar quoted the lift rating as 1,740 kg from the facilities sheet\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Hard deadline: handover signed off by **14 November**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"**Marisol Brankovic** is the only person who can sign gate access.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east loading ramp is off-limits (under warranty inspection, per Velinta security).\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Contingency if the freight lift is down: Corvane may split the frame and carry it up **stair B** on the stair-climber.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"**15 racks** (corrected from 12 by Oskar after he re-checked page 2 of the packing list; use 15).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Gate 3 is closed** for resurfacing. Do not route anyone through it.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**no cardboard past the airlock** (fibre shedding causes particle-count failures and a re-clean day)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1699,
+ "completion_tokens": 319,
+ "reasoning_tokens": 0,
+ "cost": 0.0004494808798313515,
+ "latency": 2.2557425498962402,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution team members' names and identifiers\",\n      \"correct_information\": \"Felix Odendahl, Dafydd Quarrrie, Ngozi Abara, Okasana Velkov, Tamsin Greaves, Parveen (signage contractor), and the sensor vendor\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"first wave volume\",\n      \"correct_information\": \"480 SKUs, not 400, including 80 seasonal lines\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"racking survey confirmation\",\n      \"correct_information\": \"The mezzanine on bay row C is rated for 2,260 kilograms, confirmed by surveyors on Monday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"wave one product types\",\n      \"correct_information\": \"Chilled dairy and bakery products, with the rest of the SKUs to be implemented later in the month\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution schedule for staging frozen dough cases\",\n      \"correct_information\": \"Frozen dough cases must be placed on the lower two levels only, not the top ones, due to the dock door air curtain\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution schedule for the racking report\",\n      \"correct_information\": \"Felix Odendahl to provide the racking report to Okasana Velkov by Monday\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution schedule for the signage order\",\n      \"correct_information\": \"Tamsin Greaves to place the signage order by Friday, August 13\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution schedule for the cold room probes recalibration\",\n      \"correct_information\": \"Felix Odendahl to arrange the cold room probes recalibration before go-live\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"cutover execution schedule for the parking on Rook Lane\",\n      \"correct_information\": \"Someone needs to tell the contractors to improve the parking on Rook Lane\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1723,
+ "completion_tokens": 491,
+ "reasoning_tokens": 0,
+ "cost": 5.4100129969969974e-05,
+ "latency": 4.952489614486694,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

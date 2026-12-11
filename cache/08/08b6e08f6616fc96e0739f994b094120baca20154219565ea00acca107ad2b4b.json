@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Start the row copy in batches of **14,260 rows**.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Date | Saturday 14 March 2025 ... 22:00: FREEZE.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Ticket | CHG-40917\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Confirm the target write-behind cache is DISABLED. It must NOT be enabled on the target.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Replication lag above 90 seconds: PAUSE THE RUNNER IMMEDIATELY. Call Tobias.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Retention window: **96 hours** after cutover.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"[HARD GATE] Disable the reporting cron on db-replica-7. Do this BEFORE starting the copy.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Reason: carrier EDI feeds are read at a set time. If a feed is read partially, the carrier rejects the whole file.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2219,
+ "completion_tokens": 810,
+ "reasoning_tokens": 447,
+ "cost": 0.0004913111803243243,
+ "latency": 3.548762083053589,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

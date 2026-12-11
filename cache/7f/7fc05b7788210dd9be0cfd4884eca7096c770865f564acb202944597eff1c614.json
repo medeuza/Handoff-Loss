@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR THE OVERNIGHT SRE SHIFT**\n\n**CHANGE ID:** CHG-58230\n\n**EXECUTION OBJECTIVE:** Execute the Harrowgate card-authorisation canary rollout correctly without having heard the call.\n\n**STEP 1: PRE-ROLLOUT CHECKS (02:30 UTC - 02:40 UTC)**\n\n* Review the on-call list and ensure 14 engineers are available for support.\n* Verify the flag dashboard is refreshing every 40 seconds.\n* Confirm the bridge number is accessible in the runbook.\n\n**STEP 2: ROUTE 4.7% OF CHECKOUT TRAFFIC (02:40 UTC)**\n\n* Route 4.7% of checkout traffic through the card-authorisation service.\n* Ensure the routing bypasses eu-west-tmp.\n\n**STEP 3: MONITOR SETTLEMENT QUEUE DEPTH (02:40 UTC - 04:00 UTC)**\n\n* Continuously monitor the settlement queue depth.\n* If the queue depth exceeds 900 messages, drain to the secondary queue instead of rolling back.\n\n**STEP 4: HOLD FOR UP TO 20 MINUTES (02:40 UTC - 03:00 UTC)**\n\n* Hold the rollout for up to 20 minutes before advancing.\n\n**STEP 5: REVIEW AND UPDATE THE LISBON ON-CALL LIST**\n\n* Update the Lisbon on-call list to reflect the new on-call engineers.\n\n**STEP 6: REVIEW NUMBERS WITH TEODOR (AFTER ROLLBACK)**\n\n* Review the numbers with Teodor before Frida starts.\n\n**CONTACT:** Refer to the runbook for the on-call contact information.\n\n**CHANGE OWNER:** Teodor (awaiting review of numbers)\n\n**REVIEWER:** Frida Okonkwo-Lind, night-shift site reliability lead, Quillmere Payments Ltd\n\n**EXECUTION BRIEF COMPLETE. PLEASE EXECUTE ACCORDINGLY.**",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 671,
+ "completion_tokens": 396,
+ "reasoning_tokens": 0,
+ "cost": 2.9260070294294295e-05,
+ "latency": 5.587541818618774,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

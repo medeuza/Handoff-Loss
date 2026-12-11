@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR NORTHLIGHT GRIP HIRE**\n\n**PROJECT:** Cold Store Shoot Day\n**DATE:** Friday, 16 June\n**CALL TIME:** 7:00 AM\n**CREW SIZE:** 19 crew members, including talent\n**CATERING ORDER:** 23 people\n\n**ACCESS AND PARKING**\n\n* The grip truck must arrive early for the unload.\n* Vehicles will be parked in bay 41 off the service yard.\n* The parking for the client team must be sorted.\n\n**LOAD LIMITS AND LOADING ROUTES**\n\n* The total rigged load must not exceed 1,340 kg, with the ceiling bars in the cold store being the constraint.\n* The north loading ramp is not to be used due to a drop on the far edge.\n* The crane on the yard side will be used for the sky plate.\n\n**CONTINGENCIES**\n\n* Wind speed will be monitored, and if it exceeds 25 knots, the jib will be struck and the static mount on the mezzanine will be used.\n* The chiller will be used to store the bottles until just before each take.\n\n**HANDLING RULES**\n\n* Gaffer tape should not be used on the front labels of the bottles, as the residue shows up under the strobes.\n\n**CONTINGENCY CONTACTS**\n\n* Store manager: may be late\n* On-site contact: Ottilie Brandhorst (can open the dock)\n\n**SPECIAL WASTE COLLECTION**\n\n* Skip collection on the service yard is a concern. Please ensure that all waste is properly disposed of.\n\n**FINAL CHECKS**\n\n* Confirm the load limit and loading route with the crane operator.\n* Ensure that the wind speed is monitored and the jib is struck if necessary.\n* Verify that the chiller is available for storing bottles.\n* Confirm that the gaffer tape is not used on the front labels of the bottles.\n\n**CONTACT**\n\n* Dmitri Okonedo, Lead Rigger, Northlight Grip Hire: [insert contact details]\n\n**BUDGET AND SIGN-OFF**\n\n* Budget: £48,200, signed off by Lorna.\n\n**FINAL DELIVERY**\n\n* The execution brief is complete and accurate to the best of our knowledge.\n* Please review and confirm that all details are correct before proceeding with the shoot day.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 618,
+ "completion_tokens": 474,
+ "reasoning_tokens": 0,
+ "cost": 3.132007524324324e-05,
+ "latency": 5.768289804458618,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

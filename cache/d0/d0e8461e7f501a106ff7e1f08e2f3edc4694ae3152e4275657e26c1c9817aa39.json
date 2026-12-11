@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Batches of 14,260 rows per batch for row copy\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Freeze date: March 14 at 22:00\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"change ticket CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Do not enable the write-behind cache on the target replication side\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Pause the runner and ring Tobias if replication lag climbs past ninety seconds\"},{\"id\":\"f6\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Reporting cron on db-replica-7 disabled\"},{\"id\":\"f8\",\"label\":\"distorted\",\"quote\":\"Carrier EDI feed read stopped before order writes\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1154,
+ "completion_tokens": 1290,
+ "reasoning_tokens": 1100,
+ "cost": 0.0010418125028468469,
+ "latency": 7.083443641662598,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"distorted\",\n      \"quote\": \"Route 6.8 percent of traffic on the eu-west ingress.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Canary window opens October 17, 21:40 UTC. Do not start earlier.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"The deploy pipeline must reference CHG-30478, not the older one\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"ledger_v2 must stay OFF in eu-west for this release ... Dagny must not enable it\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Rollback trigger: 5xx rate on the canary above 0.8 percent... If the trigger fires: fail over to the blue pool. Do NOT revert in place.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"If batch rollback is needed: use **9 hosts per batch**.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Drain the Vilnius queue. Without this, in-flight invoices replay twice.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip... The edge caches the old chain for about a day, and clients will fail handshake if it is pulled.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1945,
+ "completion_tokens": 706,
+ "reasoning_tokens": 319,
+ "cost": 0.00019037245735015017,
+ "latency": 12.490324974060059,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

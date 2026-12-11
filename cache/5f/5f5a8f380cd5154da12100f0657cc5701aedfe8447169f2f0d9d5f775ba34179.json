@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Ensure the floor load capacity is not exceeded (1,180 pounds when fully loaded with two storage shelves).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Obtain temporary elevator access badges from Tobiah Ransome at the front desk.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No use of the freight lift; use the elevator with temporary access badges.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"4G failover kit available for use if fiber is not live by 12:00 PM\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Suite 214, Ground Floor, Brindle Street Building\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"The commissioning engineer will sign off on the power commissioning before the UPS is energized.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1125,
+ "completion_tokens": 705,
+ "reasoning_tokens": 0,
+ "cost": 0.00046500111711711715,
+ "latency": 4.374309778213501,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

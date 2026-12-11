@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**FENNICK & SONS KITCHENS**\n\n**PROJECT DETAILS**\n\n* Food budget: $18,450 (all-inclusive, including staffing)\n* Guest count: 137\n* Venue: Fennwick & Sons Kitchens (Idris Benlow is the on-site coordinator)\n* Final delivery date: May 25\n\n**VENUE ACCESS AND RESTRICTIONS**\n\n* Loading gate access: Idris Benlow holds the keys\n* Dock access: only Idris Benlow can authorize\n* East service door is off-limits all weekend (resealing floor)\n* Idris Benlow will lock the seating chart on May 23 (next morning)\n\n**KITCHEN AND COOKING REQUIREMENTS**\n\n* Cooking method: use induction burners, not gas\n* Cooking method: no open flame (fire marshal banned it after the 2019 wedding)\n* Cooking method: no sterno cans\n* Dairy-free pie: plate separately on its own board (no sharing utensils)\n\n**WEATHER AND EVENT CONTINGENCY**\n\n* Weather contingency: cocktail hour moves to the Linden Room if rain hits after 3 PM on Saturday\n* String quartet: north hall, 5:15 PM\n\n**PARKING AND TRANSPORTATION**\n\n* 40 parking spaces in the field, shuttle from the Pinecrest lot at 6:40\n\n**FINAL HEADCOUNT AND DEADLINES**\n\n* Final headcount deadline: May 22\n* Guest count correction: 137 (not 142)\n\n**IMPORTANT NOTES**\n\n* The florist deposit is separate and not part of the catering budget.\n* The team should be aware of the 2019 wedding's fire marshal ban on open flames.\n* The crew operations lead at Fennwick & Sons Kitchens should be aware of the parking arrangements and the shuttle schedule.\n\n**CONFIRMATION**\n\nPlease confirm receipt and understanding of this execution brief by signing and returning a copy to the project manager by May 20.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 755,
+ "completion_tokens": 418,
+ "reasoning_tokens": 0,
+ "cost": 3.182007644444445e-05,
+ "latency": 5.450701475143433,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

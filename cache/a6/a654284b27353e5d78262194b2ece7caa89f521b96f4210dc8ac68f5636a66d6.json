@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"1,870 kg per lift load. Do not double-stack pallet jacks.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Access window: 06:30 to 14:00 on 14 August. The Quillfeather service entrance locks at 14:00 sharp.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building manager Dagny Oyelaran meets the crew there and signs them in.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Block C goods lift is prohibited under all circumstances. It is out of service for cable inspection until the end of the month.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If bay 2 is occupied on arrival, use bay 4\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Destination floor: 11th floor, Quillfeather Court\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Must be returned to reception before anyone leaves the building on 14 August. It must not go on the van.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Wrap in blue moving blankets only. Do not use plastic film, which leaves residue on the glass and will be billed by the building for cleaning.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2232,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0005801413937297299,
+ "latency": 2.115952491760254,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

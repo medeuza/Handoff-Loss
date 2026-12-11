@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fallback route details\",\n      \"correct_information\": \"The fallback route is the inland route via Pennick Lane, which adds about 25 minutes to the journey. The driver needs to know in advance due to the single-track nature of Pennick Lane.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"headcount\",\n      \"correct_information\": \"The headcount for the field trip is 31 students plus 3 adults (Hollis and 2 parent helpers), not 34 students plus 3 adults.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"driver's name\",\n      \"correct_information\": \"The driver's name is Ferdinand Osei.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"phone number for the warden\",\n      \"correct_information\": \"The warden's phone number is not provided in the sheet.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"sampling kit handling\",\n      \"correct_information\": \"The sampling kit is handled by Wendell Achterberg, and the ice packs should be frozen solid, not gel-only. The sampling cooler rides in the cab, not the luggage hold.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"fallback route communication method\",\n      \"correct_information\": \"The fallback route should be communicated to the driver using the tracking app for Pennick Lane, available to Ferdinand's team.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"Year 9 group's pickup details\",\n      \"correct_information\": \"The Year 9 group uses the north gate, so the drivers must not confuse it with the main gate.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"driver's contact information\",\n      \"correct_information\": \"The driver's contact information is not provided in the sheet.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1809,
+ "completion_tokens": 418,
+ "reasoning_tokens": 0,
+ "cost": 5.2900127087087095e-05,
+ "latency": 4.712143182754517,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

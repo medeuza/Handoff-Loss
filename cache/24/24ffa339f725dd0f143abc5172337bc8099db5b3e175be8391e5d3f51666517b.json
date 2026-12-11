@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total stored material on the landing must not exceed 412 kg at any time. This limit applies to all material\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out begins Monday, 14 August, at 07:30. The skip is booked only from 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain floor tile (grey) is on purchase order PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The wet room extractor fan must not vent into the soffit.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the slab moisture reading is above 4.5 per cent, use epoxy primer instead of standard primer. If the reading is 4.5 per cent or below, use standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the wall-to-wall dimension is 1,104 mm. The earlier figure of 1,140 mm given on the call was a misreading and is incorrect. The unit order must specify 1,104 mm.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Skip lorry access is down the side of the property. The side gate must be kept unlatched and open during daytime works.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect them with plywood sheets, not cardboard. Cardboard holds moisture against the boards, and the boards have been damp before.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1752,
+ "completion_tokens": 364,
+ "reasoning_tokens": 0,
+ "cost": 0.00048792597219171174,
+ "latency": 3.0077803134918213,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

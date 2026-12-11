@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The maximum budget for the move is $18,450.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The move is scheduled for June 14, with the crew arriving at the building by 6:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The purchase order number is PO-58213.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The north loading dock is closed, and the crew must use the south loading dock instead.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the east core lift is out of service, the crew will use stairwell C on dollies instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The floor plan needs to be revised to reflect 221 workstations, not 212.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The cleaners must be out of the fourth floor before the crew starts on the Saturday.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The glass whiteboards must be wrapped in foam sheeting, not cling film.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1161,
+ "completion_tokens": 286,
+ "reasoning_tokens": 0,
+ "cost": 0.0003803259136936937,
+ "latency": 1.928462028503418,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

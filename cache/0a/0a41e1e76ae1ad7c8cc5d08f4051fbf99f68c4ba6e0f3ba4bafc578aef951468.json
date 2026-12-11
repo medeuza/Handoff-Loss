@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"the estates trailer has a 1,285 kg payload, so crates go in **two trips**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Coach leaves the college car park at **06:40**\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ask for **Ruth Abernethy-Quaye** at the gatehouse, not the duty ranger.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**No hammering on the Tarrant Beds.** Students use hand lenses and clinometers only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the lower track floods, use the upper gravel road and come in via the Lanterne lay-by\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Marek corrected this to 37 students (two late sign-ups) plus staff\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The reserve needs a **printed, signed risk form from every teacher**. They will not accept a PDF.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Everyone stays **behind the orange tape on the scree slope**, with no exceptions. This is an insurer condition after the 2019 rockfall.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1883,
+ "completion_tokens": 315,
+ "reasoning_tokens": 0,
+ "cost": 0.00047720094642594597,
+ "latency": 1.8160972595214844,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

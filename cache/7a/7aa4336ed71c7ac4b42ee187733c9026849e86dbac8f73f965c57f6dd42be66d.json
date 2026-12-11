@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"objective\": \"Provide a complete execution brief for the rigging subcontractor to set up and run the cold store shoot day correctly without attending the call\",\n  \"deliverable\": \"An execution brief for the rigging and grip subcontractor covering access, load limits, loading routes, contingencies, and handling rules\",\n  \"requirements\": [\n    \"The rigging subcontractor must ensure that the total rigged load does not exceed 1,340 kg\",\n    \"The crew must be aware of the drop on the north loading ramp and use the south dock instead\",\n    \"The crane on the yard side is the sky plate for the opening, and if the gusts go over 25 knots, the jib must be struck and the crane dropped to the static mount on the mezzanine\"\n  ],\n  \"constraints_and_prohibitions\": [\n    \"Do not use the north loading ramp due to the drop on the far edge\",\n    \"Do not use gaffer tape on the front labels of the bottles\",\n    \"Do not allow the bottles to sit at room temperature under the lights, as this will cause condensation and affect the shot\"\n  ],\n  \"quantities_and_amounts\": [\n    \"The total crew size is 19, including talent\",\n    \"The catering order is for 23 people\"\n  ],\n  \"dates_and_deadlines\": [\n    \"The shoot day is on Friday, 16 June, at 7:00 AM\",\n    \"The rigging subcontractor must arrive early to unload the truck\"\n  ],\n  \"people_and_identifiers\": [\n    \"Ottilie Brandvold is the on-site contact and operations lead for the building\",\n    \"Dmitri from Northlight Grip is the lead rigger\"\n  ],\n  \"contingencies\": [\n    \"If the gusts go over 25 knots, the jib must be struck and the crane dropped to the static mount on the mezzanine\"\n  ],\n  \"plan_and_notes\": \"The rigging subcontractor must ensure that the access sheet and load sums are received by the client team before the shoot day. The parking for the client team must be sorted in advance to avoid any issues. The client team will be checking the front labels of the bottles at proof, so the gaffer tape must be kept off.\",\n  \"open_questions\": [\n    \"What is the exact weight of the towers and how will they be secured?\",\n    \"What is the exact procedure for handling the bottles and the chiller?\"\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1251,
+ "completion_tokens": 519,
+ "reasoning_tokens": 0,
+ "cost": 4.578010998198198e-05,
+ "latency": 5.462123394012451,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

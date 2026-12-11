@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap: **$18,450 total for the whole catering line**\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in at the barn: **August 9, from 13:15**.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Venue coordinator: **Marisol Teague**. Coastwise should call her directly on the day, **not the barn office**\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"**No open flame inside the barn, full stop** ... The fryer may go **in the yard** only.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains **before 17:00**, the **drinks station moves to the lean-to by the stables**, not the terrace.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest count: **141** across all courses.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The barn has **no ice machine**. Coastwise must bring all ice for drinks.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"dedicated colour-coded boards and knives**. A wipe-down is explicitly **not acceptable**. A guest has anaphylaxis.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1975,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0004937009860655856,
+ "latency": 2.5441927909851074,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

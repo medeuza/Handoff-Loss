@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The new beam is an LVL (Laminated Veneer Lumber) with a clear span of 14 feet 9 inches.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The rough framing must be signed off before the city inspector arrives on Thursday, April 17.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The permit number for the inspection is BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The flooring crew must not drill into the cast iron stack on the north wall, which is the main drain.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter on the slab reads above 3.8 percent, the epoxy primer must be used instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The joists are to be installed at 12 inches on center, not 16 inches.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The trailer must be parked on the cul-de-sac side, not the driveway.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The oak flooring crew must leave a half-inch expansion gap at every wall to accommodate for the oak's swelling in summer.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1468,
+ "completion_tokens": 318,
+ "reasoning_tokens": 0,
+ "cost": 0.0004107057866781983,
+ "latency": 1.8757362365722656,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

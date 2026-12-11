@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Combined grip and lighting load on the service freight elevator must stay under its 1,180 kg rating.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"no truck runs on the ring road from 18:00 on Saturday, May 3\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Use client purchase order PO-77812 for every line on the Hollin Ridge invoice, including the van rental; do not use the old February PO.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Ballast bags must not go on the freight lift at all.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Northgate yard cannot release carts by Wednesday, pull the full cart allocation from Ferris Street yard.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Package the grip list at fourteen C-stands (corrected from twelve).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Stage and deliver grip cases through the north door of the Quarry Lane warehouse; the east dock door jams.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Set C-stands upright during handling and placement, never laid flat, to protect the sealed epoxy floor.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2075,
+ "completion_tokens": 314,
+ "reasoning_tokens": 0,
+ "cost": 0.0005082210209484685,
+ "latency": 2.1059300899505615,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

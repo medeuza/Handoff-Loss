@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date and time for the setup on Friday, April 18\",\n      \"correct_information\": \"Setup is the Friday before, but the exact date and time is not specified in the final deliverable.\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"The number of guests for the tasting window\",\n      \"correct_information\": \"The correct number of guests is 240, not 260, as stated in the client material.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the Brightwater pop-up tent\",\n      \"correct_information\": \"The reason for not using the Brightwater pop-up tent is that it is not flame rated for indoor use, as stated in the client material.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The exact date and time for Ansel's flight to Calgary\",\n      \"correct_information\": \"Ansel's flight to Calgary is number 4471 on Thursday, but the exact date and time is not specified in the final deliverable.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the freight lift\",\n      \"correct_information\": \"The reason for not using the freight lift is that the crew should bring their own carts to avoid parking challenges on Pell Street, as stated in the client material.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The loading dock code\",\n      \"correct_information\": \"The loading dock code is locked, and Ansel will send it to the group separately, as stated in the client material.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for not using the old banner draft\",\n      \"correct_information\": \"The reason for not using the old banner draft is that it is dead, as stated in the client material.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"The reason for Teodor's lateness\",\n      \"correct_information\": \"The reason for Teodor's lateness is that his dog ate a sock, as stated in the client material.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1581,
+ "completion_tokens": 469,
+ "reasoning_tokens": 0,
+ "cost": 5.0380121033033045e-05,
+ "latency": 5.504005432128906,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Porto customer timing in Section 5 is internally inconsistent. It says the dashboard update should not go out 'before October 20' and then says 'the earliest allowed date is after the 20th.'\", \"correct_information\": \"Pippa asked whether the Porto customer can be told after the twentieth at the earliest. The brief should state one clear rule: the note may go out only after the 20th, with no earlier send.\"}, {\"kind\": \"missing\", \"what\": \"The prohibition on booking the seven-seat room, which is reserved for the vendor call and must not be taken by anyone.\", \"correct_information\": \"The seven-seat room is booked for the vendor call. Nobody should grab it.\"}, {\"kind\": \"missing\", \"what\": \"Ludmila's request that the release notes be trimmed to fourteen pages, and the note that the release notes may slip a bit.\", \"correct_information\": \"Sales (Ludmila) wants the release notes trimmed to fourteen pages. The release notes may slip without blocking the release.\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 3028,
+ "completion_tokens": 1934,
+ "reasoning_tokens": 1587,
+ "cost": 0.0012698030505705709,
+ "latency": 9.065627574920654,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

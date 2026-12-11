@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Skip maximum load: 1,180 kg per load.\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"access window closes at 14:40 on Thursday 9 October\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Key holder: Dorota Vellacott holds the spare key. Collect keys from her, not the letting agent\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"No hot works in the loft (no torches, grinders, or hot knives). Cold cutting only in the loft.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"If the asbestos lab result is positive: stop work and contact the surveyor (Hamish) before anything touches the ceiling.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Wet room floor fall is 1:60 toward the drain (corrected from 1:80\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"tower to be erected from the north side because the lane is one-way\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"Cast-iron radiators: do NOT scrap. Bag, label, and store in the garage; do NOT put in skip. Reason: listed building consent requires them to be reinstated\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1729,
+ "completion_tokens": 278,
+ "reasoning_tokens": 0,
+ "cost": 0.0004687661261621622,
+ "latency": 2.0136525630950928,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Rack weight: 1,180 lb fully loaded (rack plus two storage shelves).\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Window: Thursday, 18 September, starting 05:30.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Tobiah Ransome, front desk, issues temporary badges.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift: Do NOT use it.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Fallback: if fiber isn't live by 12:00, switch to the 4G failover kit.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Suite 214, ground floor. Ansel corrected the earlier \\\"412\\\" on the call; ... Use 214 only.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Crew must arrive with photo ID and will be asked to sign the sign-in sheet.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"UPS must stay de-energised until the commissioning engineer signs off, because ... energising early voids the warranty.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1925,
+ "completion_tokens": 802,
+ "reasoning_tokens": 444,
+ "cost": 0.000296750712912913,
+ "latency": 2.29510235786438,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

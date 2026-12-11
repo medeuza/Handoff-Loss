@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450 including delivery and the anti-vibration kit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Install deadline: 14 March. Tobias said there is no slipping on this date.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-77812 (raised by Dagny in January; sent to Vanterpool on 19 Feb)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift. The crate won't make the turn\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if 3.14 isn't ready, stage in room 0.07 and move it to 3.14 once facilities signs off.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Delivery point: loading bay 6, back of Building C. ... Bay 4 was the original, but it's being resurfaced this month.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Crate must stay upright at all times, including during offloading. It must not be laid on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Anti-vibration pads go under the feet before levelling, or the rotor imbalance alarm will trip on every run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1477,
+ "completion_tokens": 330,
+ "reasoning_tokens": 0,
+ "cost": 0.00046150610872072083,
+ "latency": 2.59317946434021,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "```json\n{\"issues\": [\n{\"kind\": \"incorrect\", \"what\": \"Item 4 in the blocking box says the rollback retention window is not stated in the source material.\", \"correct_information\": \"The source states the old snapshot is kept for 96 hours after cutover. Tobias first said 72 hours, then corrected it to 96 hours. Pooja changed it on Friday because of the audit, so 96 hours is the correct value.\"},\n{\"kind\": \"missing\", \"what\": \"Rollback method: the source says the rollback is to fall back to the old snapshot.\", \"correct_information\": \"Rollback is the old snapshot. It is kept for 96 hours after cutover so the team can fall back.\"},\n{\"kind\": \"incorrect\", \"what\": \"Item 10 says replication lag thresholds are not defined.\", \"correct_information\": \"The source defines the threshold: if replication lag climbs past 90 seconds, pause the runner and ring Tobias immediately rather than waiting.\"},\n{\"kind\": \"missing\", \"what\": \"Escalation action for replication lag: pause the runner and call Tobias.\", \"correct_information\": \"If replication lag exceeds 90 seconds, pause the runner and call Tobias at once. Do not wait.\"},\n{\"kind\": \"missing\", \"what\": \"Prohibition: do not enable the write-behind cache on the target.\", \"correct_information\": \"Never enable the write-behind cache on the target. A previous run enabled it, it consumed a whole batch, and the team spent a night reconciling the data.\"},\n{\"kind\": \"missing\", \"what\": \"Required step: disable the reporting cron on db-replica-7 before the copy starts.\", \"correct_information\": \"The reporting cron on db-replica-7 must be disabled first. If it stays running, it holds locks on the copy and the runner stalls.\"},\n{\"kind\": \"missing\", \"what\": \"Sequencing",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 2691,
+ "completion_tokens": 2500,
+ "reasoning_tokens": 1901,
+ "cost": 0.0015191036494894895,
+ "latency": 11.377489566802979,
+ "finish_reason": "length",
+ "provider": "Anthropic",
+ "cached": false
+}

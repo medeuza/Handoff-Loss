@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Run the migration in the loader at chunk size 4,217\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window: 9 Nov, 22:00 to 04:00 (next day)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Vendor: Quill Data. Contact: Anneliese Thorvaldsen (on bridge)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Checksums: **never** use `--no-checksum` on `ledgerload`.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Above this during copy: pause sync, put Harrowgate node read-only, hold until recovery. Do not push through.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Snapshot retention: **31 days** (not 21; the plan and any copied text must be corrected)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"NFC normalisation on Lisbon branch customer address column is run and verified\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pause the nightly reconciliation cron on the old box. This must happen first, because it writes to the same tables as the migration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2366,
+ "completion_tokens": 312,
+ "reasoning_tokens": 0,
+ "cost": 0.0005549161331286488,
+ "latency": 2.3087713718414307,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

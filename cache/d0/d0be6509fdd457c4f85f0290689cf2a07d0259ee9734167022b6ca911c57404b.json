@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Total catering budget: $23,680 (after gratuity)\"},{\"id\":\"f2\",\"label\":\"missing\",\"quote\":\"\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"PO number: PO-77812 (to be included on every invoice)\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"No trucks should use the Calder Street gate (due to council work)\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"Covered tent on the south lawn to be used in case of rain (not the pergola)\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Halal dinners: 29\"},{\"id\":\"f7\",\"label\":\"partial\",\"quote\":\"Gluten-free trays need separate labeling\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Sprung timber floor in the Orchard Room (no plastic pallets, as they scratch the floor)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1174,
+ "completion_tokens": 2868,
+ "reasoning_tokens": 2665,
+ "cost": 0.0019003161653131533,
+ "latency": 15.436947584152222,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

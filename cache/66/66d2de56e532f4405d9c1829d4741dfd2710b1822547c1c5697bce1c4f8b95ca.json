@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue spend is capped at $18,450 including the deposit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount is due to you by Thursday 16 October. This is firm, as kitchen orders depend on it. No exceptions.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The deposit is to be raised against **PO-77812**. The reference must appear on the invoice\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use Kestrel Annex for any session that needs a projector.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Lakeside terrace, with the Orangery as the rain backup. Please brief waiting staff on the rain move to the Orangery **before the first course is served**\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Coach departs **07:45 on 21 October** from Paddington Yard.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The only wheelchair-accessible minibus with lift that the shuttle firm has free that week is the one available. Anyone who needs it must contact Dagmar Ostrowski directly.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Please serve these from an insulated trolley, not an open tray. Direct sun reaches the terrace from around noon.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1806,
+ "completion_tokens": 335,
+ "reasoning_tokens": 0,
+ "cost": 0.00047769594761513527,
+ "latency": 2.8296968936920166,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

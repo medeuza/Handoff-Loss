@@ -1,0 +1,12 @@
+{
+ "text": "**Cutover Execution Runbook for On-Call Database Administrator**\n\n**Change Record:** CHG-40913\n\n**Cutover Window:** Thursday, April 17, 02:30\n\n**Objective:** Execute the cutover from the legacy orders database to the new Postgres cluster without any data inconsistencies or errors.\n\n**Pre-Cutover Tasks:**\n\n1. Verify the replication lag is under 38 seconds. If it is not, do not proceed with the cutover.\n2. Lock the sequence table (invoice_seq) to prevent finance ETL from reading it during the copy.\n3. Disable the nightly reindex job on the billing cluster to prevent it from interfering with the cutover.\n4. Run a final VACUUM on the orders_archive table to ensure it is in a consistent state.\n\n**Cutover Execution:**\n\n1. Start the copy process from the legacy orders database to the new Postgres cluster.\n2. Monitor the copy process and ensure it completes successfully.\n3. Verify the checksum on the staging copy. If it fails, restore from the 03:00 snapshot and rerun the copy.\n\n**Post-Cutover Tasks:**\n\n1. Verify the data is consistent and the copy was successful.\n2. Update the runbook with the new information and remove any outdated notes.\n3. Notify the team and stakeholders of the successful cutover.\n\n**Critical Tasks:**\n\n* Do not run VACUUM FULL on the orders_archive table during the window.\n* Do not patch rows by hand if the checksum fails on staging. Restore from the 03:00 snapshot and rerun the copy.\n\n**Error Handling:**\n\n* If the replication lag is not under 38 seconds, do not proceed with the cutover.\n* If the checksum fails on staging, restore from the 03:00 snapshot and rerun the copy.\n\n**Additional Notes:**\n\n* The spare disk is a 2 TB drive in cage 14. It is not expected to be needed, but it is available if required.\n* The consultant's invoice is $9,200. It is a separate matter and should not be confused with the cutover.\n\n**Responsible Person:** On-call Database Administrator\n\n**Review and Approval:** This runbook has been reviewed and approved by the relevant stakeholders.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1995,
+ "completion_tokens": 475,
+ "reasoning_tokens": 0,
+ "cost": 5.890014150150152e-05,
+ "latency": 4.2191619873046875,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

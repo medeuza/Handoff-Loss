@@ -1,0 +1,12 @@
+{
+ "text": "{\"objective\": \"Create a cutover runbook for the on-call contractor to execute during the migration window without contacting the engineering team.\", \"deliverable\": \"Execution runbook for the on-call contractor covering the ledger-svc cutover\", \"requirements\": [\"The runbook must be completed by Wednesday evening for Marisol to review\", \"The runbook must be executed by the on-call contractor without contacting the engineering team\", \"The runbook must cover the ledger-svc cutover\"], \"constraints_and_prohibitions\": [\"Do not use the blue-green switch on the Fenwick cluster\", \"Do not deploy the 4.11.2 build, only 4.11.3 is approved\"], \"quantities_and_amounts\": [\"2,317 requests per second throughput cap during cutover\"], \"dates_and_deadlines\": [\"Cutover window: Thursday, 21:40 UTC\", \"Standup: Thursday, 08:30 local\", \"Backup job runs: 02:15\", \"Status banner goes out: Wednesday, noon\"], \"people_and_identifiers\": [\"Marisol Quaye, on-call operations contractor, Tallowmere Logistics\", \"Dmitri Oyelaran, lead engineer\", \"Benedetta Kisimbi, engineer\", \"Priyanka Halloran-Sato, lead engineer\"], \"contingencies\": [\"If p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward\", \"Drain the retry queue before the first write lands\"], \"plan_and_notes\": \"The runbook must be executed in the following order: 1) Drain the retry queue, 2) Pause the nightly reconciliation job, 3) Perform the cutover, 4) Monitor the p99 latency and fail back to the warm standby if necessary\", \"open_questions\": [\"Where are the old rollback notes stored?\", \"Is the Harrow Lane apartments' new fibre link related to the migration?\"]}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1309,
+ "completion_tokens": 411,
+ "reasoning_tokens": 0,
+ "cost": 4.26201023903904e-05,
+ "latency": 3.716620445251465,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

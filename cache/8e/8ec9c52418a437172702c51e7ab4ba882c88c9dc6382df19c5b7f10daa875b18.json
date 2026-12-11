@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget cap: $18,450, including delivery and the anti-vibration kit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Install deadline: 14 March. This is fixed and non-negotiable. The centrifuge must be installed before the grant reporting window opens\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east freight lift. The crate will not clear the turn.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Room 3.14 is not signed off as ready: deliver to staging room 0.07.\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"Delivery point: loading bay 6, rear of Building C.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The crate must remain upright at all times during offloading and transport. Never lay it on its side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The anti-vibration pads are included in the kit and must go under the feet before levelling. Skipping this trips the rotor imbalance alarm on every run.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1658,
+ "completion_tokens": 306,
+ "reasoning_tokens": 0,
+ "cost": 0.0004755311424144145,
+ "latency": 3.096219062805176,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

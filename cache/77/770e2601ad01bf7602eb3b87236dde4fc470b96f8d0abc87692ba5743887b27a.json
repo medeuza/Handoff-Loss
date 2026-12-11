@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**EVENT DETAILS**\n\n* Event Name: Pell-Adeyemi Wedding\n* Event Type: Wedding\n* Date: Saturday, June 17\n* Time: Ceremony starts at 9:40 am, cocktail hour to be confirmed\n* Location: Wrenfield Manor\n\n**FINAL HEADCOUNT AND LINEN REQUIREMENTS**\n\n* Final Headcount: 187 guests\n* Linen Requirement: 71 tablecloths\n\n**MENU AND SERVICE DETAILS**\n\n* Final Menu Sign-off Deadline: June 14\n* Invoice Reference: PO-77812 (Please quote this on all communications with the couple's side)\n* Lamb Quantity: 30 portions (separate course)\n* Scallops Handling: Keep on ice in trays, not in the walk-in due to door seal leak\n* Cake Cutting Time: 9:40 am\n\n**CONTINGENCY PLANS**\n\n* Rain Plan: If ceremony is forced indoors, move cocktail hour to the Larkspur Room (seats up to 120) at 10:30 am\n* Marquee Usage: Marquee stays for dinner regardless of weather\n\n**ACCESS AND HANDLING REQUIREMENTS**\n\n* Florist Requirements: 42 buckets of peonies, loading bay access from 7 am\n* Service Elevator Usage: Do not use for hot pans, use west stairs with trolley instead\n* Service Elevator Inspection Certificate: Only covers passengers, not hot pans\n\n**GENERATOR SUPPLY**\n\n* Generator Supply: 63-amp (Note: This is overkill for the event, but please have it on standby)\n\n**CONFIRMATION AND CONTACT**\n\n* Please confirm receipt of this execution brief and any questions or concerns to Delphine Achterberg, Events Coordinator, Wrenfield Manor (phone: 01234 567890, email: [delphine.achterberg@wrenfieldmanor.com](mailto:delphine.achterberg@wrenfieldmanor.com))\n\n**IMPORTANT NOTES**\n\n* The event is a wedding, and the catering vendor should be aware of the rain plan and marquee usage.\n* The scallops must be handled with care, kept on ice in trays, not in the walk-in due to the door seal leak.\n* The cake will be cut at 9:40 am.\n* The generator supply is not necessary for the event, but please have it on standby.\n* The florist will need the loading bay from 7 am and will bring 42 buckets of peonies.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 921,
+ "completion_tokens": 528,
+ "reasoning_tokens": 0,
+ "cost": 3.9540094990990996e-05,
+ "latency": 4.901239395141602,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

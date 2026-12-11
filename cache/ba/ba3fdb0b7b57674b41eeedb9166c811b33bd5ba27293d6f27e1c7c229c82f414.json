@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap: $18,450 all in, including service charge.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount due to Dariusz by March 14 (firm).\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order reference: PO-77812. Must appear on every invoice and every email to Brightwater Table.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not book the Heron Room. Its ceiling projector failed in January and there is no spare.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains on Saturday, move dinner to the covered pavilion.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 guests (corrected from 34; latest value applies)\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Coach must have a wheelchair ramp for one attendee. Confirm with the coach company before Friday.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Print on paper. Do not rely on the app; there is no phone signal past the gate.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2067,
+ "completion_tokens": 290,
+ "reasoning_tokens": 0,
+ "cost": 0.0004910609797232434,
+ "latency": 2.24613618850708,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

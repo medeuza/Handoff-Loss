@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget: $18,450 (food, staffing, and rentals)\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"The final headcount and menu must be confirmed with Idris Benlow by May 22.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Idris Benlow (on-site coordinator)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The east service door is off-limits due to resealing the floor.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In the event of rain, the cocktail hour will be moved to the Linden Room.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Guest Count: 137 guests\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dairy-free pie station must be set up with a separate board and utensils to avoid cross-contamination.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Induction burners are required for all cooking. No open flames or gas stoves are permitted.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1186,
+ "completion_tokens": 271,
+ "reasoning_tokens": 0,
+ "cost": 0.00037455089981981997,
+ "latency": 1.9174911975860596,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

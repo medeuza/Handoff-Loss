@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"maximum 387 kg per bay. Storage racks must stay within this.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Crew access starts: 14 August\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Building office reference: PRM-40619 (quote on every inspection call)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The rear crawlspace hatch is prohibited for access and material movement, with no exceptions\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"$8,695 (corrected from $9,275, which was a client misread; this is the figure to use)\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"must be shut in the laundry room during all deliveries\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Zip-wall across the stairwell landing before demolition, because the upstairs return vent is open and the nursery is sealed\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1597,
+ "completion_tokens": 715,
+ "reasoning_tokens": 385,
+ "cost": 0.0002586006212612613,
+ "latency": 4.337892055511475,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

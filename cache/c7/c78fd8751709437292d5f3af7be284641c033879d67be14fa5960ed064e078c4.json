@@ -1,0 +1,12 @@
+{
+ "text": "Here's the handoff message to the planner:\n\n\"Hi Planner,\n\nI've summarized the logistics chat into a set of key points for the operations brief. Please review and confirm the details before passing on to the writer.\n\n**Key Points:**\n\n* Budget: €14,620 including VAT for venue and AV\n* Room block: 112 rooms confirmed (awaiting confirmation)\n* Catering:\n\t+ Cake order: Bechyně bakery, PO-3390\n\t+ Invoicing: Split by session day\n\t+ Vegan options: 8 options (updated from 6)\n* Site access:\n\t+ Parking lot 7 closed for resurfacing until 20th\n\t+ Freight lift not to be used for AV cases\n* AV setup:\n\t+ Projector in Room 2.07 temperamental; use spare from AV store on floor 1 if fails\n\t+ Lectern mic: plug through grey DI box to avoid hum\n* Headcount and seating:\n\t+ Plenary room: 41 guests (not 38)\n\t+ Coffee break count: around 90 (awaiting update)\n* Other:\n\t+ Shuttle: leaves at 07:45\n\t+ Printed programmes: ready by Wednesday lunch\n\t+ Recording consent forms: separate thread\n\t+ Deposit transfer: Thursday (before bank closes early)\n\t+ Final headcount: reach hotel by Friday 17 October, 16:00 (hard cutoff)\n\nPlease review and confirm these details before passing on to the writer. If you have any questions or concerns, feel free to reach out.\n\nBest, Intake Analyst\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1442,
+ "completion_tokens": 332,
+ "reasoning_tokens": 0,
+ "cost": 4.21201011891892e-05,
+ "latency": 4.502916097640991,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"46 pupils confirmed, with 4 vegetarian packed lunches required\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book the coach by 12 October\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO numbers for coach hire (44921)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to Hollin Quarry visitor centre if rain chance exceeds 60% on the Thursday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"1 adult per 8 pupils (not 12) for Year 9, with 6 adults required for 46 pupils\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"clear polycarbonate goggles for pupils chipping samples\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1052,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.00032604078327927926,
+ "latency": 2.8304061889648438,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

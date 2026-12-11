@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"partial\",\n      \"quote\": \"Capacity: 212 guests (confirmed as of February 4, 2025)\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Deadline: March 14, 2025, at 5:00 p.m.; Notification: Inform Ilse Vandermeulen ... by this deadline (for kitchen planning purposes)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"partial\",\n      \"quote\": \"On-site contact: Ilse Vandermeulen (direct line in the shared folder)\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Catering Delivery: Use the service entrance on Quay Lane, not the north loading dock\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue: Kelp Room\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Wifi: Do not include the password in the printed programme\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Consent forms: Store in the locked cabinet in the registration office (not on the shared drive); Participant data: Ensure it is not stored on shared systems (as per ethics board guidelines)\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1350,
+ "completion_tokens": 950,
+ "reasoning_tokens": 640,
+ "cost": 0.00046350111351351354,
+ "latency": 5.039385557174683,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

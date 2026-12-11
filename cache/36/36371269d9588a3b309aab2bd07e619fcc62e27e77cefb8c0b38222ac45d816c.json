@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Catering budget cap: $18,450 total for the whole catering line.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Load-in at the barn: August 9, from 13:15.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Teague, venue coordinator. This is your single on-the-day contact and the key holder.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No open flame inside the barn. ... Frying: Permitted only with a propane fryer in the yard.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains before 17:00 on the day: Move the drinks station into the lean-to by the stables instead of the terrace.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plan all cooking and prep for 141 guests across all courses.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Bring all ice for drinks. The barn has no ice machine.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The bride's nephew has anaphylaxis. Set up a fully separate nut-free station with dedicated, colour-coded boards and knives\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2222,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.0005291760712908109,
+ "latency": 2.090259552001953,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

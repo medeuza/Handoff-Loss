@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The rack weight is 1,180 pounds, including the two storage shelves.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the cutover window is Thursday, September 18, starting at 5:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The temporary badges for the installation crew will be issued by Tobiah Ransome at the front desk.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The installation crew must not use the freight lift in the Brindle building.\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"located in Suite 214 on the ground floor of the Brindle Street building\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Ansel, is strict about the sign-in sheet, so the installation crew should arrive with identification\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"must not energize the UPS until the commissioning engineer signs off\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1574,
+ "completion_tokens": 267,
+ "reasoning_tokens": 0,
+ "cost": 0.0003945357478313514,
+ "latency": 2.7492222785949707,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

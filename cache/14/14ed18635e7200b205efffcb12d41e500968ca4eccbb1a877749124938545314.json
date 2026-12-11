@@ -1,0 +1,12 @@
+{
+ "text": "**CUTOVER EXECUTION BRIEF**\n\n**Change Ticket:** CHG-40917\n\n**Freeze Date:** March 14 at 22:00\n\n**Rollback:** Utilize the 96-hour old snapshot for rollback purposes.\n\n**Reporting Cron:** Disable the reporting cron on db-replica-7 before cutover to prevent lock contention.\n\n**Write-behind Cache:** Do not enable the write-behind cache on the target database during cutover.\n\n**Carrier EDI Feed:** Stop all order writes before the carrier EDI feed reads to prevent partial file reads.\n\n**Replication Lag:** If replication lag climbs past 90 seconds, pause the runner and contact Tobias for assistance.\n\n**Night Shift Actions:**\n\n1. Confirm the freeze date and time with Marisol to ensure truck operations are not impacted.\n2. Run the row copy in batches of 14,260 rows per batch to maintain staging writes under the agreed storage limits.\n3. Utilize the existing connection pool of 48 to minimize app server impact.\n4. Disable the reporting cron on db-replica-7 before cutover.\n5. Do not enable the write-behind cache on the target database during cutover.\n6. Stop all order writes before the carrier EDI feed reads to prevent partial file reads.\n7. Monitor replication lag and pause the runner if it exceeds 90 seconds.\n8. If any issues arise, contact Tobias for assistance.\n\n**Night Shift Deliverables:**\n\n1. Complete the cutover execution by 23:00 on March 14.\n2. Provide a detailed report of any issues encountered during the cutover process.\n\n**Night Shift Contact:**\n\nTobias (primary contact)\nKestrel Dock Logistics (night shift lead)",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 955,
+ "completion_tokens": 361,
+ "reasoning_tokens": 0,
+ "cost": 3.354008057657658e-05,
+ "latency": 8.228733777999878,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

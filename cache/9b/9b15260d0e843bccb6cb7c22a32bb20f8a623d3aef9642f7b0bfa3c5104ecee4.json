@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Rooftop deck load limit is 860 kg for the whole terrace, including stage and speaker stacks\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"All rooftop installation must be completed by 17 September\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Quote PO-64017 on every freight delivery slip\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"No open-flame heaters on the terrace (banned after fire inspection)\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"if the forecast shows over 40% chance of rain after 15:00 on launch day, move the tasting to the atrium\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Vinho Verde tasting seats 40 guests on the terrace\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Nothing goes to print until Tomasz Bielecki has signed the Portuguese proofs\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"the ice bath kit must be light\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2043,
+ "completion_tokens": 857,
+ "reasoning_tokens": 520,
+ "cost": 0.00022154953224984986,
+ "latency": 14.78282380104065,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

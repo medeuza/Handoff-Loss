@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Crate gross weight: 1,140 kg, on a standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Truck at annex gate by 09:40, 14 November (hard deadline)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Purchase order: PO-30517\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not use freight lift B under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Facilities does not answer by 07:30 on delivery day: call security desk extension 4418 and identify the call as the Oakhaven delivery. Do not wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Annex loading door clearance: 2.95 m. This was revised down from an earlier stated 3.2 m\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Before the crate is moved or opened, the driver photographs the tamper seal at the gate and records the seal number\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The internal sensor cartridge is tilt sensitive. Tipping can cause loss of calibration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2083,
+ "completion_tokens": 306,
+ "reasoning_tokens": 0,
+ "cost": 0.0005042610114349551,
+ "latency": 2.8942060470581055,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

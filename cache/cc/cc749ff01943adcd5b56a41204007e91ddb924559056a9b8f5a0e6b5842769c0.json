@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Skip maximum 1,180 kg per load.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Access window closes 14:40, Thursday 9 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Keys are collected from Dorota Vellacott, not the letting agent.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"No hot works in the loft, of any kind. ... Cold cutting only in the loft.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the result is positive, stop work on that ceiling immediately and contact the surveyor, Hamish.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wet room floor fall is 1:60 toward the drain. This corrects the earlier 1:80 figure\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Scaffold erected from the north side (one-way lane).\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cast-iron radiators do not go in the skip. ... Bag, label, and store in the garage. Listed building consent requires reinstatement\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1885,
+ "completion_tokens": 296,
+ "reasoning_tokens": 0,
+ "cost": 0.0005063862165405407,
+ "latency": 2.3357558250427246,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

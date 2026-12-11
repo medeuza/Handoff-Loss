@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"First step: 4.7 percent of checkout traffic (no change)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Window opens: Thursday at 02:40 UTC (no change)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Change ID: CHG-58203 (no change)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Routing: Do not route through eu-west-tmp (no change)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If settlement queue depth > 900 messages, drain to secondary queue instead of rolling back (no change)\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Batch size: 18 hosts per batch (no change)\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Hold for up to 20 minutes before advancing (no change)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1149,
+ "completion_tokens": 251,
+ "reasoning_tokens": 0,
+ "cost": 0.0003138505539935135,
+ "latency": 2.0354340076446533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

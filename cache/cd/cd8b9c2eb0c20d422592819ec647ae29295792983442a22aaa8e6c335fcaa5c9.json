@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sensor gantry installed weight confirmed at or below 1,340 kg per bay\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live / cutover target: **Thursday 9 October**, with cutover complete before the morning shift starts.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site lead / keys / access | Bronwen Achterberg (Quillfeather facilities) | All access routed through her\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"confirm Freight Elevator B is out of use\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gate 4 badge reader offline | Medium / Low | Loading Office paper log as fallback\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Install window opens: **Monday 21 September** (use 21, not 14; the 14th was an error corrected by Imke).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Dock scales recalibrated** before the first pallet goes on. Owner: Lorcan (said he'd chase). Without this, system weights are wrong from day one.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Pallet carts restricted to east aisle throughout.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2307,
+ "completion_tokens": 321,
+ "reasoning_tokens": 0,
+ "cost": 0.0005511211240115315,
+ "latency": 5.427451133728027,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

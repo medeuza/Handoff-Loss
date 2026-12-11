@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Sampling spend capped at $18,450 for the whole day.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Saturday, April 19 ... DOORS OPEN: 9:15 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Provided by Frostline Rental. Purchase order number: PO-77812. Give to dock staff\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the Brightwater pop-up tent from the Denver event.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the fire marshal caps occupancy, move the tasting to the courtyard tent. Inform the crew over the radio first.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"HEADCOUNT: 240 guests for the tasting window\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"SAMPLE FRIDGE: Located by the north loading door. Temperature must remain under 4 degrees Celsius the whole day. Check thermometer every hour.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Visible at all times inside the hall. Venue insurer requires visible badges for head count log.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1144,
+ "completion_tokens": 295,
+ "reasoning_tokens": 0,
+ "cost": 0.0003420656217772973,
+ "latency": 2.010866641998291,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

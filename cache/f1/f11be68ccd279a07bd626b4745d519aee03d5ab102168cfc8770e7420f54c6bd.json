@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Plan the full food service (menu, staffing, plating, rentals) to a single all-in food budget of $18,450\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Submit the final headcount to Idris Benlow by May 22; he locks the seating chart the next morning.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Idris Benlow: on-site venue coordinator; holds loading-gate keys; owns dock access\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not use the east service door at any time over the weekend\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If rain begins after 3 p.m. Saturday: move cocktail hour to the Linden Room, courtyard out\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Plan for 137 guests; treat 142 as superseded.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Prepare a separate dairy-free pie plated on its own board, with dedicated utensils that never touch dairy items.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Use induction burners for all hot holding and cooking inside the mill; no gas and no sterno.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2326,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "cost": 0.000587731411963964,
+ "latency": 3.0194098949432373,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

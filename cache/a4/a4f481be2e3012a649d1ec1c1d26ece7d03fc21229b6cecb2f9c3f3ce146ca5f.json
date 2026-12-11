@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name and contact details of Yusuf, the gaffer\",\n      \"correct_information\": \"Yusuf's name and contact details should be included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the parking for the client team\",\n      \"correct_information\": \"the parking for the client team should be sorted in advance to avoid any issues, as mentioned in the client material\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the garage in Headingley where Yusuf's car is being taken for the MOT\",\n      \"correct_information\": \"the name and address of the garage should be included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date and time of the skip collection\",\n      \"correct_information\": \"the skip collection will be at 8:30 AM on Friday, as mentioned in the client material\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the name and contact details of Ottilie Brandvold, the building's operations lead\",\n      \"correct_information\": \"Ottilie Brandvold's name and contact details should be included in the execution brief\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the budget for the shoot\",\n      \"correct_information\": \"the budget for the shoot is £48,200, which has been signed off by Lorna, as mentioned in the client material\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for Yusuf's skepticism about the MOT being done on time\",\n      \"correct_information\": \"Yusuf is skeptical about the MOT being done on time because the garage in Headingley said Thursday, but Yusuf will believe it when he sees it, as mentioned in the client material\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1952,
+ "completion_tokens": 412,
+ "reasoning_tokens": 0,
+ "cost": 5.552013338138139e-05,
+ "latency": 4.562535285949707,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

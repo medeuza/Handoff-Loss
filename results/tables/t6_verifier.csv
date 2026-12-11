@@ -1,0 +1,7 @@
+model,condition,recall before %,recall after %,repaired (of lost) %,regressed (of kept) %,issues / run,runs revised %,extra tokens,extra $ /100 scen
+haiku,Single + verifier,96.9,97.9,33.3,0.0,7.62,100.0,9582,0.214
+haiku,Free text + verifier,88.0,94.3,58.7,0.9,10.15,97.9,11345,0.261
+haiku,Fact ledger + verifier,93.8,97.4,66.7,0.6,8.31,100.0,11764,0.268
+llama8b,Single + verifier,66.1,71.9,23.8,3.5,9.79,95.8,4114,0.011
+llama8b,Free text + verifier,48.7,54.9,20.3,8.6,10.96,95.8,4332,0.012
+llama8b,Fact ledger + verifier,58.3,63.0,18.1,4.9,9.65,89.6,4377,0.012

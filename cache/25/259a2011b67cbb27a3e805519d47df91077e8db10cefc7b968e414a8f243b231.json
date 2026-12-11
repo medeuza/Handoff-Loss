@@ -1,0 +1,12 @@
+{
+ "text": "**Intake Notes**\n\n* Event: Krumlov sediment workshop at the Tábor campus, 3 to 5 November\n* Key constraints:\n\t+ Budget: €14,620 including VAT (grant cap)\n\t+ Room block: 112 rooms (still pending confirmation from the hotel)\n\t+ Catering: cake order with Bechyně bakery (PO-3390), payment method unknown\n\t+ Site access: parking lot 7 closed for resurfacing until 20th\n\t+ AV setup: projector in room 2.07 temperamental, swap in spare from AV store on floor one if fails\n\t+ Headcount and seating:\n\t\t- Plenary room: 41 guests (not 38, as previously noted)\n\t\t- Coffee break count: around 90 (previously 90, but may have changed after Brno group dropped out)\n\t+ Logistics:\n\t\t- Speakers from Lyon arriving by coach (detour)\n\t\t- Garden reception cancelled due to rain forecast\n\t\t- Tea urn from last year may not work (leaked)\n\t\t- Vegan options increased from 6 to 8 after registration update\n\t\t- AV cases should not be loaded into freight lift (doors too narrow)\n\t\t- Stage crew may have trolley from 2019 (ask them)\n\t\t- Lectern mic should be plugged through grey DI box (to avoid hum ruining recording)\n\t\t- Sound engineer in Ostrava unresponsive since Thursday\n\t\t- Old Kyocera printer at sign-in desk should be ignored (new one being brought)\n\t\t- Recording consent forms with registrar (separate thread)\n\t\t- Lunch menu for Thursday still open (ask about gluten-free trays for 12)\n\t\t- Final headcount must reach hotel by Friday 17 October, 16:00 (hard cutoff)\n\t\t- Deposit transfer needs to be done by Thursday (bank closes early)\n\t\t- Bus from Prague Main booked for 13 seats (worth noting, but not action required)\n* Contacts:\n\t+ Dagny Pelikánová (campus facilities office) - first point of contact on site\n\t+ Ondřej Vacek (lead organizer)\n\t+ Ilse Marrowby (logistics coordinator)\n\t+ Tomáš Brejcha (vendor contact)\n\n**Handoff to Planning**\n\nIlse, I've taken notes on the key constraints and logistics for the Krumlov sediment workshop. I'll review and summarize these points in the planning step to ensure we have a clear operations brief for the venue and logistics vendors. Please let me know if you'd like me to add or clarify anything.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1421,
+ "completion_tokens": 551,
+ "reasoning_tokens": 0,
+ "cost": 5.046012122522523e-05,
+ "latency": 6.2085487842559814,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

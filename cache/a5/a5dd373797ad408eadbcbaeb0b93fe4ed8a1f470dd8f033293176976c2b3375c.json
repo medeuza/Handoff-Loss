@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The crate gross weight is 1,140 kg, on a standard euro pallet.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The truck must be at the site gate on 14 November, before 09:40.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Order reference: PO-30517\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift B must NOT be used. It is rated only for the old pallet jacks and has been out of inspection since the summer.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If no facilities staff have answered by 07:30, call the security desk on extension 4418 and state that it is the Oakhaven delivery. Do not simply wait in the car park.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Door clearance is 2.95 m. This is the correct clearance for the annex loading door. The earlier figure of 3.2 m was a misreading\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The tamper seal must be photographed before the crate is touched. The driver must photograph the seal at the gate and record the seal number.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The crate must remain strictly upright at all times. ... Reason: the internal sensor cartridge is tilt-sensitive. If the unit is knocked over or tipped, even slightly, it can lose calibration.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2570,
+ "completion_tokens": 363,
+ "reasoning_tokens": 0,
+ "cost": 0.0006222362948583784,
+ "latency": 3.041250705718994,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

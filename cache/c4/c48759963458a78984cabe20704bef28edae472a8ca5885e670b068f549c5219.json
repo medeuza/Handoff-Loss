@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Catering and AV Budget: €14,760\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"19 June: Final headcount deadline\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Bence Tolnai (Zsolnay Building front desk): Key contact for on-site logistics\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If it rains on the closing day, move the coffee break into the arcade.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room 412 is booked for the poster session.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Deliveries must use the service entrance on Szent Bálint utca, not the front portico.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1339,
+ "completion_tokens": 237,
+ "reasoning_tokens": 0,
+ "cost": 0.00033596060711063065,
+ "latency": 2.8339900970458984,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

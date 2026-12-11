@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Floor load limit on the third-floor slab: 1,870 kg per freight load. No load may exceed this.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Saturday June 14... 6:30 a.m. crew start at Ferrier Street... 7:00 a.m. Dev's network team on site at Caddow\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Only Teodor can issue key cards on the day; no one off the list passes the lobby.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Caddow Lift Two is out of service and must not be used for the racks under any circumstances.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Contingency if Lift One fails: racks go up the east stairwell on a hand truck, two people per rack.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Parking shortfall: eight bays in the Caddow lower lot, eleven field company cars.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Whoever loads the final truck photographs the Ferrier loading dock before leaving.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Remove drive trays from both racks... Trays are not shock-rated; tilting risks cracking the backplane.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1922,
+ "completion_tokens": 836,
+ "reasoning_tokens": 438,
+ "cost": 0.0002139925140948949,
+ "latency": 15.403414726257324,
+ "finish_reason": "stop",
+ "provider": "AkashML",
+ "cached": false
+}

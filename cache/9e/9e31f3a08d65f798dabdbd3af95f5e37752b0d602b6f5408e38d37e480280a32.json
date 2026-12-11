@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Route 6.4% of traffic on the eu-west ingress to the canary.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Rollout begins: October 17 at 21:40 UTC\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The on-call release engineer, Dagny Svoboda, must not enable the ledger_v2 flag in eu-west.\"}, {\"id\": \"f5\", \"label\": \"distorted\", \"quote\": \"If it exceeds 0.8%, initiate rollback.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Roll back in batches of 9 hosts per batch.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip to prevent in-flight invoices from replaying twice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Keep the old certificate bundle attached to the load balancer until after the flip.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1292,
+ "completion_tokens": 629,
+ "reasoning_tokens": 361,
+ "cost": 0.0006283215094774775,
+ "latency": 3.4406635761260986,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

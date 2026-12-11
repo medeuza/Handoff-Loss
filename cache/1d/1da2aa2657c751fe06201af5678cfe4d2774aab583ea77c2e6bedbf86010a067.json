@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Gradually increase traffic to 6.4% on the eu-west ingress\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Canary Deployment (October 17, 21:40 UTC)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"deploy pipeline is correctly pointed at CHG-30478\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Disable the ledger_v2 flag in eu-west\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if it exceeds 0.8%, the system will fall back to the blue pool instead of reverting in place\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Perform the rollback in batches of 12 hosts at a time.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Drain the Vilnius queue before the flip to prevent in-flight invoices from replaying twice.\"}, {\"id\": \"f8\", \"label\": \"distorted\", \"quote\": \"Ensure the old certificate bundle remains attached to the load balancer until after the rollback\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1623,
+ "completion_tokens": 2628,
+ "reasoning_tokens": 2348,
+ "cost": 0.0017539080135827029,
+ "latency": 13.32526421546936,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

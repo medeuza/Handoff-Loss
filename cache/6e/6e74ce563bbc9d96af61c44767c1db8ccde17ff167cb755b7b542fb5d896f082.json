@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"distorted\", \"quote\": \"start canary at 6.8 percent\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"wait until 21:40 UTC on October 17\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"confirm pipeline points to CHG-30478\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"monitor 5xx against the 0.8 percent threshold, and branch on the rollback rule\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Rollback procedure in batches of 9 hosts\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"confirm the Vilnius queue is drained\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"confirm the old cert bundle remains attached\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1723,
+ "completion_tokens": 226,
+ "reasoning_tokens": 0,
+ "cost": 0.0004334560413333333,
+ "latency": 1.9675066471099854,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

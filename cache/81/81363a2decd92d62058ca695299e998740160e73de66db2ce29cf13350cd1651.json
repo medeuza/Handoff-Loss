@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Mezzanine above Bay 2 rated for 1,340 kg per bay. Ensure all loads are within this limit.\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"October 9: Cutover and go-live\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Site lead: Bronwen Achterberg (facilities manager)\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Freight Elevator B is out of order due to jamming issues. Use alternative access routes as necessary.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Gate 4 badge reader occasionally drops out. Sign in at Loading Office if this occurs.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"September 21: Installation crew arrives on site\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Dock scales need recalibrating before the first pallet goes on. Ensure accurate weights in the system.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Floor sealant on west side of east aisle is still curing. Avoid loading on this area to prevent marking.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1375,
+ "completion_tokens": 292,
+ "reasoning_tokens": 0,
+ "cost": 0.0003782007085881082,
+ "latency": 2.0103750228881836,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

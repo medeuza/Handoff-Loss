@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"October 2 (set build) to October 9 (shoot day)\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"On-Site Contact: Ottoline Brandvold\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"No use of the freight elevator for the lighting kit (requires site logistics lead approval)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to back dock if gusts exceed 25 mph\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"37 meals (2 vegan) to be confirmed by Friday\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"No use of the ceiling clamps for the key light\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1268,
+ "completion_tokens": 226,
+ "reasoning_tokens": 0,
+ "cost": 0.00031698556152504504,
+ "latency": 2.2182531356811523,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

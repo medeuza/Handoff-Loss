@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Crew arrives at 7:00 am sharp\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Ensure that the access sheet is signed by the building manager (Ottilie Brandvold) before the crew arrives\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The south dock is used for loading and unloading\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the gusts exceed 25 knots, the jib is struck and the static mount on the mezzanine is used\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vehicles go to bay 41 in the service yard\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Gaffer tape is not used on the front labels of the bottles\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"If the bottles are not kept in the chiller, the shoot is delayed until the bottles are reset\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1416,
+ "completion_tokens": 261,
+ "reasoning_tokens": 0,
+ "cost": 0.00040590097513513513,
+ "latency": 2.6478846073150635,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

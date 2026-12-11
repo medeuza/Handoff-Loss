@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Budget ceiling: €14,760 for catering and AV combined, agreed with the funder. Ilse explicitly says no quote may exceed this without checking with her first.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount deadline: 19 June. After this the kitchen pads the order and no refunds are possible.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"On-site contact: Bence Tolnai, Zsolnay building front desk. He holds the loading area keys; all deliveries route through him.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Freight lift in the east wing must not be used under any circumstances\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Closing day coffee break: courtyard by default; move to the arcade if it rains.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Poster session: Room 412, second floor. Room 214 is wrong (last year's booking).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Halal trays must go out in sealed containers and must not be decanted onto the buffet\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All deliveries use the service entrance on Szent Bálint utca, not the front. The front portico is listed; any vehicle over 2.5 tonnes crossing it will be stopped and fined by the council.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1840,
+ "completion_tokens": 355,
+ "reasoning_tokens": 0,
+ "cost": 0.0004965059928043244,
+ "latency": 3.0058066844940186,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

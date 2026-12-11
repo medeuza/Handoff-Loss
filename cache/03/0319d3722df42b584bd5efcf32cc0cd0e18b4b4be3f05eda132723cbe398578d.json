@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The barn has no ice machine, so Coastwise will need to bring their own ice.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The nut-free station requires dedicated equipment to ensure the bride's nephew's safety.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1245,
+ "completion_tokens": 184,
+ "reasoning_tokens": 0,
+ "cost": 0.00028547048581333337,
+ "latency": 1.843036413192749,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

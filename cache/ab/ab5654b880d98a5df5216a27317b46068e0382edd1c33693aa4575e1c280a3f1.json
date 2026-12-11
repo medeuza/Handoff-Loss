@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION RUNBOOK FOR OVERNIGHT CUTOVER CREW**\n\n**CHANGE TICKET:** CHG-40417\n\n**CUTOVER DETAILS:**\n\n* Date: Thursday, November 13\n* Time: 22:30 local\n* Hall: Tartu\n* Connection Pool: Capped at 318\n* Bridge Line: Tartu bridge line (booked by Pell)\n\n**PRE-CUTOVER CHECKLIST:**\n\n1. **Edge Node TLS Certificates:** Rotate TLS certificates on all edge nodes in the Tartu hall before any traffic moves.\n2. **Tokenizer Flag:** Keep the tokenizer flag off for the Baltic tenants, as their nightly settlement export still reads the old column layout, and flipping it early breaks Monday's files.\n3. **QA Sign-off:** Ilse's staging run is still pending; expect results to be green by Wednesday.\n\n**CUTOVER EXECUTION:**\n\n1. **Traffic Drain:** Drain traffic from the Tartu hall within a 35-minute window.\n2. **Rollout:** Roll out the new image (ledgerd 4.12.3) to the Tartu hall.\n3. **Error Handling:** If the canary error rate climbs past the alert threshold, roll traffic back to the previous image instead of pausing the rollout.\n4. **Session Flush:** Never use the --force-drain flag, as it skipped the session flush during the last drill and resulted in lost ledger writes.\n\n**MONITORING AND COMMUNICATION:**\n\n1. **Dashboard:** Monitor the dashboard for any issues or anomalies.\n2. **Status Updates:** Quote the change ticket (CHG-40417) on every status update to finance for matching with the overtime sheet.\n3. **Communication:** Keep the team informed of any issues or progress.\n\n**POST-CUTOVER CHECKLIST:**\n\n1. **Verify Results:** Verify that the cutover was successful and that the new image is functioning as expected.\n2. **QA Sign-off:** Once the re-run is green, send the summary to Dagny for forwarding to Halvorsen ops.\n\n**ADDITIONAL NOTES:**\n\n* The team offsite has moved to 9 September in the Vilnius office; please keep that week clear of bridge bookings.\n* The coffee machine on level two is currently out of order; please use the kitchenette on three if needed.\n* Panel 17 on the monitoring dashboard has a stale legend from the old release; do not read anything into its colours.\n* The vendor invoice for the load balancers (invoice 88230) has the wrong cost centre; please ignore the copy in your inbox.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 932,
+ "completion_tokens": 539,
+ "reasoning_tokens": 0,
+ "cost": 4.020009657657658e-05,
+ "latency": 6.845365047454834,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

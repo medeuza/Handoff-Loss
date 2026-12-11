@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"The total catering budget for this event is capped at $23,680.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Load-in is scheduled to start at 6:30 AM on October 9.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Please ensure that all invoices are submitted with the PO number (PO-77812).\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"missing\",\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"In the event of rain on the morning of October 9, please switch to the covered tent on the south lawn.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"* 29 halal dinners\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"Gluten-free trays must be labeled separately from the regular ones.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Deliveries are restricted to wooden pallets only, not plastic, due to the risk of scratching the floor in the Orchard Room.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1451,
+ "completion_tokens": 773,
+ "reasoning_tokens": 441,
+ "cost": 0.0002658006385585586,
+ "latency": 4.041522026062012,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

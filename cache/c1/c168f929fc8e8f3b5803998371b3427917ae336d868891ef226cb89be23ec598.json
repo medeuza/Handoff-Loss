@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"within the $6,315 cap\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Dagny to submit the permit to Marisol Thackeray by 26 September\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Marisol Thackeray: reserve warden and sole site contact for the permit.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"causeway or bridge only (no Tidewell ferry)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway tide gauge reads above 2.4 m on arrival, switch to the inland route via Pennick Lane\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the earlier figure of 34 students was revised to 31 after two dropouts\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"cooler in the cab\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"frozen-solid ice packs, 4 C limit for nitrate samples\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2224,
+ "completion_tokens": 263,
+ "reasoning_tokens": 0,
+ "cost": 0.0004991459991466667,
+ "latency": 2.650808334350586,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

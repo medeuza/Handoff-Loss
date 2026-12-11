@@ -1,0 +1,12 @@
+{
+ "text": "Handoff to Writer:\n\n\"Writer, we have a confirmed wedding dinner for 137 guests, with 14 vegetarian plates required (2 of which are dairy-free). The catering crew will deliver on August 9 at 6:30 AM through the courtyard gate, where they will meet Ingrid Thackeray-Ossu. The crew must use induction cooking only, as the orangery has a no-open-flame clause. The east wall circuit is available for induction cooking, but please confirm with Ingrid before unloading. The wine order is 86 bottles, and the DJ is Teodor. The cocktail hour will be on the lawn, but if it rains before 4 PM, it will be moved to the conservatory. The dessert is the lemon curd tart, which needs to be kept on ice until plating. The bar staff arrive at 9:30 AM, and there are 12 parking spaces for the van behind the coach house. Please note that the east service lift is reserved for the florist's cold room and should not be used. The catering crew will need to coordinate with Ingrid to ensure a smooth delivery and setup. The execution brief should include a detailed schedule, responsibilities, and risks for the catering crew to execute the wedding dinner successfully.\"",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 456,
+ "completion_tokens": 259,
+ "reasoning_tokens": 0,
+ "cost": 1.94800467987988e-05,
+ "latency": 3.102367639541626,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

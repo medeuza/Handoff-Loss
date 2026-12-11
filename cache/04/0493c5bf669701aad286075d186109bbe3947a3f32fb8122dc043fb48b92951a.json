@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Order: 46 packed lunches, of which 4 are vegetarian.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Book the coach with the coach firm no later than 12 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Coach hire is charged against PO-44921\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The coach must NOT use the Brackley Lane car park under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the forecast chance of rain on the Thursday of the trip exceeds 60 percent, switch the venue from Ashwick Edge to Hollin Quarry visitor centre.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"one adult per 8 pupils (Year 9, new policy). For 46 pupils this requires 6 adults.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Rock hammers must remain locked in the minibus for the entire trip. They must not be placed in any bag or on any bench.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Pupils chipping samples must wear clear polycarbonate safety goggles. Sunglasses are not acceptable, as chipped limestone splinters can fly sideways.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1658,
+ "completion_tokens": 317,
+ "reasoning_tokens": 0,
+ "cost": 0.0004827911598558559,
+ "latency": 2.143681526184082,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

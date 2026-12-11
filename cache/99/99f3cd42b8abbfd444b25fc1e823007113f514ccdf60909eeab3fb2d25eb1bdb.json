@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"dimensions of the storage unit\",\n      \"correct_information\": \"The dimensions of the storage unit are a bit taller than the brochure, and the path into the annex is the thing I want to get right. Dorota, what's the door like on the annex side?\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"clearance of the loading door\",\n      \"correct_information\": \"The clearance of the loading door is 2.95 meters, not 3.2 meters.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"photo of the tamper seal at the gate\",\n      \"correct_information\": \"Pilar, before anyone touches the crate, have the driver photograph the tamper seal at the gate, because the seal number is what the warranty team checks when they open the case.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"consultancy invoice details\",\n      \"correct_information\": \"Finance will ring you about the purchase order, so keep it handy. And ignore the consultancy invoice for £2,300, that's a separate thing.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contact information of the planner\",\n      \"correct_information\": \"Kwame, send me the forwarder booking reference when you have it.\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"contact information of the facilities team\",\n      \"correct_information\": \"Pilar, if nobody from facilities answers the phone by seven thirty, ring the security desk on extension 4418 and say it's the Oakhaven delivery. Don't just wait in the car park.\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1834,
+ "completion_tokens": 370,
+ "reasoning_tokens": 0,
+ "cost": 5.148012367567568e-05,
+ "latency": 4.454586982727051,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

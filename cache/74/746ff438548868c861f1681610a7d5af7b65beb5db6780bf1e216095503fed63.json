@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Weight Limit: 1,870 kg per freight load\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Date: Saturday, June 14\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Teodor Auclair (Building Manager): access list and key card issuance\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"Do not use Lift Two (out of service)\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Hand trucks for east stairwell (if freight lift is unavailable)\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Photograph the Ferrier loading dock before leaving\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Drives to be removed from racks before handling\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1375,
+ "completion_tokens": 224,
+ "reasoning_tokens": 0,
+ "cost": 0.00033332060076828827,
+ "latency": 1.9197988510131836,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

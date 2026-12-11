@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The loader settings are to be capped at 2,850 rows per second\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is the weekend of June 14, Saturday night into Sunday.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Teodora Vance-Ilunga, on-site contact at Brixham\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"do not use the bulk_copy_fast option on the ledger tables\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if replication lag goes past 90 seconds during the load, drop to batch mode and let it catch up\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The rollback cutoff is 03:15 UTC on the Sunday.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The dock tracker feed must be paused for the freeze.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The inventory_lot table must stay in append-only mode for the whole copy.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1172,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.00037290089585585587,
+ "latency": 1.9960567951202393,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

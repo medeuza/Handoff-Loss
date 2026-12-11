@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"keep stored material under 412 kilograms on the upstairs landing to avoid damage\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Monday, August 14, 2023, 7:30 a.m.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Two pallets of grey porcelain tiles, PO-77812\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Route the wet room extractor fan through the wall, not into the soffit\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the slab readings come back above 4.5 per cent, switch to the epoxy primer instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Order the vanity unit with a width of 1,104 millimetres, wall to wall.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Keep the side gate unlatched during daytime works to facilitate skip lorry access\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Use ply sheets to protect the pine boards in the hall, as cardboard may hold moisture against the boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1376,
+ "completion_tokens": 291,
+ "reasoning_tokens": 0,
+ "cost": 0.00037770570739891895,
+ "latency": 2.809622049331665,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "**Receiving and Delivery Brief**\n\n**Project:** Veloxa Cryostat Delivery (PO-44671)\n\n**Objective:** To ensure the safe and efficient delivery of the Veloxa cryostat from Brightwater Cold Systems to Room 3.41 in the north wing of Ostrander Mill Biosciences Facilities.\n\n**Instructions for the Carrier:**\n\n1. Please use the correct dock (not dock B) for the delivery, as it is currently being resurfaced until the end of the month.\n2. The cryostat must be kept upright during transport, and the lid must be strapped down before any lift.\n3. The internal oil reservoir is not sealed for tilting, so the cryostat must not be tilted during transport.\n4. Please ensure that the drivers are pre-registered with security and have a visitor pass.\n5. The parking arrangement is as follows: the drivers will need to park in the designated visitor parking area, and a parking permit is not required.\n\n**Instructions for the Receiving Team:**\n\n1. Please inspect the cryostat and the install kit to ensure they match the PO (PO-44671) and that the cryostat is in good condition.\n2. The cryostat must be stored in Room 3.41 in the north wing, and the lid must be strapped down before any lift.\n3. Please ensure that the cryostat is kept upright and the internal oil reservoir is not tilted during storage.\n\n**Instructions for the Lift Team:**\n\n1. Please use the north ramp instead of the lift, as the crane will be used to lift the cryostat.\n2. The cryostat must be kept upright during the lift, and the lid must be strapped down before any lift.\n\n**Schedule:**\n\n* The carrier will arrive on Thursday, 11 September, morning slot.\n* The delivery should take approximately 1 hour, depending on the complexity of the lift and the storage space.\n* The receiving team should be available to inspect the cryostat and the install kit at the same time as the delivery.\n\n**Contact Information:**\n\n* Ilse Dankwart (Facilities): +1 555 123 4567\n* Ruairí Oyelaran-Finch (Forklift): +1 555 901 2345\n* Security: +1 555 789 0123\n\nPlease note that this brief is subject to change, and any updates will be communicated to the relevant parties.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2034,
+ "completion_tokens": 496,
+ "reasoning_tokens": 0,
+ "cost": 6.05201453933934e-05,
+ "latency": 7.33673357963562,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

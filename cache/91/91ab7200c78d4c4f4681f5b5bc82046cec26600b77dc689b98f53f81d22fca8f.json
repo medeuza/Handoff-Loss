@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Verify replication lag is under 38 seconds\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover: April 17, 02:30\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"VACUUM FULL on the orders_archive table during the window, causing the cutover to fail\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Verify the checksum on the staging copy and restore from the 03:00 snapshot if it fails\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Disable the nightly reindex job on the billing cluster\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Lock the sequence table (invoice_seq) to prevent finance ETL from reading it during the copy\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1237,
+ "completion_tokens": 241,
+ "reasoning_tokens": 0,
+ "cost": 0.0003217705730205406,
+ "latency": 1.7643980979919434,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

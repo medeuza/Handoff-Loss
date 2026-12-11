@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Ottilie Brandvold, on-site contact and operations lead for the building, will be the secondary recipient of the brief\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1257,
+ "completion_tokens": 175,
+ "reasoning_tokens": 0,
+ "cost": 0.0002815104762998198,
+ "latency": 2.2716283798217773,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

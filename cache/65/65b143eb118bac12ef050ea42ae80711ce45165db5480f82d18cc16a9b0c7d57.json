@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total guests: 137\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Contact: Ingrid Thackeray-Ossu (site manager)\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Move cocktail hour to the conservatory if it rains before 4 pm\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vegetarian count: 14 (2 dairy-free)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Lemon curd tart: Keep on ice until plating\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cooking method: Induction only (no gas burners)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1225,
+ "completion_tokens": 222,
+ "reasoning_tokens": 0,
+ "cost": 0.00030725053813765766,
+ "latency": 2.7645113468170166,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

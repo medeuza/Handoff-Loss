@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"mezzanine on bay row C is rated 2,260 kg per the surveyors\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Go-live: Saturday 14 August. Cutover starts 05:30. System must be live before the first inbound trailer at 07:00.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Carrier handshake reference: ticket PO-553718. Quote this when contacting the carrier.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"EDI test trucks: must not use the dock 4 ramp, which has a disconnected sensor\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the portal times out twice in a row, switch that batch to the fax-to-email relay\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Wave one scope: 480 SKUs (not 400; Ngozi corrected herself mid-call). These are mainly chilled dairy and bakery, plus 80 seasonal lines.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probe recalibration: ... It was agreed as a must-do before go-live\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Frozen dough staging: lower two levels only, not the upper levels, because they sit under the dock door air curtain and warmed last winter\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1703,
+ "completion_tokens": 340,
+ "reasoning_tokens": 0,
+ "cost": 0.0005053962141621621,
+ "latency": 3.035783529281616,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

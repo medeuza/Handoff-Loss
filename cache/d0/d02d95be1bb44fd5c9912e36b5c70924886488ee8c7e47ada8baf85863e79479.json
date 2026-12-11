@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The new beam is an LVL with a clear span of 14 feet 9 inches. Order it at this length, not the nominal one.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The city inspector will visit on Thursday, April 17, and the rough framing must be signed off before then.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The permit number is BR-2291-K.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do not drill into the cast iron stack on the north wall, which is the main drain. If they need to anchor anything near it, they should stop and call Renata.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the moisture meter on the slab reads above 3.8 percent, use the epoxy primer instead of the standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The floor joists are 12 inches on center, not 16 as previously noted.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The trailer should be parked on the cul-de-sac side, not the driveway.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Leave a half-inch expansion gap at every wall for the oak flooring, which will be covered by the shoe molding.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1118,
+ "completion_tokens": 332,
+ "reasoning_tokens": 0,
+ "cost": 0.0003621956701376577,
+ "latency": 2.0884029865264893,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

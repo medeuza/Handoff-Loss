@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"Confirmed gala dinner attendance is 212 guests, as of the morning of 4 February; this is the figure to give the kitchen.\"},{\"id\":\"f2\",\"label\":\"partial\",\"quote\":\"Final headcounts go to Ilse Vandermeulen by 14 March, 17:00.\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Ilse Vandermeulen is the on-site hotel contact for the whole week and runs the events floor; all questions about rooms and the kitchen go through her.\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"Catering deliveries must not use the north loading dock; the council has closed that gate for roadworks until April.\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Contingency: if it rains, welcome drinks move to the atrium.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"The gala dinner is held in the Kelp Room. (Correction: the earlier reference to the Brine Hall for the gala was an error; the Brine Hall is now the poster overflow room.)\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"The wifi password must not appear in the printed programme.\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"Signed participant-study consent forms must be stored in the locked cabinet in the registration office.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1844,
+ "completion_tokens": 294,
+ "reasoning_tokens": 0,
+ "cost": 0.0004983011971171173,
+ "latency": 2.1699631214141846,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

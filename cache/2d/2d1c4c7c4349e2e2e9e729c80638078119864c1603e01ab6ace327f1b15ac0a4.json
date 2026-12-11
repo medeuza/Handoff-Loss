@@ -1,0 +1,12 @@
+{
+ "text": "{\"issues\": [{\"kind\": \"incorrect\", \"what\": \"Purchase order reference is given as PO-30571 in the deliverable header.\", \"correct_information\": \"The order reference stated in the call is PO-30517.\"}, {\"kind\": \"missing\", \"what\": \"The consultancy invoice for £2,300 is a separate matter and should be disregarded for this delivery.\", \"correct_information\": \"Ignore the consultancy invoice for £2,300; it is a separate matter, and finance will contact the supplier about the purchase order.\"}, {\"kind\": \"missing\", \"what\": \"Finance will contact Oakhaven about the purchase order; the supplier should keep the PO reference handy.\", \"correct_information\": \"Finance will ring Pilar Hajdukiewicz about the purchase order, so keep PO-30517 available.\"}, {\"kind\": \"missing\", \"what\": \"The reason for the tilt restriction: the sensor cartridge is tilt-sensitive and the unit must not be laid on its side even for the last two metres, which the brief covers only partly.\", \"correct_information\": \"Specifically, nobody should lay the unit on its side, even for the last two metres, because tilting or knocking it over can cause calibration loss.\"}, {\"kind\": \"missing\", \"what\": \"Freight lift B is rated for the old pallet jacks and has been out of inspection since the summer; it is to be flagged red on the forwarder's sheet.\", \"correct_information\": \"Do not use freight lift B: it is rated only for the old pallet jacks and has been out of inspection since the summer; flag it red on the forwarder's sheet.\"}, {\"kind\": \"missing\", \"what\": \"Pilar's train from Leeds was cancelled and the rail replacement bus was delayed, which is not relevant to the delivery requirements.\", \"correct_information\": \"No delivery requirement; this is incidental conversation and can be disregarded.\"}, {\"kind\": \"missing\", \"what\": \"The sample racks: the equipment includes two sample racks.\", \"correct_information\": \"The equipment is an ultra-low cryogenic storage unit with two sample racks (included in the deliverable's equipment line).\"}]}",
+ "model": "anthropic/claude-haiku-5.5",
+ "prompt_tokens": 4109,
+ "completion_tokens": 693,
+ "reasoning_tokens": 0,
+ "cost": 0.0007574018195795797,
+ "latency": 4.141036748886108,
+ "finish_reason": "stop",
+ "provider": "Anthropic",
+ "cached": false
+}

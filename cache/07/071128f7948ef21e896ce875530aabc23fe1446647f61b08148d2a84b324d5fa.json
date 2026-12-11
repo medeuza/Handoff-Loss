@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Saturday, August 14: Cutover day\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"distorted\", \"quote\": \"Use dock 2 for EDI test trucks (sensor is disconnected)\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Switch to fax-to-email relay if carrier portal times out twice in a row\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"First wave of SKUs (480) is processed\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Cold room probes need recalibrating before go-live\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Set up putaway constraint for staging rules (frozen dough cases on lower two levels only)\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1212,
+ "completion_tokens": 231,
+ "reasoning_tokens": 0,
+ "cost": 0.0003524408467027027,
+ "latency": 3.733616828918457,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The throughput cap during cutover is 2,317 requests per second, which is a hard cap, not a target.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The cutover window is Thursday, starting at 21:40 UTC.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The blue-green switch on the Fenwick cluster is disabled until the network team finishes, so a straight in-place swap will be performed.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"if p99 latency holds above 900 ms for two minutes after cutover, fail back to the warm standby instead of rolling forward\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The build to be shipped is ledger-svc v4.11.3, not v4.11.2.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The retry queue must be drained before the first write lands to prevent duplicates.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"The nightly reconciliation job will be paused before cutover to prevent double-posting of batches.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1129,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.0003435506253448649,
+ "latency": 1.9615814685821533,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not stack stored material on the upstairs landing above 412 kg; the landing joists are old.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Strip-out begins Monday 14 August at 07:30; the skip is only booked from 08:00\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Porcelain grey tiles are on PO-77812\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Wet room extractor fan must be vented through the wall, not into the soffit\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If above 4.5 per cent, use epoxy primer; otherwise use standard primer\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Vanity unit is 1,104 mm wall to wall (corrected from an earlier 1,140 mm misreading); the unit order must state 1,104 mm\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Keep the side gate unlatched during daytime works so the skip lorry can access the side of the property\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"partial\",\n      \"quote\": \"Hall floor pine boards must be protected with ply sheets, not cardboard, because damp has previously affected these boards\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2141,
+ "completion_tokens": 887,
+ "reasoning_tokens": 576,
+ "cost": 0.0005120112300540541,
+ "latency": 4.86348032951355,
+ "finish_reason": "stop",
+ "provider": "Google",
+ "cached": false
+}

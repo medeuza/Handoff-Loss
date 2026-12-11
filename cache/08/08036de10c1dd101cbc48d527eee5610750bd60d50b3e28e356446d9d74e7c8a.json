@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the access window closing at 14:40 on Thursday 9 October\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"Notifying Dorota Vellacott, the key holder, in case of any issues\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Restricting hot works in the loft to cold cutting only\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Notifying the surveyor if the asbestos test on the artex yields a positive result on Thursday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Ensuring the wet room floor fall is 1:60 towards the drain, as per the drawings\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Standing the scaffold tower up from the north side, taking into account the one-way lane\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Storing cast-iron radiators in the garage, not in the skip\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1467,
+ "completion_tokens": 266,
+ "reasoning_tokens": 0,
+ "cost": 0.00037622070383135146,
+ "latency": 2.112551689147949,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

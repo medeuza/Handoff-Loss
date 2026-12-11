@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Venue Budget:** $18,450 (including deposit)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount due by 16th October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"All invoices to reference purchase order PO-77812 to ensure payment is processed correctly.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The Kestrel Annex is not to be used for any events requiring a projector due to circuit tripping issues.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"The Orangery is the backup venue for lakeside dinner in case of rain.\"}, {\"id\": \"f6\", \"label\": \"distorted\", \"quote\": \"Coach firm to collect guests from Paddington Yard at 07:15 on 21st October\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Minibus with wheelchair lift to be used for transporting guests with mobility issues (please contact Dagmar Ostrowski for arrangements)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cheese boards on the lakeside terrace to be served on an insulated trolley to prevent cheese from sweating in direct sunlight.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1263,
+ "completion_tokens": 298,
+ "reasoning_tokens": 0,
+ "cost": 0.0004050759731531532,
+ "latency": 2.5826456546783447,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

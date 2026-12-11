@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total budget for catering and AV: €14,760 ... Any quotes exceeding this amount must be reviewed and approved by Ilse Wachtendonk before proceeding\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"partial\",\n      \"quote\": \"Final headcount for the menu: due by 19 June 2024\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Bence Tolnai at the Zsolnay building front desk holds the keys to the loading area and is the primary point of contact for logistics\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The freight lift in the east wing is out of certification until August 2024 and must not be used\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"If it rains on the closing day, the coffee break will be moved into the arcade instead of the courtyard\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Room 412 (second floor, near the lifts) is allocated for the poster session\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"partial\",\n      \"quote\": \"All halal trays must be delivered in sealed containers to prevent contamination\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Deliveries must be made through the service entrance on Szent Bálint utca, not the front portico ... The council fines any vehicle over 2.5 tonnes that drives across the front portico\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1514,
+ "completion_tokens": 965,
+ "reasoning_tokens": 0,
+ "cost": 0.0006339015228828829,
+ "latency": 6.481045722961426,
+ "finish_reason": "stop",
+ "provider": "BaseTen",
+ "cached": false
+}

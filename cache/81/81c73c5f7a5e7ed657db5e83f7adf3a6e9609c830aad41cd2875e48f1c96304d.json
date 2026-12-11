@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"confirm the pool cap is set to 318 for the Tartu hall\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Cutover execution (from 22:30)\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Status updates must quote CHG-40417.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The --force-drain flag is prohibited\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if the canary error rate exceeds the threshold, roll traffic back to the previous image. Do not pause the rollout.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Start of the 35-minute freeze window at 22:30 for the hall. The traffic drain must complete within this window.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"TLS certificate rotation on Tartu edge nodes: this is a hard pre-traffic requirement.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"confirm it is OFF for Baltic tenants before the cutover starts\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2166,
+ "completion_tokens": 274,
+ "reasoning_tokens": 0,
+ "cost": 0.0004968359935971172,
+ "latency": 2.1517040729522705,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

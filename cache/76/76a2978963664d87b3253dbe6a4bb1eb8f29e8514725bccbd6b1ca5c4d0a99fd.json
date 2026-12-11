@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"batches of 14,260 rows\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"Freeze window: Saturday, March 14, 22:00\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"Change ticket: CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"do **not** enable it on the target\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"if lag exceeds **90 seconds**, pause the runner and call Tobias immediately\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"the old snapshot is kept for **96 hours** after cutover\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Reporting cron on db-replica-7: must be disabled before the copy starts\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"all order writes must stop before the carrier EDI feed reads. A partial read causes the whole file to be rejected\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1646,
+ "completion_tokens": 976,
+ "reasoning_tokens": 760,
+ "cost": 0.0008743569005520721,
+ "latency": 4.860785245895386,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

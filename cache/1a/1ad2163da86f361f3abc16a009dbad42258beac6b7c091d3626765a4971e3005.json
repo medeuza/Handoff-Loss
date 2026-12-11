@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Total catering budget: $23,680 for the full three-day block, inclusive of gratuity.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Venue load-in: October 9, 6:30 a.m. This is a hard date.\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Any invoice must quote PO-77812.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"Do not use the Calder Street gate. It is closed to all delivery vehicles.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"Trigger: rain on the morning of service. Response: move service to the covered tent on the south lawn. Do not use the pergola.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Halal dinners: 29. These must be prepared to halal standard.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Gluten-free trays must be labelled separately from regular trays.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"Wooden pallets only. Plastic pallets are not permitted. ... plastic feet cause scratches that the venue charges for.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 2050,
+ "completion_tokens": 806,
+ "reasoning_tokens": 447,
+ "cost": 0.00030400073033033035,
+ "latency": 3.2892611026763916,
+ "finish_reason": "stop",
+ "provider": "Crusoe",
+ "cached": false
+}

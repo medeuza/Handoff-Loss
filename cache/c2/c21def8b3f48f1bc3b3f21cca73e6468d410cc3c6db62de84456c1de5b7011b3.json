@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"Use the Block A freight lift (with a limit of 1,870 kg per load) for the move\"}, {\"id\": \"f2\", \"label\": \"partial\", \"quote\": \"Date: 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Dagny Oyelaran, building manager, will meet the crew at the Kestrel Road loading bay to sign them in\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If Kestrel Road bay 2 is occupied, use bay 4 instead\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Quillfeather Court (11th floor)\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"Fire safety panel key (to be returned to reception before leaving)\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Blue moving blankets for wrapping glass partitions\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1203,
+ "completion_tokens": 250,
+ "reasoning_tokens": 0,
+ "cost": 0.00032210057381333346,
+ "latency": 1.6863117218017578,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

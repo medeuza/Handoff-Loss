@@ -1,0 +1,12 @@
+{
+ "text": "**MOVE-DAY EXECUTION BRIEF**\n\n**DATE:** June 21\n**TIME:** Crew arrives at 6:30 a.m.\n**LOCATION:** Sablefinch Architects LLP, Gallowgate Road suite\n\n**OBJECTIVE:** Execute the move with precision and efficiency, ensuring a smooth transition for the client.\n\n**FACTS TO REMEMBER:**\n\n1. **Revised Floor Plan:** 221 workstations, not 212.\n2. **Special Handling:** Glass whiteboards must be wrapped in foam sheeting, not cling film.\n3. **Alternative Route:** If the east core lift is out of service, use stairwell C on dollies (add 40 minutes to the move).\n4. **Stairwell C Fire Door:** Bring a wedge to facilitate the move.\n5. **Loading Dock:** Use the south loading dock instead of the north loading dock (closed for resurfacing until June 20).\n6. **Cleaners:** Ensure the fourth floor is cleared before the crew starts on the Saturday.\n7. **Signing In:** Dariusz will sign the crew in at the building desk.\n8. **Visitor Parking Permits:** 14 permits this month, not 16.\n\n**SCHEDULE:**\n\n* 6:30 a.m.: Crew arrives at the building\n* 7:00 a.m.: Begin move operations\n* 12:00 p.m.: Lunch break\n* 1:00 p.m.: Resume move operations\n* 5:00 p.m.: Move completion\n\n**RESPONSIBILITIES:**\n\n* Crew: Execute the move according to the revised floor plan, special handling instructions, and alternative route.\n* Move Coordinator (Marguerite Tallow): Ensure the move is executed correctly, inform the crew of any changes or updates.\n\n**RISKS AND CONTINGENCIES:**\n\n* East core lift out of service: Use stairwell C on dollies.\n* Stairwell C fire door stuck: Bring a wedge to facilitate the move.\n* Weather conditions: Monitor and adjust the move schedule as necessary.\n\n**DIAGRAMS AND INSTRUCTIONS:**\n\n* Revised floor plan: [insert diagram]\n* Special handling instructions: [insert diagram]\n* Alternative route: [insert diagram]\n\n**CONTACT INFORMATION:**\n\n* Move Coordinator: Marguerite Tallow\n* Crew Lead: Dariusz\n\n**BUDGET:** $18,450 (PO-58213)\n\n**CONFIRMATION:**\n\nPlease confirm that you have read and understood this execution brief. If you have any questions or concerns, please contact Marguerite Tallow, Move Coordinator.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 635,
+ "completion_tokens": 534,
+ "reasoning_tokens": 0,
+ "cost": 3.406008182582583e-05,
+ "latency": 5.362668752670288,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

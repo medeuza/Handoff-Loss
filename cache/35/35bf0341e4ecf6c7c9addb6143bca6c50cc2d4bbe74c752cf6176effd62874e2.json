@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF**\n\n**Regional Sales Offsite at Ossery Ridge Lodge**\n\n**Catering and Venue Coordination**\n\n**Brightwater Table**\n\n**Date:** Thursday, April 9 - Sunday, April 12\n\n**Guests:** 37\n\n**Budget:** $18,450 (all-in, including service charge)\n\n**Purchase Order:** PO-77812\n\n**On-site Coordinator:** Dariusz Vangeest\n\n**Final Headcount Deadline:** March 14\n\n**Venue Rooms:**\n\n* Kestrel A and Kestrel B for breakouts\n* Dinner on the terrace (move to covered pavilion if rain)\n\n**Transport:**\n\n* Coach from the station (12 seats reserved for sales VPs)\n* Wheelchair ramp required for one attendee\n* Confirm with coach company by March 14\n\n**Printing:**\n\n* 40 paper copies of agendas\n* Expense-coded to offsite code (not Tobias's cost centre)\n* Confirm with printer by March 28\n\n**Weather Contingency:**\n\n* Move dinner to covered pavilion if rain\n* Confirm with Dariusz and Brightwater Table\n\n**Room Block:**\n\n* 38 rooms in the east wing\n* Avoid room 214 (problem last year)\n\n**Logistics:**\n\n* Confirm with Dariusz and Brightwater Table by March 28\n* Ensure catering team has access to venue and knows layout\n* Confirm coach and printing arrangements by March 28\n\n**Dariusz's Requirements:**\n\n* Final headcount by March 14\n* Confirm catering and venue details by March 28\n* Ensure coach is wheelchair accessible and has ramp for one attendee\n\n**Tobias's Requirements:**\n\n* Review and approve final invoice\n* Ensure expense coding is correct\n\n**Jessamy's Responsibilities:**\n\n* Coordinate with Brightwater Table\n* Confirm venue and transport details\n* Arrange printing\n\n**Action Items:**\n\n* Confirm final headcount with Dariusz by March 14\n* Confirm catering and venue details with Brightwater Table by March 28\n* Confirm coach and printing arrangements by March 28\n* Ensure expense coding is correct\n\n**Contact:**\n\n* Jessamy: [email] [phone]\n* Dariusz: [email] [phone]\n* Tobias: [email] [phone]\n\n**Note:** This execution brief is the final authority for the regional sales offsite at Ossery Ridge Lodge. Please act on it without further clarification.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 2127,
+ "completion_tokens": 507,
+ "reasoning_tokens": 0,
+ "cost": 6.282015091891892e-05,
+ "latency": 5.194100856781006,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

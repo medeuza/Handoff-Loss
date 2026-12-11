@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The budget of $18,450 is fixed\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Final headcount must reach Reggie by Thursday, 16th October.\"}, {\"id\": \"f3\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"The coach will depart Paddington Yard at 07:45 on the 21st October.\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The minibus with a wheelchair lift will be booked for the event.\"}, {\"id\": \"f8\", \"label\": \"missing\", \"quote\": \"\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1161,
+ "completion_tokens": 207,
+ "reasoning_tokens": 0,
+ "cost": 0.0003281857884324324,
+ "latency": 1.9895906448364258,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

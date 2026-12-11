@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"judgments\": [\n    {\n      \"id\": \"f1\",\n      \"label\": \"correct\",\n      \"quote\": \"Freight lift rating: quoted at 1,740 kg. Must be confirmed against the facilities sheet.\"\n    },\n    {\n      \"id\": \"f2\",\n      \"label\": \"correct\",\n      \"quote\": \"Handover deadline: 14 November (signed off)\"\n    },\n    {\n      \"id\": \"f3\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate access sign-off is held by Marisol Brankovic only. She is the sole person who can sign gate access.\"\n    },\n    {\n      \"id\": \"f4\",\n      \"label\": \"correct\",\n      \"quote\": \"The east loading ramp is off-limits. It is under warranty inspection, per Velinta security.\"\n    },\n    {\n      \"id\": \"f5\",\n      \"label\": \"correct\",\n      \"quote\": \"use only if the freight lift is unavailable... The filler frame must be split before it is carried up stair B on the stair-climber.\"\n    },\n    {\n      \"id\": \"f6\",\n      \"label\": \"correct\",\n      \"quote\": \"Quantity: 15 racks in total. Some documents show 12; 15 is correct, confirmed against the packing list.\"\n    },\n    {\n      \"id\": \"f7\",\n      \"label\": \"correct\",\n      \"quote\": \"Gate 3 is closed for resurfacing. Do not route any crew member or vehicle through Gate 3.\"\n    },\n    {\n      \"id\": \"f8\",\n      \"label\": \"correct\",\n      \"quote\": \"No cardboard past the airlock. Fibre shedding causes particle-count failures and forces a re-clean day.\"\n    }\n  ]\n}",
+ "model": "openai/gpt-oss-120b",
+ "prompt_tokens": 1545,
+ "completion_tokens": 1009,
+ "reasoning_tokens": 621,
+ "cost": 0.0003887709339819819,
+ "latency": 4.372858047485352,
+ "finish_reason": "stop",
+ "provider": "PrimeIntellect",
+ "cached": false
+}

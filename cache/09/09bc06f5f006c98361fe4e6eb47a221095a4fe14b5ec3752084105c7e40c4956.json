@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"a budget of €14,760 for catering and AV combined\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"the final headcount for catering needs to be finalized by 19 June\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The on-site contact is Bence Tolnai at the Zsolnay building front desk, who holds the keys to the loading area.\"}, {\"id\": \"f4\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"move the coffee break into the arcade if it rains on the closing day\"}, {\"id\": \"f6\", \"label\": \"partial\", \"quote\": \"The workshop will be held in Room 412, and the poster session will be in the same room.\"}, {\"id\": \"f7\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Deliveries need to be made through the service entrance on Szent Bálint utca, not the front portico, due to council regulations.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1120,
+ "completion_tokens": 272,
+ "reasoning_tokens": 0,
+ "cost": 0.0003229255757953153,
+ "latency": 2.1961374282836914,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

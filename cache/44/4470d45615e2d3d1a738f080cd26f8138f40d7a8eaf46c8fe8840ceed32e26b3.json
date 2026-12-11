@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR CATERING VENDOR**\n\n**PROJECT DETAILS**\n\n* Event Name: Brackenridge Mill Offsite\n* Date: October 9\n* Location: The Orchard Room, Brackenridge Mill\n* Catering Budget: $23,680 (capped)\n* Headcount: 43 attendees (41 confirmed attendees + 2 facilitators)\n* Load-in: October 9, 6:30 AM\n* Venue Contact: Ottilie Brandt (events manager)\n* PO Number: PO-77812 (must be included on every invoice)\n* Accounts Payable: Requires PO number on invoices to avoid kickback\n\n**DELIVERY AND LOGISTICS**\n\n* Delivery Location: North bay off Tanner Row (can accommodate two 7.5-tonne vehicles at once)\n* Barrier Code: 4471 (ring the gatehouse first)\n* Delivery Restrictions: Wooden pallets only (due to risk of scratching the sprung timber floor in the Orchard Room)\n* Weather Contingency: Switch to the covered tent on the south lawn if raining on October 9\n\n**DIETARY REQUIREMENTS**\n\n* Halal Dinners: 29\n* Vegetarian Dinners: 12\n* Gluten-Free Trays: Must be labeled separately from regular trays\n\n**MENU COUNT BREAKDOWN**\n\n* Please provide a detailed breakdown of the menu count, including halal and vegetarian options, to Hannah by October 5.\n\n**IMPORTANT NOTES**\n\n* Please do not use the pergola due to puddle concerns.\n* The Met Office has a yellow warning for the Thursday afternoon, but this is irrelevant to the morning of October 9.\n* Ensure that all invoices include the PO number (PO-77812) to avoid kickback from Accounts Payable.\n\n**CONFIRMATION**\n\nPlease confirm with Hannah that the menu count has been received and is accurate.\n\n**CONTACT INFORMATION**\n\n* Venue Contact: Ottilie Brandt (events manager)\n* Barrier Code: 4471 (ring the gatehouse first)\n\n**ACKNOWLEDGMENT**\n\nPlease acknowledge receipt of this execution brief and confirm that you understand the requirements and constraints outlined above.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 773,
+ "completion_tokens": 440,
+ "reasoning_tokens": 0,
+ "cost": 3.306007942342342e-05,
+ "latency": 3.9833691120147705,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

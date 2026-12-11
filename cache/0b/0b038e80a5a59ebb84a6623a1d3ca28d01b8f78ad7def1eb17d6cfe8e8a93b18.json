@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The MAXIMUM STORED LOAD on the upstairs landing is 412 kg. This is a HARD LIMIT.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Strip-out start: Monday 14 August, 07:30 sharp. This start time is intentional. The skip is only booked from 08:00\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Porcelain order reference: PO-77812.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Route the extractor fan duct THROUGH THE WALL. Venting into the soffit is PROHIBITED under all circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the slab moisture reading is ABOVE 4.5 per cent, use EPOXY PRIMER instead of standard primer.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Vanity unit width: 1,104 mm, wall to wall. Use this figure for the unit order\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The SIDE GATE must be kept UNLATCHED AND OPEN during daytime works so the skip lorry can get down the side.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Protect the hall pine boards with ply sheets before any foot traffic or material movement. Do NOT use cardboard. Cardboard traps moisture against the boards.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2230,
+ "completion_tokens": 351,
+ "reasoning_tokens": 0,
+ "cost": 0.0005996114405045045,
+ "latency": 3.07427716255188,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

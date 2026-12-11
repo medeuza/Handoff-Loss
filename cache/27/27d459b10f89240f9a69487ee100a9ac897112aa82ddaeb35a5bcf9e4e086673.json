@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Event overview (46 guests, three nights, lakeside block, dog in cabin block)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Catering payment by August 27, 4 p.m. or the kitchen slot is released.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Payment is applied against **PO-40917**.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"It must not go on a corporate card; finance has flagged this.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"Trigger: if rain forecast exceeds **60% by Friday noon**, move the boat excursion to the **Tuesday slot**. Fallback: run the lakeside dinner in the **boathouse**.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Budget cap is **$16,980** (the $18,450 figure is outdated; AV was removed from scope, confirmed with finance).\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"**Coach drop-off at the north gate.** The main gate road is closed for resurfacing until the end of the month.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"**Nut-free station set up and opened first**, before any other buffet line, because the kitchen shares one set of tongs across lines.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1797,
+ "completion_tokens": 336,
+ "reasoning_tokens": 0,
+ "cost": 0.0004768709456331532,
+ "latency": 2.674405813217163,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

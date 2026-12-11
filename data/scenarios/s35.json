@@ -1,0 +1,127 @@
+{
+  "title": "Sallow Bay Pier Lounge Shoot Coordination",
+  "domain": "commercial photo and video shoot",
+  "format": "team chat log",
+  "task": "Prepare the shoot execution brief for the Brindle & Hove outdoor lounge shoot at Sallow Bay, using only the decisions that are confirmed in the team chat.",
+  "deliverable": "an execution brief for the location and catering vendors",
+  "recipient": "Location and catering coordinator at Harrow & Lusk Event Services",
+  "source": "[07:48] Ottilie Vance: Morning all. Brindle & Hove outdoor lounge shoot, Old Quarry Pier at Sallow Bay. The client's hard ceiling for location plus crew is $18,450. Nobody commits above that without me signing off, full stop.\n[07:51] Rasmus Krohn: Morning. Generator is booked, the 12 kW unit from Harrow & Lusk. They want the 40 ft cable run to the pier shed, so tell whoever does the power walk. Nobody has coffee arranged either. Bring a flask, I'm not doing it again.\n[07:53] Teodor Haskins: I'll write the call sheet tonight. The shoot day is June 19, which means a few of us are driving down the night before. Hotel is the Gull Crest on Linnet Street, twelve rooms, already paid.\n[07:55] Mwajuma Oyelaran: Wardrobe update. The linen capsule is confirmed, 14 garments coming from the Pembrook studio on Thursday. Gerda is bringing the straw hats, she says eleven, but I'll count when they land.\n[07:58] Ottilie Vance: Thanks. Shot list: the client's kickoff notes say 38 SKUs, so Teodor, build the tracker around that.\n[08:02] Teodor Haskins: Will do. My old Fiat is making that noise again, so I'm on the train for the recce.\n[08:03] Rasmus Krohn: Breakfast at the Gull Crest starts at 6:30, which is absurd for a Monday. Brackwell Kitchens want the crew lunch count by Friday too, so somebody chase them.\n[08:05] Rasmus Krohn: Ha, the Fiat. Right, bigger thing. Client's legal team rang me. Do not fly the drone over the pier at all. The harbour authority will pull the permit and fine us, and they said it twice, so it's not up for debate.\n[08:07] Ottilie Vance: Noted, no drone on the pier. Who do we call at the harbour gate? We need someone for access.\n[08:09] Rasmus Krohn: Dagny Pollitt. She runs the gate and holds the pier shed key. Copy her on everything, she is very particular about names. Her number is in the shared folder, and she walks her dog at 6, so text before then.\n[08:12] Ottilie Vance: Good. Teodor, can you pay the Harbour Board fee of 212 pounds from the production account? It's the parking permit one.\n[08:14] Teodor Haskins: Sure. PO-40817 is the parent order for the props, separate from the shoot budget, so don't mix them up when you invoice.\n[08:16] Mwajuma Oyelaran: Ha, my sister's birthday is the 9th of February and I still haven't bought her anything. Anyway, the pier lights, does anyone know if they're on a timer?\n[08:18] Rasmus Krohn: No idea, ask Dagny. Also the harbour crane pit by the boathouse, mind your ankles at night. Quellin Grip say the dimmers are in the blue case, not the grey one.\n[08:20] Ottilie Vance: Next thing: wind. I've been watching the forecast for the 19th. If the gusts go over 18 knots, we move to the boathouse cyc, the big white backdrop is already in the van. The client agreed to that fallback, so no arguments about the look.\n[08:22] Rasmus Krohn: Agreed. Can someone confirm the strobes will run off the boathouse socket? I'd rather not run a second genny.\n[08:24] Teodor Haskins: I'll check it on the recce. The van for the caterer, by the way, is lower lot only, it can't go on the pier side, I forgot to say that to them.\n[08:25] Ottilie Vance: Good catch. Sorry, I need to fix something from my notes. I wrote 38 SKUs earlier and that's wrong, I misread my own notes. It's 41 SKUs, the two extra chairs came in Tuesday.\n[08:27] Teodor Haskins: Got it, 41 SKUs. Updating the tracker now, the 38 was from the old brief.\n[08:29] Mwajuma Oyelaran: For the cable runs on the deck, please use gaffer tape, not zip ties, because the pier boards are soaked and the zip tie ends snap and catch the dolly track. Learned that one on the Ferris shoot.\n[08:31] Rasmus Krohn: Fine by me. Gaffer on every run.\n[08:33] Ottilie Vance: Lunch then. Anything else before I go into a meeting?\n[08:34] Teodor Haskins: Only that the lounge furniture is 9 pieces short if the courier is late again. Also Gerda says the hat count is hers to give, so stop texting her about it.\n[08:35] Mwajuma Oyelaran: I'll text her anyway. Her cat ate the last invoice.\n[08:36] Ottilie Vance: Okay, let's go. Dagny first, then the rest.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The client's hard budget ceiling for location and crew combined is $18,450, and nothing above that may be committed without Ottilie Vance's sign-off.",
+      "key": "$18,450",
+      "alt_keys": [
+        "18,450 dollars",
+        "$18450"
+      ],
+      "stale": null,
+      "corrupt": "$14,850",
+      "pos": 0.038,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The shoot day is June 19.",
+      "key": "June 19",
+      "alt_keys": [
+        "19 June",
+        "the 19th"
+      ],
+      "stale": null,
+      "corrupt": "June 16",
+      "pos": 0.134,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The harbour gate and pier shed key contact is Dagny Pollitt, who must be copied on all communications.",
+      "key": "Dagny Pollitt",
+      "alt_keys": [
+        "Pollitt"
+      ],
+      "stale": null,
+      "corrupt": "Dagny Pollard",
+      "pos": 0.413,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The drone must not be flown over the pier at any time, because the client's legal team has forbidden it.",
+      "key": "Do not fly the drone over the pier at all",
+      "alt_keys": [
+        "no drone on the pier",
+        "drone over the pier"
+      ],
+      "stale": null,
+      "corrupt": "Drone may be flown over the pier if the harbour authority is informed in advance",
+      "pos": 0.342,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If the wind gusts exceed 18 knots on the shoot day, the shoot moves to the boathouse cyc, using the white backdrop already in the van.",
+      "key": "gusts go over 18 knots",
+      "alt_keys": [
+        "over 18 knots",
+        "18 knots"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: treating the boathouse cyc as the default location and the pier as the fallback, or applying the threshold to sustained wind rather than gusts.",
+      "pos": 0.646,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The shot list contains 41 SKUs, not 38.",
+      "key": "41 SKUs",
+      "alt_keys": [
+        "41 SKU",
+        "41"
+      ],
+      "stale": "38 SKUs",
+      "corrupt": "43 SKUs",
+      "pos": 0.818,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The caterer's van must park in the lower lot only and cannot go on the pier side.",
+      "key": "lower lot only",
+      "alt_keys": [
+        "lower lot",
+        "can't go on the pier side"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: assuming the caterer's van can unload on the pier side for the crew lunch service.",
+      "pos": 0.742,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "Cable runs on the deck must be secured with gaffer tape, not zip ties, because the pier boards are soaked and zip tie ends snap and catch the dolly track.",
+      "key": "gaffer tape, not zip ties",
+      "alt_keys": [
+        "gaffer on every run",
+        "use gaffer tape"
+      ],
+      "stale": null,
+      "corrupt": "Misreading risk: zip ties are acceptable for deck cable runs, so the rationale for gaffer tape is ignored and standard fixings are used.",
+      "pos": 0.851,
+      "lexical": false
+    }
+  ],
+  "id": "s35",
+  "seed": 1238,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 734
+}

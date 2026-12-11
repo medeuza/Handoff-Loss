@@ -1,0 +1,125 @@
+{
+  "title": "Kestrel Dock Inventory Database Cutover Call",
+  "domain": "database migration project",
+  "format": "meeting transcript",
+  "task": "Produce a cutover execution brief that lets the night shift run the inventory database freeze, row copy and rollback correctly without access to the meeting.",
+  "deliverable": "an execution brief (cutover runbook) for the night cutover shift",
+  "recipient": "Night cutover lead, Kestrel Dock Logistics",
+  "source": "NGOZI: Right, can we start? The coffee machine on three is dead again, so bear with me. Tobias, where are we on the schema?\n\nTOBIAS: Schema's mapped, all forty-one tables. Row copy is going in batches of 14,260 rows per batch, which keeps staging writes under what the storage team agreed. Total volume is about 2.3 terabytes, but most of that is the scan image archive and that can wait for phase two. The app servers' connection pool is set to 48 right now, so the runner would inherit that unless we change it.\n\nFENNA: Did anyone ever fix the date columns from the 2019 import? That bit me again last Tuesday.\n\nTOBIAS: Not yet, park it. Dmitri's team still owns the old bastion host hollin-02, which goes away in June, so don't plan around it.\n\nNGOZI: Marisol, are you with us?\n\nMARISOL: Yes, I'm in the car park at the Kestrel dock, so apologies for the engine noise. The only thing I really need is the freeze date locked, because my trucks are booked around it. Last year the outage slid two days and we had reefer units idling for nine hours. So the freeze is March 14 at 22:00, yes? That's Saturday night, so the Monday manifests are fine. My dispatcher Gareth has the carrier list, and the manifests all run from bay nine.\n\nNGOZI: Yes, March 14 at 22:00. Good. Tobias, put the change ticket at the top of the runbook. It's CHG-40917, and the approvals are already attached to it.\n\nTOBIAS: Got it, CHG-40917. Rhodri needs to sign off on the rollback section before we go, he's been nagging about that.\n\nFENNA: Oh, while I think of it, the reporting cron on db-replica-7 has to be disabled first, or it'll hold locks on the copy and the runner just sits there. I nearly forgot that one. Anyway, has anyone seen my lanyard?\n\nNGOZI: It's on the printer. Right, rollback.\n\nTOBIAS: Rollback is the old snapshot. We keep it for 72 hours after cutover so we can fall back. Sorry, I misread my own note there, it's actually 96 hours. Pooja changed it on Friday because of the audit.\n\nNGOZI: Ninety-six, noted. What about the replication side?\n\nTOBIAS: Whatever happens, do not enable the write-behind cache on the target. Last time we did, it ate a whole batch and we spent a night reconciling it.\n\nMARISOL: Can I say something about the carriers? Stop all order writes before the carrier EDI feed reads, because a partial read rejects the whole file. Last quarter that cost us a full morning of rebooking.\n\nNGOZI: Good, I'd forgotten that part. Put it in the brief with the reason, the night crew needs to understand it.\n\nTOBIAS: Agreed. And if replication lag climbs past ninety seconds, pause the runner and ring me instead of waiting, I don't want anyone sitting on it.\n\nNGOZI: Fine. Honestly the coffee on the fifth floor is better, anyone else going down at lunch?\n\nFENNA: Dmitri's lot have a tenth of the staff we do, I'd rather not ask them for anything. Only the 2019 dates are left, and we've parked those. I'll chase the bastion question anyway.\n\nNGOZI: Okay, actions. Tobias, runbook draft by Thursday. Marisol, confirm the trucks. Fenna, chase Dmitri. Let's finish before the coffee machine gets fixed and we all forget.",
+  "facts": [
+    {
+      "id": "f1",
+      "type": "numeric",
+      "statement": "The row copy runs in batches of 14,260 rows per batch.",
+      "key": "14,260",
+      "alt_keys": [
+        "14260 rows",
+        "14,260 rows"
+      ],
+      "stale": null,
+      "corrupt": "14,620",
+      "pos": 0.065,
+      "lexical": true
+    },
+    {
+      "id": "f2",
+      "type": "date_time",
+      "statement": "The freeze starts on March 14 at 22:00.",
+      "key": "March 14",
+      "alt_keys": [
+        "14 March",
+        "March 14th"
+      ],
+      "stale": null,
+      "corrupt": "March 21",
+      "pos": 0.341,
+      "lexical": true
+    },
+    {
+      "id": "f3",
+      "type": "entity",
+      "statement": "The change ticket for the cutover is CHG-40917.",
+      "key": "CHG-40917",
+      "alt_keys": [
+        "CHG 40917"
+      ],
+      "stale": null,
+      "corrupt": "CHG-40971",
+      "pos": 0.425,
+      "lexical": true
+    },
+    {
+      "id": "f4",
+      "type": "negation",
+      "statement": "The write-behind cache must not be enabled on the target.",
+      "key": "do not enable the write-behind cache",
+      "alt_keys": [
+        "don't enable the write-behind cache",
+        "never enable the write-behind cache"
+      ],
+      "stale": null,
+      "corrupt": "Enabling the write-behind cache on the target to speed up the copy is acceptable.",
+      "pos": 0.661,
+      "lexical": false
+    },
+    {
+      "id": "f5",
+      "type": "conditional",
+      "statement": "If replication lag climbs past ninety seconds, pause the runner and call Tobias instead of waiting.",
+      "key": "replication lag climbs past ninety seconds",
+      "alt_keys": [
+        "replication lag exceeds ninety seconds",
+        "lag goes over 90 seconds"
+      ],
+      "stale": null,
+      "corrupt": "If replication lag climbs past ninety seconds, keep the runner going and check again later.",
+      "pos": 0.812,
+      "lexical": false
+    },
+    {
+      "id": "f6",
+      "type": "correction",
+      "statement": "The old snapshot is kept for 96 hours after cutover.",
+      "key": "96 hours",
+      "alt_keys": [
+        "96-hour",
+        "ninety-six hours"
+      ],
+      "stale": "72 hours",
+      "corrupt": "98 hours",
+      "pos": 0.614,
+      "lexical": true
+    },
+    {
+      "id": "f7",
+      "type": "buried",
+      "statement": "The reporting cron on db-replica-7 has to be disabled before the copy starts.",
+      "key": "has to be disabled first",
+      "alt_keys": [
+        "must be disabled first"
+      ],
+      "stale": null,
+      "corrupt": "The reporting cron on db-replica-7 can stay running, since it only holds short locks and does not affect the copy.",
+      "pos": 0.504,
+      "lexical": false
+    },
+    {
+      "id": "f8",
+      "type": "rationale",
+      "statement": "All order writes must stop before the carrier EDI feed reads, because a partial read causes the feed to reject the whole file.",
+      "key": "a partial read rejects the whole file",
+      "alt_keys": [
+        "partial read rejects the whole file"
+      ],
+      "stale": null,
+      "corrupt": "Order writes must stop before the carrier EDI feed reads, because a partial read only delays the feed by a few minutes.",
+      "pos": 0.738,
+      "lexical": false
+    }
+  ],
+  "id": "s03",
+  "seed": 1014,
+  "generator": "anthropic/claude-haiku-5.5",
+  "attempts": 2,
+  "n_words": 559
+}

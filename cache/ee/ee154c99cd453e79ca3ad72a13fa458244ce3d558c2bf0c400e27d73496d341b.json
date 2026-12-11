@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"missing\", \"quote\": \"\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The carrier will arrive on Thursday, 11 September, morning slot.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"to ensure they match the PO (PO-44671)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Please use the correct dock (not dock B) for the delivery, as it is currently being resurfaced\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"Please use the north ramp instead of the lift, as the crane will be used to lift the cryostat.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Room 3.41 in the north wing\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The internal oil reservoir is not sealed for tilting, so the cryostat must not be tilted during transport.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Please ensure that the drivers are pre-registered with security and have a visitor pass.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1209,
+ "completion_tokens": 268,
+ "reasoning_tokens": 0,
+ "cost": 0.00033497060473225226,
+ "latency": 1.8024227619171143,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

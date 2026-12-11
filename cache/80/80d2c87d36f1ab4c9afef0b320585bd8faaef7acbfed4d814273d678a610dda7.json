@@ -1,0 +1,12 @@
+{
+ "text": "{\n  \"issues\": [\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the exact date and time when the customer in Porto will be notified about the dashboard\",\n      \"correct_information\": \"after October 20, at the earliest\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of hosts to roll back in batches\",\n      \"correct_information\": \"12 hosts per batch, not 9\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the 40-minute hold before widening the canary\",\n      \"correct_information\": \"to prevent issues with the carrier batch job\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the time when the Vilnius queue should be drained\",\n      \"correct_information\": \"before the flip, not just mentioned as a footnote\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for the 5xx rate exceeding 0.8% on the canary\",\n      \"correct_information\": \"because it would cause the system to fall back to the blue pool\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the number of flaky tests in the regression suite\",\n      \"correct_information\": \"37, not just mentioned as a footnote\"\n    },\n    {\n      \"kind\": \"missing\",\n      \"what\": \"the reason for not cleaning up the old certificate bundle\",\n      \"correct_information\": \"because the edge caches the old chain for a day, and clients that already have it will fail the handshake if we pull it\"\n    },\n    {\n      \"kind\": \"incorrect\",\n      \"what\": \"the date when Ludmila returns from leave\",\n      \"correct_information\": \"March 3, not just mentioned as a footnote\"\n    }\n  ]\n}",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 1832,
+ "completion_tokens": 388,
+ "reasoning_tokens": 0,
+ "cost": 5.216012530930931e-05,
+ "latency": 7.478255271911621,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

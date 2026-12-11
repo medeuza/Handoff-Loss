@@ -1,0 +1,12 @@
+{
+ "text": "**Handoff to Writer: Execution Brief for Field Operations Lead**\n\n**Job Overview:**\n\nThe Sawtooth Two launch requires a well-executed sampling day at Pell Street Hall. The field operations lead will be responsible for ensuring the crew is set up, sourced, and aware of what to avoid on the day of the event.\n\n**Setup and Sourcing:**\n\n* The crew will set up the event space on Friday, April 18, with a 9:15 AM start on Saturday, April 19.\n* The Brightwater pop-up tent will be used outdoors, not indoors, due to fire safety concerns.\n* The sample fridge by the north loading door must be kept at 4°C or below, with temperature checks every hour.\n* The crew will source the Frostline Rental cooler (PO-77812) and ensure it is properly set up and maintained.\n* Parking on Pell Street is challenging; recommend bringing own carts and avoiding the freight lift.\n\n**Responsibilities:**\n\n* Teodor will update the banner dates after legal signs off.\n* Ansel will send the loading dock code to the group separately.\n* The field operations lead will review and finalize the execution brief.\n* Staff badges must be visible at all times inside the hall.\n* If the fire marshal caps occupancy, the tasting will be moved to the courtyard tent, and the crew will be informed via radio.\n\n**Schedule:**\n\n* Setup: Friday, April 18\n* Public sampling: Saturday, April 19, 9:15 AM - 11:00 AM\n* Temperature checks: Every hour, starting at 9:15 AM\n\n**Risks:**\n\n* Parking on Pell Street may be challenging; recommend bringing own carts and avoiding the freight lift.\n* The venue insurer requires visible staff badges for headcount log purposes.\n* If the fire marshal caps occupancy, the tasting will be moved to the courtyard tent, and the crew will be informed via radio.\n\n**Key Contacts:**\n\n* Teodor (agency): responsible for creative and banner updates\n* Priyanka (events): responsible for headcount and staff badges\n* Ansel (logistics): responsible for cooler rental and parking\n\n**Key Documents:**\n\n* PO-77812 for Frostline Rental cooler\n* PO-77812 for dock usage (to avoid duplicate POs)\n* Run sheet updated to reflect 240 guests and smaller tasting window\n\nPlease review and finalize the execution brief for the field operations lead.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 538,
+ "completion_tokens": 500,
+ "reasoning_tokens": 0,
+ "cost": 3.07600738978979e-05,
+ "latency": 5.247577667236328,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"canary deployment to 6.4% of traffic on the eu-west ingress\"},{\"id\":\"f2\",\"label\":\"distorted\",\"quote\":\"21:40 UTC on October 19\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"deploy pipeline is configured to point at CHG-30478\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"ledger_v2 flag is disabled in eu-west\"},{\"id\":\"f5\",\"label\":\"partial\",\"quote\":\"fall back to the blue pool if the 5xx rate exceeds 0.8%\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"rollback plan in batches of 9 hosts at a time\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Drain the Vilnius queue to prevent in-flight invoices from replaying twice\"},{\"id\":\"f8\",\"label\":\"partial\",\"quote\":\"old certificate bundle remains attached to the load balancer until after the flip\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1377,
+ "completion_tokens": 2667,
+ "reasoning_tokens": 2449,
+ "cost": 0.0019460344751466667,
+ "latency": 12.563708543777466,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

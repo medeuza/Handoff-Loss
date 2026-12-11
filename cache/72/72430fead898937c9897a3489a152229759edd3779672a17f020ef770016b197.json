@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Attic reinforced floor joists: maximum 387 kg per bay. All storage racks and stored loads must stay within this limit.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Crew access start: 14 August\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Building office reference: PRM-40619 (quote on every inspection call)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"The rear crawlspace hatch is PROHIBITED for access and for moving any material\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"if a delivery arrives before 8 am, store it in the garage, NOT the driveway\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"Tile allowance: $8,695. The previous figure of $9,275 is superseded and must not be used.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"the dog must be shut in the laundry room during ALL deliveries\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Install a zip-wall dust barrier across the stairwell landing. ... Reason: the upstairs return vent is open, and dust would reach the nursery\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2260,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.0005301660736691893,
+ "latency": 2.53751540184021,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

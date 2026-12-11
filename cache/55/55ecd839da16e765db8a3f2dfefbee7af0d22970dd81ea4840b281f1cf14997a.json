@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The final headcount is 137 guests, confirmed last night by the bride's aunt.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Date: August 9\\n* Time: 6:30 AM\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Meet Ingrid Thackeray-Ossu for confirmation of induction sockets\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Please avoid the east service lift, it's reserved for the florist's cold room.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"If the cocktail hour is moved to the conservatory due to rain, please set up the bar in the conservatory\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"There are 14 vegetarian guests\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The dessert, lemon curd tart, must be kept on ice until plating.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"All cooking must be done using induction due to the orangery's insurance no-open-flame clause.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1216,
+ "completion_tokens": 279,
+ "reasoning_tokens": 0,
+ "cost": 0.00038478092439639644,
+ "latency": 2.848982572555542,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

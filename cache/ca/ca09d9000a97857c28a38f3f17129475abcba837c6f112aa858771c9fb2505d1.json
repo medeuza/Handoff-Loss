@@ -1,0 +1,12 @@
+{
+ "text": "**MOVE-DAY EXECUTION BRIEF**\n\n**TO:** Marguerite Tallow, Move Coordinator, Sablefinch Architects LLP\n\n**DATE:** June 14\n\n**TIME:** 6:30 a.m.\n\n**LOCATION:** Sablefinch Architects LLP, 123 Main St, Anytown, USA\n\n**CREW DETAILS:**\n\n* Lead: Ottoline Brackwater\n* Moving Firm: Iskander Pell (lead), Gerrit Solvang (lead)\n* Floor Plan Coordinator: Wendeline Achterberg\n* Building Liaison: Cosimo Ruddock\n\n**MOVE PLAN:**\n\n1. **Pre-Move (5:30 a.m. - 6:30 a.m.)**\n\t* Cleaners must vacate the fourth floor before the crew starts.\n\t* The glass whiteboards will be wrapped in foam sheeting, not cling film.\n2. **Move-In (6:30 a.m. - 12:00 p.m.)**\n\t* The moving crew will arrive at 6:30 a.m. and will not use the north loading dock.\n\t* 11 vans will be used for the move.\n\t* 221 workstations will be relocated.\n3. **Packing and Loading (6:30 a.m. - 12:00 p.m.)**\n\t* Packing materials and equipment will be provided by the moving firm.\n\t* The crew will use stairwell C on dollies if the east core lift is out of service.\n\t* A wedge will be brought to address the sticking fire door.\n4. **Move-Out (12:00 p.m. - 2:00 p.m.)**\n\t* The crew will complete the move-out by 2:00 p.m.\n\n**BUILDING COORDINATION:**\n\n* The building liaison, Cosimo Ruddock, will be present to assist with the move.\n* The floor plan has been revised to 221 workstations.\n\n**CONTINGENCY PLANNING:**\n\n* If the east core lift is out of service, the crew will use stairwell C on dollies.\n* If the stairwell C fire door sticks, a wedge will be brought.\n\n**CONTACT INFORMATION:**\n\n* Ottoline Brackwater (lead): 555-1234\n* Iskander Pell (moving firm): 555-5678\n* Gerrit Solvang (moving firm lead): 555-9012\n* Wendeline Achterberg (floor plan coordinator): 555-1111\n* Cosimo Ruddock (building liaison): 555-2222\n\n**QUANTITY AND AMOUNTS:**\n\n* 11 vans for the move\n* 221 workstations to be relocated\n* Packing materials and equipment will be provided by the moving firm\n\n**CONTACT THE MOVE COORDINATOR:**\n\nIf you have any questions or concerns, please contact Marguerite Tallow at 555-1234.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 700,
+ "completion_tokens": 600,
+ "reasoning_tokens": 0,
+ "cost": 3.8000091291291294e-05,
+ "latency": 5.273991346359253,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

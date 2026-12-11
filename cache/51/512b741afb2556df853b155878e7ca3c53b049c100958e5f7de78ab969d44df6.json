@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"partial\", \"quote\": \"The client has confirmed a hard ceiling of $18,450 for location and crew.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The shoot will take place on June 19th at the Old Quarry Pier in Sallow Bay.\"}, {\"id\": \"f3\", \"label\": \"partial\", \"quote\": \"We'll need to confirm the power setup with Dagny Pollitt, the harbour gate person\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"the client's legal team has confirmed that we cannot fly the drone over the pier.\"}, {\"id\": \"f5\", \"label\": \"partial\", \"quote\": \"In case of strong winds, we'll move to the boathouse cyc if gusts exceed 18 knots.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"please update the client's product count to 41 SKUs\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Caterer's van parking in the lower lot only\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"Cable runs on the deck use gaffer tape\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1039,
+ "completion_tokens": 281,
+ "reasoning_tokens": 0,
+ "cost": 0.0003568958574054054,
+ "latency": 2.8599791526794434,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

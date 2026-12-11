@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\":[{\"id\":\"f1\",\"label\":\"correct\",\"quote\":\"batches of 14,260 rows\"},{\"id\":\"f2\",\"label\":\"correct\",\"quote\":\"before 22:00, Saturday March 14\"},{\"id\":\"f3\",\"label\":\"correct\",\"quote\":\"CHG-40917\"},{\"id\":\"f4\",\"label\":\"correct\",\"quote\":\"The write-behind cache remains disabled throughout\"},{\"id\":\"f5\",\"label\":\"correct\",\"quote\":\"Lag exceeds 90 seconds: Pause the runner immediately. Call Tobias.\"},{\"id\":\"f6\",\"label\":\"correct\",\"quote\":\"Rollback uses the old snapshot, which is kept for 96 hours after cutover.\"},{\"id\":\"f7\",\"label\":\"correct\",\"quote\":\"Disable the reporting cron on db-replica-7. Verify it is not running and cannot restart. Owner: DBA on call. This must be done before the copy starts\"},{\"id\":\"f8\",\"label\":\"correct\",\"quote\":\"order writes have stopped before the carrier EDI feed is allowed to read. Reason to state in the runbook: a partial read causes the carrier to reject the entire file\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2397,
+ "completion_tokens": 3258,
+ "reasoning_tokens": 3015,
+ "cost": 0.002545791116,
+ "latency": 14.303674221038818,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

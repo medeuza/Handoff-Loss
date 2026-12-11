@@ -1,0 +1,12 @@
+{
+ "text": "EXECUTION BRIEF FOR REMOVAL CONTRACTOR'S OPERATIONS CREW\n\n**Move Details**\n\n* Date: 16 August\n* Time: 06:30 - 14:00\n* Building Contact: Dagny Oyelaran, Building Manager\n\n**Logistics**\n\n* Lift: Block A freight lift, 1,870 kg limit\n* Parking: Kestrel Road bay 2 (or 4 if bay 2 is occupied)\n* Parking Permits: Available for use\n* Budget: £12,400 all in\n* Parking Invoice: Pembrook will need to pay invoice 55871\n\n**Special Instructions**\n\n* Varenne coffee machine descaling before the move\n* Fire safety panel key return to reception before leaving\n* Glass partitions in blue moving blankets, not plastic film\n* New space on the 11th floor, not the 9th\n* Three printers, including the big Kyocera, to be moved carefully\n\n**Access and Security**\n\n* Strict access window and service entrance lock at 14:00\n* Ensure all crew members are aware of the access restrictions and timelines\n\n**Pre-Move Requirements**\n\n* Confirm parking arrangements with building management before arrival\n* Ensure all necessary equipment and supplies are available for the move\n\n**Post-Move Requirements**\n\n* Return fire safety panel key to reception\n* Ensure all crew members are aware of the parking invoice and budget details\n\n**Confirmation**\n\nPlease confirm receipt of this execution brief and acknowledge understanding of the move details and special instructions.\n\n**Contact**\n\nIf you have any questions or concerns, please contact Dagny Oyelaran, Building Manager, at [insert contact details].",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 473,
+ "completion_tokens": 344,
+ "reasoning_tokens": 0,
+ "cost": 2.3220055783783783e-05,
+ "latency": 4.773837566375732,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

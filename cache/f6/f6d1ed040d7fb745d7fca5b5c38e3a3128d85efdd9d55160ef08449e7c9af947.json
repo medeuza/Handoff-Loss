@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR HOLLIN RIDGE GRIP & RIGGING**\n\n**Shoot Details:**\n\n* PO Number: PO-77812\n* Shoot Dates: May 12 and 13\n* Call Times: 7:00 AM on both days\n* Talent Fitting: 10:00 AM on both days\n\n**Grip and Lighting Package:**\n\n* Total Weight: Must stay under 1,180 kg\n* C-Stands: 14 required, must be weighed on the way out to ensure they do not exceed the lift's capacity\n* C-Stands Placement: Must be placed upright, not laid flat, to avoid damaging the sealed epoxy floor\n* Grip Cases: Must be delivered through the north door of the warehouse, as the east door is prone to jamming\n\n**Logistics:**\n\n* Freight Lift: Must be used to transport the grip and lighting package, with a maximum weight capacity of 1,180 kg\n* Alternative Heating Arrangements: Must be made if needed, due to the broken heater in the warehouse\n* Tent: Must be kept up on the second day due to rain in the forecast\n\n**Delivery Requirements:**\n\n* The rental dispatcher must ensure that all equipment is properly secured and tied down during transport and delivery\n* The rental dispatcher must ensure that the correct quantity of equipment is delivered to the site\n* The rental dispatcher must be aware of the shoot's requirements and the contingencies in place\n\n**Contingency Planning:**\n\n* If Northgate cannot release the carts by Wednesday, then pull from the Ferris Street yard instead\n* If the freight lift is not available, then use the forklift to transport the grip and lighting package instead\n\n**Notes:**\n\n* The rental dispatcher must be aware of the PO number and the shoot's requirements\n* The planner must ensure that the grip and lighting package is staged and delivered without breaching site constraints\n* The planner must also ensure that the C-stands are weighed and placed upright to avoid damaging the floor\n\n**Dispatch Lead:**\n\n* Please ensure that the grip and lighting package is delivered to the site on time and in accordance with the above requirements\n* Please be aware of the contingencies in place and the shoot's requirements\n\n**Confirmation:**\n\nPlease confirm receipt of this execution brief and acknowledge that you have understood the requirements and contingencies outlined above.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 901,
+ "completion_tokens": 488,
+ "reasoning_tokens": 0,
+ "cost": 3.754009018618619e-05,
+ "latency": 7.803536653518677,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}

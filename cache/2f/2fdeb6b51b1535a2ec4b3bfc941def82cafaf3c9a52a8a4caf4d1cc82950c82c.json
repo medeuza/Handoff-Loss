@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"39 Year Nine students and 3 adults (42 total)\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"6:40 a.m. | Depart Lindqvist Coastal Ecology Lab lot\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"PO-58203 (Lindqvist Coastal Ecology Lab purchase order, not the university PO; this number must appear on the invoice)\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Never enter or park at the Sable Road turnout. A bird survey is active there and rangers will tow any vehicle that enters.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the causeway is flooded when you arrive, take the Pell Road detour.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"the return time was corrected during the client call from 3:15 p.m. to 2:15 p.m.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"Wheelchair lift required. One student uses a wheelchair. The lift must be operational and used at the door confirmed with Ruth before the trip.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Cabin heater on low during all waits. Do not switch it off. Water-quality loggers stored in the rear luggage bay freeze if the temperature drops too far.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1740,
+ "completion_tokens": 333,
+ "reasoning_tokens": 0,
+ "cost": 0.00046548591828180196,
+ "latency": 2.1238467693328857,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

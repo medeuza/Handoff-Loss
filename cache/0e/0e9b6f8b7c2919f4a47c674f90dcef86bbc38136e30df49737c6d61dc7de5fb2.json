@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"The event is for 46 pupils, with 4 vegetarian packed lunches required.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"The coach firm must book the coach by 12 October.\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"The coach hire is covered by PO-44921, issued by the bursar on 12 October.\"}, {\"id\": \"f4\", \"label\": \"partial\", \"quote\": \"The coach firm must not park on Brackley Lane, as the council clamps there on school days.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"switch to the Hollin Quarry visitor centre if the chance of rain exceeds 60% on the Thursday\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"one adult per 8 pupils for Year 9, with a total of 6 adults required for 46 pupils\"}, {\"id\": \"f7\", \"label\": \"partial\", \"quote\": \"The rock hammers must stay locked in the minibus at all times and not be taken out.\"}, {\"id\": \"f8\", \"label\": \"partial\", \"quote\": \"The pupils chipping samples will require eye protection, specifically clear polycarbonate goggles.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 1315,
+ "completion_tokens": 301,
+ "reasoning_tokens": 0,
+ "cost": 0.00037424069907459473,
+ "latency": 2.0614004135131836,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

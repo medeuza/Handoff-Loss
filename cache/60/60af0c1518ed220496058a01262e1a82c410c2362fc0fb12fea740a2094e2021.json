@@ -1,0 +1,12 @@
+{
+ "text": "{\"judgments\": [{\"id\": \"f1\", \"label\": \"correct\", \"quote\": \"Total spend cap: $18,450, inclusive of crates and blankets.\"}, {\"id\": \"f2\", \"label\": \"correct\", \"quote\": \"Move day: Thursday, August 14\\nCrew start: 06:30, Thursday, August 14\"}, {\"id\": \"f3\", \"label\": \"correct\", \"quote\": \"Brannagh Oduya (building security front desk) books the dock and confirms bay availability, and is the on-the-ground site contact.\"}, {\"id\": \"f4\", \"label\": \"correct\", \"quote\": \"Do NOT use Freight Lift B under any circumstances.\"}, {\"id\": \"f5\", \"label\": \"correct\", \"quote\": \"If the main dock bay is still occupied at 09:00, switch to the HARBOUR STREET bay.\"}, {\"id\": \"f6\", \"label\": \"correct\", \"quote\": \"corrected goods lift capacity of 1,650 kg. The earlier figure of 1,200 kg ... is SUPERSEDED.\"}, {\"id\": \"f7\", \"label\": \"correct\", \"quote\": \"The rack switches in the comms cupboard are powered down by their OWN VENDOR. The movers do NOT power down the rack switches.\"}, {\"id\": \"f8\", \"label\": \"correct\", \"quote\": \"Keep all four plotter cabinets UPRIGHT for the whole journey ... Toner drums leak if the cabinets tip over.\"}]}",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "prompt_tokens": 2579,
+ "completion_tokens": 335,
+ "reasoning_tokens": 0,
+ "cost": 0.0006466365534774775,
+ "latency": 2.875845432281494,
+ "finish_reason": "stop",
+ "provider": "BytePlus",
+ "cached": false
+}

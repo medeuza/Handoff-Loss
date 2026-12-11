@@ -1,0 +1,12 @@
+{
+ "text": "**EXECUTION BRIEF FOR HALVORSEN EVENT WORKS**\n\n**EVENT DETAILS**\n\n* Event Name: Brindle Kettle Launch\n* Venue: Cedofeita Rooftop\n* Date: To be confirmed (but must be completed by 17 September)\n* Time: Evening slot on the confirmed date\n* Guest Count: 40 (Vinho Verde tasting)\n* Equipment Load Limit: 860 kg (must be adhered to for rooftop deck setup)\n\n**EXECUTION TIMELINE**\n\n* Setup: 17 September (morning)\n\t+ Ensure all necessary equipment is on site, including the ice bath kit (must be light and within load limit)\n\t+ Priya Dankworth (venue contact) to sign off on freight\n* Event Execution: Evening slot on the confirmed date\n\t+ Oona Redfearn (lead on the launch event) to oversee execution\n\t+ Tasting menu to be served (finalized version to be confirmed)\n* Teardown: 17 September (evening)\n\t+ Ensure all equipment is removed and stored safely\n\n**EQUIPMENT LIST**\n\n* Ice bath kit (must be light and within load limit)\n* Tasting menu (finalized version to be confirmed)\n* 1,250 bottles of Brindle Kettle (printed and couriered)\n* Other necessary equipment (to be confirmed)\n\n**PERSONNEL**\n\n* Priya Dankworth (venue contact)\n* Oona Redfearn (lead on the launch event)\n* Tomasz Bielecki (responsible for logistics)\n* Wren (responsible for printing and proofing)\n\n**CONTINGENCY PLANNING**\n\n* If forecast shows over 40% chance of rain after 15:00 on launch day, the tasting will be moved indoors to the atrium\n\n**LOGISTICS**\n\n* 14 rooms booked at the Infante Sagres hotel for the 22nd to the 25th\n* Bottle deposit amount unknown (to be left out of vendor brief)\n* Flight numbers for the Lisbon sales trip unknown (to be left out of vendor brief)\n\n**FINAL NOTES**\n\n* The team will finalize the tasting menu and send it to Tomasz for review before printing.\n* Wren will send the Portuguese proofs to Tomasz for approval before printing.\n\n**DELIVERY TO VENDOR**\n\nThis execution brief is to be used as a guide for the event production vendor, Halvorsen Event Works, to ensure a successful event execution. Please confirm all details with the team before the event.",
+ "model": "meta-llama/llama-3.1-8b-instruct",
+ "prompt_tokens": 725,
+ "completion_tokens": 514,
+ "reasoning_tokens": 0,
+ "cost": 3.506008422822823e-05,
+ "latency": 6.043132543563843,
+ "finish_reason": "stop",
+ "provider": "DeepInfra",
+ "cached": false
+}
